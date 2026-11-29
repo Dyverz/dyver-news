@@ -1,0 +1,625 @@
+{
+ "gruss": "Guten Morgen, Tim! Sonntag, 29. November, erster Advent: Draußen Glühwein, drinnen Haushalts-Rechnerei, Pflegereform und ein paar Sicherheitslücken. Hier ist dein Überblick.",
+ "aufmacher": {
+  "rubrik": "Altenpflege: Politik",
+  "titel": "Pflegereform unter Beschuss: Länder und Experten wollen Änderungen",
+  "unterzeile": "Bundesrat fordert Nachbesserungen, Anhörung brachte breite Kritik, der Zeitplan bleibt offen",
+  "text": "Das Pflegeneuordnungsgesetz (PNOG) steht im Bundestag unter Dauerfeuer. Am 20. November hat der Bundesrat seine Stellungnahme abgegeben: Er unterstützt die Reform im Grundsatz, will aber zahlreiche Änderungen. Unter anderem soll die Anpassung der Pflegeleistungen zum 1. Januar 2028 bleiben. Der Entwurf streicht sie, die Länder beziffern die Ersparnis für die Kasse auf rund 4,7 Milliarden Euro im Jahr 2028.\n\nAm 25. November folgte die Anhörung im Gesundheitsausschuss des Bundestags. Berichten zufolge gab es breite Kritik, vor allem am Wegfall des Entlastungsbetrags von bis zu 131 Euro im Monat bei Pflegegrad 1 und an den höheren Hürden für die Einstufung. Die Bundesregierung teilt laut Bundestag die Sorge der Länder um niedrigschwellige Angebote nicht.\n\nWann abgestimmt wird, ist unklar: Ein Fachportal nennt den 11. Dezember für die 2. und 3. Lesung, ein anderes sagt, ein Termin sei nicht angekündigt. Fest steht nur: Die Koalition hat Änderungen signalisiert, wie weit sie gehen, ist offen.",
+  "quellen": [
+   {
+    "name": "netz-trends.de: Länder fordern Anpassung 2028",
+    "url": "https://www.netz-trends.de/pflegereform-bundesrat-anpassung-november-2026/"
+   },
+   {
+    "name": "Deutscher Bundestag (hib): Bundesrat fordert Änderungen",
+    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1238184"
+   },
+   {
+    "name": "Deutscher Bundestag (hib): Breite Expertenkritik",
+    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1238264"
+   },
+   {
+    "name": "bibliomed-pflege: Kritik an PNOG wächst",
+    "url": "https://www.bibliomed-pflege.de/news/pflegereform-bundestag-kritik-pnog-proteste"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Mülheim an der Ruhr",
+   "artikel": [
+    {
+     "titel": "A52-Ruhrtalbrücke: Sperrungen dauern wegen des Wetters länger",
+     "unterzeile": "Fahrstreifen sind laut Meldung bis zum 3. Dezember betroffen",
+     "text": "Die Reparaturarbeiten an der Mintarder Ruhrtalbrücke der A52 bei Mülheim lassen sich wegen des aktuellen Wetters nicht wie geplant abschließen. Die Sperrungen werden deshalb verlängert, in der Meldung vom 26. November ist von Einschränkungen bis zum 3. Dezember die Rede. Es sind keine Dauersperrungen, sondern einzelne Zeitfenster. Wenn du die Brücke nutzt: vorher aktuelle Verkehrsmeldungen checken.\n\nDie genauen Zeiten liefert die Autobahn GmbH, die Meldung selbst nennt sie nicht vollständig.",
+     "quellen": [
+      {
+       "name": "ms-aktuell: A52 Sperrungen verlängert",
+       "url": "https://ms-aktuell.de/welt/a52-sperrung-muelheim-26-11-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Nachtbaustellen auf A40 und A3 am Montagabend",
+     "unterzeile": "Rechtsruhr-Nord und Linksruhr: 30. November bis 1. Dezember",
+     "text": "Auf der A40 auf Höhe Rechtsruhr-Nord gibt es von Montag, 30. November, 19 Uhr bis Dienstag 5 Uhr eine Baustelle. Auf der A3 bei Linksruhr rechnen die Verkehrsmeldungen von Montag 20 Uhr bis Dienstag 6 Uhr mit dichterem Verkehr und teils Stau, ein rechter Fahrstreifen Richtung Oberhausen ist betroffen. Am Dienstag folgt außerdem eine Tagesbaustelle auf der August-Thyssen-Straße in Linksruhr (8 bis 16 Uhr, zwischen Ruhrtalbrücke und Breitscheid).",
+     "quellen": [
+      {
+       "name": "news.de: Baustelle A40 Rechtsruhr-Nord",
+       "url": "https://www.news.de/auto/860225824/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-von-30-11-2026-bis-01-12-2026-einschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-rechtsruhr-nord-auf-a40/1/"
+      },
+      {
+       "name": "news.de: Baustelle A3 Linksruhr",
+       "url": "https://www.news.de/auto/860226763/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-von-30-11-2026-bis-01-12-2026-beschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-linksruhr-auf-a3/1/"
+      },
+      {
+       "name": "news.de: August-Thyssen-Straße",
+       "url": "https://www.news.de/auto/860226724/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-am-01-12-2026-beschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-linksruhr-auf-august-thyssen-strasse/1/"
+      }
+     ]
+    },
+    {
+     "titel": "Knüfen: Einbahnstraße wegen Gasarbeiten bis Dezember",
+     "unterzeile": "Nur eine Spur frei",
+     "text": "Am Knüfen ist der Verkehr laut städtischem Baustellenkalender wegen Gasarbeiten auf eine Spur als Einbahnstraße beschränkt. Als voraussichtliches Ende ist Dezember 2026 angegeben. Das heißt: Umwege einplanen, wenn du dort sonst durchfährst.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Baustelle Knüfen",
+       "url": "https://geo.muelheim-ruhr.de/baustelle/knuefen/1300207"
+      }
+     ]
+    },
+    {
+     "titel": "21. Einbürgerungsfeier: 782 Menschen 2025 eingebürgert",
+     "unterzeile": "Oberbürgermeister Buchholz begrüßte rund 60 neue Bürger",
+     "text": "Am 2. November hat Oberbürgermeister Marc Buchholz im Historischen Rathaus rund 60 neu Eingebürgerte begrüßt. Es war die 21. Einbürgerungsfeier der Stadt. Insgesamt wurden 2025 in Mülheim 782 Menschen eingebürgert, die meisten stammten aus Syrien (311), dem Irak (105) und der Türkei (41).",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: 21. Einbürgerungsfeier",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/politik/repraesentation-der-stadt/veranstaltungen-und-empfaenge/21-einbuergerungsfeier"
+      }
+     ]
+    },
+    {
+     "titel": "Küchenbrand in Styrum: Feuerwehr im Einsatz",
+     "unterzeile": "Meldung vom Donnerstagabend",
+     "text": "Die Feuerwehr Mülheim wurde am 26. November gegen 20:02 Uhr zu einem Küchenbrand in Mülheim-Styrum gerufen. Zu Verletzten oder Schäden enthält die Zusammenfassung der Meldung keine Angaben.",
+     "quellen": [
+      {
+       "name": "news.de: Polizei-News Mülheim 26.11.",
+       "url": "https://www.news.de/lokales/860222509/blaulicht-news-polizei-einsatz-muelheim-an-der-ruhr-26-11-26-feuerwehreinsatz-heute/1/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kurz gemeldet",
+    "punkte": [
+     "Mo 30.11.: Nachtbaustellen A40 (19 bis 5 Uhr) und A3 (20 bis 6 Uhr)",
+     "Di 1.12.: Tagesbaustelle August-Thyssen-Straße, 8 bis 16 Uhr",
+     "Bis 3.12.: Sperrfenster auf der A52-Ruhrtalbrücke"
+    ],
+    "quellen": [
+     {
+      "name": "news.de: Baustelle A40",
+      "url": "https://www.news.de/auto/860225824/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-von-30-11-2026-bis-01-12-2026-einschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-rechtsruhr-nord-auf-a40/1/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Mülheim & Ruhrgebiet",
+   "artikel": [
+    {
+     "titel": "Erster Advent: Schiffsweihnacht macht heute Schluss",
+     "unterzeile": "Schleuseninsel, Sonntag 11 bis 20 Uhr",
+     "text": "Der letzte Tag der Mülheimer Schiffsweihnacht auf der Schleuseninsel ist heute, Sonntag, 29. November, 11 bis 20 Uhr. Der Eintritt ist laut Veranstaltungslisting frei. Die Quellen widersprechen sich leicht beim Start (20. oder 27. November), deshalb nennen wir nur das Ende. Zum Abschluss lohnt sich ein Blick auf die Stadt-Seite zu den Mülheimer Weihnachtsmärkten.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Mülheimer Weihnachtsmärkte",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+      },
+      {
+       "name": "Mein Mülheim: Schiffsweihnacht 2026",
+       "url": "https://www.mein-muelheim.de/event/muelheimer-schiffsweihnacht-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Die nächsten Wochen: Nikolausfahrten, Schlossweihnacht, Adventsmarkt",
+     "unterzeile": "Termine für Mülheim im Dezember",
+     "text": "Der Altstadt-Adventsmarkt läuft bis 13. Dezember: dienstags bis freitags 16 bis 20 Uhr, am Wochenende 14 bis 20 Uhr, montags ist zu. Auf der Weißen Flotte gibt es Nikolausfahrten am 4. und 5. Dezember (17 bis 19 Uhr) sowie am 6. Dezember (Frühstücksfahrt 10 bis 13 Uhr, außerdem 16 bis 18 Uhr). Die Broicher Schlossweihnacht findet am 5./6., 12./13. und 19./20. Dezember statt. Der Mülheimer Weihnachtstreff läuft vom 23. November bis 23. Dezember.",
+     "quellen": [
+      {
+       "name": "Ruhr Journal: Schiffsweihnacht",
+       "url": "https://www.ruhr-journal.de/muelheim/schiffsweihnacht-auf-der-schleuseninsel-laeutet-in-muelheim-die-adventszeit-ein/"
+      },
+      {
+       "name": "Mein Mülheim: Eventkalender",
+       "url": "https://www.mein-muelheim.de/event-kultur/events"
+      },
+      {
+       "name": "Alle Weihnachtsmärkte: Mülheim",
+       "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/nostalgisch/muelheim-an-der-ruhr/"
+      }
+     ]
+    },
+    {
+     "titel": "Im Revier heute: Henrichenburg, Hagen, Gelsenkirchen-Horst",
+     "unterzeile": "Weihnachtsmärkte am Sonntag",
+     "text": "Am Schiffshebewerk Henrichenburg in Waltrop ist heute von 10 bis 17 Uhr Weihnachtsmarkt. Im Freilichtmuseum Hagen läuft der Weihnachtszauber (Sonntag ab 11 Uhr, das Ende wird mit 20 oder 21 Uhr angegeben). Der Horster Weihnachtsmarkt in Gelsenkirchen hat von 11 bis 18 Uhr geöffnet, der Lichtermarkt Duisburg im ehemaligen Hüttenwerk bis heute (mit Eintritt). Öffnungszeiten vorher beim Veranstalter prüfen, die Listen sind uneinheitlich.",
+     "quellen": [
+      {
+       "name": "Mein Ruhrgebiet: Besondere Weihnachtsmärkte",
+       "url": "https://www.mein-ruhrgebiet.blog/besondere-weihnachtsmaerkte-im-ruhrgebiet/"
+      },
+      {
+       "name": "Alle Weihnachtsmärkte: Ruhrgebiet",
+       "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/ruhrgebiet/"
+      }
+     ]
+    },
+    {
+     "titel": "NRW fünf Monate vor der Landtagswahl: Angriffe auf Wüst werden schärfer",
+     "unterzeile": "Opposition, kalte Progression und Stellenabbau",
+     "text": "Nach der Landtagsdebatte vom Freitag: Wüst hält die kalte Progression für unfair, einen Ausgleich hält er angesichts der Haushaltslage aber nicht für machbar. Ein vollständiger Ausgleich würde Bund, Länder und Kommunen zusammen rund 4,2 Milliarden Euro kosten. SPD-Spitzenkandidat Jochen Ott und FDP-Fraktionschef Henning Höne attackierten Wüst. Außerdem bauen die NRW-Ministerien zehn Prozent ihrer Stellen ab.",
+     "quellen": [
+      {
+       "name": "t-online: Opposition kritisiert Wüst",
+       "url": "https://duesseldorf.t-online.de/region/duesseldorf/id_101480926/nrw-landtag-opposition-kritisiert-wuest-im-streit-um-kalte-progression.html"
+      },
+      {
+       "name": "WZ: Wüst gerät unter Druck",
+       "url": "https://www.wz.de/nrw/wuest-geraet-im-landtag-wegen-kalter-progression-unter-druck_aid-159088935"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine der Woche",
+    "punkte": [
+     "So 29.11.: Schiffsweihnacht, letzter Tag, 11 bis 20 Uhr",
+     "Bis 13.12.: Altstadt-Adventsmarkt (Mo zu)",
+     "Fr 4. und Sa 5.12.: Nikolausfahrten, 17 bis 19 Uhr",
+     "So 6.12.: Nikolausfahrt, 10 bis 13 und 16 bis 18 Uhr",
+     "5./6.12.: Broicher Schlossweihnacht"
+    ],
+    "quellen": [
+     {
+      "name": "Mein Mülheim: Eventkalender",
+      "url": "https://www.mein-muelheim.de/event-kultur/events"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Deutschland: Politik",
+   "artikel": [
+    {
+     "titel": "Haushalt 2028: Jetzt wird es richtig eng",
+     "unterzeile": "Lücke von 25 bis 30 Milliarden Euro, Gespräche starten kommende Woche",
+     "text": "Kaum ist der Haushalt 2027 durch, schaut die Koalition auf 2028. Experten schätzen den Fehlbetrag auf 25 bis 30 Milliarden Euro. Die Ressorts außer dem Verteidigungsministerium sollen zwei Prozent ihrer Ausgaben einsparen, das bringt etwa zehn Milliarden Euro und reicht laut WirtschaftsWoche nicht.\n\nDer Streit ist programmiert: Die Union will beim Klima- und Transformationsfonds sparen und Sozialausgaben kürzen, die SPD eher bei Steuererleichterungen für Unternehmen wie dem Dienstwagenprivileg. Die Opposition spekuliert über eine Mehrwertsteuer-Anhebung; offen fordert das bisher niemand, ausgeschlossen wird es aber auch nicht. Erste Gespräche sollen kommende Woche beginnen.",
+     "quellen": [
+      {
+       "name": "WirtschaftsWoche",
+       "url": "https://www.wiwo.de/politik/deutschland/bundeshaushalt-2028-der-koalition-droht-eine-harte-sparrunde/100273086.html"
+      }
+     ]
+    },
+    {
+     "titel": "Tankrabatt läuft aus: Kommt der Spritpreisdeckel?",
+     "unterzeile": "Rabatt endet Ende Dezember",
+     "text": "Der Tankrabatt gilt seit Anfang Oktober und läuft Ende Dezember aus. Er sollte Preisanstiege durch den Iran-Konflikt abfedern. Die Koalitionsspitzen hatten Mitte September vereinbart, bis zum 1. Januar 2027 einen Spritpreisdeckel nach Vorbild von Luxemburg oder Belgien einzuführen. Ein erster Entwurf von Wirtschaftsministerin Katherina Reiche stieß in der SPD auf Widerstand, ein neuer Entwurf lag laut dem Bericht noch nicht vor. Die Meldung ist rund zehn Tage alt, der Stand kann sich geändert haben.",
+     "quellen": [
+      {
+       "name": "Handelsblatt: Koalitionsausschuss Stromsteuer",
+       "url": "https://www.handelsblatt.com/politik/deutschland/koalitionsausschuss-merz-drueckt-stromsteuersenkung-durch-aber-nur-halb/100270780.html"
+      },
+      {
+       "name": "RNZ: Koalitionsausschuss",
+       "url": "https://www.rnz.de/politik/nachrichten_artikel,-Koalitionsausschuss-Merz-drueckt-Stromsteuersenkung-durch-aber-nur-halb-_arid,2486876.html"
+      }
+     ]
+    },
+    {
+     "titel": "Kalte Progression: Warum Bund und Länder bremsen",
+     "unterzeile": "4,2 Milliarden Euro für einen vollen Ausgleich",
+     "text": "Bei der kalten Progression rutschen Gehaltserhöhungen in höhere Steuerstufen, ohne dass real mehr bleibt. Ein vollständiger Ausgleich würde laut den Berichten zur NRW-Landtagsdebatte Bund, Länder und Kommunen zusammen rund 4,2 Milliarden Euro kosten. NRW-Finanzminister Marcus Optendrenk verteidigte dabei die Entscheidung des Bundes, die Stromsteuer zu senken. Kurz: Entlastung gibt es nur in Häppchen, weil das Geld fehlt.",
+     "quellen": [
+      {
+       "name": "boerse.de: Wüst unter Druck (dpa-Roundup)",
+       "url": "https://www.boerse.de/nachrichten/ROUNDUP-Wuest-geraet-im-NRW-Landtag-wegen-kalter-Progression-unter-Druck/38742824"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+   "artikel": [
+    {
+     "titel": "Black Friday: Nur 13 Prozent starten damit ins Weihnachtsshopping",
+     "unterzeile": "Umfrage: Vier von zehn haben weniger Geld als im Vorjahr",
+     "text": "Laut einer BHN-Verbraucherstudie (15 Länder, in Deutschland über 2.000 Befragte) beginnen nur 13 Prozent der Deutschen ihre Weihnachtseinkäufe am Black Friday, die Hälfte hat schon angefangen. Vier von zehn haben nach eigener Einschätzung weniger Geld als im Vorjahr, rund sechs von zehn wollen wegen steigender Preise in mindestens einer Kategorie Geschenkkarten schenken. Achtung: Das ist eine Pressemitteilung eines Geschenkkartenanbieters, also keine neutrale Studie.",
+     "quellen": [
+      {
+       "name": "FinanzNachrichten: BHN-Studie",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70139596-weihnachtsgeschaeft-2026-aus-dem-black-friday-wird-der-black-november-007.htm"
+      }
+     ]
+    },
+    {
+     "titel": "Preis-Check: Rabatt ist nicht gleich Schnäppchen",
+     "unterzeile": "t-online verglich Angebote mit den Preisen der letzten Monate",
+     "text": "Ein t-online-Preis-Check zeigt, dass Black-Friday-Rabatte oft kleiner ausfallen, als die Werbung nahelegt. Beispiel: Ein Bose-Lautsprecher kostete in den letzten Monaten meist rund 112 Euro und ist im Angebot für 90 Euro zu haben. Tipp: Vor dem Kauf den Preisverlauf prüfen.",
+     "quellen": [
+      {
+       "name": "t-online: Black Friday Preis-Check",
+       "url": "https://www.t-online.de/ratgeber/deals/shopping-events/id_101516994/black-friday-2026-top-angebote-im-preis-check.html"
+      }
+     ]
+    },
+    {
+     "titel": "Technik wird teurer: PCs, Konsolen und Handys",
+     "unterzeile": "Destatis: Speicherbedarf für KI-Rechenzentren treibt Preise",
+     "text": "Laut Statistischem Bundesamt waren Desktop-PCs im Vergleich zum Oktober 2025 um 13,1 Prozent teurer, Spielekonsolen um 13,0 Prozent und Mobiltelefone ohne Vertrag um 12,2 Prozent. Als Grund nennt das Amt den gestiegenen Speicherbedarf für KI-Rechenzentren. Heise meldet zudem, Festplatten kosteten 41 Prozent mehr als vor einem Jahr.",
+     "quellen": [
+      {
+       "name": "heise: Destatis, Laptops und Spielekonsolen teurer",
+       "url": "https://www.heise.de/news/Destatis-Laptops-und-Spielekonsolen-deutlich-teurer-11537081.html"
+      }
+     ]
+    },
+    {
+     "titel": "Inflation: Erste Novemberzahl steht an",
+     "unterzeile": "Oktober lag bei 2,8 Prozent; Zuckersteuer soll 2028 kommen",
+     "text": "Destatis veröffentlicht die vorläufige Inflationsrate für November zu Beginn der Woche; die Quellen nennen 30. November bzw. 1. Dezember. Im Oktober lag sie bei 2,8 Prozent. Außerdem: Die Koalition hat die Abgabe auf stark gesüßte Getränke auf den 1. Januar 2028 verschoben, in drei Stufen nach Zuckergehalt (Bericht von Mitte November). Bis dahin ändert sich im Supermarkt hier nichts.",
+     "quellen": [
+      {
+       "name": "netz-trends.de: Inflation November",
+       "url": "https://www.netz-trends.de/inflation-november-veroeffentlichung-destatis-2026/"
+      },
+      {
+       "name": "Destatis: Veröffentlichungstermine",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70244297-veroeffentlichungstermine-des-statistischen-bundesamtes-destatis-vom-30-11-2026-bis-04-12-2026-007.htm"
+      },
+      {
+       "name": "ZDFheute: Zuckersteuer kommt später",
+       "url": "https://www.zdfheute.de/politik/deutschland/haushalt-zuckersteuer-plastiksteuer-stromsteuer-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+   "artikel": [
+    {
+     "titel": "Was die Länder von der Pflegereform wollen",
+     "unterzeile": "Bundesrat-Stellungnahme vom 20. November im Detail",
+     "text": "Der Bundesrat will das Überbrückungsbudget (§ 39) von 2.285 auf mindestens 2.900 Euro prüfen lassen und gegenfinanzieren, indem das halbe Pflegegeld während der Kurzzeitpflege entfällt. Der Pflegebegleitungs-Betrag von 146 Euro im Jahr reiche womöglich nicht. Die Vorrangstellung gemeinnütziger und privater Anbieter soll gestrichen werden, das Case Management auch über die häusliche Pflege hinaus gelten. Die Stellungnahme ist nicht bindend, entscheiden muss der Bundestag. Der Entwurf (Drucksache 21/8869) zielt auf den 1. Januar 2027.",
+     "quellen": [
+      {
+       "name": "netz-trends.de",
+       "url": "https://www.netz-trends.de/pflegereform-bundesrat-anpassung-november-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegegrad 1: Streit um 131 Euro",
+     "unterzeile": "Wegfall des Entlastungsbetrags und höhere Einstufungshürden",
+     "text": "Der Entwurf streicht den Entlastungsbetrag von bis zu 131 Euro im Monat bei Pflegegrad 1 und ersetzt ihn durch eine Pflegebegleitung samt Empfehlungen zu Prävention und Beratung. Zugleich werden die Schwellenwerte für den Einstieg in Pflegegrad 1 angehoben. Der VdK lehnt beides ab, der Bundesrat will Pflegegrad 1 stattdessen ins neue Sozialraumbudget holen, das sonst erst ab Pflegegrad 2 gilt.",
+     "quellen": [
+      {
+       "name": "buerger-geld.org: Länder wollen Pflegegrad 1 ins Sozialraumbudget",
+       "url": "https://www.buerger-geld.org/news/pflege/pflegereform-2027-laender-wollen-pflegegrad-1-ins-sozialraumbudget-holen/"
+      },
+      {
+       "name": "reha-recht.de: Regierungsentwurf in der Kritik",
+       "url": "https://www.reha-recht.de/infothek/beitrag/artikel/pflegeneuordnungsgesetz-regierungsentwurf-in-der-kritik"
+      }
+     ]
+    },
+    {
+     "titel": "Anhörung im Gesundheitsausschuss: Wer was kritisiert",
+     "unterzeile": "Experten, Pflegerat, Verbraucherzentralen",
+     "text": "Bei der Anhörung am 25. November sparten die Sachverständigen laut Berichten nicht mit Kritik, besonders an den Budgets und am Wegfall des Entlastungsbetrags. Der Deutsche Pflegerat kritisierte die höheren Schwellenwerte, Verbraucherzentralen den Wegfall des Betrags; Arbeitgeber, bpa und ver.di haben ebenfalls Bedenken angemeldet, der Arbeitgeberverband AGVP warnt vor einer Zwei-Klassen-Finanzierung bei Löhnen.",
+     "quellen": [
+      {
+       "name": "Deutscher Bundestag (hib)",
+       "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1238264"
+      },
+      {
+       "name": "netz-trends.de: Anhörung",
+       "url": "https://www.netz-trends.de/pflegereform-anhoerung-expertenkritik-november-2026/"
+      },
+      {
+       "name": "ad-hoc-news: AGVP",
+       "url": "https://www.ad-hoc-news.de/wirtschaft/pflegeneuordnungsgesetz-agvp-warnt-vor-zwei-klassen-finanzierung-bei-loehnen/70466392"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegemindestlohn: Nächste Stufe am 1. Juli 2027",
+     "unterzeile": "Empfehlung: 16,95 / 18,26 / 21,58 Euro",
+     "text": "Laut Pflegekommission steigt der Pflegemindestlohn in zwei Schritten. Seit 1. Juli 2026 gelten 16,52 Euro (Hilfskräfte), 17,80 Euro (qualifizierte Hilfskräfte) und 21,03 Euro (Fachkräfte). Zum 1. Juli 2027 sind 16,95, 18,26 und 21,58 Euro vorgesehen. Ob die 2027-Werte bereits per Verordnung verbindlich sind, ist in den Quellen widersprüchlich.",
+     "quellen": [
+      {
+       "name": "Bundesgesundheitsministerium: Pflegemindestlohn",
+       "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bmg-bmas-pflegemindestlohn-25-11-25"
+      },
+      {
+       "name": "lobu-office.de: Pflegemindestlohn 2027",
+       "url": "https://lobu-office.de/pflegemindestlohn-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+   "artikel": [
+    {
+     "titel": "WIdO-Studie: Kliniken bekommen Pflegepersonal, Heime verlieren",
+     "unterzeile": "Seit dem Pflegebudget wächst die Altenpflege nur um 0,8 Prozent im Jahr",
+     "text": "Eine Auswertung vom Februar 2026 zeigt: Die Zahl der Pflegefachkräfte in Kliniken stieg, in Pflegeheimen ging sie zurück. Die Zahl der Vollkräfte in der Altenpflege wuchs seit Einführung des Pflegebudgets nur noch um durchschnittlich 0,8 Prozent. Die Studie ist nicht neu, erklärt aber, warum Heime so unter Druck stehen.",
+     "quellen": [
+      {
+       "name": "Altenheim: Mehr Personal in Kliniken, Heime haben das Nachsehen",
+       "url": "https://www.altenheim.net/studie-mehr-personal-in-kliniken-heime-haben-das-nachsehen/"
+      },
+      {
+       "name": "journalmed: Pflegebudget",
+       "url": "https://www.journalmed.de/news/gesundheitspolitik/studie-zum-pflegebudget-krankenhaeuser-profitieren-altenheime-verlieren-pflegekraefte"
+      }
+     ]
+    },
+    {
+     "titel": "Personalbemessung: Hochschule München testet Umsetzung",
+     "unterzeile": "Pilot in zwei Einrichtungen",
+     "text": "Seit 2023 ist gesetzlich vorgegeben, wie viel Pflegepersonal mit welcher Qualifikation in Heimen eingesetzt werden muss. Ein Forschungsprojekt der Hochschule München erprobt in zwei Pflegeeinrichtungen, wie sich das umsetzen lässt, ohne Fachkräfte zu überlasten, mit Fokus auf beziehungsorientierte Pflege.",
+     "quellen": [
+      {
+       "name": "sozial.de: Studie zur beziehungsorientierten Pflege",
+       "url": "https://www.sozial.de/2026/studie-zur-beziehungsorientierten-pflege-test-in-2-piloteinrichtungen.html"
+      }
+     ]
+    },
+    {
+     "titel": "Betreutes Seniorenwohnen: Bewohner bleiben länger",
+     "unterzeile": "Studie: Anteil mit mindestens fünf Jahren Verweildauer bei 53,6 Prozent",
+     "text": "Der Anteil der Bewohner mit mindestens fünf Jahren Verweildauer im Betreuten Seniorenwohnen stieg laut einer Studie von 48,4 Prozent (2024) auf 53,6 Prozent (2026). Gleichzeitig sinkt die Auslastung. Grenzen des Konzepts sind Demenz und Rund-um-die-Uhr-Versorgung. Die Ergebnisse sollten am 26. November in Frankfurt vorgestellt werden.",
+     "quellen": [
+      {
+       "name": "Altenheim: Auslastung im Betreuten Seniorenwohnen sinkt",
+       "url": "https://www.altenheim.net/studie-auslastung-im-betreuten-seniorenwohnen-sinkt-weiter/"
+      }
+     ]
+    },
+    {
+     "titel": "Hintergrund: 300.000 zusätzliche Pflegekräfte sind möglich",
+     "unterzeile": "Hans-Böckler-Stiftung, aber an Bedingungen geknüpft",
+     "text": "Eine Potenzialstudie kommt zu dem Ergebnis, dass mindestens 300.000 Vollzeitkräfte durch Wiedereinstieg oder aufgestockte Arbeitszeit gewonnen werden könnten, wenn sich die Arbeitsbedingungen deutlich bessern. Stärkster Hebel ist eine Personalausstattung, die am tatsächlichen Bedarf ausgerichtet ist. Die Studie ist älter, die Frage bleibt aktuell.",
+     "quellen": [
+      {
+       "name": "Hans-Böckler-Stiftung: 300.000 zusätzliche Pflegekräfte",
+       "url": "https://www.boeckler.de/de/pressemitteilungen-2675-neue-studie-mindestens-300-000-zusatzliche-pflegekrafte-40798.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Gaming: Steam & PC",
+   "artikel": [
+    {
+     "titel": "Kein offizieller Black Friday auf Steam, aber hunderte Angebote",
+     "unterzeile": "Publisher-Rabatte vom 26. bis 30. November",
+     "text": "Valve veranstaltet 2026 keinen offiziellen Black-Friday-Sale. Auf der Seite Discounts & Events stehen dennoch hunderte Angebote einzelner Publisher, das Black-Friday-Thema läuft bis 30. November. Beispiele: 007 First Light 50 Prozent, Split Fiction 40 Prozent, Star Wars: Galactic Racer 20 Prozent. Eine Quelle (VGTimes) meldet dagegen einen offiziellen Sale, das widerspricht Valves Darstellung. Valve testet außerdem eine persönlichere Angebotsseite, breiter ausgerollt werden soll sie Anfang 2027.",
+     "quellen": [
+      {
+       "name": "gagadget: Steam hat keinen Black-Friday-Sale",
+       "url": "https://gagadget.com/en/735974-steam-has-no-black-friday-sale-this-year-only-publisher-discounts/"
+      },
+      {
+       "name": "zero1.gg: Valve testet neue Discounts-Seite",
+       "url": "https://zero1.gg/news/steam-black-friday-discounts-revamped-discounts-events-page-valve"
+      },
+      {
+       "name": "Gaming Route: Does Steam Have a Black Friday Sale",
+       "url": "https://gamingroute.com/steam-black-friday-sale/"
+      }
+     ]
+    },
+    {
+     "titel": "Steam Machine: 512 GB ab sofort frei kaufbar",
+     "unterzeile": "Preis laut Bericht 1.049 US-Dollar",
+     "text": "Laut vr.org hat Valve am 19. November die 512-GB-Steam-Machine in den freien Verkauf gebracht (1.049 US-Dollar) und die Warteliste für die 2-TB-Variante geschlossen. Valve verweist auf Speicher- und Lagerpreise, die in nie dagewesenem Maß steigen. Die Seite ist eine Sekundärquelle; die Angaben bitte im Store prüfen.",
+     "quellen": [
+      {
+       "name": "vr.org: Steam Machine 512GB on sale",
+       "url": "https://vr.org/articles/steam-machine-512gb-on-sale-2tb-waitlist-closed-memory-costs-steam-frame-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Steam Frame: Berichte nennen Start im September, Preise 1.059 und 1.299 Dollar",
+     "unterzeile": "Quellenlage dünn",
+     "text": "Laut vr.org und Wikipedia ist das VR-Headset Steam Frame seit 14. September erhältlich (256 GB: 1.059 US-Dollar, 1 TB: 1.299 US-Dollar). Das Netzteil kostet extra. Die Angaben stammen überwiegend aus Sekundärquellen, ein älterer Artikel vom August nannte noch keinen Termin. Bitte vor dem Kauf im Store prüfen.",
+     "quellen": [
+      {
+       "name": "vr.org: Steam Frame Preis",
+       "url": "https://vr.org/steam-frame-price"
+      },
+      {
+       "name": "Wikipedia: Steam Frame",
+       "url": "https://en.wikipedia.org/wiki/Steam_Frame"
+      }
+     ]
+    },
+    {
+     "titel": "Neu im Early Access: Tinker Islands und Littlelands",
+     "unterzeile": "Cozy-Sandbox am 10. Dezember",
+     "text": "Das gemütliche Karibik-Multiplayer-Sandbox-Spiel Tinker Islands startet laut Notebookcheck am 10. Dezember im Steam Early Access, mit zwei Biomen, drei Klassen, erstem Dungeon und Tutorial. Die Early-Access-Phase soll vier bis sechs Monate dauern. Littlelands soll laut Schlagzeile bereits am 17. November gestartet sein.",
+     "quellen": [
+      {
+       "name": "Notebookcheck: Tinker Islands",
+       "url": "https://www.notebookcheck.net/Tinker-Islands-sets-sail-into-Steam-early-access-in-Dec.1453253.0.html"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Steam-Termine",
+    "punkte": [
+     "30.11.: Black-Friday-Thema auf Discounts & Events endet",
+     "10.12.: Tinker Islands (Early Access)",
+     "17.12. bis 4.1.: Winter Sale"
+    ],
+    "quellen": [
+     {
+      "name": "Tom's Guide: Steam Sale Dates",
+      "url": "https://tomsguide.com/news/valve-steam-sale-dates-confirmed-heres-the-full-schedule"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Nintendo Switch 2 & Konsolen",
+   "artikel": [
+    {
+     "titel": "Konsolenpreise 2026: Alle vier Hersteller haben angezogen",
+     "unterzeile": "Speicherkrise als Hauptgrund",
+     "text": "Laut StadtGame haben Sony, Valve, Microsoft und Nintendo innerhalb von fünf Monaten die Preise erhöht. Sony hob die PS5 Pro im April auf 900 statt 800 Euro, die Xbox Series X digital kostet laut WinFuture seit November 749,99 Euro. Die Switch 2 wurde ab 1. September 6,4 Prozent teurer. Nintendos Präsident erklärte laut ColombiaOne, weitere Erhöhungen seien derzeit nicht geplant, Microsoft deutete Preiserhöhungen für 2027 an.",
+     "quellen": [
+      {
+       "name": "StadtGame: Warum PS5, Xbox und Steam Deck teurer wurden",
+       "url": "https://www.stadtgame.com/gaming/speicherkrise-2026-konsolen-preise/"
+      },
+      {
+       "name": "WinFuture: Konsolenpreise steigen",
+       "url": "https://winfuture.de/infografik/32374/Konsolenpreise-Xbox-Series-und-PlayStation-5-kosten-nun-mehr-Geld-1793887609.html"
+      },
+      {
+       "name": "ColombiaOne: US-Zölle und Konsolenpreise",
+       "url": "https://colombiaone.com/2026/11/27/us-tariffs-console-prices"
+      }
+     ]
+    },
+    {
+     "titel": "Händlerpreise: PS5 Pro kostet teils 1.300 Euro und mehr",
+     "unterzeile": "Ticker meldet weitere Anstiege",
+     "text": "Laut heise mussten Käufer kurz vor dem GTA-6-Start am 19. November bei Händlern 1.300 Euro für die PS5 Pro zahlen, 400 Euro über der Preisempfehlung, die Xbox Series X kostete mindestens 945 Euro. Der GamePro-Ticker nennt für den 21. November 1.409 bis 1.690 Euro für die PS5 Pro. Wer wartet, spart derzeit offenbar eher nicht.",
+     "quellen": [
+      {
+       "name": "heise: Destatis, Spielekonsolen teurer",
+       "url": "https://www.heise.de/news/Destatis-Laptops-und-Spielekonsolen-deutlich-teurer-11537081.html"
+      },
+      {
+       "name": "GamePro: PS5-Pro-Ticker",
+       "url": "https://www.gamepro.de/artikel/ps5-pro-kaufen-verfuegbarkeit-ticker,3460358.html"
+      }
+     ]
+    },
+    {
+     "titel": "US-Zölle: Vorschlag könnte Konsolen weiter verteuern",
+     "unterzeile": "Nur ein Vorschlag vom 25. November",
+     "text": "Die US-Regierung hat am 25. November neue Importzölle vorgeschlagen, die laut ColombiaOne Konsolenpreise in den USA erhöhen könnten. Es ist bisher nur ein Plan, Sony hat sich laut dem Bericht nicht geäußert. Für Europa ist daraus nichts abzuleiten.",
+     "quellen": [
+      {
+       "name": "ColombiaOne: US-Zölle",
+       "url": "https://colombiaone.com/2026/11/27/us-tariffs-console-prices"
+      }
+     ]
+    },
+    {
+     "titel": "Switch-2-Dezember: Die kleineren Titel",
+     "unterzeile": "Mouse Work, Coral Island, Ancestors, Attack on Titan 3",
+     "text": "Neben den großen Releases kommen im Dezember: Mouse Work (Nitrome, 7. Dezember), Coral Island (7. Dezember), Ancestors: The Humankind Odyssey (8. Dezember), Attack on Titan 3 und Sugardew Island als Switch-2-Edition (10. Dezember). Termine variieren je nach Quelle und Region.",
+     "quellen": [
+      {
+       "name": "GamingHQ: Switch 2 Dezember",
+       "url": "https://gaminghq.eu/2026/11/27/nintendo-switch-2-games-december-2026/"
+      },
+      {
+       "name": "GameRant: 9 Spiele im Dezember",
+       "url": "https://gamerant.com/nintendo-switch-2-games-coming-out-soon-december-2026/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Neue Spiele der Woche (Switch 2)",
+    "punkte": [
+     "1.12.: Hela: Harmony Edition",
+     "3.12.: Dragon Quest Monsters: The Withered World, Xenoblade Chronicles 3 NS2 Edition, Thief Remastered",
+     "4.12.: Monster Hunter Wilds",
+     "Termine laut GamingHQ, Änderungen möglich"
+    ],
+    "quellen": [
+     {
+      "name": "GamingHQ",
+      "url": "https://gaminghq.eu/2026/11/27/nintendo-switch-2-games-december-2026/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Tech & Netz",
+   "artikel": [
+    {
+     "titel": "Kritische Lücke in RealVNC und Lücken in Apache Tomcat",
+     "unterzeile": "Heise-Warnungen vom 27. November",
+     "text": "Heise meldet am 27. November ein kritisches Leck in RealVNC, das Codeschmuggel ermöglicht, sowie diverse Schwachstellen in Apache Tomcat. Details stehen nur hinter den Alert-Titeln. Betreiber sollten die Hersteller-Updates einspielen.",
+     "quellen": [
+      {
+       "name": "heise security: Alerts",
+       "url": "https://www.heise.de/security/Alerts"
+      }
+     ]
+    },
+    {
+     "titel": "VMware: Broadcom stopft viele Lücken, Angriffe bereits beobachtet",
+     "unterzeile": "Updates für mehrere Produkte",
+     "text": "Am 25. November hat Broadcom viele Sicherheitslücken in mehreren VMware-Produkten geschlossen. Bereits am 20. November hatte VMware laut Heise-Alert attackierte Lücken gestopft. Wer VMware betreibt, sollte beide Meldungen prüfen.",
+     "quellen": [
+      {
+       "name": "heise security: Alerts",
+       "url": "https://www.heise.de/security/Alerts"
+      }
+     ]
+    },
+    {
+     "titel": "Chrome: Sicherheitsupdate, Version prüfen",
+     "unterzeile": "Android und Desktop",
+     "text": "Laut eSecurityPlanet behebt das aktuelle Chrome-Update eine kritische Schwachstelle. Die Versionsnummern unterscheiden sich je nach Quelle, deshalb gilt: unter Über Google Chrome nachsehen, ob das Update installiert ist. Der Stable-Kanal wird gerade auf 159 angehoben.",
+     "quellen": [
+      {
+       "name": "eSecurityPlanet: Chrome Security Update",
+       "url": "https://www.esecurityplanet.com/trends/news-chrome-security-update-android-desktop-november-2026/"
+      },
+      {
+       "name": "Chrome Releases",
+       "url": "https://chromereleases.googleblog.com/2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Windows 11: Elf Neuerungen im November",
+     "unterzeile": "Kontextmenü, Cloud Rebuild, Handheld-Features",
+     "text": "Windows Central listet elf Änderungen im November, darunter ein anpassbares Kontextmenü und Cloud Rebuild, mit dem sich Windows ohne USB-Stick neu installieren lässt. Dazu kommen Verbesserungen bei Handheld-Gaming, Phone Link, Edge-Performance und Barrierefreiheit (Narrator liest Mathe-Formeln vor).",
+     "quellen": [
+      {
+       "name": "Windows Central: 11 Windows-11-Änderungen im November",
+       "url": "https://www.windowscentral.com/microsoft/windows-11/i-found-the-11-biggest-changes-coming-to-windows-11-in-november"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Updates in zwei Minuten",
+  "text": "Gerade wenn so viele Sicherheitswarnungen laufen: Öffne einmal Chrome, Windows Update und die App-Store-Updates. Meist reicht ein Neustart. Ein Passwortmanager und zwei-Faktor-Login schützen zusätzlich. Das ist ein allgemeiner Tipp, keine Tatsachenbehauptung."
+ }
+}
