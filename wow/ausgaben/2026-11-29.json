@@ -1,0 +1,663 @@
+{
+ "gruss": "Guten Morgen, Forever-Spieler! Zehn Tage bis zum Raid-Start – hier ist, was das Wochenende gebracht hat.",
+ "aufmacher": {
+  "rubrik": "Dungeons & Raids",
+  "titel": "Dire Maul Tribute: Weniger Loot, wenn du resettest",
+  "unterzeile": "Tester finden Abzüge in der Tribute Chest – Blizzard hat noch nichts bestätigt",
+  "text": "Wowhead berichtet, dass die Tribute Chest im Dire-Maul-Tribute-Run in Forever für bestimmte Aktionen weniger Beute liefert. Die Kiste enthält bis zu drei blaue Items; als Auslöser für Abzüge nennen Tester das Resetten von Wachen, das Resetten von Captain Kromcrush oder des Königs und das Zurücklassen von Kromcrush auf seinem Posten.\n\nDie Regeln sind noch unsicher. Ein Tester schreibt, man verliere pro Abzug ein Item, mindestens bleibt eines; ein Hunter-Guide nennt nur den Feign-Death-Skip bei Kromcrush als straffrei. Blizzard hat dazu nichts bestätigt.\n\nDaneben gibt es Neues rund um die Raids am 9. Dezember, ein Addon gegen Summon-Kicks und frische Zahlen zu den Berufs-Cooldowns.",
+  "quellen": [
+   {
+    "name": "Wowhead: Dire Maul Tribute Chest Rewards Reduced",
+    "url": "https://www.wowhead.com/forever/news/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever-383989"
+   },
+   {
+    "name": "HappyGamer: Dire Maul Tribute Run Changes",
+    "url": "https://happygamer.com/wow-forever-dire-maul-tribute-run-chest-loot-187116/"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Alterac Valley: Reputation steigt erneut, Long-Match-Bonus schon nach 20 Minuten",
+     "unterzeile": "Blizzard dreht nach dem Hotfix vom 25. November an der Belohnungsschraube",
+     "text": "Blizzard hat Alterac Valley im Hotfix vom 25. November noch einmal angefasst. Laut Wowhead steigt die Reputation für das Töten der Lieutenants und für gehaltene Graveyards und Minen am Ende langer Matches. Der Schwellwert für den Long-Match-Bonus liegt jetzt bei 20 Minuten; in Era und vor den Anpassungen waren es 60 Minuten.\n\nDas erklärte Ziel laut Blizzard: Die Honor-Gewinne bleiben ungefähr gleich, die Reputation pro Match soll dagegen spürbarer ausfallen, auch wenn die Matches länger dauern. Dazu passt, dass alle Gegner in AV mehr Schaden und Leben haben und Honor sowie Reputation fürs Töten des Generals deutlich sinken. Die Community ist gespalten: Manche sagen, das Problem sei damit nicht gelöst, andere meinen, Reputation sei nie der Grund gewesen, dass Queues nicht poppen.",
+     "quellen": [
+      {
+       "name": "Wowhead: Alterac Valley Reputation Increased Again",
+       "url": "https://www.wowhead.com/forever/news/alterac-valley-reputation-increased-again-in-wow-forever-383999"
+      },
+      {
+       "name": "Blizzard News: Hotfixes 25. November",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      },
+      {
+       "name": "Space4Games: WoW Forever News",
+       "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+      }
+     ]
+    },
+    {
+     "titel": "Hotfix vom 19. November: Coarse Grinding Stone skillt bis 90",
+     "unterzeile": "Blacksmithing-Anpassung und Quest-/Item-Fixes",
+     "text": "Im Hotfix vom 19. November hat Blizzard unter anderem das Skill-up-Limit des Coarse Grinding Stone für Blacksmithing von 75 auf 90 angehoben. Daneben stehen in den Notes diverse Quest- und Item-Korrekturen. Wer in den Berufen levelt, sollte die Liste im Original durchsehen.",
+     "quellen": [
+      {
+       "name": "Blizzard News: Hotfixes 19. November",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-19-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Hotfix vom 20. November: Keine XP mehr von trivialen Gegnern in Dungeons",
+     "unterzeile": "Außerdem respawnen Mobs in The Drowned City langsamer",
+     "text": "Der Hotfix vom 20. November führt laut Blue Tracker eine Regel für Dungeon-XP ein: Triviale Gegner in Dungeons geben keine Erfahrung mehr. Nicht-Boss-Gegner in The Drowned City respawnen außerdem erst zwei Stunden nach ihrem Tod statt nach einer Stunde.",
+     "quellen": [
+      {
+       "name": "Wowhead Blue Tracker: Hotfixes 20. November",
+       "url": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-november-20-2026-world-of-warcraft-blizzard-news-24315281"
+      }
+     ]
+    },
+    {
+     "titel": "Hotfix vom 23. November: Windfury Totem greift jetzt bei allen Nahkampf-Fähigkeiten",
+     "unterzeile": "Weitere Bugfixes für Klassen und Weltbuffs",
+     "text": "Blizzard hat am 23. November gefixt, dass das Windfury Totem auch dann auslöst, wenn eine Nahkampf-Fähigkeit nicht mit der Haupthand ausgeführt wird. Laut Space4Games bleiben World Buffs außerdem beim Zonenwechsel erhalten, fallen aber weiterhin beim Betreten von Raid-Instanzen ab. Fengus' Ferocity und die Darkmoon-Faire-Buffs waren doppelt so stark wie vorgesehen und wurden korrigiert.",
+     "quellen": [
+      {
+       "name": "Blizzard News: Hotfixes 23. November",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-23-2026"
+      },
+      {
+       "name": "Space4Games: WoW Forever News",
+       "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Stand Hotfixes 19.–25. November",
+    "punkte": [
+     "19.11.: Coarse Grinding Stone skillt bis 90 (vorher 75)",
+     "20.11.: keine XP von trivialen Dungeon-Gegnern",
+     "23.11.: Windfury Totem löst bei allen Nahkampf-Fähigkeiten aus; World Buffs bleiben beim Zonenwechsel",
+     "25.11.: AV-Reputation erhöht, Long-Match-Bonus ab 20 Minuten"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard News: Hotfixes 25. November",
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+     },
+     {
+      "name": "Blizzard News: Hotfixes 23. November",
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-23-2026"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Warlock: Die am stärksten umgebaute Klasse – laut den meisten Quellen",
+     "unterzeile": "Community-Zählungen unterscheiden sich allerdings",
+     "text": "Mehrere Fan-Seiten führen den Warlock als die Klasse mit den größten Änderungen gegenüber Classic. Eine Seite zählt 18 neue und 30 geänderte Talente; nur vier seien unberührt geblieben. Andere Seiten sehen dagegen den Paladin mit den meisten neuen Fähigkeiten vorn.\n\nDie Zahlen stammen aus Community-Zusammenfassungen, nicht aus offiziellen Blizzard-Listen. Für die genauen Änderungen lohnt der Blick ins Spiel oder in die offiziellen Patchnotes.",
+     "quellen": [
+      {
+       "name": "Space4Games: WoW Forever Class Changes",
+       "url": "https://space4games.com/en/games-en/wow-forever-class-changes/"
+      },
+      {
+       "name": "games.gg: Every Class Change",
+       "url": "https://games.gg/world-of-warcraft/guides/wow-forever-every-class-new-ability-and-talent-change/"
+      }
+     ]
+    },
+    {
+     "titel": "Priest, Mage, Rogue: Was sich laut Fan-Übersichten geändert hat",
+     "unterzeile": "Gnome Priests, Mutilate und weicherer Energie-Fluss",
+     "text": "Fan-Übersichten nennen für den Priest unter anderem Gnome-Priests und neue Fähigkeiten wie Shadow Word: Death und Penance; Fear Ward und Devouring Plague stehen allen Priests offen. Beim Rogue wird von gleichmäßigerer Energie-Regeneration statt großer Ticks gesprochen, Mutilate sei neu, die Weapon-Specialization-Talente seien entfallen.\n\nBeim Mage nennen die Seiten Änderungen an Arcane Blast, Missile Barrage, Heating Up, Ice Lance und Fingers of Frost. Das sind Community-Angaben, nicht offiziell bestätigt.",
+     "quellen": [
+      {
+       "name": "Space4Games: WoW Forever Class Changes",
+       "url": "https://space4games.com/en/games-en/wow-forever-class-changes/"
+      },
+      {
+       "name": "games.gg: Every Class Change",
+       "url": "https://games.gg/world-of-warcraft/guides/wow-forever-every-class-new-ability-and-talent-change/"
+      }
+     ]
+    },
+    {
+     "titel": "Shaman: Viel Kritik im Forum, Rework-Termin nicht bestätigt",
+     "unterzeile": "Foren-Posts sprechen von Januar, ein Blizzard-Beleg fehlt",
+     "text": "Im offiziellen Forum häufen sich Feedback-Threads zum Shaman. Enhancement-Spieler halten einige Schadensreduzierungen für berechtigt, aber die jüngsten Änderungen für übertrieben; Resto-Spieler beklagen die Riptide-Änderungen. Im Oktober-Megapost heißt es, Blizzard wirke unentschlossen, ob Shamans tanken dürfen sollen.\n\nEinzelne Spieler schreiben von einem größeren Rework im Januar. Einen offiziellen Beleg dafür fand die Recherche nicht – das bleibt Gerücht.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: Shaman Feedback Megapost",
+       "url": "https://us.forums.blizzard.com/en/wow/t/shaman-feedback-megapost/2377966"
+      },
+      {
+       "name": "Blizzard-Forum: Enhancement Shaman Feedback",
+       "url": "https://us.forums.blizzard.com/en/wow/t/enhancement-shaman-feedback-on-recent-class-changes/2413856"
+      }
+     ]
+    },
+    {
+     "titel": "Hunter-Pets: Neue seltene Begleiter in den Riverglades",
+     "unterzeile": "Ombassa, Trapclaw und Ghostmaw sind für Hunter interessant",
+     "text": "Icy Veins hat drei seltene Hunter-Pets in den Riverglades zusammengestellt. Ombassa ist eine Katze (Level 41, Elite) und erscheint laut den Guides nur über den Tallstrider Call der Quest King of the Wild Plains. Trapclaw ist eine Krabbe (Level 42), Ghostmaw ein Elite-Krokodil (Level 42).\n\nKoordinaten und Spawn-Details kommen von Fan-Seiten und widersprechen sich teils: Für Trapclaw nennt eine Datenbank auch Eastwind Shore. Vor der Routenplanung deshalb im Spiel prüfen.",
+     "quellen": [
+      {
+       "name": "Icy Veins: Rare Hunter Pets in Riverglades",
+       "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-hunters-have-new-rare-pets-to-track-down-in-riverglades/"
+      },
+      {
+       "name": "WoW Forever Riverglades Guide",
+       "url": "https://wowforever.be/guides/riverglades/"
+      },
+      {
+       "name": "WoW FDB: Rare Hunter Pets",
+       "url": "https://wowfdb.com/classes/hunter/rare-pets/"
+      }
+     ]
+    },
+    {
+     "titel": "Warlock-Addon „The Summoners Union“: Wer nach dem Summon kickt, wird markiert",
+     "unterzeile": "Das Addon warnt andere Nutzer – es kickt oder meldet nicht selbst",
+     "text": "Ein neues Addon für Warlocks zählt Ritual-of-Summoning-Casts und lässt dich einen Gruppenleiter markieren, der dich innerhalb von 20 Minuten nach einem Summon aus der Gruppe wirft. Markierte Spieler werden mit anderen Nutzern geteilt, die dann bei einer Einladung eine Warnung sehen. Namen werden nicht öffentlich im Chat gepostet, nichts wird ohne deinen Klick geflaggt.\n\nLaut Entwickler (Reddit-Nutzer 274Moons) haben schon über 500 Warlocks das Addon geladen. Es ist kostenlos auf CurseForge.",
+     "quellen": [
+      {
+       "name": "Icy Veins: Warlocks Fight Back",
+       "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-warlocks-are-fighting-back-against-players-who-exploit-them/"
+      },
+      {
+       "name": "CurseForge: The Summoners Union",
+       "url": "https://www.curseforge.com/wow/addons/summoners-union"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Dire Maul Tribute: Die Tribute Chest gibt nach Resets weniger Loot",
+     "unterzeile": "Beobachtung aus Tests, von Blizzard noch nicht bestätigt",
+     "text": "Wowhead meldete am 28. November, dass die Tribute Chest im Dire-Maul-Tribute-Run für bestimmte Aktionen weniger Beute liefert. Getestet wurde: Die Kiste enthält bis zu drei blaue Items. Als Auslöser für Abzüge nennen Tester das Zurücksetzen einer Wache, das Resetten von Captain Kromcrush oder des Königs sowie das Zurücklassen von Kromcrush auf seinem Posten. Ein Tester schreibt, dass man pro Abzug ein Item verliert, mindestens aber eines bekommt.\n\nDie genauen Regeln sind unsicher. Wowhead selbst schreibt an einer Stelle, ein Tod nach dem Aggro einer Wache ändere nichts an der Item-Zahl; ein Hunter-Guide nennt nur den Feign-Death-Skip bei Kromcrush als straffrei. Bis Blizzard sich äußert, gelten die Zahlen als vorläufig.",
+     "quellen": [
+      {
+       "name": "Wowhead: Dire Maul Tribute Chest Rewards Reduced",
+       "url": "https://www.wowhead.com/forever/news/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever-383989"
+      },
+      {
+       "name": "HappyGamer: Dire Maul Tribute Run Changes",
+       "url": "https://happygamer.com/wow-forever-dire-maul-tribute-run-chest-loot-187116/"
+      },
+      {
+       "name": "ConquestCapped: Hunter Tribute Run",
+       "url": "https://conquestcapped.com/guides/wow-forever/hunter-tribute-run/"
+      }
+     ]
+    },
+    {
+     "titel": "Barrow Deeps: Acht Bosse, drei Eingänge, 10 Spieler",
+     "unterzeile": "Das Ziel ist ab dem 9. Dezember begehbar",
+     "text": "Barrow Deeps ist der 10er-Raid unter dem Mount Hyjal und hat acht Bosse. Fan-Guides nennen drei Eingänge: vom Mount Hyjal, aus Winterspring und von Blackmaw Hold. Als Bosse werden unter anderem Chillhowl, Elder Tangleclaw, Khalith the Dreadspinner, Amethrax, Del'lynar Songwood, Ravus and Darlissa und Sonya Darkhallow genannt. Als Vorbereitung empfehlen Guides Dispels, zuverlässige Interrupts und Raid-Buffs.\n\nDie Details stammen aus Vorab-Quellen von Fan-Seiten; welcher Eingang genau wo liegt, ist noch nicht quellenübergreifend gesichert.",
+     "quellen": [
+      {
+       "name": "ConquestCapped: Raids Overview",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-raids-overview/"
+      },
+      {
+       "name": "ByteTavern: Mount Hyjal",
+       "url": "https://bytetavern.com/wow-forever-mount-hyjal/"
+      },
+      {
+       "name": "LFCarry: Barrow Deeps",
+       "url": "https://lfcarry.com/guides/wow-forever-barrow-deeps"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal Summit: 13 Bosse für 20 Spieler",
+     "unterzeile": "Zwei Wege über den Berg",
+     "text": "Hyjal Summit ist der 20er-Raid am Weltenbaum Nordrassil und umfasst 13 Bosse. Laut einer Fan-Beschreibung beginnt er mit einem Kampf gegen einen uralten Wächter, danach wählt der Raid zwischen Routen über den Berg. Wo genau der Eingang liegt, geben die Quellen unterschiedlich an. Beide Raids öffnen am 9. Dezember für Level 60.",
+     "quellen": [
+      {
+       "name": "Wowhead: Forever Raids Overview",
+       "url": "https://www.wowhead.com/forever/guide/raids-overview-hub-dates-locations"
+      },
+      {
+       "name": "Classic WoW Forever: Mount Hyjal",
+       "url": "https://classicwowforever.com/zones/mount-hyjal/"
+      }
+     ]
+    },
+    {
+     "titel": "Onyxia: Attunement ohne Amulett im Rucksack keine Chance",
+     "unterzeile": "Das Drakefire Amulet muss nur getragen werden – im Rucksack, nicht angelegt",
+     "text": "Für Onyxias Lair braucht jeder Raider das Drakefire Amulet. Beide Fraktions-Questketten enden bei General Drakkisath in Upper Blackrock Spire: Alliance bringt sein Blut zu Haleh in Winterspring, Horde zu Rexxar in Desolace. Die Allianz-Kette läuft über Blackrock Depths, die Horde-Kette über Lower Blackrock Spire.\n\nEin Guide sagt, das Amulett müsse nur im Inventar liegen, nicht angelegt werden. Unklar ist, ob für Upper Blackrock Spire ein Seal of Ascension in der Gruppe nötig ist – die Guides widersprechen sich, also vorher im Spiel prüfen.",
+     "quellen": [
+      {
+       "name": "allthings.how: Onyxia Attunement",
+       "url": "https://allthings.how/wow-forever-onyxia-attunement/"
+      },
+      {
+       "name": "MMONerds: Onyxia Attunement Guide",
+       "url": "https://mmonerds.com/guides/wow-forever-onyxia-attunement-guide/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Raids ab 9. Dezember (Level 60)",
+    "punkte": [
+     "Barrow Deeps: 10 Spieler, 8 Bosse",
+     "Hyjal Summit: 20 Spieler, 13 Bosse",
+     "Onyxia's Lair: 40 Spieler, Drakefire Amulet nötig"
+    ],
+    "quellen": [
+     {
+      "name": "Wowhead: Forever Raids Overview",
+      "url": "https://www.wowhead.com/forever/guide/raids-overview-hub-dates-locations"
+     },
+     {
+      "name": "Space4Games: WoW Forever News",
+      "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Leveln von 40 bis 60: Die Routen der Guides im Vergleich",
+     "unterzeile": "Tanaris, Feralas, Hinterlands, dann Plaguelands, Winterspring und Hyjal",
+     "text": "Die gängigen Leveling-Guides legen die Route ähnlich an: Für die 40er Tanaris, Feralas und die Hinterlands, in den 50ern Un'Goro, Felwood, Burning Steppes, die Plaguelands, Winterspring und Silithus, am Ende der Mount Hyjal. Dazu empfehlen sie Dungeons wie Krol'dok Stronghold (40–45) für die Riverglades sowie Blackmaw Hold (55–60) und Shaper's Terrace (58–60) für die letzten Level.\n\nBei den genauen Level-Spannen für Riverglades und Hyjal widersprechen sich die Seiten teils; die Quest-Level im Spiel sind verlässlicher.",
+     "quellen": [
+      {
+       "name": "wowguide.net: Where to level",
+       "url": "https://wowguide.net/en/guides/wow-forever-where-to-level-zones-by-level"
+      },
+      {
+       "name": "ConquestCapped: Leveling Guide",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-leveling/"
+      },
+      {
+       "name": "Space4Games: Leveling Guide",
+       "url": "https://space4games.com/en/games-en/wow-forever-leveling-guide/"
+      }
+     ]
+    },
+    {
+     "titel": "Mount Hyjal: Quests ab Level 54, die meisten für 56 bis 60",
+     "unterzeile": "Letzte Station vor dem Raid",
+     "text": "Fan-Guides setzen die ersten Hyjal-Quests ab Level 54 an, die Mehrzahl ist für 56–60 gedacht. Das Gebiet führt direkt zu den Raid-Eingängen von Barrow Deeps und Hyjal Summit. Wer am 9. Dezember mit Level 60 bereitstehen will, hat damit noch rund zehn Tage.",
+     "quellen": [
+      {
+       "name": "ByteTavern: Mount Hyjal",
+       "url": "https://bytetavern.com/wow-forever-mount-hyjal/"
+      },
+      {
+       "name": "ConquestCapped: Leveling Guide",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-leveling/"
+      }
+     ]
+    },
+    {
+     "titel": "Riverglades: Auch Quest-Gebiet für Pet-Jäger",
+     "unterzeile": "Kills für Quests konkurrieren mit Pet-Jägern",
+     "text": "Die Riverglades bieten laut Guides Quests und Seltene mit eigenen Quest-Aufträgen, etwa WANTED: Trapclaw (Krabbenscheren sammeln) und King of the Wild Plains für Ombassa. Weil diese Gegner auch Hunter-Ziele sind, muss man mit Wartezeiten und Konkurrenz rechnen.",
+     "quellen": [
+      {
+       "name": "WoW Forever Riverglades Guide",
+       "url": "https://wowforever.be/guides/riverglades/"
+      },
+      {
+       "name": "Icy Veins: Rare Hunter Pets",
+       "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-hunters-have-new-rare-pets-to-track-down-in-riverglades/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "Profession-Cooldowns: Alchemy, Tailoring und Leatherworking zahlen sich alle paar Tage aus",
+     "unterzeile": "Wowhead rechnet beispielhaft vor",
+     "text": "Wowhead beziffert für einen Horde-PvE-Server grob: Transmute: Arcanite etwa 27 Gold Gewinn alle 2 Tage, Transmute: Legionite etwa 24 Gold alle 2 Tage, Salt Shaker etwa 40 Gold alle 3 Tage und Mooncloth etwa 48 Gold alle 4 Tage. Andere Guides nennen Mooncloth mit 95 Stunden und Salt Shaker mit 71 Stunden Cooldown.\n\nDie Zahlen hängen stark von Server und Fraktion ab; vor dem Einplanen die eigenen AH-Preise prüfen.",
+     "quellen": [
+      {
+       "name": "Wowhead: Profession Cooldowns for Goldmaking",
+       "url": "https://www.wowhead.com/forever/news/take-advantage-of-profession-cooldowns-for-goldmaking-in-wow-forever-383979"
+      },
+      {
+       "name": "Kami Labs: Cooldown Recipes",
+       "url": "https://kami-labs.fr/en/wow-forever/temps-de-recharge-metiers-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Welcher Beruf bringt aktuell am meisten? Zwei Datenquellen, zwei Antworten",
+     "unterzeile": "EU und US liefern unterschiedliche Spitzenreiter",
+     "text": "Zwei Seiten sehen Alchemy auf den EU-Auktionshäusern vorn und Tailoring auf Platz zwei; bestes Einzelrezept sei Arcanite Bar mit rund 31 Gold Gewinn pro Craft. Ein Live-Tool vom 28. November zeigt für US-Alliance dagegen Lionheart Helm (Blacksmithing, rund 73 Gold), Mooncloth (Tailoring, rund 55 Gold) und Red Dragonscale Breastplate (Leatherworking, rund 45 Gold) pro Craft nach 5 % AH-Gebühr.\n\nDie Zahlen sind Momentaufnahmen. Schaut euch die Preise eures eigenen Servers an.",
+     "quellen": [
+      {
+       "name": "WoW FAH: Best Professions for Gold",
+       "url": "https://wowfah.com/tools/best-professions-for-gold"
+      },
+      {
+       "name": "Timesaver: Profit Tool",
+       "url": "https://timesaver.gg/tools/wow-forever/professions/profit"
+      }
+     ]
+    },
+    {
+     "titel": "Gold-Start für neue Chars: Sammeln, Rohmaterial verkaufen",
+     "unterzeile": "Mehrere Guides sind sich beim Einstieg einig",
+     "text": "Für frische Charaktere raten mehrere Guides zu Sammelberufen: Mining mit Herbalism oder Skinning, weil keine Reagenzien-Kosten anfallen. Rohmaterial verkauft sich laut den Seiten am schnellsten. Preise fallen nach dem Launch rasch: Eine Quelle nennt für Mageweave, Mithril und Goldthorn Verluste von 50 bis 64 % bis zum 7. November. Vendor-Flips seien risikoarm, aber margenschwach.",
+     "quellen": [
+      {
+       "name": "WoW FAH: How to Make Gold",
+       "url": "https://wowfah.com/guides/how-to-make-gold-wow-forever-auction-house"
+      },
+      {
+       "name": "Timesaver: Best Professions",
+       "url": "https://timesaver.gg/blog/wow-forever-best-professions-to-pick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Hunter und Paladin führen alle Zählungen an, Warlock am Ende",
+     "unterzeile": "Mehrere Census-Seiten, unterschiedliche Methoden",
+     "text": "Aggregatoren sehen den Hunter als beliebteste Klasse: Eine Seite kommt bei rund 7,86 Millionen Charakteren auf 15,2 % Hunter und 13,4 % Paladin, eine /who-basierte Zählung auf 13,9 % und 13,2 %, eine dritte Stichprobe (644.211 Charaktere) auf 15,6 % Hunter und 9,1 % Warlock als Schlusslicht.\n\nDie Methoden unterscheiden sich, die Daten sind keine offiziellen Zahlen.",
+     "quellen": [
+      {
+       "name": "Kami Labs: Census",
+       "url": "https://kami-labs.fr/en/wow-forever/wow-forever-census-beta-races-classes-populaires/"
+      },
+      {
+       "name": "WoW Forever Guides: Stats",
+       "url": "https://wowforeverguides.com/stats"
+      },
+      {
+       "name": "Forever Pulse: Population",
+       "url": "https://forever-pulse.com/population"
+      }
+     ]
+    },
+    {
+     "titel": "Twitch: Spitze von 49.031 Zuschauern am 24. November",
+     "unterzeile": "Launch-Tag war ein Vielfaches",
+     "text": "Ein Tracker meldet am 27. November rund 26.282 Live-Zuschauer auf 1.440 Streams, mit einem Peak von 49.031 am 24. November. Am Launch-Tag erreichte die WoW-Kategorie dagegen 1.119.734 gleichzeitige Zuschauer. Offizielle Spielerzahlen hat Blizzard nicht veröffentlicht; eine Schätzung nennt etwa 570.000 tägliche Spieler bei großer Spanne. Zuschauerzahlen sind keine Spielerzahlen.",
+     "quellen": [
+      {
+       "name": "Timesaver: Player Count",
+       "url": "https://timesaver.gg/blog/wow-forever-player-count"
+      },
+      {
+       "name": "MMOStats: WoW Forever",
+       "url": "https://mmostats.com/game/world-of-warcraft-forever"
+      }
+     ]
+    },
+    {
+     "titel": "Dire-Maul-Tribute: Community diskutiert über Skip-Methoden",
+     "unterzeile": "Tester und Bots sorgen für Streit",
+     "text": "Nach der Loot-Änderung am Tribute Chest diskutieren Spieler, wie weit sich der Run noch optimieren lässt. Kommentatoren verweisen darauf, dass Bots, die durch Wände laufen, Bosse komplett überspringen könnten – das ändere die neue Regel nicht. Das sind Einzelmeinungen aus der Kommentarspalte.",
+     "quellen": [
+      {
+       "name": "Wowhead: Dire Maul Tribute Chest",
+       "url": "https://www.wowhead.com/forever/news/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever-383989"
+      },
+      {
+       "name": "Blizzard-Forum: Tribute Run Bug Report",
+       "url": "https://us.forums.blizzard.com/en/wow/t/tribute-run-no-loot-in-tribute-box/2419034"
+      }
+     ]
+    },
+    {
+     "titel": "Warlock-Addon: Über 500 Downloads in wenigen Tagen",
+     "unterzeile": "Stimmung gegen Summon-Kicks",
+     "text": "Der Reddit-Nutzer 274Moons veröffentlichte The Summoners Union, weil er immer wieder gesummont und danach aus der Gruppe entfernt wurde. Laut ihm haben über 500 Warlocks das Addon bereits geladen. Mehrere Seiten berichteten darüber.",
+     "quellen": [
+      {
+       "name": "Icy Veins: Warlocks Fighting Back",
+       "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-warlocks-are-fighting-back-against-players-who-exploit-them/"
+      },
+      {
+       "name": "Nuclear Coffee: Summon-Kick Mod",
+       "url": "https://nuclearcoffee.org/are-you-a-warlock-tired-of-being-summon-kicked-in-world-of-warcraft-forever-theres-now-a-mod-to-fight-back-with/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Onyxia-Vorbereitung in 4 Schritten",
+     "unterzeile": "Attunement, Resistenz, Raid-Zeit, Amulett-Check",
+     "text": "Wer Onyxia am 9. Dezember mitnehmen will, sollte jetzt: (1) die Drakefire-Questkette starten, (2) Zeit für Upper Blackrock Spire einplanen, (3) Fire Resistance sammeln und (4) vor dem Raid prüfen, ob das Amulett im Rucksack liegt. Die Quellen sind Fan-Guides; Details im Spiel gegenprüfen.",
+     "quellen": [
+      {
+       "name": "allthings.how: Onyxia Attunement",
+       "url": "https://allthings.how/wow-forever-onyxia-attunement/"
+      },
+      {
+       "name": "MMONerds: Onyxia Attunement Guide",
+       "url": "https://mmonerds.com/guides/wow-forever-onyxia-attunement-guide/"
+      }
+     ]
+    },
+    {
+     "titel": "Tribute-Run: So vermeidest du Loot-Abzüge",
+     "unterzeile": "Nach Testberichten",
+     "text": "Wenn die Tester recht haben, solltest du im Dire-Maul-Tribute-Run keine Wache resetten, Captain Kromcrush nicht zurücklassen und weder ihn noch den König resetten. Laut einem Hunter-Guide ist nur der Feign-Death-Skip bei Kromcrush straffrei. Die Regeln sind nicht bestätigt, gehe also vorsichtig vor.",
+     "quellen": [
+      {
+       "name": "Wowhead: Dire Maul Tribute Chest",
+       "url": "https://www.wowhead.com/forever/news/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever-383989"
+      },
+      {
+       "name": "ConquestCapped: Hunter Tribute Run",
+       "url": "https://conquestcapped.com/guides/wow-forever/hunter-tribute-run/"
+      }
+     ]
+    },
+    {
+     "titel": "AV mit 20-Minuten-Bonus: Warum längere Matches sich lohnen",
+     "unterzeile": "Konsequenz aus dem Hotfix",
+     "text": "Da der Long-Match-Bonus bereits nach 20 Minuten greift und Reputation für Tower, Graveyards und Minen steigt, lohnt es sich, Objectives zu halten statt nur den General zu rushen. Honor und Reputation fürs Töten des Generals sind gesenkt. Die genaue Reputation pro Tower und Sieg ist nur durch einen Drittanbieter (Kesslive) genannt: 150 und 175.",
+     "quellen": [
+      {
+       "name": "Wowhead: AV Reputation",
+       "url": "https://www.wowhead.com/forever/news/alterac-valley-reputation-increased-again-in-wow-forever-383999"
+      },
+      {
+       "name": "Space4Games: WoW Forever News",
+       "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Tipp",
+    "punkte": [
+     "Onyxia-Amulett nur im Inventar nötig",
+     "AV: Objectives halten lohnt sich",
+     "Preise prüfen, bevor du craftest"
+    ],
+    "quellen": [
+     {
+      "name": "allthings.how: Onyxia Attunement",
+      "url": "https://allthings.how/wow-forever-onyxia-attunement/"
+     },
+     {
+      "name": "Wowhead: AV Reputation",
+      "url": "https://www.wowhead.com/forever/news/alterac-valley-reputation-increased-again-in-wow-forever-383999"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Twitch-Drop: Cuddly Seafoam Grrgle vom 1. bis 29. Dezember",
+     "unterzeile": "Vier Stunden WoW schauen genügen",
+     "text": "Laut Blizzards WoW-Weekly-Post gibt es vom 1. Dezember (10 Uhr PST) bis zum 29. Dezember (10 Uhr PST) einen Twitch-Drop für das Housing-Dekor Cuddly Seafoam Grrgle. Dafür müssen vier Stunden berechtigte WoW-Inhalte auf Twitch geschaut werden. Der Drop betrifft das Hauptspiel-Housing; ob er in Forever nutzbar ist, geht aus dem Post nicht hervor.\n\nSeparat lief im November der Pouch-of-Violet-Dust-Drop, dessen Toy nur in Forever und nur während des Launch-Celebration-Events nutzbar ist.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Weekly",
+       "url": "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+      },
+      {
+       "name": "Blizzard News: Pouch of Violet Dust",
+       "url": "https://news.blizzard.com/en-us/article/24317678/set-your-campfire-ablaze-with-the-pouch-of-violet-dust"
+      },
+      {
+       "name": "Icy Veins: Twitch Drop Extended",
+       "url": "https://www.icy-veins.com/wow-forever/news/secret-twitch-drop-extended-plenty-of-time-for-pouch-of-violet-dust/"
+      }
+     ]
+    },
+    {
+     "titel": "Scarlet Enclave kommt zurück – ohne Termin",
+     "unterzeile": "Entwickler sprechen von „wann“, nicht „ob“",
+     "text": "Blizzard hat bestätigt, dass der Scarlet-Enclave-Raid aus Season of Discovery nach Forever zurückkehren soll. Tim Jones sagte im Interview mit Joardee laut Wowhead, es werde aufregend, ihn „down the road“ wieder aufzunehmen. Das Team nannte den Raid kreativ, aber womöglich zu schwer, und will künftige Encounter zugänglicher auslegen. Einen Termin gibt es nicht.",
+     "quellen": [
+      {
+       "name": "Wowhead: Joardee Interview",
+       "url": "https://www.wowhead.com/forever/news/everything-about-wow-forever-raids-joardee-interview-on-wow-forever-383792"
+      },
+      {
+       "name": "Icy Veins: Scarlet Enclave",
+       "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-devs-arent-done-with-scarlet-enclave-just-yet/"
+      },
+      {
+       "name": "PCGamesN: Forever Lore Podcast",
+       "url": "https://www.pcgamesn.com/world-of-warcraft/forever-lore-podcast-season-of-discovery"
+      }
+     ]
+    },
+    {
+     "titel": "Raid-Start 9. Dezember: Was Blizzard offiziell sagt",
+     "unterzeile": "Drei Raids, wöchentlicher Reset",
+     "text": "Blizzard plant laut Space4Games einen wöchentlichen Reset für alle Raids. Barrow Deeps und Hyjal Summit stehen ohne Attunement offen, Onyxia verlangt das Drakefire Amulet. GameRant fasst den Starttermin als wichtigsten Termin der nächsten Wochen zusammen.",
+     "quellen": [
+      {
+       "name": "Space4Games: WoW Forever News",
+       "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+      },
+      {
+       "name": "GameRant: Raids December 9",
+       "url": "https://gamerant.com/world-of-warcraft-forever-raids-release-december-9/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Noch 10 Tage bis zum Raid-Start am 9. Dezember",
+     "unterzeile": "Barrow Deeps, Hyjal Summit und Onyxia öffnen für Level 60",
+     "text": "In zehn Tagen öffnen die ersten Raids in Forever. Bis dahin lohnt es sich, Level 60, Resistenzen und – für Onyxia – das Drakefire Amulet zu organisieren. Zwei der drei Raids sind laut Wowhead-Übersicht ohne Attunement zugänglich.",
+     "quellen": [
+      {
+       "name": "Wowhead: Forever Raids Overview",
+       "url": "https://www.wowhead.com/forever/guide/raids-overview-hub-dates-locations"
+      },
+      {
+       "name": "GameRant: Raids December 9",
+       "url": "https://gamerant.com/world-of-warcraft-forever-raids-release-december-9/"
+      }
+     ]
+    },
+    {
+     "titel": "Darkmoon Faire in Mulgore: 7. bis 13. Dezember",
+     "unterzeile": "Nahe dem Thunder-Bluff-Aufzug",
+     "text": "Wowhead nennt für den Darkmoon Faire in Mulgore den Zeitraum Montag, 7. Dezember, bis Sonntag, 13. Dezember. Die Client-Daten bei foreverdb geben Mo 7. Dezember 04:00 bis Mo 14. Dezember 04:00 Realm-Zeit an. Der November-Termin endete laut einer Quelle früher als geplant.",
+     "quellen": [
+      {
+       "name": "Wowhead: Darkmoon Faire Guide",
+       "url": "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
+      },
+      {
+       "name": "foreverdb: Darkmoon Faire",
+       "url": "https://foreverdb.net/events/darkmoon-faire"
+      },
+      {
+       "name": "Playnews: Darkmoon Faire",
+       "url": "https://www.playnews.gg/en/updates/wow-forever-where-is-the-darkmoon-faire-and-when-does-it-move-to-mulgore"
+      }
+     ]
+    },
+    {
+     "titel": "Winter Veil: Datum nur aus Spieldateien",
+     "unterzeile": "Blizzard hat nichts bestätigt",
+     "text": "Die Spieldateien listen das Feast of Winter Veil vom 15. Dezember bis zum Morgen des 2. Januar 2027. Blizzard hat das Event für Forever laut einer Kalenderseite (Stand 26. November) aber nicht angekündigt – bis dahin ist es ein Datamining-Hinweis.",
+     "quellen": [
+      {
+       "name": "Winter Veil Countdown",
+       "url": "https://www.tbc-rep-calculator.com/calendar/winter-veil-2026/"
+      },
+      {
+       "name": "Playnews: Darkmoon Faire",
+       "url": "https://www.playnews.gg/en/updates/wow-forever-where-is-the-darkmoon-faire-and-when-does-it-move-to-mulgore"
+      }
+     ]
+    },
+    {
+     "titel": "Celebration Pass läuft bis 7. Dezember",
+     "unterzeile": "365 Tage Spielzeit zum Rabatt",
+     "text": "Blizzard bietet ein Jahr Spielzeit zum Sonderpreis an, gültig für Forever, Classic und das Hauptspiel (ohne Midnight). Das Angebot läuft laut Blizzard-Weekly bis zum 7. Dezember.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Weekly",
+       "url": "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kalender (ohne Gewähr)",
+    "punkte": [
+     "1.12.: Twitch-Drop startet (bis 29.12.)",
+     "7.12.: Darkmoon Faire in Mulgore + Ende Celebration Pass",
+     "9.12.: Raid-Start",
+     "15.12.: Winter Veil laut Dateien (unbestätigt)"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard News: WoW Weekly",
+      "url": "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+     },
+     {
+      "name": "Wowhead: Darkmoon Faire Guide",
+      "url": "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Cooldowns nicht verschenken",
+  "text": "Wer Alchemy, Tailoring oder Leatherworking hat, sollte seine mehrtägigen Cooldowns regelmäßig nutzen und vorher kurz die Preise des eigenen Servers prüfen – die Gewinne schwanken je nach Server."
+ }
+}
