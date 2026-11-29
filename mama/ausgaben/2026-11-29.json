@@ -1,0 +1,660 @@
+{
+  "gruss": "Guten Morgen, liebe Mama! Heute ist Sonntag, der 29. November. Es ist der erste Advent. Zünd heute die erste Kerze an. Ich wünsche dir einen ruhigen, gemütlichen Tag.",
+  "aufmacher": {
+    "rubrik": "Erster Advent",
+    "titel": "Der Rathausturm leuchtet zum ersten Advent",
+    "unterzeile": "In Mülheim gibt es heute Märkte, Glühwein und warmes Licht",
+    "text": "Heute ist der erste Advent. In Mülheim ist es schon weihnachtlich. Seit Freitagabend leuchtet der Rathausturm. Vier Lichterketten in Form von Tannenbäumen machen ihn schön warm hell. Man sieht das Licht von weitem.\n\nHeute kannst du auch zu den Märkten gehen. Im Kunstmuseum gibt es ab 11 Uhr einen Adventsmarkt im Museumsshop. Der Kreativ-Markt hat von 11 bis 17 Uhr geöffnet. Dort zeigen rund 70 Aussteller ihre Sachen. Der Weihnachtstreff mit Glühwein, Punsch und heißer Schokolade öffnet ebenfalls um 11 Uhr.\n\nDer Altstadt-Adventsmarkt läuft noch bis zum 13. Dezember. Der Eintritt kostet nichts. Zieh dich warm an und nimm dir Zeit.",
+    "quellen": [
+      {
+        "name": "Stadt Mülheim: Beleuchteter Rathausturm",
+        "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/beleuchteter-rathausturm-sorgt-fuer-weihnachtsstimmung"
+      },
+      {
+        "name": "Stadt Mülheim: Veranstaltungen am 29.11.",
+        "url": "https://www1.muelheim-ruhr.de/veranstaltungen/"
+      },
+      {
+        "name": "Radio Mülheim: Lokalnachrichten",
+        "url": "https://www.radiomuelheim.de/nachrichten"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Mehr Licht in der Innenstadt",
+          "unterzeile": "Neue Lichterketten an acht Bäumen",
+          "text": "In der Innenstadt hängen jetzt neue Lichterketten. Die Stadt hat acht Bäume mit LED-Lichtern geschmückt. Das ist der erste Schritt für eine neue Winter- und Weihnachtsbeleuchtung. Die alte Beleuchtung soll nach und nach erneuert werden. Bei einem Spaziergang durch die Stadt kannst du dir das ansehen.\n\nDer Rathausturm leuchtet seit Freitagabend. Vier Lichterketten in Form von Tannenbäumen schmücken ihn. Man sieht das Licht schon von weitem.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            },
+            {
+              "name": "Stadt Mülheim: Beleuchteter Rathausturm",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/beleuchteter-rathausturm-sorgt-fuer-weihnachtsstimmung"
+            }
+          ]
+        },
+        {
+          "titel": "Das Mülheimer Jahrbuch 2027 ist da",
+          "unterzeile": "Zum 82. Mal erscheint das Heimatbuch",
+          "text": "Das neue Jahrbuch hat 296 Seiten und ist farbig gedruckt. 58 Menschen haben ehrenamtlich dafür geschrieben und fotografiert. Es geht um die Stadt, den Verkehr, Kultur und Sport. Ein großes Thema ist 100 Jahre Stadthalle. Auch Nachrufe auf bekannte Mülheimer stehen im Buch. Wo man es kaufen kann, steht nicht in der Meldung. Auf muelheim-jahrbuch.de kannst du nachfragen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Das Jahrbuch 2027 ist da",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/82-ausgabe-das-jahrbuch-2027-ist-da"
+            }
+          ]
+        },
+        {
+          "titel": "Bürger sprechen über den Verkehr",
+          "unterzeile": "Treffen im Ratssaal des Rathauses",
+          "text": "Am 19. November hat der Oberbürgermeister zu einem Bürgerforum eingeladen. Es ging um den Verkehr in und um Mülheim. Vereine, Firmen und Politiker waren dabei. Auch zwei Fachleute von der Autobahn GmbH standen für Fragen bereit. Jeder durfte Vorschläge machen. Ergebnisse nennt die Stadt noch nicht.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Bürgerforum im Ratssaal",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/buergerforum-im-ratssaal-verkehr-in-und-um-muelheim-im-fokus"
+            }
+          ]
+        },
+        {
+          "titel": "Kleiner Adventsmarkt in Saarn",
+          "unterzeile": "Der große Nikolausmarkt fällt aus",
+          "text": "In Saarn gab es am Samstag nur einen kleinen Adventsmarkt. Die Evangelische Brückengemeinde hat ihn veranstaltet. Der große Nikolausmarkt kann nicht stattfinden. Der Grund sind die strengen Sicherheitsregeln.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Lokalnachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet: Baustellen am Montag",
+        "punkte": [
+          "A40 Richtung Essen: Am Montagabend von 19 bis 23.45 Uhr nur eine Spur zwischen Duisburg-Kaiserberg und Mülheim. Es kann Stau geben.",
+          "A3 Richtung Oberhausen: In der Nacht zu Dienstag (20 bis 6 Uhr) wird eine Spur gesperrt."
+        ],
+        "quellen": [
+          {
+            "name": "news.de: A40 Baustelle 30.11.",
+            "url": "https://news.de/auto/860225827/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-am-30-11-2026-beschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-linksruhr-auf-a40/1"
+          },
+          {
+            "name": "news.de: A3 Baustelle 30.11.–01.12.",
+            "url": "https://www.news.de/auto/860226763/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-von-30-11-2026-bis-01-12-2026-beschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-linksruhr-auf-a3/1/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Picasso im Kunstmuseum",
+          "unterzeile": "Noch bis 10. Januar zu sehen",
+          "text": "Im Kunstmuseum Mülheim läuft die Ausstellung „Pablo Picasso. Beautiful Beast“. Du kannst sie noch bis zum 10. Januar 2027 ansehen. Das Museum öffnet heute um 11 Uhr.\n\nDort gibt es noch mehr zu sehen. Die Ausstellung „Tomas Kleiner. Im Wind“ läuft bis zum 29. März 2027. „Im Garten der Kunst“ zeigt Bilder von Marc, Macke, Heckel und Jawlensky aus der Sammlung Ziegler. Ein Besuch lohnt sich an einem kalten Tag.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Pablo Picasso. Beautiful Beast",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/pablo_picasso._beautiful_beast_am_29.11.2026/480390"
+            },
+            {
+              "name": "Stadt Mülheim: Tomas Kleiner. Im Wind",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/tomas_kleiner._im_wind_am_29.11.2026/474382"
+            },
+            {
+              "name": "Stadt Mülheim: Im Garten der Kunst",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/im_garten_der_kunst_marc_macke_heckel_jawlensky._die_sammlung_karl_und_maria_ziegler_teil_2_am_29.11.2026/472486"
+            }
+          ]
+        },
+        {
+          "titel": "„Materia Pott“ in der Villa Artis",
+          "unterzeile": "Ein anderer Blick auf das Ruhrgebiet",
+          "text": "In der Villa Artis an der Ruhrstraße 3 zeigt Ariàn Irsula seine Ausstellung „Materia Pott – der andere Blick auf das Ruhrgebiet“. Sie läuft noch bis zum 28. Februar 2027. Du hast also viel Zeit dafür.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Materia Pott",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/arian_irsula_zeigt_materia_pott_-_der_andere_blick_auf_das_ruhrgebiet_am_29.11.2026/481852"
+            }
+          ]
+        },
+        {
+          "titel": "Heute: Kreativ-Markt und Museumsshop",
+          "unterzeile": "Handgemachtes für den Gabentisch",
+          "text": "Der Kreativ-Markt ist heute von 11 bis 17 Uhr geöffnet. Es gibt rund 70 Aussteller. Vielleicht findest du ein schönes Geschenk. Im Kunstmuseum öffnet auch der Adventsmarkt im Museumsshop. Er beginnt um 11 Uhr.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Kreativ-Markt",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/kreativ-markt_am_29.11.2026/472685"
+            },
+            {
+              "name": "Stadt Mülheim: Adventsmarkt im Museumsshop",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/adventsmarkt_im_museumsshop_am_29.11.2026/481219"
+            }
+          ]
+        },
+        {
+          "titel": "Lokalrunde und Ladenkirche",
+          "unterzeile": "Zwei Termine in der ersten Dezemberwoche",
+          "text": "Am 3. Dezember startet die dritte „Lokalrunde“. Dabei ziehen Gäste durch die Gaststätten im Wallviertel und in der Altstadt. Am 9. Dezember um 16 Uhr gibt es eine Ladenkirche auf dem Adventsmarkt. Der Tauschring Mülheim ist am 3. Dezember um 16 Uhr auf dem Adventsmarkt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            },
+            {
+              "name": "Stadt Mülheim: Ev. Ladenkirche auf dem Adventsmarkt",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/ev._ladenkirche_auf_dem_adventsmarkt/481179"
+            },
+            {
+              "name": "Stadt Mülheim: Tauschring auf dem Adventsmarkt",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/tauschring_muelheim_auf_dem_adventsmarkt/481171"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Heute, 11 bis 17 Uhr: Kreativ-Markt",
+          "Täglich 11 bis 20 Uhr, bis 23. Dezember: Weihnachtstreff an der Schloßstraße",
+          "Bis 13. Dezember: Altstadt-Adventsmarkt (montags geschlossen)",
+          "3. Dezember: Lokalrunde im Wallviertel und in der Altstadt",
+          "4. bis 6. Dezember: Nikolausfahrten der Weißen Flotte",
+          "Ab 5. Dezember: Schlossweihnacht am Schloss Broich",
+          "9. Dezember, 16 Uhr: Ladenkirche auf dem Adventsmarkt"
+        ],
+        "quellen": [
+          {
+            "name": "Alle Weihnachtsmärkte: Altstadt-Adventsmarkt",
+            "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/muelheim-an-der-ruhr/muelheimer-altstadt-adventsmarkt-804306.html"
+          },
+          {
+            "name": "Stadt Mülheim: Adventsmarkt in der Altstadt",
+            "url": "https://www1.muelheim-ruhr.de/veranstaltungen/adventsmarkt_in_der_muelheimer_altstadt/472634"
+          },
+          {
+            "name": "Stadt Mülheim: Veranstaltungen",
+            "url": "https://www1.muelheim-ruhr.de/veranstaltungen/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "So soll die Rente künftig aussehen",
+          "unterzeile": "Arbeitsminister Schweitzer legt einen Entwurf vor",
+          "text": "Der Arbeitsminister Alexander Schweitzer (SPD) hat einen Plan für die Rente vorgelegt. Es ist ein Entwurf. Er ist noch nicht mit allen Parteien der Regierung abgesprochen.\n\nDie Rente nach 45 Beitragsjahren soll im Kern bleiben. Aber die Regeln werden strenger. Zum Beispiel sollen Zeiten mit Arbeitslosengeld nicht mehr zählen. Wer früher in Rente geht, soll mehr Abzüge hinnehmen. Das Rentenalter soll später an die Lebenserwartung gekoppelt werden. Das betrifft aber erst Jahrgänge ab 1968.\n\nNeu ist eine Rente aus Geld, das angespart wird. Dafür soll ab 2028 ein kleiner Teil vom Lohn eingezahlt werden. Für Rentner von heute ändert sich laut dem Entwurf nichts. Vieles ist noch offen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Rentenentwurf im Überblick",
+              "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-entwurf-faq-100.html"
+            },
+            {
+              "name": "ZDFheute: Kritik an Schweitzers Rentenentwurf",
+              "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-vorschlag-reaktionen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Die Union ist verärgert",
+          "unterzeile": "Streit in der Regierung über die Rente",
+          "text": "Die Union kritisiert den Plan. Sie ärgert sich auch, dass der Minister ihn ohne Absprache öffentlich gemacht hat. Die Union wollte die Rente mit 63 ganz abschaffen. Die SPD ist dagegen. Schweitzer sagt, sein Plan sei gut durchgerechnet. Er erwartet bald eine Einigung. Nach einer Umfrage des ZDF lehnt eine klare Mehrheit der Menschen die Abschaffung ab.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Kritik an Schweitzers Rentenentwurf",
+              "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-vorschlag-reaktionen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Weihnachtsmärkte gelten als gut geschützt",
+          "unterzeile": "Die Polizei bittet nur um Aufmerksamkeit",
+          "text": "Ermittler haben zwei Männer festgenommen. Sie sollen Anschläge geplant haben, unter anderem auf eine Synagoge in Köln. Ein Fachmann sagt: Weihnachtsmärkte gehören heute zu den am besten geschützten Orten. Die Polizeigewerkschaft ruft zur Wachsamkeit auf. Die Menschen sollen sich aber die Vorfreude nicht nehmen lassen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Irans langer Arm",
+              "url": "https://www.zdfheute.de/politik/terrorgefahr-iran-juden-weinachtsmaerkte-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Etwas weniger Arbeitslose im November",
+          "unterzeile": "Aber der Markt belebt sich nicht richtig",
+          "text": "Im November waren 2,936 Millionen Menschen ohne Arbeit. Das sind 19.000 weniger als im Oktober. Die Quote liegt bei 6,2 Prozent. Die Bundesagentur für Arbeit sagt: Das liegt an der Jahreszeit. Eine echte Besserung gibt es nicht. Es gibt 646.000 offene Stellen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Weniger Arbeitslose",
+              "url": "https://www.zdfheute.de/wirtschaft/arbeitslosigkeit-deutschland-arbeitsmarkt-november-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Sprit ist etwas billiger",
+          "unterzeile": "Der Tankrabatt gilt seit 1. Oktober",
+          "text": "Seit dem 1. Oktober gilt wieder ein Tankrabatt. Die Steuer auf Benzin und Diesel sank um etwa 17 Cent pro Liter. Ob die Tankstellen alles weitergeben, ist umstritten. Mehrere Fachstellen sagen, es kommt nicht ganz bei den Autofahrern an. Die Ölindustrie sieht das anders. Außerdem dürfen Tankstellen den Preis nur einmal am Tag um 12 Uhr erhöhen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Tankrabatt und Spritpreise",
+              "url": "https://www.zdfheute.de/wirtschaft/spritpreise-aktuell-diesel-benzin-tankpreise-tankrabatt-spritpreis-entwicklung-deutschland-100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Die Rente: Was wann geplant ist",
+        "punkte": [
+          "2028: Neue Rente aus Ansparen beginnt, zuerst 0,5 Prozent vom Bruttolohn",
+          "Juli 2028: Höhere Abzüge bei früher Rente",
+          "2030: Pflicht zur Rentenversicherung für Selbstständige",
+          "2032: Erste Auszahlungen aus der neuen Rente",
+          "Alles ist ein Entwurf und kann sich noch ändern."
+        ],
+        "quellen": [
+          {
+            "name": "ZDFheute: Rentenentwurf im Überblick",
+            "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-entwurf-faq-100.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Die Thanksgiving-Parade in New York wurde nachgeholt",
+          "unterzeile": "Zum ersten Mal in der Geschichte verschoben",
+          "text": "In New York gab es die 100. Thanksgiving-Parade. Sie wurde zum ersten Mal verschoben. Der Grund waren Stürme und starker Regen an der Ostküste der USA. Die Parade fand zwei Tage später statt.\n\nSo etwas hat es bei der berühmten Parade noch nie gegeben. Sie ist jedes Jahr ein großes Fest für die ganze Stadt.",
+          "quellen": [
+            {
+              "name": "ZDFheute: New York holt 100. Thanksgiving-Parade nach",
+              "url": "https://www.zdfheute.de/panorama/new-york-thanksgiving-parade-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Studenten retten ihren Professor",
+          "unterzeile": "Er brach in der Vorlesung zusammen",
+          "text": "Mitten in einer Vorlesung ist ein Professor zusammengebrochen. Sein Herz hatte aufgehört zu schlagen. Zwei Studenten halfen sofort. Sie wechselten sich ab und halfen 14 Minuten lang. So haben sie ihm das Leben gerettet. Eine schöne Geschichte, die Mut macht.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Studierende retten ihrem Professor das Leben",
+              "url": "https://www.zdfheute.de/panorama/studierende-retten-professor-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Ex-König Juan Carlos spendet Anzüge",
+          "unterzeile": "Für einen Wohltätigkeits-Basar",
+          "text": "Der frühere spanische König Juan Carlos gibt Anzüge für einen Basar ab. Der Erlös ist für einen guten Zweck. Mehr Einzelheiten nennt der kurze Bericht nicht.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Altkönig Juan Carlos spendet Anzüge für Basar",
+              "url": "https://www.zdfheute.de/video/hallo-deutschland/juan-carlos-anzuege-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Die Mitropa wird 110 Jahre alt",
+          "unterzeile": "Ein Stück Bahngeschichte",
+          "text": "Die Mitropa feiert ihren 110. Geburtstag. Der Name steht für die Speise- und Schlafwagen der Bahn. Viele Menschen haben noch Erinnerungen an sie. Ein kurzes Video blickt auf die Geschichte zurück.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Mitropa wird 110 Jahre alt",
+              "url": "https://www.zdfheute.de/video/hallo-deutschland/videos/110-jahre-mitropa-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Erdbeben bei Los Angeles",
+          "unterzeile": "Ein Flugzeug startet trotzdem",
+          "text": "Ein Erdbeben hat die Gegend um Los Angeles erschüttert. Ein Flugzeug ist trotzdem gestartet. Über Schäden steht in der Überschrift nichts.",
+          "quellen": [
+            {
+              "name": "t-online: Erdbeben erschüttert Großraum Los Angeles",
+              "url": "https://www.t-online.de/nachrichten/panorama/id_101551164/erdbeben-erschuettert-grossraum-los-angeles-flugzeug-startet-durch.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Bayern spielt 0:0 beim HSV",
+          "unterzeile": "Kimmich sieht Rot",
+          "text": "Der FC Bayern hat beim Hamburger SV nur 0:0 gespielt. Kurz vor der Pause bekam Joshua Kimmich die Rote Karte. Er hatte einen Gegner an den Haaren gezogen. Danach spielte Bayern zu zehnt. Kimmich hat sich bei der Mannschaft entschuldigt. Er nannte es dumm und sagte, es passe nicht zu ihm.\n\nBayern hat nun das dritte Spiel in Folge nicht gewonnen. Die Tabellenspitze hat der Klub verloren.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Kimmich-Rot, Bayern nur Remis beim HSV",
+              "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-hamburger-sv-fc-bayern-muenchen-26-27-tore-ergebnis-kimmich-rot-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Schalke verliert 1:8 in Paderborn",
+          "unterzeile": "Eine Woche vor dem Revierderby",
+          "text": "Für Schalke war es ein schlimmer Tag. Beim Aufsteiger Paderborn hieß es am Ende 8:1 für die Gastgeber. Das ist der höchste Sieg von Paderborn in der Bundesliga. Der Schalke-Trainer sagte nach dem Spiel: „Es ist eine Schande“. Er entschuldigte sich bei den Fans. Der Sportchef steht aber hinter ihm. Am 6. Dezember spielt Schalke im Derby gegen Borussia Dortmund.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Paderborn gegen Schalke 8:1",
+              "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-sc-paderborn-schalke-04-ergebnis-tore-100.html"
+            },
+            {
+              "name": "ZDFheute: Schalke-Trainer nach dem Debakel",
+              "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fc-schalke-04-niederlage-sc-paderborn-reaktion-miron-muslic-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Stuttgart und Frankfurt trennen sich 2:2",
+          "unterzeile": "Ein Spiel mit vielen Toren",
+          "text": "Der VfB Stuttgart und Eintracht Frankfurt haben 2:2 gespielt. Für Stuttgart trafen Prömel und Jaquez. Für Frankfurt trafen Knauff und Ebnoutalib. Frankfurt ist seit fünf Pflichtspielen ungeschlagen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Wilde Partie in Stuttgart",
+              "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-vfb-stuttgart-eintracht-frankfurt-tore-ergebnis-26-27-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Union Berlin entlässt den Trainer",
+          "unterzeile": "Mauro Lustrinelli muss gehen",
+          "text": "Union Berlin hat sich von Trainer Mauro Lustrinelli getrennt. Zuvor verlor das Team 1:2 in Mainz. Union hat erst sieben Punkte. Der Verein steht auf einem Abstiegsplatz. Einen neuen Trainer will der Klub in den nächsten Tagen vorstellen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Union trennt sich von Trainer Lustrinelli",
+              "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-union-berlin-trainer-mauro-lustrinelli-entlassung-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "2. Liga: Hertha ist vorn",
+          "unterzeile": "Klarer Sieg gegen Karlsruhe",
+          "text": "In der 2. Bundesliga hat Hertha BSC am Samstag 4:0 gegen Karlsruhe gewonnen. Hertha führt die Tabelle mit 37 Punkten an. Nürnberg ist Zweiter mit 24 Punkten.",
+          "quellen": [
+            {
+              "name": "ZDFheute: 2. Bundesliga, Spiele und Tabelle",
+              "url": "https://www.zdfheute.de/sport/2-bundesliga-fussball-tabelle-spiele-statistiken-ergebnisse-liveticker-100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Ergebnisse vom Wochenende",
+        "punkte": [
+          "Paderborn – Schalke 8:1",
+          "Stuttgart – Frankfurt 2:2",
+          "Hamburg – Bayern 0:0",
+          "Mainz – Union Berlin 2:1"
+        ],
+        "quellen": [
+          {
+            "name": "ZDFheute: Sport",
+            "url": "https://www.zdfheute.de/sport"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten und Vereine",
+      "artikel": [
+        {
+          "titel": "Kabayel bleibt Weltmeister",
+          "unterzeile": "Sieg im Boxen vor 53.000 Zuschauern",
+          "text": "Der Boxer Agit Kabayel hat seinen WM-Titel im Schwergewicht verteidigt. Der Kampf war in Düsseldorf. Etwa 53.000 Menschen waren in der Arena. Sein Gegner Nelson Hysa musste in der zweiten Runde aufgeben. Es war Kabayels 28. Sieg. Er ist weiter ungeschlagen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Kabayel verteidigt WM-Titel",
+              "url": "https://www.zdfheute.de/sport/boxen-agit-kabayel-wm-titel-verteidigt-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Deutsche Basketballer fahren zur WM",
+          "unterzeile": "Knapper Sieg in Riga",
+          "text": "Die deutschen Basketballer haben in Lettland 78:76 gewonnen. Damit ist die Teilnahme an der Weltmeisterschaft 2027 sicher. Sie findet in Katar statt, vom 27. August bis 12. September 2027. Deutschland ist amtierender Welt- und Europameister.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Basketballer lösen WM-Ticket",
+              "url": "https://www.zdfheute.de/sport/basketballer-wm-ticket-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Biathlon: Zweimal auf dem Treppchen",
+          "unterzeile": "Weltcup in Finnland",
+          "text": "Beim Weltcup in Kontiolahti waren die Deutschen gut. In der Single-Mixed-Staffel wurden Marlene Fichtner und Justus Strelow Zweite. Sie lagen nur 2,9 Sekunden hinter Schweden. In der Mixed-Staffel wurde Deutschland Dritter.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Biathlon in Kontiolahti",
+              "url": "https://www.zdfheute.de/sport/wintersport/biathlon-weltcup-kontiolahti-marlene-fichtner-justus-strelow-platz-zwei-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Eiskunstlauf: Hase und Volodin gewinnen",
+          "unterzeile": "Sieg beim Grand Prix in Tokio",
+          "text": "Minerva Hase und Nikita Volodin haben den Grand Prix in Tokio gewonnen. Es war ihr zweiter Sieg in dieser Saison. Damit sind sie beim Finale dabei. Das Finale ist vom 10. bis 12. Dezember in Chongqing in China.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Hase und Volodin triumphieren in Tokio",
+              "url": "https://www.zdfheute.de/sport/wintersport/eiskunstlauf-grand-prix-tokio-hase-volodin-gold-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Handball-Frauen: Test endet 34:34",
+          "unterzeile": "Die EM beginnt am Freitag",
+          "text": "Die deutschen Handball-Frauen haben im letzten Test gegen Frankreich 34:34 gespielt. Kapitänin Antje Döll bekam früh die Rote Karte. Am Mittwoch reist das Team in die Slowakei. Am Freitag, 4. Dezember, spielt es in Bratislava gegen Schweden. Das ZDF zeigt das Spiel um 18 Uhr.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Handball-Frauen, Generalprobe",
+              "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-deutschland-frankreich-generalprobe-100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Bob: Francesco Friedrich und Simon Wulff gewinnen den Weltcup im Zweierbob in Altenberg.",
+          "Skispringen: Der beste Deutsche wurde in Ruka nur 21."
+        ],
+        "quellen": [
+          {
+            "name": "ZDFheute: Bob in Altenberg",
+            "url": "https://www.zdfheute.de/sport/wintersport/video/zweierbob-friedrich-wulff-altenberg-highlights-100.html"
+          },
+          {
+            "name": "ZDFheute: Skispringen in Ruka",
+            "url": "https://www.zdfheute.de/sport/wintersport/skispringen-ruka-dsv-team-debakel-mitter-100.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klatsch & Tratsch",
+      "artikel": [
+        {
+          "titel": "Michael Hatzius ist gestorben",
+          "unterzeile": "Der Puppenspieler „Die Echse“ wurde 44 Jahre alt",
+          "text": "Der Puppenspieler und Komiker Michael Hatzius ist tot. Er starb am Mittwoch nach einer kurzen, schweren Krankheit. Seine Familie hat es am Samstag mitgeteilt. Er wurde nur 44 Jahre alt.\n\nBekannt wurde er mit seiner Figur „Die Echse“. Die Puppe raucht Zigarre und sagt freche Sätze. Hatzius trat im Fernsehen und auf vielen Bühnen auf. 2013 bekam er den Deutschen Kleinkunstpreis. Im September hatte er einige Auftritte wegen seiner Gesundheit abgesagt.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Michael Hatzius ist tot",
+              "url": "https://www.zdfheute.de/panorama/prominente/michael-hatzius-puppenspieler-echse-tot-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Vanessa Borck hat geheiratet",
+          "unterzeile": "Hochzeit in Las Vegas",
+          "text": "Die Influencerin Vanessa Borck hat ihre Freundin Lara geheiratet. Die beiden haben in Las Vegas „Ja“ gesagt. Die Hochzeit war monatelang ein Geheimnis.",
+          "quellen": [
+            {
+              "name": "Promiflash: Vanessa Borck heiratet ihre Lara",
+              "url": "https://content.promiflash.de/news/2026/11/28/ja-gesagt-vanessa-borck-heiratet-ihre-lara-in-las-vegas.html"
+            },
+            {
+              "name": "Promiflash: Das Jawort war ein Geheimnis",
+              "url": "https://content.promiflash.de/news/2026/11/28/vanessa-borcks-vegas-jawort-war-monatelang-ein-geheimnis.html"
+            }
+          ]
+        },
+        {
+          "titel": "Sandra Hüller ist ein Stil-Star",
+          "unterzeile": "Lob von der „Vogue“",
+          "text": "Die Schauspielerin Sandra Hüller steht auf einer Liste der „Vogue“. Das Magazin zählt sie zu den stilvollsten Stars des Jahres 2026.",
+          "quellen": [
+            {
+              "name": "Promiflash: Sandra Hüller laut Vogue unter den stylischsten Stars",
+              "url": "https://content.promiflash.de/news/2026/11/28/sandra-hueller-zaehlt-laut-vogue-zu-stylischsten-stars-2026.html"
+            }
+          ]
+        },
+        {
+          "titel": "Sarah Kuttner zeigt sich offen",
+          "unterzeile": "Sie macht gerade eine Chemotherapie",
+          "text": "Die Moderatorin Sarah Kuttner macht eine Chemotherapie. Sie hat jetzt gezeigt, dass ihr die ersten Haare ausfallen. Viele Menschen schicken ihr Unterstützung. Wir wünschen ihr gute Besserung.",
+          "quellen": [
+            {
+              "name": "Promiflash: Sarah Kuttner zeigt ihren ersten Haarausfall",
+              "url": "https://content.promiflash.de/news/2026/11/28/18-tage-chemo-sarah-kuttner-zeigt-ihren-ersten-haarausfall.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "Abschied von Frau Stockl",
+          "unterzeile": "Marisa Burger verlässt die „Rosenheim-Cops“",
+          "text": "Am 24. November lief die letzte Folge mit Miriam Stockl bei den „Rosenheim-Cops“. Die Schauspielerin Marisa Burger spielte die Rolle. Der Abschied hat sie sehr bewegt. Ihre ganze Familie war am letzten Drehtag dabei.\n\nSie sagt, die Geschichte habe ein schönes Ende gefunden. Eine Rückkehr schließt sie vorerst aus. Sie freut sich auf Australien.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Marisa Burger erlebt bewegenden Abschied",
+              "url": "https://www.zdfheute.de/panorama/prominente/rosenheim-cops-stockl-abschied-letzte-folge-burger-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "45 Jahre „Wetten, dass..?“",
+          "unterzeile": "Wie Frank Elstner die Show erfand",
+          "text": "Die erste Sendung lief am 14. Februar 1981 im ZDF. Frank Elstner hatte die Idee im April 1980. Er fragte sich spät in der Nacht, warum es im Fernsehen keine Wetten gibt. Am Küchentisch schrieb er das Konzept auf. Nach etwa drei Stunden war es fertig. In einer Woche, am 5. Dezember, gibt es wieder eine Ausgabe.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Wie Frank Elstner „Wetten, dass..?“ erfand",
+              "url": "https://www.zdfheute.de/panorama/wetten-dass-frank-elstner-100.html"
+            },
+            {
+              "name": "ZDFheute: Gäste bei „Wetten, dass..?“",
+              "url": "https://www.zdfheute.de/panorama/wetten-dass-gaeste-stars-bill-tom-kaulitz-groenemeyer-chuba-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Prinz William zum ersten Mal in der Downing Street",
+          "unterzeile": "Er traf den Premierminister",
+          "text": "Prinz William war zum ersten Mal in der Downing Street Nummer 10. Er traf Premierminister Andy Burnham. Sie sprachen über Obdachlosigkeit und die Weltpolitik.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Prinz William erstmals in der Downing Street",
+              "url": "https://www.zdfheute.de/video/hallo-deutschland/prinz-william-downing-street-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Gerücht: Plant William neue Titel?",
+          "unterzeile": "Es ist nur ein Bericht, nichts ist bestätigt",
+          "text": "Laut einem Bericht soll Prinz William eine Reform der royalen Titel planen. Damit solle die königliche Familie neu aufgestellt werden. Es könnte auch die Familie von Prinz Harry betreffen. Das ist bisher ein Gerücht. Einzelheiten nennt der Bericht nicht.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Prinz William soll Titel-Reform planen",
+              "url": "https://www.zdfheute.de/video/hallo-deutschland/prinz-william-titel-reform-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Kate und die Kunst",
+          "unterzeile": "Ein Workshop mit Feder und Kohle",
+          "text": "Prinzessin Kate hat an einem Kunst-Workshop teilgenommen. Dort arbeitete sie mit Farbpigmenten, Federn und Kohle.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Prinzessin Kate kreativ mit Feder und Kohle",
+              "url": "https://www.zdfheute.de/video/hallo-deutschland/prinzessin-kate-kunst-workshop-100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend",
+        "punkte": [
+          "20.15 Uhr, ONE: Agatha Christies Poirot",
+          "21.45 Uhr, ONE: Ridley (Krimi)",
+          "22.15 Uhr, ZDF: Ludwig – Mörderische Rätsel (Start der Serie)",
+          "22.45 Uhr, WDR: Maria Wern, Kripo Gotland"
+        ],
+        "quellen": [
+          {
+            "name": "Spielfilm.de: Serien-Tipps am 29. November",
+            "url": "https://www.spielfilm.de/news/103989/tv-serien-tipps"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Vorsicht bei Adventskalendern im Netz",
+          "unterzeile": "Betrüger nutzen bekannte Namen",
+          "text": "Vor Weihnachten gibt es viele falsche Online-Shops. Sie verkaufen Adventskalender mit bekannten Themen wie Harry Potter oder Zelda. Sicherheitsforscher fanden dort Bilder, die von einer KI gemacht wurden. Auch erfundene Bewertungen und Uhren, die sich neu starten, kamen vor.\n\nDiese Tipps helfen. Prüfe, wer der Verkäufer ist. Sei bei sehr niedrigen Preisen vorsichtig. Lass dich nicht von „Nur noch heute“ drängen. Zahle lieber mit einer Methode, bei der du dein Geld zurückholen kannst. Hast du schon bestellt? Hebe alles auf und sprich mit deiner Bank.",
+          "quellen": [
+            {
+              "name": "Verbraucherschutzforum: Warnung vor gefälschten Adventskalendern",
+              "url": "https://verbraucherschutzforum.berlin/2026-11-11/warnung-vor-gefaelschten-adventskalendern-betrueger-locken-mit-beliebten-marken-und-kuenstlicher-intelligenz-446593/"
+            }
+          ]
+        },
+        {
+          "titel": "Augen-Check in der Drogerie",
+          "unterzeile": "Kein Ersatz für den Augenarzt",
+          "text": "Bei dm gibt es für etwa 15 Euro einen Augen-Check mit Hilfe von KI. Das Landgericht Karlsruhe hat entschieden, dass es ihn weiter geben darf. Die Werbung darf aber nicht so tun, als ersetze er den Augenarzt. Ein Arzt sagt: Es gibt noch keinen Beweis, dass der Check zuverlässig ist. Bei Beschwerden gehst du am besten zum Augenarzt.",
+          "quellen": [
+            {
+              "name": "ZDFheute: dm-Augencheck „kann kein Ersatz sein“",
+              "url": "https://www.zdfheute.de/wirtschaft/unternehmen/augencheck-drogeriemarkt-dm-ki-forscher-brinker-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Versicherung gegen Unwetter wird teurer",
+          "unterzeile": "Schäden durch Sturm und Starkregen nehmen zu",
+          "text": "Stürme, Starkregen und Hochwasser richten mehr Schäden an. Darauf reagieren die Versicherungen. Der Schutz gegen solche Schäden wird dadurch teurer. Wer eine Hausrat- oder Gebäudeversicherung hat, schaut am besten einmal in seine Unterlagen. Frag im Zweifel bei deiner Versicherung nach, was genau versichert ist.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Wie Versicherer auf steigende Schäden reagieren",
+              "url": "https://www.zdfheute.de/wirtschaft/klimawandel-gewitter-starkregen-hochwasser-versicherung-risiken-senken-100.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Die erste Kerze",
+    "text": "Am ersten Advent wachte Oma Lisa früh auf. Draußen war es noch dunkel. Sie machte sich einen Tee und setzte sich ans Fenster. Auf dem Tisch stand der Adventskranz. Er hatte vier rote Kerzen. Lisa zündete die erste Kerze an. Das kleine Licht flackerte ruhig. Sie dachte an früher, als die Kinder noch klein waren. Damals haben sie jedes Jahr zusammen Plätzchen gebacken. Es roch im ganzen Haus nach Zimt. Heute würde sie einfach einen Anruf machen. Das war auch ein schönes Geschenk. Draußen fing es an, hell zu werden. Lisa lächelte und trank ihren warmen Tee."
+  }
+}
