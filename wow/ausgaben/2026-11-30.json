@@ -1,0 +1,533 @@
+{
+  "gruss": "Guten Morgen, Forever-Spieler! Neun Tage bis zum Raid-Start – die Woche beginnt ruhig, Zeit für Vorbereitung.",
+  "aufmacher": {
+    "rubrik": "Dungeons & Raids",
+    "titel": "Neun Tage bis zu den Raids: Was fest steht und was offen bleibt",
+    "unterzeile": "Kein neuer Hotfix seit dem 25. November – dafür ein Überblick zum Start am 9. Dezember",
+    "text": "Am Mittwoch, 9. Dezember, öffnen laut RaidDex Barrow Deeps (10 Spieler), Hyjal Summit (20) und Onyxia's Lair (40). Nur Onyxia verlangt ein Attunement – das Drakefire Amulet muss im Rucksack liegen. Blizzard hat weder die Uhrzeit noch Boss-Mechaniken oder Attunements für die Hyjal-Raids veröffentlicht.\n\nBei den Hotfixes ist es ruhig: Der letzte Block in den geprüften Quellen stammt vom 25. November. In dieser Ausgabe findest du Rückblicke, Klassen-Zusammenhänge, Preis-Scans für Raid-Vorräte und die Termine der kommenden Tage – Twitch Drop ab morgen, Darkmoon Faire ab 7. Dezember.",
+    "quellen": [
+      {
+        "name": "RaidDex: Raid Guide",
+        "url": "https://raiddex.com/en/wow-forever/guides/raid-guide"
+      },
+      {
+        "name": "Maxroll: Erste Raids öffnen am 9. Dezember",
+        "url": "https://maxroll.gg/wow-forever/news/wow-forevers-first-raids-open-on-december-9"
+      },
+      {
+        "name": "Blizzard News: Hotfixes 25. November",
+        "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Hotfixes & Patches",
+      "artikel": [
+        {
+          "titel": "Seit dem 25. November kein neuer Hotfix gelistet",
+          "unterzeile": "Die Patch-Notes-Seiten enden weiterhin beim Hotfix-Block vom Mittwoch",
+          "text": "In den von uns geprüften Übersichten steht als jüngster Eintrag der Hotfix vom 25. November; für den 26. bis 30. November findet sich weder bei Blizzard noch bei Wowhead oder Space4Games ein neuer Block. Das Wochenende war also ruhig, ein Hotfix-Rückstau ist nicht erkennbar.\n\nDer 25.-November-Block enthielt laut Blizzard unter anderem das Balance-Druiden-Rework (Starlight Wrath, Moon and Stars, Dreamstate), Korrekturen für Paladin, Rogue, Warlock und Shaman, den umgebauten Alterac Valley sowie Journeyman Riding per Quest für Paladine und Warlocks. Eine Build-Nummer nennen die Quellen nicht.\n\nWer Hotfixes sucht: Blizzard bündelt sie in der News-Reihe „WoW: Forever Hotfixes“, Wowhead spiegelt sie im Blue Tracker.",
+          "quellen": [
+            {
+              "name": "Blizzard News: Hotfixes 25. November",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+            },
+            {
+              "name": "Space4Games: WoW Forever Patch Notes",
+              "url": "https://space4games.com/en/games-en/wow-forever-patch-notes/"
+            }
+          ]
+        },
+        {
+          "titel": "Hotfix vom 23. November: Darkmoon-Buffs und World Buffs",
+          "unterzeile": "Fengus' Ferocity und Darkmoon-Faire-Buffs zählen wieder als Spell Power",
+          "text": "Laut der Zusammenfassung von Space4Games korrigierte der Hotfix vom 23. November die Buffs Fengus' Ferocity und die Darkmoon-Faire-Buffs auf den vorgesehenen Spell Power-Wert. Außerdem fallen World Buffs nicht mehr ab, wenn man das Gebiet wechselt; beim Betreten von Raids fallen sie weiterhin ab.\n\nFür den Raid-Start ist der zweite Punkt wichtig: Wer mit World Buffs in einen Raid läuft, verliert sie beim Betreten.",
+          "quellen": [
+            {
+              "name": "Blizzard News: Hotfixes 23. November",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-23-2026"
+            },
+            {
+              "name": "Space4Games: WoW Forever Patch Notes",
+              "url": "https://space4games.com/en/games-en/wow-forever-patch-notes/"
+            }
+          ]
+        },
+        {
+          "titel": "Hotfix vom 25. November: Legacy-Erfolge und Reinforce",
+          "unterzeile": "PvP-Legacy-Erfolge zählen nach Exalted, Reinforce senkt Haltbarkeitsverlust",
+          "text": "Im Legacy-Bereich meldet Blizzard für den 25. November drei Änderungen: PvP-Legacy-Erfolge geben nach dem Erreichen von Exalted Credit, Lord Valthalak Laid to Rest vergibt seinen Credit korrekt, und Reinforce senkt den Haltbarkeitsverlust um 8 bis 40 Prozent.\n\nZusätzlich macht der Erfolg The Quick and the Dead jetzt Shadowform, Moonkin Form, Travel Form und Trueshot Aura kostenlos.",
+          "quellen": [
+            {
+              "name": "Blizzard News: Hotfixes 25. November",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Ältere Hotfixes im Check: Imbues, Totems, Taschen",
+          "unterzeile": "Was Blizzard am 11. und 12. November änderte und viele schon vergessen haben",
+          "text": "Am 12. November erlaubte Blizzard laut Space4Games, dass Weapon Imbues und Weapon Totems gleichzeitig aktiv sind, und passte Enhancement-Shaman-Fähigkeiten wie Stormstrike und Maelstrom Weapon an. Am 11. November bekamen mehrere Tailoring-Taschen mehr Slots (bei höheren Stoffkosten), und der Item-Restoration-Service wurde wegen eines kritischen Bugs abgeschaltet.\n\nOb der Service inzwischen wieder läuft, geht aus den geprüften Quellen nicht hervor.",
+          "quellen": [
+            {
+              "name": "Space4Games: WoW Forever Patch Notes",
+              "url": "https://space4games.com/en/games-en/wow-forever-patch-notes/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Stand der Hotfixes",
+        "punkte": [
+          "Letzter Hotfix-Block: 25. November",
+          "Build-Nummer: in den Quellen nicht genannt",
+          "Nächster Termin: Raid-Start am 9. Dezember (Uhrzeit offen)"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard News: Hotfixes 25. November",
+            "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+          },
+          {
+            "name": "Space4Games: WoW Forever Patch Notes",
+            "url": "https://space4games.com/en/games-en/wow-forever-patch-notes/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klassen & Balance",
+      "artikel": [
+        {
+          "titel": "Druid: Wild Growth Schritt für Schritt",
+          "unterzeile": "Von „sofort“ bis „nicht beim Laufen“ – die Hotfix-Historie des Heilzaubers",
+          "text": "Laut Blizzards Hotfix-Liste ist Wild Growth seit dem 10. November mit Nature's Swiftness instant wirkbar. Am 13. November folgte die Einschränkung, dass der Zauber nicht mehr in Bewegung gewirkt werden kann; sein Heilkoeffizient stieg dabei auf 6,6 %. Am 16. November sorgte ein Fix dafür, dass die Ränge des Zaubers korrekt auf Cooldown gehen.\n\nWer als Resto-Druide in den Raid will, sollte diese Reihenfolge kennen, bevor er Guides aus der Beta liest.",
+          "quellen": [
+            {
+              "name": "Blizzard News: Hotfixes 25. November",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Rogue: Gifte bleiben vorerst gebunden",
+          "unterzeile": "Seit dem 25. November sind alle Gifte und Blinding Powder BoP",
+          "text": "Blizzard hat alle Rogue-Gifte und Blinding Powder am 25. November vorübergehend auf Bind on Pickup gestellt, während ein Bug untersucht wird. Im selben Block wird Poised korrekt entfernt, wenn Sap oder Distract aus Stealth benutzt wird.\n\nFrüher gab es schon andere Anpassungen: Blade Flurry lässt Shanks Schaden seit dem 20. November ein weiteres Ziel treffen, und Shank nimmt keine Combo Points mehr von anderen Zielen (16. November).",
+          "quellen": [
+            {
+              "name": "Blizzard News: Hotfixes 25. November",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Shaman: Windfury Totem im Detail",
+          "unterzeile": "Mehrere Fixes seit dem 13. November",
+          "text": "Das Windfury Totem löst seit dem 13. November bei allen Nahkampf-Fähigkeiten aus, Offhand-basierte Strikes triggern es aber nicht. Der Hotfix vom 16. November korrigierte Rüstung, internen Cooldown und Rage-Generierung des Totems; der vom 17. November sorgt dafür, dass Flurry durch Windfury-Angriffe keine Stacks mehr verliert. Am 25. November verbraucht Chain Lightning Clearcasting auch bei 5 Stacks Maelstrom Weapon.",
+          "quellen": [
+            {
+              "name": "Blizzard News: Hotfixes 25. November",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Warlock-Pets: Crit-Werte angepasst",
+          "unterzeile": "Succubus und Incubus kritten zu oft",
+          "text": "Am 25. November bekamen Warlock-Pets laut Blizzard normalen Crit auf Nahkampf-Basisangriffe; der Crit von Succubus und Incubus wurde auf den vorgesehenen Wert gesenkt. Ein Rückblick: Am 10. November stieg die Basis-Gesundheit von Voidwalker, Incubus und Succubus um rund 15 %, und Wrack wurde umgebaut und im Schaden um 30 % gesenkt.",
+          "quellen": [
+            {
+              "name": "Blizzard News: Hotfixes 25. November",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Dungeons & Raids",
+      "artikel": [
+        {
+          "titel": "Drei Raids am 9. Dezember: Was bestätigt ist",
+          "unterzeile": "Barrow Deeps, Hyjal Summit und Onyxia's Lair – Uhrzeit weiter offen",
+          "text": "Laut RaidDex ist der Termin Mittwoch, 9. Dezember 2026. Zum Start öffnen Barrow Deeps (10 Spieler, 8 Bosse, Eingänge in Mount Hyjal, Winterspring und Blackmaw Hold), Hyjal Summit (20 Spieler, 13 Bosse) und Onyxia's Lair (40 Spieler, Dustwallow Marsh). Blizzard plant demnach wöchentliche Raid-Resets, das gilt aber als Plan, nicht als Garantie.\n\nNicht bekannt gegeben sind die Startuhrzeit, Attunements für die beiden Hyjal-Raids und die Boss-Mechaniken.",
+          "quellen": [
+            {
+              "name": "RaidDex: Raid Guide",
+              "url": "https://raiddex.com/en/wow-forever/guides/raid-guide"
+            },
+            {
+              "name": "Maxroll: Erste Raids öffnen am 9. Dezember",
+              "url": "https://maxroll.gg/wow-forever/news/wow-forevers-first-raids-open-on-december-9"
+            }
+          ]
+        },
+        {
+          "titel": "Onyxia: Wo die Attunement-Kette startet",
+          "unterzeile": "Alliance in Burning Steppes, Horde in Badlands, Ende in der Upper Blackrock Spire",
+          "text": "Onyxia ist der einzige Launch-Raid mit Attunement. Laut RaidDex beginnt die Allianz bei Helendis Riverhorn in Burning Steppes, die Horde bei Warlord Goretooth in Badlands; beide Ketten enden bei General Drakkisath in der Upper Blackrock Spire. Das Drakefire Amulet muss im Rucksack liegen, nicht angelegt sein.\n\nWer die Kette noch nicht begonnen hat, hat neun Tage – genug Zeit, wenn die Gruppe für Upper Blackrock Spire steht.",
+          "quellen": [
+            {
+              "name": "RaidDex: Raid Guide",
+              "url": "https://raiddex.com/en/wow-forever/guides/raid-guide"
+            }
+          ]
+        },
+        {
+          "titel": "Loot: Tier-Sets, ein Legendary und Held-Back-Items",
+          "unterzeile": "Blizzard hält einen Teil der Beute bis zum 9. Dezember zurück",
+          "text": "Blizzard hat laut RaidDex bestätigt, dass die beiden Hyjal-Raids neue Tier-Sets und eine legendäre Belohnung bringen. Welches Item das ist, ist unbekannt; Icy Veins vermutet Hyjal Summit als Quelle, das ist Drittquellen-Spekulation. Einige Items bleiben bis zum Start unter Verschluss.\n\nNach einer Wowhead-Meldung brauchen Tier-Teile zudem eine Quest-Kette mit Gruppeninhalt. Die Details stehen im Wowhead-Artikel, den wir nur anhand der Überschrift auswerten konnten.",
+          "quellen": [
+            {
+              "name": "RaidDex: Raid Guide",
+              "url": "https://raiddex.com/en/wow-forever/guides/raid-guide"
+            },
+            {
+              "name": "Wowhead: Tier Pieces Require Quest Chain That Requires Group Content",
+              "url": "https://www.wowhead.com/forever/news/tier-pieces-require-quest-chain-that-requires-group-content-in-wow-forever-383716"
+            }
+          ]
+        },
+        {
+          "titel": "Crafted Tier: Nur ein Teil pro Charakter?",
+          "unterzeile": "Wowhead liest den Tag „Artisan's Tier (1)“ als Limit",
+          "text": "Nach den Hotfix-Enthüllungen zu den Stats der gecrafteten Tier-Teile deutet GameLeap, gestützt auf Wowhead, den Tag „Artisan's Tier (1)“ als Begrenzung auf ein gecraftetes Raid-Tier-Teil pro Charakter. Blizzard hat laut Seramate gegenüber Wowhead bestätigt, dass die Set-Boni Platzhalter sind. Wer Crafting-Mats hortet, sollte das Limit berücksichtigen.",
+          "quellen": [
+            {
+              "name": "GameLeap: Crafted Tier Set Stats",
+              "url": "https://www.gameleap.com/articles/wow-forever-crafted-tier-set-stats-revealed-ahead-of-first-raid"
+            },
+            {
+              "name": "Seramate: Crafted Tier Set Itemization",
+              "url": "https://seramate.com/forever/news/2026/11/20/forever-crafted-tier-set-itemization-revealed-5e613924"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Quests, Leveln & Gebiete",
+      "artikel": [
+        {
+          "titel": "Riding nachholen: Vier NPCs für Paladine und Warlocks",
+          "unterzeile": "Wer die Quests schon hatte, bekommt Journeyman Riding gratis",
+          "text": "Seit dem 25. November vergeben die Quests „Justice and Retribution“ (Forsaken-Paladine), „Judgment and Redemption“ (Zwerg und Mensch) und „Dreadsteed of Xoroth“ (alle Warlocks) das Journeyman Riding. Wer sie schon erledigt hatte, holt es laut Blizzard bei Danitha Morr (Bandarion Keep), Lord Grayson Shadowbreaker (Stormwind Cathedral), Zevrost (Cleft of Shadow, Orgrimmar) oder Ursula Deline (Slaughtered Lamb, Stormwind).",
+          "quellen": [
+            {
+              "name": "Blizzard News: Hotfixes 25. November",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Wetlands: Drei Quests geben endlich Belohnungen",
+          "unterzeile": "Hotfix vom 23. November, teils mit Ironforge-Ruf",
+          "text": "„For Further Study“, „Uncovering the Past“ und „Gleaning Our Future“ in den Wetlands vergeben seit dem 23. November ihre Belohnungen, teils mit Ironforge-Reputation. Am 17. November waren bereits Quests in Shen'dralas, Thousand Needles und den Wetlands korrigiert worden.",
+          "quellen": [
+            {
+              "name": "Blizzard News: Hotfixes 25. November",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Hyjal und Shaper's Terrace: Zwei Leveling-Hinweise",
+          "unterzeile": "Guides sind sich bei den Level-Angaben uneinig",
+          "text": "Guides nennen den Zugang zu Mount Hyjal über die Ostseite von Winterspring (Darkwhisper Gorge); wann man dort starten sollte, variiert zwischen Level 54 und 60. Für Shaper's Terrace brauchst du Power Crystals aus Un'Goro Crater, die man am besten schon beim Questen dort einsammelt. Blizzard hat keine offizielle Zonenliste veröffentlicht, die Level-Spannen sind Fan-Angaben.",
+          "quellen": [
+            {
+              "name": "Space4Games: Leveling Guide",
+              "url": "https://space4games.com/en/games-en/wow-forever-leveling-guide/"
+            },
+            {
+              "name": "The Forever Era: Leveling",
+              "url": "https://theforeverera.com/en/guides/leveling/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Berufe, Gold & Auktionshaus",
+      "artikel": [
+        {
+          "titel": "Raid-Stockpile: Was sich vor dem 9. Dezember lohnt",
+          "unterzeile": "Preis-Scans vom 14. November – nur Gold ausgeben, das du 25 Tage nicht brauchst",
+          "text": "Timesaver hat Auktionshaus-Listenpreise vom 14. November ausgewertet: Elemental Fire kostet 30 Silber (US) und 36 Silber (EU), Dreamfoil 22 beziehungsweise 32 Silber, Greater Fire Protection Potion 6,75 Gold (US, nur 24 gelistet) und 4,05 Gold (EU). Der Elixir of the Mongoose kostet fertig 1,28 Gold auf US und liegt damit unter den Materialkosten von rund 1,49 Gold.\n\nEs sind Angebotspreise, keine Verkäufe; dein Server kann abweichen. Der Autor rät, Vorräte ab etwa dem 2. Dezember in kleinen Mengen einzustellen, wenn Gilden aufstocken.",
+          "quellen": [
+            {
+              "name": "Timesaver: Raid Stockpile (Preise vom 14. Nov.)",
+              "url": "https://timesaver.gg/blog/wow-forever-raid-stockpile"
+            }
+          ]
+        },
+        {
+          "titel": "Was kostet Skill 300? Cooking gewinnt",
+          "unterzeile": "Ein Preisrechner nennt Cooking, First Aid und Alchemy als billigste Wege",
+          "text": "Der Timesaver-Rechner (Stand 29. November) nennt als günstigste Berufe bis Skill 300 Cooking (rund 4 Gold), First Aid (16) und Alchemy (30). Beim Gold-Verdienst über Cooldowns führt er Mooncloth als besten Tailoring-Cooldown (alle 4 Tage) und Alchemy-Transmutes im 23-Stunden-Takt. Die Werte sind Momentaufnahmen.",
+          "quellen": [
+            {
+              "name": "Timesaver: Profession Calculator",
+              "url": "https://timesaver.gg/tools/wow-forever/professions"
+            }
+          ]
+        },
+        {
+          "titel": "Fertige Flasks und Mats: Die Zahlen",
+          "unterzeile": "Black Lotus kostet laut Scan 14,50 Gold",
+          "text": "Laut Timesaver kostet Black Lotus 14,50 Gold (US) beziehungsweise 12,33 Gold (EU); die Mats für ein Flask of the Titans summieren sich auf rund 22,79 Gold (US) und 24,67 Gold (EU). Black Lotus kaufst du am besten nur, wenn du die Flasks selbst herstellen kannst. Swiftthistle gilt mit rund 5 Silber als überversorgt. Spekulative Käufe für die Hyjal-Raids sind riskant, weil Blizzard keine Resistenz-Anforderungen veröffentlicht hat.",
+          "quellen": [
+            {
+              "name": "Timesaver: Raid Stockpile (Preise vom 14. Nov.)",
+              "url": "https://timesaver.gg/blog/wow-forever-raid-stockpile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Community: Rekorde, Gilden, Streamer, Server",
+      "artikel": [
+        {
+          "titel": "„By the Numbers“: Arugal ist der tödlichste Boss",
+          "unterzeile": "Blizzards Zahlenreihe zu Forever – 196,9 Millionen Spielertode",
+          "text": "Laut Warcraft Tavern hat Blizzard in drei Posts auf X Statistiken geteilt: 15.160.147 erstellte Charaktere, 140.764 Gilden, 28.938.569 PvP-Kills, 196.851.761 Spielertode und 28.696.386 benutzte Camping-Items. Der tödlichste Boss ist Archmage Arugal, der letzte Boss in Shadowfang Keep. Bei den gebildeten Gruppen weichen Artikeltext und Tweet-Bild um eine Ziffer ab.\n\nExecutive Producer Holly Longdale sagte laut dem Artikel, so viele Menschen wie nie in 15 Jahren spielten wöchentlich WoW; eine genaue Zahl gibt es nicht.",
+          "quellen": [
+            {
+              "name": "Warcraft Tavern: By the Numbers",
+              "url": "https://www.warcrafttavern.com/forever/news/largest-weekly-player-count-in-15-years-wow-forever-by-the-numbers/"
+            }
+          ]
+        },
+        {
+          "titel": "Race-Tracker: Noch kein einziger Raid-Kill",
+          "unterzeile": "Fan-Seite zählt Erstkills ab dem 9. Dezember mit",
+          "text": "Die Seite WoW Forever Progress listet die drei Launch-Raids und will jeden Erstkill pro Gilde und Boss tracken; das Leaderboard ist vor dem Start leer. Die Seite woweternity.com zeigt dagegen als „Mockup Preview“ simulierte Daten und ist deshalb keine verlässliche Quelle. Streamer-Zahlen zu Forever haben wir nicht gefunden.",
+          "quellen": [
+            {
+              "name": "WoW Forever Progress",
+              "url": "https://wowforeverprogress.com/en"
+            },
+            {
+              "name": "WoW Eternity: Progress (Mockup)",
+              "url": "https://woweternity.com/forever/progress"
+            }
+          ]
+        },
+        {
+          "titel": "Foren-Stimmung: Skepsis neben dem Rekord",
+          "unterzeile": "Titel wie „Is wow forever dead?“ und „bait and switch“ im US-Forum",
+          "text": "Im US-Forum waren am 28. November unter anderem Threads wie „Is wow forever dead?“ (Sorge um die Population) und „WoW Forever is a bait and switch“ aktiv; dort argumentiert ein Spieler, SoD-Mechaniken seien versprochen gewesen. Das sind einzelne Spielermeinungen und kein Gesamtbild – der Wochenrekord laut Blizzard spricht eine andere Sprache.",
+          "quellen": [
+            {
+              "name": "Blizzard Forum: Is wow forever dead?",
+              "url": "https://us.forums.blizzard.com/en/wow/t/is-wow-forever-dead/2431346"
+            },
+            {
+              "name": "Blizzard Forum: bait and switch",
+              "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-is-a-bait-and-switch/2431307"
+            }
+          ]
+        },
+        {
+          "titel": "Fan-Seiten: Wo man den Raid-Start verfolgt",
+          "unterzeile": "Mehr Quellen, mehr Widersprüche",
+          "text": "Mehrere Fan-Seiten (Wowhead, Icy Veins, Maxroll, Warcraft Tavern) berichten über die Raids. Sie sind sich beim Termin einig, bei Details wie Eingängen von Barrow Deeps oder Attunements aber nicht immer. Offizielle Hinweise findest du bei Blizzard News und im Forum.",
+          "quellen": [
+            {
+              "name": "Maxroll",
+              "url": "https://maxroll.gg/wow-forever/news/wow-forevers-first-raids-open-on-december-9"
+            },
+            {
+              "name": "Warcraft Tavern: Forever News",
+              "url": "https://www.warcrafttavern.com/forever/news/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Guides & Tipps",
+      "artikel": [
+        {
+          "titel": "PvP-Einstieg: Vier Battlegrounds und 14 Ränge",
+          "unterzeile": "Wann welche Karte freigeschaltet wird und was Honor bringt",
+          "text": "Laut Space4Games gibt es vier Battlegrounds: Warsong Gulch ab Level 10, Arathi Basin ab 20, die Darkspear Islands ab 30 (15 gegen 15) und Alterac Valley ab 51, mit Quests ab Level 58. Honor ist Währung für zwei Rüstungssets und ist auf 25.000 Punkte begrenzt. Rang-Punkte bringen 14 Ränge; Mounts gibt es ab Rang 11, epische Waffen bei Rang 14. Blizzard hat ein wöchentliches Rang-Punkte-Limit angekündigt, das steigt, genaue Werte nicht veröffentlicht. Die Vendor-Preise sind nicht verifiziert.",
+          "quellen": [
+            {
+              "name": "Space4Games: PvP Guide",
+              "url": "https://space4games.com/en/games-en/wow-forever-pvp-battlegrounds-honor-ranks/"
+            }
+          ]
+        },
+        {
+          "titel": "Fire Protection Potion: Wer sie brauchen kann",
+          "unterzeile": "Rezept ist ein Drop, Alchemy 290 nötig",
+          "text": "Für Onyxia empfiehlt Blizzard laut Timesaver, Fire Resistance vorab aufzubauen. Die Greater Fire Protection Potion braucht Elemental Fire, Dreamfoil und ein Crystal Vial sowie Alchemy 290; ihr Rezept ist ein Drop, daher haben wenige Spieler es. Dass sie die beste Wahl sei, ist die Einschätzung des Autors, keine Blizzard-Vorgabe.",
+          "quellen": [
+            {
+              "name": "Timesaver: Raid Stockpile (Preise vom 14. Nov.)",
+              "url": "https://timesaver.gg/blog/wow-forever-raid-stockpile"
+            }
+          ]
+        },
+        {
+          "titel": "Flask of the Titans: Stack-Größe 20?",
+          "unterzeile": "Wowhead-Daten laut Timesaver geändert",
+          "text": "Timesaver berichtet, dass das Flask of the Titans in den Wowhead-Daten jetzt auf 20 statt 5 stackt. Für Hyjal-Zonen listet Overgear natürliche Flasks, deren Rezeptquellen noch nicht bekannt sind. Wir konnten die Stack-Größe nicht gegenprüfen, schau im Spiel nach.",
+          "quellen": [
+            {
+              "name": "Overgear: Raid Preparation",
+              "url": "https://overgear.com/guides/wow-forever/how-to-prepare-for-raids/"
+            },
+            {
+              "name": "Timesaver: Raid Stockpile (Preise vom 14. Nov.)",
+              "url": "https://timesaver.gg/blog/wow-forever-raid-stockpile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+      "artikel": [
+        {
+          "titel": "Crafted Tier: Reveal war Absicht",
+          "unterzeile": "Blizzard bestätigt Wowhead laut Seramate: Set-Boni sind Platzhalter",
+          "text": "Seramate berichtet, dass die Stats der gecrafteten Tier-Teile per Hotfix sichtbar wurden und Blizzard gegenüber Wowhead bestätigte, das sei beabsichtigt gewesen. Die Set-Boni sind demnach Platzhalter und werden später aktualisiert. Raid-Drops bleiben bis zum Start verborgen.",
+          "quellen": [
+            {
+              "name": "Seramate",
+              "url": "https://seramate.com/forever/news/2026/11/20/forever-crafted-tier-set-itemization-revealed-5e613924"
+            },
+            {
+              "name": "GameLeap",
+              "url": "https://www.gameleap.com/articles/wow-forever-crafted-tier-set-stats-revealed-ahead-of-first-raid"
+            }
+          ]
+        },
+        {
+          "titel": "Roadmap unter Vorbehalt",
+          "unterzeile": "Datum steht, der Rest kann sich ändern",
+          "text": "Laut RaidDex nennt Blizzard den 9. Dezember als Raid-Start; Termine der Post-Launch-Roadmap können sich ändern, und für Hardcore gibt es keinen Termin. Die Uhrzeit des Raid-Starts hat Blizzard nicht veröffentlicht.",
+          "quellen": [
+            {
+              "name": "RaidDex: Raid Guide",
+              "url": "https://raiddex.com/en/wow-forever/guides/raid-guide"
+            }
+          ]
+        },
+        {
+          "titel": "PvP-Balance: Der Faction-Thread läuft weiter",
+          "unterzeile": "1479 Antworten, zuletzt aktiv am 28. November",
+          "text": "Der Blizzard-Thread „PvP Faction Balance Updates – November 10“ von Community Manager Kaivax hatte laut Foren-Suchtreffer 1479 Antworten und war zuletzt am 28. November aktiv. Der Inhalt weiterer Entwickler-Antworten ließ sich nicht prüfen.",
+          "quellen": [
+            {
+              "name": "Blizzard Forum: WoW Forever",
+              "url": "https://us.forums.blizzard.com/en/wow/c/wow-forever/346/l/top"
+            }
+          ]
+        },
+        {
+          "titel": "RMT-Warnung beim Handel",
+          "unterzeile": "Blizzard: Bots und Goldkäufer riskieren ihre Accounts",
+          "text": "Laut Blizzards Forum-Post vom 1. Oktober greift das Unternehmen gegen Botting für Gold und den Kauf illegalen Goldes durch: Gold-Entzug, Sperre oder Account-Schließung. Geplant ist eine In-Game-Warnung beim Handeln mit Fremden. In einem späteren Podcast nannte Josh Greenfield über 2.100 gesperrte Goldkäufer- und fast 1.600 Verkäufer-/Bot-Accounts in der Beta.",
+          "quellen": [
+            {
+              "name": "Wowhead: Blizzard Takes Aim at RMT",
+              "url": "https://www.wowhead.com/forever/news/blizzard-takes-aim-at-rmt-with-new-wow-forever-trade-warning-383214"
+            },
+            {
+              "name": "GamesRadar",
+              "url": "https://www.gamesradar.com/games/world-of-warcraft/blizzard-warns-wow-forever-players-that-its-stance-on-real-money-trading-is-crystal-clear-following-beta-ban-spree-we-will-continue-to-take-action/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Termine & Events",
+      "artikel": [
+        {
+          "titel": "Noch 9 Tage bis zum Raid-Start",
+          "unterzeile": "Mittwoch, 9. Dezember – eine Uhrzeit nennt Blizzard bislang nicht",
+          "text": "Am Mittwoch, 9. Dezember, öffnen Barrow Deeps, Hyjal Summit und Onyxia's Lair. Bis dahin: Attunement für Onyxia, Fire Resistance und Vorräte klären. Ab etwa dem 2. Dezember rechnet Timesaver mit Nachfrage beim Auktionshaus.",
+          "quellen": [
+            {
+              "name": "RaidDex: Raid Guide",
+              "url": "https://raiddex.com/en/wow-forever/guides/raid-guide"
+            },
+            {
+              "name": "Timesaver: Raid Stockpile (Preise vom 14. Nov.)",
+              "url": "https://timesaver.gg/blog/wow-forever-raid-stockpile"
+            }
+          ]
+        },
+        {
+          "titel": "Twitch Drop ab morgen",
+          "unterzeile": "1. bis 29. Dezember: Cuddly Seafoam Grrgle",
+          "text": "Vier Stunden WoW-Streams bringen das Housing-Item Cuddly Seafoam Grrgle; die Aktion läuft vom 1. bis 29. Dezember. Für Housing ist die Midnight-Erweiterung nötig; Konsolen- und Smart-TV-Apps werden laut Blizzards Bedingungen nicht unterstützt. Die Uhrzeit wird mit 10 Uhr PST beziehungsweise 18 Uhr UTC unterschiedlich angegeben.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW Weekly",
+              "url": "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+            },
+            {
+              "name": "MMOHuts: WoW Weekly",
+              "url": "https://mmohuts.com/news/wow-weekly-adds-celebration-pass-december-trading-post-rewards-and-a-twitch-drop"
+            }
+          ]
+        },
+        {
+          "titel": "Darkmoon Faire ab 7. Dezember",
+          "unterzeile": "Der Jahrmarkt kehrt nach Mulgore zurück",
+          "text": "Wowhead führt eine Darkmoon-Faire-Anleitung für Forever, laut RaidDex (Icy-Veins-Quelle) kehrt der Jahrmarkt am 7. Dezember in Mulgore zurück. Das Enddatum ist unklar; andere Quellen nennen den 13. oder 14. Dezember.",
+          "quellen": [
+            {
+              "name": "Wowhead: Darkmoon Faire Guide",
+              "url": "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
+            },
+            {
+              "name": "RaidDex: Raid Guide",
+              "url": "https://raiddex.com/en/wow-forever/guides/raid-guide"
+            }
+          ]
+        },
+        {
+          "titel": "Celebration Pass läuft bis 7. Dezember",
+          "unterzeile": "365 Tage Spielzeit zum Sonderpreis",
+          "text": "Blizzard feiert Forever mit 365 Tagen Spielzeit zu einem Sonderpreis; der Celebration Pass lässt sich einem bestehenden Abo oder Spielzeit hinzufügen. Laut früherer Meldung endet die Aktion am 7. Dezember.",
+          "quellen": [
+            {
+              "name": "MMORPG: WoW Weekly",
+              "url": "https://www.mmorpg.com/news/wow-weekly-offers-a-year-of-game-time-at-a-discount-and-a-chance-to-catch-up-on-mythic-gear-2000139380"
+            },
+            {
+              "name": "Blizzard News: WoW Weekly",
+              "url": "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kalender (ohne Gewähr)",
+        "punkte": [
+          "1.12.: Twitch Drop startet (bis 29.12.)",
+          "7.12.: Darkmoon Faire in Mulgore; Celebration Pass endet",
+          "9.12.: Raid-Start (Uhrzeit offen)"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard News: WoW Weekly",
+            "url": "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+          }
+        ]
+      }
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Vorräte staffeln",
+    "text": "Kauf Raid-Vorräte nicht auf einen Schlag: Preise schwanken, und Blizzard könnte Details wie Onyxias Fire-Schaden noch ändern. Gib nur Gold aus, das du die nächsten Wochen nicht brauchst, und prüfe die Preise auf deinem eigenen Server."
+  }
+}
