@@ -1,0 +1,665 @@
+{
+  "gruss": "Guten Morgen, liebe Mama! Heute ist Montag, der 30. November. Morgen beginnt der Dezember. Das ist ein guter Tag für einen warmen Tee. Ich wünsche dir einen schönen Start in die Woche.",
+  "aufmacher": {
+    "rubrik": "Advent in Mülheim",
+    "titel": "Das ist diese Woche in Mülheim los",
+    "unterzeile": "Altstadt-Markt, Weihnachtstreff und bald die Nikolausfahrten",
+    "text": "Die neue Woche beginnt weihnachtlich. In der Altstadt läuft noch bis zum 13. Dezember der Adventsmarkt. Der Eintritt kostet nichts. Dienstags bis donnerstags ist von 16 bis 20 Uhr geöffnet. Freitags bleibt der Markt bis 21 Uhr offen. Samstags geht es von 14 bis 21 Uhr, sonntags von 14 bis 20 Uhr.\n\nDer Mülheimer Weihnachtstreff hat noch bis zum 23. Dezember geöffnet. Er ist jeden Tag von 11 bis 20 Uhr da. Dort kannst du dich aufwärmen.\n\nAm Wochenende wird es noch voller. Am 5. und 6. Dezember ist die Schlossweihnacht in Broich. Dazu fahren am 4., 5. und 6. Dezember die Nikolausfahrten auf der Weißen Flotte. Schau vor dem Ausflug noch einmal nach den genauen Zeiten.",
+    "quellen": [
+      {
+        "name": "Stadt Mülheim: Weihnachtsmärkte",
+        "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+      },
+      {
+        "name": "Alle Weihnachtsmärkte: Altstadt-Adventsmarkt",
+        "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/muelheim-an-der-ruhr/muelheimer-altstadt-adventsmarkt-804306.html"
+      },
+      {
+        "name": "Stadt Mülheim: Adventsmarkt in der Altstadt",
+        "url": "https://www1.muelheim-ruhr.de/veranstaltungen/adventsmarkt_in_der_muelheimer_altstadt/472634"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Warnstreik bei Siemens Energy",
+          "unterzeile": "Die Gewerkschaft ruft für 24 Stunden zum Streik auf",
+          "text": "Bei Siemens Energy an der Rheinstraße wird gestreikt. Die Gewerkschaft IG Metall hat die Beschäftigten für 24 Stunden zum Warnstreik aufgerufen. Es geht um den Streit über die Löhne in der Metall- und Elektroindustrie. Die Gewerkschaft will damit zeigen, dass ihr die Sache ernst ist.\n\nIn den Berichten steht, dass die IG Metall fünf Prozent mehr Geld und sichere Arbeitsplätze fordert. Ein Warnstreik ist noch kein langer Streik. Er soll vor allem zeigen, dass die Beschäftigten bereit sind, für ihre Forderungen einzutreten.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten aus Mülheim",
+              "url": "https://www.radiomuelheim.de/nachrichten/nachrichten-aus-muelheim"
+            },
+            {
+              "name": "Radio Mülheim: 24-Stunden-Warnstreik bei Siemens",
+              "url": "https://www.radiomuelheim.de/artikel/muelheim-24-stunden-warnstreik-bei-siemens-2814784"
+            }
+          ]
+        },
+        {
+          "titel": "Kita Heilig Kreuz schließt im Sommer",
+          "unterzeile": "Die Übernahme durch die Caritas hat nicht geklappt",
+          "text": "Die Kita Heilig Kreuz in Dümpten wird im nächsten Sommer geschlossen. Das meldet Radio Mülheim. Eine Übernahme durch die Caritas ist gescheitert. Für die Familien ist das keine schöne Nachricht. Wer dort ein Kind hat, sollte sich bei der Kita oder bei der Stadt nach den nächsten Schritten erkundigen.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten aus Mülheim",
+              "url": "https://www.radiomuelheim.de/nachrichten/nachrichten-aus-muelheim"
+            }
+          ]
+        },
+        {
+          "titel": "Zehn neue Ladestellen für Elektroautos",
+          "unterzeile": "Am Salzgitter-Campus kann man jetzt rund um die Uhr laden",
+          "text": "Der Energieversorger medl hat an der Zinkhüttenstraße zehn neue Ladepunkte gebaut. Sie sind am Salzgitter-Campus und rund um die Uhr nutzbar. Laut Radio Mülheim ist das der bisher größte Ladeort von medl. Wer ein Elektroauto fährt, hat es in Mülheim damit etwas leichter.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten aus Mülheim",
+              "url": "https://www.radiomuelheim.de/nachrichten/nachrichten-aus-muelheim"
+            }
+          ]
+        },
+        {
+          "titel": "Zwei Männer auf Baustelle gefasst",
+          "unterzeile": "Die Polizei nahm sie in der Innenstadt fest",
+          "text": "Die Polizei hat in der Innenstadt zwei Männer festgenommen. Sie hatten auf einer Baustelle etwas gestohlen. Nach den Angaben waren die beiden schon bei einem anderen Diebstahl aufgefallen. Mehr steht dazu nicht in der Meldung.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten aus Mülheim",
+              "url": "https://www.radiomuelheim.de/nachrichten/nachrichten-aus-muelheim"
+            }
+          ]
+        },
+        {
+          "titel": "Küchenbrand in Styrum",
+          "unterzeile": "Nachbarn riefen die Feuerwehr",
+          "text": "Am Donnerstag brannte es in einem Mehrfamilienhaus an der Moritzstraße in Styrum. Nachbarn sahen Rauch und riefen die Feuerwehr. Mehrere Menschen wurden verletzt. Die Feuerwehr hat den Küchenbrand gelöscht. Zur Ursache gibt es in der Meldung keine Angaben.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten aus Mülheim",
+              "url": "https://www.radiomuelheim.de/nachrichten/nachrichten-aus-muelheim"
+            },
+            {
+              "name": "Radio Mülheim: Feuerwehr löscht Küchenbrand",
+              "url": "https://www.radiomuelheim.de/artikel/muelheim-styrum-feuerwehr-loescht-kuechenbrand-2660292"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Die Ämter der Stadtverwaltung schlossen am Dienstag, 24.11., wegen der Personalversammlung früher. Das ist schon vorbei.",
+          "Zwischen dem 15. und 20. November fielen am Frohnhauser Weg 98 Liter Regen pro Quadratmeter. Das war die höchste Menge in der Region Emscher-Lippe.",
+          "Die A52-Brücke bei Mintard wird wegen des Wetters noch bis in diese Woche repariert."
+        ],
+        "quellen": [
+          {
+            "name": "Radio Mülheim: Nachrichten aus Mülheim",
+            "url": "https://www.radiomuelheim.de/nachrichten/nachrichten-aus-muelheim"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Weihnachtskonzerte in der Stadthalle",
+          "unterzeile": "Von Musikschule bis Ute Lemper",
+          "text": "In der Stadthalle gibt es im Dezember viele Konzerte. Am 5. Dezember läuft das Weihnachtskonzert „All I Want For Christmas“. Am 12. Dezember spielen um 18 Uhr die drei großen Orchester der Musikschule beim Weihnachtsorchesterkonzert. Am 13. Dezember kommt die Baltic Sea Philharmonic. Am 19. Dezember tritt Ute Lemper mit „Rendezvous with Marlene“ auf. Für die meisten Konzerte brauchst du Karten. Die Zeiten sind auf den Seiten der Anbieter nicht immer gleich. Frag am besten vorher noch einmal nach.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsorchesterkonzert",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/weihnachtsorchesterkonzert/468120"
+            },
+            {
+              "name": "mvp.de: Konzerte in Mülheim",
+              "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/konzerte/"
+            }
+          ]
+        },
+        {
+          "titel": "Der Weihnachtstreff hat jeden Tag offen",
+          "unterzeile": "Bis zum 23. Dezember von 11 bis 20 Uhr",
+          "text": "Der Mülheimer Weihnachtstreff ist noch bis zum 23. Dezember geöffnet. Er hat jeden Tag von 11 bis 20 Uhr Zeit für dich. Hier kannst du mit anderen zusammenstehen und dich aufwärmen. Das ist ein guter Ort für einen Besuch unter der Woche, wenn es nicht so voll ist.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            }
+          ]
+        },
+        {
+          "titel": "Schlossweihnacht und Nikolausfahrten",
+          "unterzeile": "Zwei Ideen für das Wochenende vor dem Nikolaus",
+          "text": "Die Broicher Schlossweihnacht findet am 5. und 6. Dezember statt. Am Freitag, 4. Dezember, sowie am Samstag und Sonntag fahren außerdem die Nikolausfahrten der Weißen Flotte. Sie sind zwischen 10 und 19 Uhr angesetzt. Am 6. Dezember ist Nikolaustag. Das passt gut dazu.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            }
+          ]
+        },
+        {
+          "titel": "Die neue Freizeitkarte ist da",
+          "unterzeile": "RUHR.TOPCARD 2027 mit 15 neuen Ausflugszielen",
+          "text": "Die RUHR.TOPCARD für das Jahr 2027 kann man schon kaufen. Wer bis Silvester kauft, spart 10 Euro. Es kommen 15 neue Ausflugsziele dazu. Das könnte ein schönes Weihnachtsgeschenk sein, wenn du gern Ausflüge machst.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten aus Mülheim",
+              "url": "https://www.radiomuelheim.de/nachrichten/nachrichten-aus-muelheim"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Bis 13.12.: Altstadt-Adventsmarkt, Eintritt frei (Di–Do 16–20 Uhr, Fr 16–21 Uhr, Sa 14–21 Uhr, So 14–20 Uhr)",
+          "Bis 23.12.: Weihnachtstreff, täglich 11–20 Uhr",
+          "4.–6.12.: Nikolausfahrten der Weißen Flotte",
+          "5. und 6.12.: Broicher Schlossweihnacht",
+          "12.12., 18 Uhr: Weihnachtsorchesterkonzert in der Stadthalle"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Weihnachtsmärkte",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+          },
+          {
+            "name": "Stadt Mülheim: Weihnachtsorchesterkonzert",
+            "url": "https://www1.muelheim-ruhr.de/veranstaltungen/weihnachtsorchesterkonzert/468120"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Streit um die Rente: Die Union will Änderungen",
+          "unterzeile": "Der Plan von Arbeitsminister Schweitzer gefällt nicht jedem",
+          "text": "In der Regierung gibt es Streit über die Rente. Arbeitsminister Alexander Schweitzer von der SPD hat einen Plan vorgelegt. Die Union sagt: Daran muss noch viel geändert werden. Unionsfraktionschef Thorsten Frei sprach von „ordentlichem Nachbesserungsbedarf“.\n\nBesonders streiten sie über die Rente mit 63. Nach dem Plan soll es sie weiter geben. Aber weniger Menschen sollen sie bekommen. Wer früher geht, soll auch mehr abgezogen bekommen: 0,4 statt 0,3 Prozent pro Monat. SPD-Chef Lars Klingbeil nennt den Vorschlag einen klugen Kompromiss. Schweitzer sagt, sein Konzept nehme viele Punkte von CDU und CSU auf. Eine Einigung gibt es noch nicht.",
+          "quellen": [
+            {
+              "name": "Rhein-Neckar-Zeitung: Union verlangt Korrekturen am Rentenkonzept",
+              "url": "https://www.rnz.de/politik/nachrichten_artikel,-Zukunft-der-Altersversorgung-Union-verlangt-von-Schweitzer-Korrekturen-am-Rentenkonzept-_arid,2497214.html"
+            },
+            {
+              "name": "Tagesspiegel: Frei kritisiert SPD-Vorgehen bei Rente",
+              "url": "https://www.tagesspiegel.de/politik/dpa-arbeitsminister-schweitzer-weist-kritik-zuruck-rentenkonzept-tragt-zum-zusammenwachsen-der-koalition-bei-16341841.html"
+            },
+            {
+              "name": "ZDFheute: Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Sachsen-Anhalt: Spannung vor dem 8. Dezember",
+          "unterzeile": "Es geht um die Wahl des Ministerpräsidenten",
+          "text": "In Sachsen-Anhalt wird bald ein neuer Ministerpräsident gewählt. Die AfD hat Ulrich Siegmund als Kandidaten. Unionsfraktionschef Thorsten Frei sagt, es sei ausgeschlossen, dass CDU-Abgeordnete ihn wählen. AfD-Chef Chrupalla gibt sich dagegen zuversichtlich. Die SPD-Fraktion will am 8. Dezember in Magdeburg vor Ort sein, um zu protestieren.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Die Bahn fährt ab 13. Dezember nach neuem Plan",
+          "unterzeile": "Mehr Züge zwischen Berlin und Hamburg",
+          "text": "Am 13. Dezember ändert die Deutsche Bahn ihren Fahrplan. Es gibt mehr Züge zwischen Berlin und Hamburg und einige neue Strecken. Die Preise im Fernverkehr sollen bis Ende April 2027 stabil bleiben. Wer eine längere Reise plant, kann dann noch einmal in die Verbindungen schauen.",
+          "quellen": [
+            {
+              "name": "Berliner Kurier: Änderungen im Dezember 2026",
+              "url": "https://www.berliner-kurier.de/article/dezember-2026-aenderungen-fristen-10634152"
+            }
+          ]
+        },
+        {
+          "titel": "Der Tankrabatt endet zum Jahresende",
+          "unterzeile": "Benzin und Diesel können dann etwas teurer werden",
+          "text": "Am 31. Dezember läuft die Steuersenkung auf Sprit aus. Dadurch steigt die Energiesteuer auf Benzin und Diesel um etwa 17 Cent pro Liter, einschließlich Mehrwertsteuer. Für den Januar ist eine dreimonatige Preisbremse geplant. Wie stark sie hilft, ist nicht sicher.",
+          "quellen": [
+            {
+              "name": "Berliner Kurier: Änderungen im Dezember 2026",
+              "url": "https://www.berliner-kurier.de/article/dezember-2026-aenderungen-fristen-10634152"
+            }
+          ]
+        },
+        {
+          "titel": "Ukraine: Keine Angriffe auf russische Schiffe in deutschen Gewässern",
+          "unterzeile": "Der ukrainische Botschafter äußert sich zur Ostsee",
+          "text": "Der ukrainische Botschafter Makeiev sagt, sein Land werde auf die Interessen seiner Partner Rücksicht nehmen. Er sagte: „Wir werden natürlich nicht die russischen Schiffe in deutschen Gewässern angreifen.“ Das meldet ZDFheute in seinem Newsticker.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Dezember: Das ändert sich",
+        "punkte": [
+          "1.12.: Die Anmeldung einer neuen Adresse online soll bundesweit Standard werden.",
+          "13.12.: Neuer Fahrplan bei der Bahn.",
+          "14.12.: Der Beitragsservice schreibt Menschen an, die er keinem Haushalt zuordnen kann.",
+          "31.12.: Tankrabatt endet."
+        ],
+        "quellen": [
+          {
+            "name": "Berliner Kurier: Änderungen im Dezember 2026",
+            "url": "https://www.berliner-kurier.de/article/dezember-2026-aenderungen-fristen-10634152"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Spanien hat gewählt: Das rechte Lager gewinnt",
+          "unterzeile": "Ministerpräsident Sánchez gibt sich geschlagen",
+          "text": "In Spanien wurde ein neues Parlament gewählt. Die konservative Volkspartei PP von Alberto Núñez Feijóo wurde stärkste Kraft. Zusammen mit der Partei Vox hat sie mehr als die nötigen 176 von 350 Sitzen. Die Sozialisten von Pedro Sánchez kamen auf 116 Sitze.\n\nSánchez sagte: „Wir erkennen den Sieg der Volkspartei an.“ Feijóo will „für alle regieren“. Die Wahlbeteiligung war laut t-online mit 79,6 Prozent so hoch wie seit 1982 nicht mehr. Das Parlament kommt am 23. Dezember zusammen. Die Zahlen sind noch vorläufig.",
+          "quellen": [
+            {
+              "name": "t-online: Spanien-Wahl",
+              "url": "https://www.t-online.de/nachrichten/ausland/id_101552048/spanien-wahl-rechtsbuendnis-vorn-sanchez-raeumt-niederlage-ein.html"
+            },
+            {
+              "name": "ZDFheute: Parlamentswahl in Spanien",
+              "url": "https://www.zdfheute.de/politik/ausland/spanien-parlamentswahl-richtungs-wahl-rekord-beteiligung-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Igel namens „Borstelchen“ bei der Polizei",
+          "unterzeile": "In Bautzen bekam er ein warmes Bett",
+          "text": "In der Nacht zum Donnerstag hat eine Frau in Bautzen einen jungen Igel von einer stark befahrenen Straße geholt. Sie brachte ihn zur Polizei. Der Igel war hungrig und wirkte verwirrt. Die Polizisten besorgten schnell Futter. Er fraß gierig. Dann bekam er einen warmen Schlafplatz. Am Morgen übernahm ein ehrenamtlicher Tierschützer den kleinen Kerl.",
+          "quellen": [
+            {
+              "name": "Berliner Kurier: Polizei Bautzen rettet Igel",
+              "url": "https://www.berliner-kurier.de/article/polizei-bautzen-rettet-jungen-igel-borstelchen-10641581"
+            }
+          ]
+        },
+        {
+          "titel": "„Grandma Grinch“ löscht die Weihnachtslichter",
+          "unterzeile": "Eine Seniorin fuhr in England mit dem Elektromobil gegen eine Lichterkette",
+          "text": "In Middlesbrough in England hat eine 65-Jährige mit ihrem Elektromobil nachts die Weihnachtsbeleuchtung einer Familie ausgeschaltet. Eine Kamera zeigt, wie sie die Lichterkette am Zaun berührt. Danach gehen die Lichter aus. Die Frau sagt, sie habe es nicht mit Absicht getan. Die Lichterkette wurde repariert. Die Familie hat ihre Dekoration inzwischen sogar erweitert.",
+          "quellen": [
+            {
+              "name": "Berliner Kurier: Rentnerin kappt Weihnachtsbeleuchtung",
+              "url": "https://www.berliner-kurier.de/article/rentnerin-kappt-weihnachtsbeleuchtung-elektromobil-middlesbrough-10646784"
+            }
+          ]
+        },
+        {
+          "titel": "Wenn in Zwönitz die Lichter angehen",
+          "unterzeile": "Ein Fest im Erzgebirge",
+          "text": "In Zwönitz im Erzgebirge ist das Einschalten der Weihnachtsbeleuchtung ein richtiges Fest. Es findet am ersten Adventswochenende auf dem Marktplatz statt. Dort kommen jedes Jahr Tausende Besucher zusammen. Das berichtet der Berliner Kurier.",
+          "quellen": [
+            {
+              "name": "Berliner Kurier: Weihnachtsbeleuchtung in Zwönitz",
+              "url": "https://www.berliner-kurier.de/article/weihnachtsbeleuchtung-erzgebirge-ahlichteln-zwoenitz-10635680"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Dortmund verliert zum ersten Mal",
+          "unterzeile": "Leverkusen dreht das Spiel mit 2:1",
+          "text": "Borussia Dortmund hat zum ersten Mal in dieser Saison in der Bundesliga verloren. Gegen Bayer Leverkusen hieß es am Ende 1:2. Felix Nmecha hatte Dortmund früh in Führung gebracht, in der 8. Minute. Dann drehten Patrik Schick und Ezequiel Fernández das Spiel. Dortmund bleibt trotzdem Tabellenführer.\n\nMit einem Sieg wäre Dortmund auf vier Punkte vor den FC Bayern gezogen. Das hat nicht geklappt.",
+          "quellen": [
+            {
+              "name": "Free Malaysia Today: Dortmund gegen Leverkusen",
+              "url": "https://www.freemalaysiatoday.com/category/sports/2026/11/30/dortmund-blow-chance-to-extend-bundesliga-lead-with-leverkusen-defeat"
+            },
+            {
+              "name": "ZDFheute: Leverkusen versetzt Dortmund einen Dämpfer",
+              "url": "https://zdfheute.de/sport/fussball-bundesliga/video/borussia-dortmund-bayer-leverkusen-saison-2026-27-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Freiburg und Leipzig trennen sich 2:2",
+          "unterzeile": "Der Ausgleich fällt in der 93. Minute",
+          "text": "Freiburg führte schon zur Pause 2:0. Die Tore schossen Igor Matanovic und Maximilian Eggestein per Elfmeter. Leipzig kam durch einen Elfmeter von Christopher Nkunku zurück ins Spiel. In der 93. Minute glich Christoph Baumgartner zum 2:2 aus.",
+          "quellen": [
+            {
+              "name": "Free Malaysia Today: Bundesliga-Spieltag",
+              "url": "https://www.freemalaysiatoday.com/category/sports/2026/11/30/dortmund-blow-chance-to-extend-bundesliga-lead-with-leverkusen-defeat"
+            }
+          ]
+        },
+        {
+          "titel": "Augsburg schlägt Hoffenheim 4:0",
+          "unterzeile": "Hoffenheim spielt fast das ganze Spiel in Unterzahl",
+          "text": "Der FC Augsburg hat Hoffenheim klar mit 4:0 besiegt. Die Tore schossen Yannik Keitel, Fabian Rieder, Marius Wolf und Juma Bah. Hoffenheims Mats Rots musste schon nach 20 Minuten vom Platz. Hoffenheim steht nur einen Platz über der Abstiegszone.",
+          "quellen": [
+            {
+              "name": "Free Malaysia Today: Bundesliga-Spieltag",
+              "url": "https://www.freemalaysiatoday.com/category/sports/2026/11/30/dortmund-blow-chance-to-extend-bundesliga-lead-with-leverkusen-defeat"
+            }
+          ]
+        },
+        {
+          "titel": "Bayern ohne Kimmich in der zweiten Halbzeit",
+          "unterzeile": "Rote Karte beim 0:0 in Hamburg",
+          "text": "Beim 0:0 des FC Bayern beim Hamburger SV sah Joshua Kimmich in der 44. Minute die Rote Karte. Nach der Meldung des Vereins war es eine Tätlichkeit. Bayern musste die zweite Halbzeit zu zehnt spielen. Es blieb beim torlosen Unentschieden.",
+          "quellen": [
+            {
+              "name": "FC Bayern: Spielbericht Hamburger SV – FC Bayern",
+              "url": "https://fcbayern.com/de/news/spielberichte/2026/11/spielbericht-bundesliga-hamburger-sv-fc-bayern"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Tabellenspitze",
+        "punkte": [
+          "1. Dortmund: 24 Punkte",
+          "2. Bayern München: 23 Punkte",
+          "2. Freiburg: 23 Punkte",
+          "4. RB Leipzig: 22 Punkte",
+          "4. Bayer Leverkusen: 22 Punkte"
+        ],
+        "quellen": [
+          {
+            "name": "Free Malaysia Today: Bundesliga-Tabelle",
+            "url": "https://www.freemalaysiatoday.com/category/sports/2026/11/30/dortmund-blow-chance-to-extend-bundesliga-lead-with-leverkusen-defeat"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten und Vereine",
+      "artikel": [
+        {
+          "titel": "Bob und Skeleton: Heimspiel in Altenberg",
+          "unterzeile": "Friedrich und Nolte gewinnen",
+          "text": "Beim Weltcup in Altenberg hat Francesco Friedrich den Zweierbob klar gewonnen. Im Viererbob siegte Adam Ammour ganz knapp vor Friedrich. Laura Nolte holte den Sieg im Monobob und gewann mit Leonie Kluwig auch den Zweierbob der Frauen. Im Skeleton gewann Felix Keisinger bei den Männern.",
+          "quellen": [
+            {
+              "name": "Sportschau: Wintersport-Liveblog",
+              "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Rodeln in Winterberg: Kein deutscher Sieg",
+          "unterzeile": "Aber viele gute Platzierungen",
+          "text": "Beim Auftakt des Rodel-Weltcups in Winterberg hat kein deutscher Fahrer gewonnen. Dorothea Schwarz gewann das Frauenrennen. Julia Taubitz wurde Zweite, Merle Fräbel Vierte. Bei den Männern wurde Felix Loch Zweiter hinter Nico Gleirscher. Im Team-Wettbewerb wurde Deutschland Dritter.",
+          "quellen": [
+            {
+              "name": "Sportschau: Wintersport-Liveblog",
+              "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Skispringen: Paschke springt auf Platz fünf",
+          "unterzeile": "Der erste deutsche Top-Ten-Platz in diesem Winter",
+          "text": "In Ruka hat Stephan Embacher aus Österreich das Springen gewonnen. Bester Deutscher war Pius Paschke als Fünfter. Es war sein erstes Ergebnis unter den ersten Zehn in diesem Winter. Ihm fehlten knapp fünf Punkte zum Treppchen. Andreas Wellinger wurde 24., Philipp Raimund kam nicht weit. Bundestrainer Andreas Mitter lobte Paschkes Sprung.\n\nBei den Frauen in Hinzenbach holte Agnes Reisch als Dritte ihr erstes Podium in dieser Saison.",
+          "quellen": [
+            {
+              "name": "Sportschau: Ratlose DSV-Adler",
+              "url": "https://www.sportschau.de/wintersport/skispringen/ratlose-dsv-adler-paschke-sorgt-fuer-einen-lichtblick,skispringen-ruka-einzel-maenner-sonntag-102.html"
+            },
+            {
+              "name": "Sportschau: Wintersport-Liveblog",
+              "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Biathlon: Nawrath knapp am Podest vorbei",
+          "unterzeile": "Nur 1,8 Sekunden fehlten",
+          "text": "Beim Sprint der Männer in Kontiolahti hat der Franzose Éric Perrot gewonnen. Er schoss fehlerfrei. Philipp Nawrath wurde Vierter, ihm fehlten 1,8 Sekunden zum Podest. Auch er schoss ohne Fehler. Justus Strelow wurde Fünfter. Am Tag davor hatte die deutsche Mixed-Staffel Platz drei erreicht.",
+          "quellen": [
+            {
+              "name": "Sportschau: Nawrath und Strelow glänzen zum Abschluss",
+              "url": "https://sportschau.de/wintersport/biathlon/nawrath-und-strelow-glaenzen-zum-abschluss,biathlon-sprint-maenner-108.html"
+            },
+            {
+              "name": "Sportschau: Wintersport-Liveblog",
+              "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Langlauf: Kläbo gleicht einen Rekord aus",
+          "unterzeile": "Sein 114. Weltcup-Sieg",
+          "text": "Der Norweger Johannes Hösflot Kläbo hat in Ruka den Massenstart gewonnen. Es war sein 114. Weltcup-Sieg. Damit hat er den Rekord von Marit Björgen eingestellt. Die Deutsche Helen Hoffmann wurde Sechste. Sie hat sich damit einen Startplatz für die Nordische Ski-WM in Falun gesichert.",
+          "quellen": [
+            {
+              "name": "Sportschau: Wintersport-Liveblog",
+              "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Die German Open im Badminton 2027 finden vom 23. bis 28. Februar in der Westenergie Sporthalle in Mülheim statt. Das Turnier wird in eine höhere Klasse eingestuft.",
+          "Ski alpin: Emma Aicher wurde im Slalom in Killington Siebte, Jana Fritz im Riesenslalom Sechste.",
+          "Nordische Kombination: Julian Schmid wurde Dritter, Richard Stenzel Vierter."
+        ],
+        "quellen": [
+          {
+            "name": "Radio Mülheim: Nachrichten aus Mülheim",
+            "url": "https://www.radiomuelheim.de/nachrichten/nachrichten-aus-muelheim"
+          },
+          {
+            "name": "Sportschau: Wintersport-Liveblog",
+            "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klatsch & Tratsch",
+      "artikel": [
+        {
+          "titel": "Helena Zengel und der „Papa“ Tom Hanks",
+          "unterzeile": "Die junge Schauspielerin schwärmt von ihrem Kollegen",
+          "text": "Die Schauspielerin Helena Zengel, bekannt aus „Systemsprenger“, spricht über Tom Hanks. Im Gespräch mit dem Redaktionsnetzwerk Deutschland sagt sie, er sei für sie ein bisschen wie ein Papa. Für sie sei er einfach nur „Tom“. Laut ZDFheute ist Zengel 18 Jahre alt.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Promi-News im November",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-bilder-november-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Sido lädt eine ganze Schulklasse ein",
+          "unterzeile": "Ein Lehrer hatte höflich gefragt",
+          "text": "Ein Klassenlehrer aus Berlin hat für seine 10. Klasse um Plätze auf der Gästeliste gebeten. Es ging um ein ausverkauftes Konzert von Rapper Sido. Sido hat die Klasse tatsächlich eingeladen. Das meldet ZDFheute.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Grönemeyer singt ein neues Lied im Fernsehen",
+          "unterzeile": "Die Premiere ist bei „Wetten, dass..?“",
+          "text": "Herbert Grönemeyer wird am Samstag bei „Wetten, dass..?“ einen neuen Song vorstellen. Es ist die Fernsehpremiere des Liedes. Nina Chuba ist bei der Sendung auch dabei. Sie hat nach ZDF-Angaben eine besondere musikalische Überraschung vorbereitet. Sie ist dort Wettpatin.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Die Gästeliste",
+              "url": "https://www.zdfheute.de/panorama/wetten-dass-gaeste-stars-bill-tom-kaulitz-groenemeyer-chuba-100.html"
+            },
+            {
+              "name": "STIMME.de: Wetten, dass..? Comeback",
+              "url": "https://www.stimme.de/leben/panorama/wetten-dass-comeback-tv-kult-sendung-5-dezember-promis-gaeste-groenemeyer-nina-chuba-teddy-art-5240502"
+            }
+          ]
+        },
+        {
+          "titel": "Weitere deutsche Gäste auf der Couch",
+          "unterzeile": "Comedian, Schauspieler und ein Weltmeister",
+          "text": "Auch mehrere Deutsche sitzen bei „Wetten, dass..?“ auf dem Sofa. Dabei sind der Comedian Teddy Teclebrhan, der Zehnkampf-Weltmeister Leo Neugebauer und die Schauspieler Heino Ferch und Lili Epply. Die Sendung läuft am Samstag, 5. Dezember, im ZDF.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Die Gästeliste",
+              "url": "https://www.zdfheute.de/panorama/wetten-dass-gaeste-stars-bill-tom-kaulitz-groenemeyer-chuba-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "„Wetten, dass..?“ kommt zurück – mit den Kaulitz-Brüdern",
+          "unterzeile": "Am Samstag, 5. Dezember, ab 20.15 Uhr im ZDF",
+          "text": "Am Samstag ist es so weit. „Wetten, dass..?“ kommt zurück ins ZDF. Die Sendung beginnt um 20.15 Uhr. Schon um 19.25 Uhr läuft ein „Countdown“. Gesendet wird aus der Messehalle in Halle an der Saale.\n\nModeriert wird die Show von Bill und Tom Kaulitz. Die beiden sind durch die Band Tokio Hotel bekannt. Laut Berichten machen sie die Sendung nur dieses eine Mal.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Gästeliste",
+              "url": "https://www.zdfheute.de/panorama/wetten-dass-gaeste-stars-bill-tom-kaulitz-groenemeyer-chuba-100.html"
+            },
+            {
+              "name": "fernsehserien.de: Wetten, dass..?",
+              "url": "https://www.fernsehserien.de/news/wetten-dass-diese-star-gaeste-und-wetten-sind-bei-der-kaulitz-premiere-am-5-dezember-2026-dabei"
+            }
+          ]
+        },
+        {
+          "titel": "Hollywood-Besuch aus Amerika",
+          "unterzeile": "Dwayne Johnson und Kevin Hart kommen",
+          "text": "Aus Hollywood kommen Dwayne „The Rock“ Johnson und Kevin Hart. Sie werben für ihren neuen Film „Jumanji: Open World“. Außerdem tritt der britische Sänger Jamie Miller auf. Er singt seinen Hit „Babydoll“. Ein Gerücht der „Bild“-Zeitung sagt, dass auch Vicky Leandros kommt. Das hat das ZDF nicht bestätigt.",
+          "quellen": [
+            {
+              "name": "fernsehserien.de: Wetten, dass..?",
+              "url": "https://www.fernsehserien.de/news/wetten-dass-diese-star-gaeste-und-wetten-sind-bei-der-kaulitz-premiere-am-5-dezember-2026-dabei"
+            },
+            {
+              "name": "ZDFheute: Gästeliste",
+              "url": "https://www.zdfheute.de/panorama/wetten-dass-gaeste-stars-bill-tom-kaulitz-groenemeyer-chuba-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Elton John trifft König Charles",
+          "unterzeile": "Gemeinsame Sendung bei Apple Music",
+          "text": "Elton John und König Charles III. haben zusammen eine besondere Ausgabe von Eltons Radiosendung „Rocket Hour“ gemacht. Sie läuft bei Apple Music. Ein Foto der beiden stammt vom 11. November. Worüber sie genau gesprochen haben, steht in der Quelle nicht.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Promi-News im November",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-bilder-november-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Kate trägt Ohrringe der Queen",
+          "unterzeile": "Beim Gedenkabend in der Royal Albert Hall",
+          "text": "Beim Festival of Remembrance am 8. November in London waren König Charles, Königin Camilla, Prinz William und Kate dabei. Kate trug Ohrringe, die früher Queen Elizabeth II. gehörten. Eine schöne Geste für die verstorbene Königin. Am 14. November hatten William und Kate dem König zum 78. Geburtstag gratuliert.",
+          "quellen": [
+            {
+              "name": "trend magazin: Kate würdigt Queen Elizabeth II.",
+              "url": "https://www.trendmagazin.ch/inside/1490702/auftritt-mit-william-und-charles-kate-wuerdigt-queen-elizabeth-ii/"
+            },
+            {
+              "name": "The Celeb Post: Geburtstag von König Charles",
+              "url": "https://www.thecelebpost.com/news/93367-kate-middleton-prince-william-celebrate-king-charles-78th-birthday"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend, 20.15 Uhr",
+        "punkte": [
+          "Arte: „Chinatown“ (Krimi-Klassiker von 1974)",
+          "Pro7: „Mission: Impossible – Phantom Protokoll“",
+          "Kabel eins: „Er ist wieder da“",
+          "ZDFinfo: Doku „Die 2010er – Jahrzehnt der Illusionen“"
+        ],
+        "quellen": [
+          {
+            "name": "Kino-Zeit: TV-Tipps für Montag, 30.11.",
+            "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-montag-den-30-11-2026"
+          },
+          {
+            "name": "Spielfilm.de: Doku-Tipps am 30. November",
+            "url": "https://www.spielfilm.de/news/103988/tv-doku-tipps"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Vorsicht, glatt: Heute früh und diese Woche",
+          "unterzeile": "Der Wetterdienst warnt vor gefrierendem Regen",
+          "text": "In der Nacht zu Montag hat der Deutsche Wetterdienst vor gefrierendem Regen gewarnt. Betroffen waren vor allem der Süden und das Bergland. Dort kann es örtlich Glatteis geben. Nach Berichten ist die Glatteislage am Montagmittag vorbei. Am Dienstag erwartet der Wetterdienst nichts Besonderes. Am Donnerstag kann es im Südosten Bayerns schneien. Im Westen wird es teils mild.\n\nEin kleiner Tipp von uns: Zieh feste Schuhe mit gutem Profil an. Geh in kleinen Schritten und halte dich fest, wo du kannst.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            },
+            {
+              "name": "Berliner Zeitung: Nach dem Glatteis-Sonntag ist der Frost vorbei",
+              "url": "https://www.berliner-zeitung.de/article/bis-zu-10-grad-im-dezember-nach-dem-glatteis-sonntag-ist-der-frost-vorbei-10640166"
+            },
+            {
+              "name": "t-online: DWD warnt vor Frost und Glätte",
+              "url": "https://www.t-online.de/nachrichten/panorama/wetter/id_101551450/wetter-in-deutschland-dwd-warnt-amtlich-vor-frost-und-glaette.html"
+            }
+          ]
+        },
+        {
+          "titel": "Nebenkostenabrechnung: Diese Frist gilt",
+          "unterzeile": "Für Mieter wird es zum Jahresende wichtig",
+          "text": "Mieter müssen die Nebenkostenabrechnung für 2025 bis zum 31. Dezember bekommen haben. Kommt sie später, können Vermieter in der Regel keine Nachzahlung mehr verlangen. Ein Guthaben des Mieters verfällt aber nicht. Wenn du eine Abrechnung bekommst, lege sie am besten zur Seite und prüfe sie in Ruhe.",
+          "quellen": [
+            {
+              "name": "Berliner Kurier: Änderungen im Dezember 2026",
+              "url": "https://www.berliner-kurier.de/article/dezember-2026-aenderungen-fristen-10634152"
+            }
+          ]
+        },
+        {
+          "titel": "Alter Kartenführerschein: Jetzt umtauschen",
+          "unterzeile": "Bis zum 19. Januar 2027",
+          "text": "Wer einen Führerschein im Kartenformat hat, der in den Jahren 2002 bis 2004 ausgestellt wurde, muss ihn umtauschen. Die Frist endet am 19. Januar 2027. Das meldet Radio Mülheim. Frag bei der Stadt nach, welche Unterlagen du für den Umtausch brauchst.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten aus Mülheim",
+              "url": "https://www.radiomuelheim.de/nachrichten/nachrichten-aus-muelheim"
+            }
+          ]
+        },
+        {
+          "titel": "Post vom Beitragsservice",
+          "unterzeile": "Ab dem 14. Dezember kommen Briefe",
+          "text": "Ab dem 14. Dezember schreibt der Beitragsservice Menschen an, die er keinem Haushalt zuordnen kann. Wenn du so einen Brief bekommst, öffne ihn in Ruhe. Lies, was verlangt wird. Wenn du unsicher bist, frag jemanden aus der Familie.",
+          "quellen": [
+            {
+              "name": "Berliner Kurier: Änderungen im Dezember 2026",
+              "url": "https://www.berliner-kurier.de/article/dezember-2026-aenderungen-fristen-10634152"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Die Kerze im Fenster",
+    "text": "Es war ein kalter Montagmorgen, kurz vor dem Dezember. Frau Berger stand in ihrer Küche und sah aus dem Fenster. Auf der Straße lag ein wenig Raureif. Sie hatte ihre dicke Strickjacke an und eine Tasse Tee in der Hand. Auf dem Fensterbrett stand eine kleine Kerze. Die hatte sie am Sonntag angezündet, wie jedes Jahr zum ersten Advent. Heute brannte sie wieder. Gegenüber öffnete sich ein Fenster, und ein Mädchen winkte ihr zu. Frau Berger winkte zurück. Sie dachte an früher, als die Kinder noch klein waren und im Flur nach Plätzchen rochen. Dann holte sie die Dose aus dem Schrank. Sie stellte zwei Plätzchen auf einen Teller und ging zur Nachbarin hinüber. Die Tür ging auf, und beide lachten. Der Tag fing gut an."
+  }
+}
