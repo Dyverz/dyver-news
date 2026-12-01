@@ -1,0 +1,647 @@
+{
+ "gruss": "Guten Morgen, Forever-Spieler! Noch acht Tage bis zum Raid-Start – die Hotfix-Liste ruht, die Zahlen zum Launch sind dafür laut.",
+ "aufmacher": {
+  "rubrik": "Forever-Bote",
+  "titel": "Acht Tage bis zu den Raids: Hotfix-Pause und offene Fragen",
+  "unterzeile": "Blizzards letzte Hotfix-Liste datiert vom 25. November – bei Uhrzeit, Reset und Loot fehlen noch Angaben",
+  "text": "Am Mittwoch, 9. Dezember, öffnen Barrow Deeps, Hyjal Summit und Onyxia's Lair. Bestätigt sind Raid-Größen (10, 20 und 40 Spieler), Bosszahlen und der wöchentliche Reset. Offen sind laut Space4Games die Uhrzeit, der Reset-Tag, die Lockout-Regeln, die Inhalte der neuen Klassen-Sets und das Legendary.\n\nDie offizielle Hotfix-Liste endet bei zwölf Einträgen zwischen 5. und 25. November; neuere Hotfixes haben wir nicht gefunden. Bis zum Raid-Start plant Blizzard nach Berichten nur Bugfixes. Heute startet außerdem der Twitch Drop mit dem Cuddly Seafoam Grrgle, der bis 29. Dezember läuft.\n\nIn dieser Ausgabe: der Balance-Druiden-Umbau im Detail, Warnungen zu Gold-Guides von Anbietern mit Eigeninteresse und neue Entwickler-Aussagen zu BiS-Gear, Healer-Mangel und Molten Core.",
+  "quellen": [
+   {
+    "name": "Space4Games: WoW Forever Raids",
+    "url": "https://space4games.com/en/games-en/wow-forever-raids/"
+   },
+   {
+    "name": "Space4Games: Week in Review 20.–26. November",
+    "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+   },
+   {
+    "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+    "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Zwölf Hotfix-Tage in drei Wochen – und seit dem 25. November Ruhe",
+     "unterzeile": "Blizzards Liste endet bei der Balance-Druiden-Überarbeitung; nach neueren Hotfixes haben wir vergeblich gesucht",
+     "text": "Blizzards fortlaufende Hotfix-Liste für WoW: Forever umfasst für die Zeit vom 5. bis 25. November zwölf Einträge: 5., 6., 9., 10., 11., 13., 16., 17., 19., 20., 23. und 25. November. Der jüngste Eintrag ist der vom 25. November mit der Balance-Druiden-Überarbeitung, dem Alterac-Valley-Umbau und den Reitskill-Quests für Paladine und Warlocks.\n\nEinen Hotfix vom 30. November oder 1. Dezember haben wir weder bei Blizzard noch in den Berichten der Fan- und Nachrichtenseiten gefunden. Das heißt nicht zwingend, dass es keinen gab: Drittseiten hinken der offiziellen Liste teils hinterher. Prüf im Zweifel die Blizzard-Seite selbst. Bis zum Raid-Start am 9. Dezember plant Blizzard laut Space4Games nur Bugfixes und Korrekturen bei starken Ausreißern, keine großen Klassen-Änderungen.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      },
+      {
+       "name": "Space4Games: WoW Forever Raids",
+       "url": "https://space4games.com/en/games-en/wow-forever-raids/"
+      }
+     ]
+    },
+    {
+     "titel": "Camping-Hotfixes: Fishing Rack, Schlafsack und Seed Hybridizer",
+     "unterzeile": "Die Lagerfeuer-Features bekamen im November mehrere Nachbesserungen",
+     "text": "Am 16. November liefert das Fishing Rack Köder für alle, und die Drop-Chance auf Bloated Fish stieg. Am 17. November können berittene Spieler nicht mehr im Cozy Sleeping Bag schlafen; der Schlafsack lässt sich dafür an mehr Orten aufstellen und zeigt eine Resting-Aura. Am 19. November wurde der Seed Hybridizer mit angepassten Werten und einer Fehlschlag-Chance wieder aktiviert, Scarce Herb Seeds sind ausgenommen. Am 6. November sank außerdem die Anforderung fürs Tanning Rack auf 125.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Zwei abgeschaltete Dienste: Item Restoration und Lockbox-Peeking",
+     "unterzeile": "Beide Funktionen fehlen aktuell; einen Termin für die Rückkehr gibt es nicht",
+     "text": "Der Item-Restoration-Service ist seit dem Hotfix vom 11. November deaktiviert, während Blizzard einen kritischen Bug untersucht; in den Listen bis 25. November steht dazu nichts Neues. Das Lockbox-Peeking hat Blizzard laut Space4Games am 22. November vorübergehend abgeschaltet, ohne Begründung. Eine richtige Lösung, die Peeking und Teil-Looten zurückbringt, ist in Arbeit, einen Zeitplan nennt Blizzard nicht. Space4Games merkt an, dass für die Lockbox-Meldung keine eigene Primärquelle verlinkt ist.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      },
+      {
+       "name": "Space4Games: Week in Review 20.–26. November",
+       "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+      }
+     ]
+    },
+    {
+     "titel": "Addon-Änderungen: Layer-Hopping gezielt nicht mehr möglich",
+     "unterzeile": "Entwickler Meorawr: Addons dürfen Spieler nicht mehr auf einen bestimmten Layer schicken",
+     "text": "Senior Software Engineer Daniel Yates (Meorawr) hat im WoWUIDev-Discord API-Änderungen angekündigt, die es Addons erschweren, Spieler auf einen bestimmten Layer zu schicken. Layer-Wechsel an sich sollen weiter möglich sein, nur das gezielte Ansteuern nicht. Laut Warcraft Tavern gelten die Änderungen auch für WoW Forever. Außerdem werden Realm-IDs in GUIDs verschleiert; für WoW Forever in Hotfix 1.60.1 liefern APIs für Realm-Namen oder -IDs einen leeren String oder null.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Layer-Hopping für Addons reduziert",
+       "url": "https://www.warcrafttavern.com/forever/news/layer-hopping-functionality-will-be-reduced-for-addons-in-wow-forever/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Stand der Dinge",
+    "punkte": [
+     "Letzte offizielle Hotfix-Liste: 25. November",
+     "Hotfix-Tage 5.–25.11.: 12",
+     "Dungeon-Resets seit 20.11.: max. 5 pro Stunde",
+     "Item Restoration: seit 11.11. deaktiviert",
+     "Lockbox-Peeking: seit 22.11. aus (Space4Games)",
+     "Build-Nummer: Blizzard nennt keine; Hotfix-Reihe laut Warcraft Tavern 1.60.1"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+     },
+     {
+      "name": "Space4Games: Week in Review 20.–26. November",
+      "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Balance-Druide: Der Talentbaum im Detail",
+     "unterzeile": "Starlight Wrath, Moon and Stars, Dreamstate – und ein Respec für manche",
+     "text": "Mit dem Hotfix vom 25. November hat Blizzard den Balance-Talentbaum der Druiden umgebaut. Improved Wrath heißt jetzt Starlight Wrath und verkürzt zusätzlich die Zauberzeit von Starfire (0,1 bis 0,5 Sekunden je Rang). Improved Moonfire wurde zu Moon and Stars, Improved Starfire kostet nur noch 2 statt 5 Talentpunkte, und Moonfury wurde durch Dreamstate ersetzt.\n\nEclipse erhöht die kritische Trefferchance von Wrath, die Moonkin Form gibt 10 % mehr Arkan- und Naturschaden. Genesis wirkt jetzt auch auf Hurricane (dessen letzter Treffer nun landet) und auf Tranquility. Laut Space4Games wurden die Talentpunkte von Spielern, die mindestens drei Punkte in das betroffene Talent investiert hatten, komplett zurückgesetzt – du musst sie also neu verteilen.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      },
+      {
+       "name": "Space4Games: Week in Review 20.–26. November",
+       "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+      }
+     ]
+    },
+    {
+     "titel": "Hunter: Hawks und Pets im Überblick",
+     "unterzeile": "Pet-Health 115 %, Hawk-Schaden plus rund 80 % – und seit dem 25. November attackieren Hawks auch bei passivem Pet",
+     "text": "Am 10. November setzte Blizzard die Pet-Gesundheit auf 115 % (laut Space4Games vorher 150 %) und senkte die Manakosten von Arcane Shot und Summon Hawk auf 11 % des Basis-Manas; der Nahkampfschaden des Hawks stieg um etwa 80 %. Am 25. November folgte der Pet-Nahkampf-Crit-Fix. Beschworene Hawks greifen seitdem das Ziel an, auf dem sie beschworen wurden, auch wenn das Pet auf Passiv steht. Sie lassen sich über Dismiss Pet oder per Rechtsklick auf ihr Symbol entlassen und attackieren im Leerlauf dein aktuelles Ziel.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      },
+      {
+       "name": "Space4Games: Class Hotfixes nach Klasse",
+       "url": "https://space4games.com/en/games-en/wow-forever-class-changes/"
+      }
+     ]
+    },
+    {
+     "titel": "Paladin: Judgement-Fahrplan seit dem Launch",
+     "unterzeile": "Erst Ranged, dann Sonderfall Command, jetzt Refresh unter 20 Sekunden",
+     "text": "Am 11. November zählten Judgements als Ranged-Angriff. Am 13. November wurde Judgement of Command zum Nahkampfangriff, die übrigen Judgements bleiben Ranged. Der Hotfix vom 25. November lässt Judgements durch Angriffe auffrischen, solange weniger als 20 Sekunden übrig sind, und Exorcism kann kritisch treffen. Holy-Paladine bekommen einen Oath of Light mit 60 Minuten Dauer. Libram of Law wirkt nun auf Judgement of Command.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      },
+      {
+       "name": "Space4Games: Class Hotfixes nach Klasse",
+       "url": "https://space4games.com/en/games-en/wow-forever-class-changes/"
+      }
+     ]
+    },
+    {
+     "titel": "Priest: Vampiric Embrace halbiert, Shadow-Fixes",
+     "unterzeile": "Heilung aus Schattenschaden sinkt von 20 auf 10 %",
+     "text": "Am 16. November hat Blizzard die Heilung von Vampiric Embrace von 20 auf 10 % des Schattenschadens gesenkt; der Caster bekommt laut Space4Games 100 % mehr von dieser Heilung. Dark Inspiration stapelt nicht mehr über mehrere Shadow Priests. Am 23. November folgten Fixes: Mind Vision löst keine Procs mehr aus, Dark Inspiration gibt den richtigen Spirit-Bonus, und Chastise funktioniert in Shadowform.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      },
+      {
+       "name": "Space4Games: Class Hotfixes nach Klasse",
+       "url": "https://space4games.com/en/games-en/wow-forever-class-changes/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kurz gemeldet",
+    "punkte": [
+     "Shaman-Rework laut Space4Games frühestens Anfang 2027 mit einem Patch",
+     "Bis zum Raid-Start nur Bugfixes und Korrekturen bei Ausreißern",
+     "Enhancement-Anpassung ging am 12.11. live, weil sie Raid-Gear stark betrifft"
+    ],
+    "quellen": [
+     {
+      "name": "Space4Games: Week in Review 20.–26. November",
+      "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+     },
+     {
+      "name": "Space4Games: WoW Forever Raids",
+      "url": "https://space4games.com/en/games-en/wow-forever-raids/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Raid-Start am 9. Dezember: Das steht fest, das ist offen",
+     "unterzeile": "Drei Raids für Level 60 – bei Uhrzeit, Reset und Loot fehlen noch Angaben",
+     "text": "Am Mittwoch, 9. Dezember, öffnen laut Blizzard (so berichtet von Space4Games) drei Level-60-Raids: Barrow Deeps (10 Spieler, 8 Bosse, innerhalb von Mount Hyjal, Eingänge in Mount Hyjal, Winterspring und Blackmaw Hold), Hyjal Summit (20 Spieler, 13 Bosse, nahe Nordrassil) und Onyxia's Lair (40 Spieler, ein Boss, Dustwallow Marsh). Geplant ist ein wöchentlicher Reset für alle Raids.\n\nNicht bestätigt sind laut Space4Games die Uhrzeit des Starts, Tag und Zeit des Resets, die Lockout-Regeln, Namen und Inhalte der neuen Klassen-Sets sowie das Legendary, das Blizzard noch nicht verraten hat. Epische Raid-Beute wird an den Empfänger gebunden. Space4Games warnt, dass sich Details noch ändern können.",
+     "quellen": [
+      {
+       "name": "Space4Games: WoW Forever Raids",
+       "url": "https://space4games.com/en/games-en/wow-forever-raids/"
+      },
+      {
+       "name": "Space4Games: Week in Review 20.–26. November",
+       "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+      }
+     ]
+    },
+    {
+     "titel": "Onyxia: Zwei Attunement-Ketten zum Drakefire Amulet",
+     "unterzeile": "Alliance startet im Burning Steppes, Horde in den Badlands",
+     "text": "Für Onyxia's Lair braucht jeder Spieler das Drakefire Amulet im Inventar; es muss nicht angelegt sein. Die Alliance-Kette beginnt bei Helendis Riverhorn in den Burning Steppes, führt über Morgan's Vigil, Blackrock Depths und Stormwind und endet mit dem Blood of the Black Dragon Champion von General Drakkisath in der Upper Blackrock Spire. Die Horde-Kette startet bei Warlord Goretooth in Kargath in den Badlands, führt unter anderem nach Desolace und Dustwallow Marsh und endet mit der Übergabe an Rexxar. Viele Quests sind Elite-Quests; Space4Games empfiehlt eine Gruppe. Onyxia kämpft in drei Phasen mit starken Feuerangriffen, Fire Resistance wird empfohlen.",
+     "quellen": [
+      {
+       "name": "Space4Games: WoW Forever Raids",
+       "url": "https://space4games.com/en/games-en/wow-forever-raids/"
+      }
+     ]
+    },
+    {
+     "titel": "Dungeon-Hotfixes: Was sich seit dem Launch geändert hat",
+     "unterzeile": "Resets, Schwierigkeit und Loot",
+     "text": "Seit dem 20. November sind Dungeon-Resets auf 5 pro Stunde begrenzt (vorher 10); an diesem Tag verschwand auch die Rebel-Pillar-Falle in der Blackrock Spire. Am 17. November wurden Gesundheit und Schaden der Gegner in der Upper Blackrock Spire auf die vorgesehene Schwierigkeit korrigiert. Die Respawn-Zeit in Drowned City wurde am 13. November verdoppelt, am 23. November wurde die Beute der Obsidian Sentinel in Uldaman korrigiert (laut Warcraft Tavern abgeschwächt). Am 25. November kam der Fix für den Altar in Blackfathom Deeps und den zuverlässigen Spawn des Avatar of Hakkar im Temple of Atal'Hakkar.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      },
+      {
+       "name": "Warcraft Tavern: Obsidian Sentinel Loot Nerfed",
+       "url": "https://www.warcrafttavern.com/forever/news/obsidian-sentinel-loot-nerfed-wow-forever-hotfixes-for-november-23/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Riverglades: Die Level-Angaben der Guides gehen auseinander",
+     "unterzeile": "Zwischen 36 und 45 – prüf deinen Questlog",
+     "text": "Die Guide-Seiten sind sich beim Riverglades-Bereich nicht einig: Outputlag nennt Riverglades 36–44, andere Seiten kommen auf 40–45, und auch die Zahl der Quests schwankt je nach Quelle zwischen gut 150 und fast 200. Einig sind sie, dass das Gebiet ein zentraler Baustein für Level 35 bis 45 ist; als Dungeon dazu wird oft Krol'dok Stronghold genannt. Einen offiziellen Level-Plan haben wir nicht gefunden – im Zweifel gilt, was dein Questlog anzeigt. Für die späten Fünfziger empfehlen mehrere Seiten den Weg über Tanaris, Feralas und die Hinterlands Richtung Winterspring und Hyjal.",
+     "quellen": [
+      {
+       "name": "Outputlag: Zonen nach Level",
+       "url": "https://outputlag.com/guides/wow-forever-new-zones-by-level/"
+      },
+      {
+       "name": "WoWGuide.net: Wo leveln",
+       "url": "https://wowguide.net/en/guides/wow-forever-where-to-level-zones-by-level"
+      }
+     ]
+    },
+    {
+     "titel": "Quest-Fixes vom 25. November",
+     "unterzeile": "Silithus, Searing Gorge und die Scarlet Illusion",
+     "text": "Die Horde-Quest „Saving the Best for Last“ lässt sich wieder korrekt abschließen. In Silithus fallen die Encrypted Twilight Texts für drei Quests zuverlässig; die wiederholbare Variante für Cenarion-Circle-Ruf ist bewusst nicht verfügbar. „STOLEN: Smithing Tuyere and Lookout's Spyglass“ in Searing Gorge bekam mehr Dark Iron Steamsmiths, und in den Western Plaguelands hält die Scarlet Illusion aus „Scarlet Subterfuge“ jetzt eine Stunde statt 30 Minuten. In Mount Hyjal wurde bei „Blind Vengeance“ ein Bug mit dem Explosive Runeshard behoben.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Gold für Quests und weniger Gedränge",
+     "unterzeile": "Hotfixes vom 9. und 10. November",
+     "text": "Am 10. November kamen Goldbelohnungen für die meisten Quests ab Level 48 dazu. Am 9. November reduzierte Blizzard die Bevölkerung in überfüllten Zonen, besonders in PvP-Gebieten. Am 10. November kündigte Blizzard zudem engere Fraktionsgrenzen Richtung 50/50 an: Die Charaktererstellung auf der volkreicheren Seite wird erschwert, die Einschränkung richtet sich nach dem regionalen Gleichgewicht und kann sich ändern. Layering bleibt Thema: Spieler melden laut Warcraft Tavern, dass die Gruppensuche an Layer gebunden scheint und es in dünn besiedelten Levelbereichen schwerer macht, Mitspieler zu finden.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      },
+      {
+       "name": "Forum: PvP Faction Balance Updates (10. November)",
+       "url": "https://us.forums.blizzard.com/en/wow/t/pvp-faction-balance-updates-november-10/2408781"
+      },
+      {
+       "name": "Warcraft Tavern: Layer-Hopping für Addons reduziert",
+       "url": "https://www.warcrafttavern.com/forever/news/layer-hopping-functionality-will-be-reduced-for-addons-in-wow-forever/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "Blackmaw-Hold-Exploit: Gold weg, Accounts gesperrt",
+     "unterzeile": "Nicht-Elite-Gegner droppten Elite-Beute – Blizzard greift durch",
+     "text": "In der Instanz Blackmaw Hold ließen Nicht-Elite-Gegner Beute in Elite-Qualität fallen, und einige Spieler farmten sie für Gold. Blizzard änderte die Beute per Hotfix, sperrte die Accounts der Ausnutzer, entfernte das verdiente Gold (auch aus dem Verkauf der fehlerhaften Drops) und suspendierte die Accounts „erheblicher Missbraucher“.\n\nLaut Blizzards Community Manager Kaivax (zitiert von Warcraft Tavern, 17. November) verbrachten ein paar hundert Spieler weltweit viel Zeit damit, ausschließlich diese Gegner zu farmen. Wer die Instanz ein paar Mal lief und nebenbei mehr Beute bekam, wird nicht bestraft. Blizzard rät, klar unbeabsichtigte Mechaniken zu meiden, und kündigt weitere Maßnahmen gegen absichtlichen Missbrauch an.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Blizzard Suspending Accounts Over Blackmaw Hold Exploit",
+       "url": "https://www.warcrafttavern.com/forever/news/blizzard-suspending-accounts-over-blackmaw-hold-exploit-in-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Was Berufe bis 300 kosten – Preisstand 8. November",
+     "unterzeile": "Cooking ab 3 Gold, Tailoring ab 559 Gold – mit vielen Vorbehalten",
+     "text": "Timesaver hat auf Basis von Median-Preisen im US-Alliance-Auktionshaus (Stand 8. November) berechnet: Cooking bis 300 ab etwa 3 Gold, First Aid ab 24g 89s, Alchemy ab 39g 73s, Enchanting ab 55g 93s, Engineering ab 57g 49s, Blacksmithing ab 190g, Leatherworking ab 212g, Tailoring ab 559g. Die Seite nennt die Summen selbst Untergrenzen, weil mehrere Endgame-Materialien (etwa Thorium Bar, Dark Iron Bar, Illusion Dust) an dem Tag nicht im Auktionshaus lagen. Mid-Level-Mats fielen in der Launch-Woche um 50–67 %. Timesaver verkauft selbst Gold und Leveling-Dienste, nimm die Empfehlungen also mit Vorsicht.",
+     "quellen": [
+      {
+       "name": "Timesaver: Best Professions (Daten vom 8. November)",
+       "url": "https://timesaver.gg/blog/wow-forever-best-professions-to-pick"
+      }
+     ]
+    },
+    {
+     "titel": "Merchant's Favor: Blizzard will die Fraktionen überarbeiten",
+     "unterzeile": "Azeroth Commerce Authority und Durotar Supply & Logistics gelten als umständlich",
+     "text": "Principal Designer Kris Zierhut sagte im WoW-Forever-Podcast, Spieler fänden die Ruf-Systeme dieser beiden Händler-Fraktionen umständlich und verwirrend. Das Team will sich zusammensetzen und besprechen, wie sie besser werden. Zudem prüfen die Entwickler mögliche Bugs bei der Abgabe von Crates. Pro künftigem Patch sollen mehr Rezepte in diese Fraktionen kommen; Ruf-Grind jetzt könnte also später Zugang zu mehr Inhalten bringen. Laut Warcraft Tavern spielen die Fraktionen eine wichtige Rolle für Wirtschaft und Berufe.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Blizzard 'Taking a Hard Look' at Merchant's Favor Factions",
+       "url": "https://www.warcrafttavern.com/forever/news/blizzard-taking-a-hard-look-at-merchants-favor-factions-in-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Berufs-Hotfixes: Rezepte, Preise, Procs",
+     "unterzeile": "Von Clam-Food bis Tailoring-Taschen",
+     "text": "Am 10. November senkte Blizzard die Händlerpreise mehrerer gefertigter Gegenstände. Am 11. November wurden Taschengrößen und Materialkosten im Tailoring korrigiert. Am 23. November bekamen Clam-Gerichte die korrekten Well-Fed-Boni, Murloc Fin Soup wurde gestärkt, und das Muster der Centaur Hoofwarmers ist erlernbar. Am 25. November würfelt der Enchant „Revelation“ nur noch einmal pro AoE-Welle und beeinflusst gechannelte Zauber nicht mehr über die volle Dauer.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Gold-Guides: Zwei Faustregeln und viele Schätzungen",
+     "unterzeile": "Zwei Gatherer, Mats in Stacks verkaufen, selbst Preise prüfen",
+     "text": "Die Guide-Seiten empfehlen im Kern dasselbe: zwei Sammelberufe kombinieren, Rohmaterial an Spieler verkaufen, die Berufe hochziehen, und vor jedem Farm die aktuellen Auktionshaus-Preise prüfen. Einzelne Zahlen sind kurzlebig: Ein Guide nennt für Level 60 etwa 30g 94s pro Stunde in The Vice (Deadwind Pass) auf einem EU-PvP-Horde-Server – als Schätzung. Auch berichtet er, dass Firebloom und Fadeleaf in zwei Tagen mehr als die Hälfte ihres Preises verloren. Mehrere dieser Seiten verkaufen selbst Gold oder Boosts; die Zahlen sind nicht offiziell überprüft.",
+     "quellen": [
+      {
+       "name": "WarcraftMaps: Gold-Guide",
+       "url": "https://warcraftmaps.com/gold"
+      },
+      {
+       "name": "LFCarry: Gold-Wirtschaft",
+       "url": "https://lfcarry.com/guides/wow-forever-gold-economy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Twitch-Peak zum Launch: 1,12 Millionen Zuschauer",
+     "unterzeile": "Zweithöchster WoW-Wert der Twitch-Geschichte – knapp unter Classic 2019",
+     "text": "Laut Streams Charts erreichte der Launch von WoW: Forever am 4. November eine Spitze von 1.119.734 gleichzeitigen Zuschauern auf Twitch. Das sei der zweithöchste Wert der Reihe und der beste seit 2019. Kami-Labs rechnet vor, dass das etwa 13.000 unter dem Classic-Rekord von 2019 (1.132.957) liegt.\n\nBlizzard selbst nennt Forever den größten Launch der WoW-Geschichte nach gleichzeitigen Spielern, hat aber keine Spielerzahl veröffentlicht – Vergleiche mit früheren Launches sind laut TechPowerUp daher nicht direkt möglich. Zuschauerzahlen sagen außerdem nichts über Spielerzahlen.",
+     "quellen": [
+      {
+       "name": "Streams Charts: Launch-Viewership",
+       "url": "https://streamscharts.com/news/world-warcraft-forever-launch-viewership"
+      },
+      {
+       "name": "Kami-Labs: Rekord zum Launch",
+       "url": "https://kami-labs.fr/en/wow-forever/record-lancement-wow-forever/"
+      },
+      {
+       "name": "TechPowerUp: Peak-Concurrent-Rekord",
+       "url": "https://www.techpowerup.com/354583/wow-forever-sets-a-new-franchise-record-for-peak-concurrent-players"
+      }
+     ]
+    },
+    {
+     "titel": "Olympus: Asmongolds Gilde mit rund 74.000 Mitgliedern?",
+     "unterzeile": "Eine Gilden-Eigenangabe, kein offizieller Wert",
+     "text": "GameSpot schreibt in einem Beitrag über Streamer in WoW: Forever, Asmongolds Alliance-Gilde Olympus zähle fast 74.000 Mitglieder auf dem PvP-Server. Das ist laut GameSpot eine Angabe aus Streams und kein offizieller Wert. Als meistgesehene Streamer werden Asmongold und Zackrawrr genannt. Wir konnten den GameSpot-Artikel nicht selbst abrufen; die Angaben stammen aus der Suchzusammenfassung.",
+     "quellen": [
+      {
+       "name": "GameSpot: WoW: Forever Has A Streamer Problem",
+       "url": "https://www.gamespot.com/articles/wow-forever-has-a-streamer-problem/"
+      }
+     ]
+    },
+    {
+     "titel": "Beta-Zahlen: 807.000 und 600.000 Zuschauer – 1,6 Mio. unbelegt",
+     "unterzeile": "Die Ankündigung zog mehr Publikum als der Beta-Start",
+     "text": "Streams Charts zählte bei der Ankündigung 807.223 gleichzeitige Twitch-Zuschauer und beim Beta-Start 599.618. Die Seite Pro-Gamer.gg berichtet von 1,6 Millionen Spitzenzuschauern am Beta-Wochenende; Kami-Labs weist darauf hin, dass dafür weder Messwerkzeug noch Link genannt werden und Streams Charts und TwitchTracker etwa die Hälfte gemessen haben. Wir übernehmen daher nur die Streams-Charts-Zahlen.",
+     "quellen": [
+      {
+       "name": "Kami-Labs: Beta-Audience",
+       "url": "https://kami-labs.fr/en/wow-forever/beta-wow-forever-audience-twitch-joueurs/"
+      },
+      {
+       "name": "Pro-Gamer.gg: Beta-Zahlen (unbelegt)",
+       "url": "https://pro-gamer.gg/wow-forever-beta-record-numbers/"
+      }
+     ]
+    },
+    {
+     "titel": "Megaserver statt Realms: Kaum Warteschlangen zum Launch",
+     "unterzeile": "Viele Spieler meldeten kurze oder gar keine Queues",
+     "text": "Forever läuft laut TechPowerUp auf großen Megaservern, die mehrere Regionen umfassen, statt auf Dutzenden kleiner Realms. Viele Spieler berichteten zum Launch von kurzen oder gar keinen Warteschlangen. In der Beta sollen es laut Pro-Gamer.gg noch rund 45.000 Spieler in der Queue gewesen sein – diese Quelle gilt als wenig verlässlich. Offizielle Bevölkerungsdaten haben wir nicht gefunden.",
+     "quellen": [
+      {
+       "name": "TechPowerUp: Peak-Concurrent-Rekord",
+       "url": "https://www.techpowerup.com/354583/wow-forever-sets-a-new-franchise-record-for-peak-concurrent-players"
+      },
+      {
+       "name": "Pro-Gamer.gg",
+       "url": "https://pro-gamer.gg/wow-forever-beta-record-numbers/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Zahlen",
+    "punkte": [
+     "Twitch-Peak 4.11.: 1.119.734 (Streams Charts)",
+     "Ankündigung: 807.223 · Beta-Start: 599.618",
+     "Classic-Rekord 2019: 1.132.957 (laut Kami-Labs)",
+     "Spielerzahl: von Blizzard nicht veröffentlicht"
+    ],
+    "quellen": [
+     {
+      "name": "Streams Charts",
+      "url": "https://streamscharts.com/news/world-warcraft-forever-launch-viewership"
+     },
+     {
+      "name": "Kami-Labs",
+      "url": "https://kami-labs.fr/en/wow-forever/record-lancement-wow-forever/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Fishing mit einer oder zwei Tasten",
+     "unterzeile": "So richtest du es ein",
+     "text": "Ohne Addon: Unter Optionen „Enable Interact Key“ aktivieren und eine Taste für „Interact with Target“ wählen, Angel-Fähigkeit auf eine Aktionsleiste legen. Dann drückst du die Angel-Taste und, wenn der Bobber zuckt, die Interact-Taste; das funktioniert auch, wenn die Maus nicht über dem Bobber liegt. Angel und Köder musst du von Hand ausrüsten. Mit Addon geht es mit einer Taste: Warcraft Tavern nutzt OneCast (CurseForge) mit „Auto-equip fishing pole“ und „Apply lure with the cast key“, eine Taste rüstet, ködert, wirft aus und holt ein. Andere Fishing-Addons hat der Autor nicht verglichen.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: How To Set Up One-Key Fishing",
+       "url": "https://www.warcrafttavern.com/forever/news/how-to-set-up-one-key-fishing-in-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "World Buffs: So holst du dir Might of Stormwind und Warchief's Blessing",
+     "unterzeile": "Der Kopf von Rend Blackhand ist der Schlüssel",
+     "text": "Bring den Kopf von Warchief Rend Blackhand, Boss der Upper Blackrock Spire, zu Master Mathias Shaw in Stormwind (Quest „End of the Dark Horde“) oder zu Thrall in Orgrimmar („For the Horde!“). Beide Buffs geben +300 Gesundheit, 10 Mana alle 5 Sekunden und 15 % Melee-Haste (Alliance zusätzlich Zauber-Haste laut Tooltip) und halten eine Stunde. Hotfixes: Seit dem 17. November enden sie beim Tod, seit dem 23. November fallen sie beim Gebietswechsel nicht mehr ab, wohl aber beim Betreten von Raid-Instanzen. Ob die Buffs in Raids wirken, bleibt laut Space4Games offen.",
+     "quellen": [
+      {
+       "name": "Space4Games: World Buffs",
+       "url": "https://space4games.com/en/games-en/wow-forever-world-buffs/"
+      },
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Berufskombis nach Rüstungstyp",
+     "unterzeile": "Empfehlung eines Anbieters – mit Eigeninteresse",
+     "text": "Timesaver empfiehlt für Plattenträger (Warrior, Paladin) Blacksmithing plus Mining, für Mail und Leder (Hunter, Shaman, Rogue, Druid) Leatherworking plus Skinning und für Stoff (Priest, Mage, Warlock) Tailoring plus Enchanting. Für jede Klasse gelten Alchemy und Engineering als solide; für die erste Woche nennt die Seite Kombinationen aus zwei Sammelberufen. Zur Einordnung: Timesaver verkauft selbst Gold und Leveling-Dienste, und Preise haben sich seit dem 8. November stark bewegt.",
+     "quellen": [
+      {
+       "name": "Timesaver: Best Professions",
+       "url": "https://timesaver.gg/blog/wow-forever-best-professions-to-pick"
+      }
+     ]
+    },
+    {
+     "titel": "Reset-Limit: Dungeon-Runs planen",
+     "unterzeile": "Fünf Resets pro Stunde und Dungeon",
+     "text": "Seit dem 20. November kannst du jeden Dungeon nur noch fünfmal pro Stunde zurücksetzen und betreten (vorher zehnmal). Das gilt pro Dungeon, wie Space4Games es beschreibt. Praktisch heißt das: Verteil Farm-Runs auf mehrere Dungeons, statt einen Dungeon am Stück zu wiederholen, und plane bei Gruppen-Läufen die Reset-Anzahl mit ein. Weitere Regeln dazu stehen in Blizzards Hotfix-Liste.",
+     "quellen": [
+      {
+       "name": "Space4Games: Week in Review 20.–26. November",
+       "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+      },
+      {
+       "name": "Blizzard News: WoW Forever Hotfixes (5.–25. November)",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Onyxia-Check",
+    "punkte": [
+     "Drakefire Amulet im Inventar (muss nicht angelegt sein)",
+     "Fire Resistance wird empfohlen",
+     "Attunement-Quests oft Elite: Gruppe mitnehmen",
+     "Quelle der Aussagen: Space4Games"
+    ],
+    "quellen": [
+     {
+      "name": "Space4Games: WoW Forever Raids",
+      "url": "https://space4games.com/en/games-en/wow-forever-raids/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Podcast Folge 8: Spellpower-Gear und Healer-Mangel",
+     "unterzeile": "Entwickler sehen Handlungsbedarf, versprechen aber nichts Konkretes",
+     "text": "In Folge 8 des WoW-Forever-Podcasts (zurück bei den Klassen) räumte Principal Designer Kris Zierhut laut Warcraft Tavern ein, dass Spellpower-Ausrüstung hinter Gear für Nahkampf-Schadensausteiler zurückliegt. In künftigen Patches soll mehr davon kommen, damit Caster-Skillungen beim Leveln konkurrenzfähiger werden. Senior Game Designer Aidan Moon (Zirene) sagte, ein reiner Heiler-Build samt Gear sei schwer auszubalancieren, vor allem in höheren Dungeons, während Spieler fürs Questen ein Damage-Setup brauchen. Eine schnelle Lösung versprachen die Entwickler nicht.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Blizzard Addresses Spellpower Gear & the Healer Shortage",
+       "url": "https://www.warcrafttavern.com/forever/news/blizzard-addresses-spellpower-gear-and-the-healer-shortage-in-wow-forever/"
+      },
+      {
+       "name": "Warcraft Tavern: Episode 8 of the WoW Forever Podcast Returns to Classes",
+       "url": "https://www.warcrafttavern.com/forever/news/episode-8-of-the-wow-forever-podcast-returns-to-classes/"
+      }
+     ]
+    },
+    {
+     "titel": "„Ich will BiS im Grunde abschaffen“",
+     "unterzeile": "Raid-Itemization: Mehr Items mit Sondereffekten",
+     "text": "Senior Game Designer Aidan Moon (Zirene) sagte im selben Podcast laut Warcraft Tavern, das Ziel sei eine komplexere Itemization, damit Spieler nicht auf ein einziges Best-in-Slot-Item pro Slot fixiert sind. Geplant sind mehr Items mit Effekten gegen bestimmte Kreaturentypen oder in bestimmten Biomen; da Raids oft mehrere Biome und Bosstypen abdecken, könnte man je Boss anderes Gear zum Min-Maxen brauchen. Die Kehrseite: Spieler tragen deutlich mehr Items mit sich – Blizzard will deshalb Taschen erweitern und Inventar und Sortierung verbessern. Die Aussage ist von Warcraft Tavern sinngemäß wiedergegeben, kein Wortlaut.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Raid Itemization in WoW Forever",
+       "url": "https://www.warcrafttavern.com/forever/news/i-essentially-want-to-get-rid-of-bis-raid-itemization-in-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Molten Core: Kommt, aber nicht zum Start",
+     "unterzeile": "Entwickler: „Anchor point“ ohne Termin",
+     "text": "Im Gespräch mit PCGamesN sagten Entwickler laut der Zusammenfassung, man sei noch nicht bei Molten Core, werde aber irgendwann dort ankommen, und das sei ein „anchor point“. Die ersten drei Raids am 9. Dezember enthalten Molten Core nicht. Einen Termin nennt kein Beitrag, den wir gefunden haben. Space4Games schreibt ebenfalls, Molten Core sei nicht angekündigt; Blizzard habe aber weitere Raids, Dungeons, PvP-Updates und einen überarbeiteten ikonischen Raid ohne Datum angekündigt.",
+     "quellen": [
+      {
+       "name": "PCGamesN: Forever-Podcast und Season of Discovery",
+       "url": "https://www.pcgamesn.com/world-of-warcraft/forever-lore-podcast-season-of-discovery"
+      },
+      {
+       "name": "Space4Games: WoW Forever Raids",
+       "url": "https://space4games.com/en/games-en/wow-forever-raids/"
+      }
+     ]
+    },
+    {
+     "titel": "Podcast-Folge 7: Lore-Folge mit YouTubern",
+     "unterzeile": "Zwei Lore-Creator zu Gast bei den Entwicklern",
+     "text": "Folge 7 des WoW-Forever-Podcasts („Turbo Nerds Lore-ing Out“) erschien laut wowforever.co am 12. November auf Blizzards YouTube-Kanal. Zu Gast waren zwei YouTube-Lore-Creator mit dem Entwicklerteam. Die Seite wowforever.co ist ein Fan-Angebot, wir haben die Details nicht in Blizzards Forum gegenprüfen können.",
+     "quellen": [
+      {
+       "name": "wowforever.co: News",
+       "url": "https://wowforever.co/news/"
+      },
+      {
+       "name": "Blizzard-Forum: Podcast Episode 7",
+       "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-7-turbo-nerds-lore-ing-out-ft/2412856"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Noch acht Tage bis zum Raid-Start am 9. Dezember",
+     "unterzeile": "Mittwoch, 9. Dezember – die Uhrzeit hat Blizzard nicht genannt",
+     "text": "Am Mittwoch, 9. Dezember, öffnen Barrow Deeps, Hyjal Summit und Onyxia's Lair. Eine Uhrzeit hat Blizzard laut Space4Games bisher nicht bekannt gegeben, ebenso wenig Tag und Zeit des wöchentlichen Resets. Ein Podcast aus dem Oktober spricht von „December 9th in Pacific time“, laut der Zusammenfassung einer Drittseite.\n\nBis dahin bleibt Zeit für Attunement, Resistenzen und Vorräte. Behalte Blizzards News und das Forum im Blick, falls Details nachgereicht werden.",
+     "quellen": [
+      {
+       "name": "Space4Games: WoW Forever Raids",
+       "url": "https://space4games.com/en/games-en/wow-forever-raids/"
+      },
+      {
+       "name": "PCGamesN",
+       "url": "https://www.pcgamesn.com/world-of-warcraft/forever-lore-podcast-season-of-discovery"
+      }
+     ]
+    },
+    {
+     "titel": "Twitch Drop läuft ab heute",
+     "unterzeile": "Cuddly Seafoam Grrgle bis 29. Dezember",
+     "text": "Seit dem 1. Dezember läuft laut Blizzards WoW Weekly ein Twitch Drop mit dem Housing-Item Cuddly Seafoam Grrgle; er endet am 29. Dezember. Für Housing ist die Midnight-Erweiterung nötig, Konsolen- und Smart-TV-Apps zählen laut den Bedingungen nicht. Die Uhrzeit wird in Quellen als 10 Uhr PST beziehungsweise 18 Uhr UTC unterschiedlich angegeben.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Weekly",
+       "url": "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+      }
+     ]
+    },
+    {
+     "titel": "Shaman-Rework: Frühestens Anfang 2027",
+     "unterzeile": "Space4Games nennt einen Patch im neuen Jahr",
+     "text": "Der geplante Umbau des Shamans kommt laut Space4Games frühestens Anfang 2027 mit einem Patch. Bis zum Raid-Start sollen laut derselben Quelle nur Bugfixes und Korrekturen bei Ausreißern kommen. Offizielle Termine für die Shaman-Überarbeitung haben wir nicht gefunden.",
+     "quellen": [
+      {
+       "name": "Space4Games: Week in Review 20.–26. November",
+       "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+      },
+      {
+       "name": "Space4Games: WoW Forever Raids",
+       "url": "https://space4games.com/en/games-en/wow-forever-raids/"
+      }
+     ]
+    },
+    {
+     "titel": "Warcraft Forever Collection: Verkaufsende laut Fan-Seite am 11. Januar 2027",
+     "unterzeile": "Datum nicht bestätigt",
+     "text": "Die Fan-Seite wowforever.co meldet, die Warcraft Forever Collection werde ab dem 11. Januar 2027 nicht mehr verkauft; für Skyborne Heroic und Epic Pack gebe es kein Enddatum. Die Seite selbst weist darauf hin, dass das Datum ein Tippfehler sein könnte. Prüf den Termin bei Blizzard, bevor du dich darauf verlässt.",
+     "quellen": [
+      {
+       "name": "wowforever.co: News",
+       "url": "https://wowforever.co/news/"
+      },
+      {
+       "name": "Blizzard: Carve a New Path with WoW Forever",
+       "url": "https://news.blizzard.com/en-us/article/24302093/carve-a-new-path-with-world-of-warcraft-forever"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kalender (ohne Gewähr)",
+    "punkte": [
+     "1.12.: Twitch Drop startet (bis 29.12.)",
+     "7.12.: Celebration Pass endet; Darkmoon Faire laut Fan-Quellen ab 7.12. in Mulgore",
+     "9.12.: Raid-Start (Uhrzeit offen)",
+     "Anfang 2027: Shaman-Rework frühestens (Space4Games)"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard News: WoW Weekly",
+      "url": "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+     },
+     {
+      "name": "Space4Games: Week in Review 20.–26. November",
+      "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27/"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Reset-Tag klären",
+  "text": "Plane die ersten Raid-Abende nicht fest, solange Blizzard Uhrzeit und Reset-Tag nicht genannt hat. Sprich mit deiner Gruppe Alternativen ab und halte Fire-Resistance-Gear für Onyxia bereit. Das ist ein eigener Tipp, keine Tatsachenbehauptung."
+ }
+}
