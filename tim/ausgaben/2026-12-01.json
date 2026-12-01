@@ -1,0 +1,394 @@
+{
+  "gruss": "Guten Morgen, Tim! Dienstag, 1. Dezember, der Adventskalender geht los. Die Inflation ist gesunken, aber wegen des Tankrabatts, in der Pflegereform wird es im Dezember ernst, und bei Steam und Switch 2 kommt eine Menge Neues. Hier ist dein Überblick.",
+  "aufmacher": {
+    "rubrik": "Deutschland: Wirtschaft",
+    "titel": "Inflation fällt auf 2,6 Prozent, aber der Tankrabatt macht den Unterschied",
+    "unterzeile": "Im Oktober waren es noch 2,8 Prozent. Läuft der Rabatt aus, dürfte die Rate laut Ökonomen wieder über 3 Prozent steigen. Die EZB trifft sich am 17. Dezember.",
+    "text": "Die Preise steigen langsamer: Laut erster Schätzung des Statistischen Bundesamts lag die Inflationsrate im November bei 2,6 Prozent, nach 2,8 Prozent im Oktober und 3,3 Prozent im September. Gegenüber Oktober sanken die Verbraucherpreise um 0,5 Prozent. Der Hauptgrund sind günstigere Kraftstoffe, also der Tankrabatt. Energie insgesamt war trotzdem noch 9,6 Prozent teurer als vor einem Jahr, und Lebensmittel wurden etwas teurer. Die Kerninflation ohne Energie und Nahrungsmittel zog leicht auf 2,2 Prozent an.\n\nDie Entlastung ist also geliehen: Commerzbank-Chefvolkswirt Jörg Krämer erwartet, dass die Inflationsrate wieder über drei Prozent steigt, sobald der Tankrabatt nach der Jahreswende wegfällt. Laut einem Ratgeber-Bericht läuft er am letzten Tag des Jahres aus. Die 2,6 Prozent sind außerdem nur eine vorläufige Schätzung, die endgültigen Zahlen können abweichen.\n\nDie Geldpolitik reagiert schon: Alle 71 von Reuters befragten Ökonomen rechnen damit, dass die EZB am 17. Dezember den Einlagensatz von 2,50 auf 2,75 Prozent anhebt. Für dich heißt das: Kredite und Finanzierungen dürften teurer werden, während Sparzinsen eher anziehen.",
+    "quellen": [
+      { "name": "Statistisches Bundesamt: Inflationsrate im November 2026 voraussichtlich +2,6 %", "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html" },
+      { "name": "ZDFheute: Warum die Inflation im November trotz steigender Energiepreise nachlässt", "url": "https://zdfheute.de/wirtschaft/inflation-november-abgeschwaecht-100.html" },
+      { "name": "aktiencheck.de: Teuerung sinkt im November auf 2,6 Prozent", "url": "https://aktiencheck.de/artikel/inflation-deutschland-teuerung-sinkt-im-november-auf-26-prozent-wie-lange-hilft" },
+      { "name": "cash-online: EZB-Zinsentscheid im Dezember", "url": "https://www.cash-online.de/a/ezb-zinsentscheid-im-dezember-oekonomen-erwarten-zinserhoehung-trotz-sinkender-inflation-731937/" }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "A40 bei Mülheim: Nachtbaustelle zwischen Styrum und Dümpten",
+          "unterzeile": "Von Montagabend bis Dienstag 5 Uhr war jeweils ein Fahrstreifen gesperrt.",
+          "text": "Auf der A40 zwischen den Anschlussstellen Mülheim-Styrum (16) und Mülheim-Dümpten (17) gab es von Montag, 30. November, 19 Uhr bis Dienstag, 1. Dezember, 5 Uhr eine Baustelle. Richtung Essen war der rechte Fahrstreifen gesperrt, die Fahrbahn auf einen Streifen verengt. In Gegenrichtung (Essen Richtung Duisburg) wird in demselben Zeitfenster der linke Fahrstreifen gemeldet. Wer früh unterwegs ist, sollte noch mit Resten von Stau rechnen und kurz in die aktuellen Verkehrsmeldungen schauen.",
+          "quellen": [
+            { "name": "news.de Verkehrsmeldung: Baustelle auf der A40 auf Höhe Rechtsruhr-Nord", "url": "https://www.news.de/auto/860225830/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-von-30-11-2026-bis-01-12-2026-einschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-rechtsruhr-nord-auf-a40/1/" }
+          ]
+        },
+        {
+          "titel": "Altstadt-Adventsmarkt läuft bis 13. Dezember",
+          "unterzeile": "Heiße Getränke, Gespräche und kleine Geschenke, unter der Woche ab 16 Uhr.",
+          "text": "Der Adventsmarkt in der Mülheimer Altstadt läuft noch bis zum 13. Dezember. Laut Stadt-Veranstaltungskalender beginnt er an den meisten Tagen um 16 Uhr, an den Wochenenden (5., 6., 12. und 13. Dezember) schon um 14 Uhr. Veranstalter ist ein evangelischer Verband, im Angebot sind unter anderem heiße Getränke und kleine Geschenke. Einzelne Tage können ausfallen, schau also vor dem Besuch kurz in den Kalender der Stadt.",
+          "quellen": [
+            { "name": "Stadt Mülheim: Adventsmarkt in der Mülheimer Altstadt", "url": "https://www1.muelheim-ruhr.de/veranstaltungen/adventsmarkt_in_der_muelheimer_altstadt/472634" },
+            { "name": "Stadt Mülheim: Adventsmarkt am 05.12.2026", "url": "https://www1.muelheim-ruhr.de/veranstaltungen/adventsmarkt_in_der_muelheimer_altstadt_am_05.12.2026/472642" }
+          ]
+        },
+        {
+          "titel": "A52-Ruhrtalbrücke: Arbeiten in einzelnen Zeitfenstern",
+          "unterzeile": "Wegen des Wetters verteilen sich die Sperrungen länger.",
+          "text": "Die Reparaturarbeiten an der Ruhrtalbrücke der A52 bei Mintard konnten wegen des Wetters nicht wie geplant abgeschlossen werden. Die drei Maßnahmen verteilen sich nun auf einzelne Zeitfenster, es gibt keine durchgehende Sperrung über mehrere Tage. Für Dienstag, 1. Dezember, ist von 8 bis 16 Uhr eine Baustelle Richtung Düsseldorf zwischen Ruhrtalbrücke und Breitscheid gemeldet. Die Berichte nennen teils unterschiedliche Daten, prüf deshalb vor der Fahrt die Verkehrsmeldungen.",
+          "quellen": [
+            { "name": "ms-aktuell: A52 bei Mülheim, Sperrungen auf der Ruhrtalbrücke verlängert", "url": "https://ms-aktuell.de/welt/a52-sperrung-muelheim-26-11-2026/" }
+          ]
+        },
+        {
+          "titel": "Wer in Mülheim im Rat sitzt: Hintergrund",
+          "unterzeile": "Marc Buchholz (CDU) ist Oberbürgermeister, im Rat sitzen 54 Mitglieder.",
+          "text": "Hintergrund zur Stadtpolitik: Oberbürgermeister ist Marc Buchholz (CDU). Er wurde nach der Kommunalwahl im September 2025 im Amt bestätigt und am 5. November 2025 vereidigt. Er leitet zugleich den Rat und die Verwaltung. Laut städtischer Seite hat der Rat 54 Mitglieder: 16 CDU, 14 SPD, 8 AfD, 8 Grüne, 3 FDP/BAMH, 2 Linke und 3 Fraktionslose. Die Seite ist älter, die Zahlen können sich inzwischen verschoben haben. Für Dezember habe ich keine konkreten Ratstermine gefunden.",
+          "quellen": [
+            { "name": "Stadt Mülheim: Oberbürgermeister Marc Buchholz", "url": "https://www.muelheim-ruhr.de/cms/oberbuergermeister_marc_buchholz1.html" },
+            { "name": "Stadt Mülheim: Rat, Ausschüsse, Vertretung der Stadt", "url": "https://cms.muelheim-ruhr.de/rathaus/politik/wahlen-und-entscheide/rat-ausschuesse-vertretung-der-stadt" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Altstadt-Adventsmarkt: täglich bis 13.12., Di bis Fr ab 16 Uhr",
+          "A52 Ruhrtalbrücke: Di 8 bis 16 Uhr Baustelle Richtung Düsseldorf"
+        ],
+        "quellen": [
+          { "name": "Stadt Mülheim: Adventsmarkt", "url": "https://www1.muelheim-ruhr.de/veranstaltungen/adventsmarkt_in_der_muelheimer_altstadt/472634" }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Adventsmärkte im Ruhrgebiet: Das ist diese Woche los",
+          "unterzeile": "Von Buer bis Hagen: Die Märkte starten ins erste Dezemberwochenende.",
+          "text": "In Gelsenkirchen-Buer läuft der Adventsmarkt vom 1. bis 13. Dezember, mit 16 Hütten und einem Kinderland. Am Schloss Hugenpoet in Essen findet der Nikolausmarkt vom 3. bis 6. Dezember statt. Am Samstag, 5. Dezember, gibt es den Weihnachtsmarkt am Schacht 2 der Zeche Hugo (15 bis 21 Uhr) und den Tückinger Weihnachtsmarkt in Hagen (5. und 6. Dezember). Der Dortmunder Weihnachtsmarkt läuft bis 30. Dezember. Die Quellen weichen bei einigen Terminen voneinander ab, etwa beim Essener Markt, also vorher beim Veranstalter prüfen.",
+          "quellen": [
+            { "name": "Ruhr-Guide: Adventszauber in Gelsenkirchen", "url": "https://www.ruhr-guide.de/veranstaltung/weihnachtliche-vorfreude-in-gelsenkirchen-maerkte-konzerte-und-winterfeste-laden-zum-adventszauber-ein/" },
+            { "name": "Rheinruhraktuell: Weihnachtsmärkte in NRW 2026", "url": "https://rheinruhraktuell.de/weihnachtsmaerkte-in-nrw-2026-die-wichtigsten-termine-im-ruhrgebiet-rheinland-und-ganz-nordrhein-westfalen/" }
+          ]
+        },
+        {
+          "titel": "Ringlokschuppen: Vier Termine im Dezember",
+          "unterzeile": "Kabarett, Comedy, Singspiel und Weihnachtsprogramm.",
+          "text": "Der Ringlokschuppen Ruhr in Mülheim hat im Dezember einiges im Programm: Am 4. Dezember spielt Jochen Malmsheimer „Dogensuppe Herzogin“, am 5. Dezember kommt Simon Stäblein mit „Absolute Frechheit“. Am 11. Dezember feiert das Singspiel „Fuchsteufelswild“ Premiere, am 12. Dezember folgt René Steinberg mit „Ach, du fröhliche…“. Alle Termine beginnen laut Veranstaltungsportal um 20 Uhr.",
+          "quellen": [
+            { "name": "regioactive.de: Veranstaltungen in Mülheim", "url": "https://www.regioactive.de/events/21167/muelheim/veranstaltungen-party-konzerte" }
+          ]
+        },
+        {
+          "titel": "NRW-Wahl 2027: CDU vorn, dahinter ein enges Rennen",
+          "unterzeile": "WDR-Trend sieht CDU bei 30 Prozent, AfD bei 18.",
+          "text": "Die Landtagswahl in NRW findet am 25. April 2027 statt. Laut WDR-Trend von Infratest dimap (Erhebung vom 9. bis 12. November, 1.173 Befragte) liegt die CDU bei 30 Prozent, die AfD bei 18, die Grünen bei 17 und die SPD bei 16 Prozent. Eine ältere INSA-Umfrage vom 16. Oktober sah die CDU bei 26 und die AfD bei 21 Prozent. Die Institute messen unterschiedlich, die Zahlen sind deshalb nur eingeschränkt vergleichbar. Für die SPD tritt Jochen Ott an.",
+          "quellen": [
+            { "name": "politfacts.de: Landtagswahl NRW 2027, Umfragen", "url": "https://politfacts.de/prognosen/wahlprognose-nordrhein-westfalen-2027" },
+            { "name": "statistiken-aktuell.de: Landtagswahl NRW 2027", "url": "https://statistiken-aktuell.de/landtagswahl-nordrhein-westfalen-2027/" },
+            { "name": "Wikipedia: Wahl zum 19. Landtag Nordrhein-Westfalen", "url": "https://de.wikipedia.org/wiki/Wahl_zum_19._Landtag_Nordrhein-Westfalen" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "Di 1.12.: Adventsmarkt Buer startet (bis 13.12.)",
+          "Do 3.12. bis So 6.12.: Nikolausmarkt Schloss Hugenpoet, Essen",
+          "Fr 4.12., 20 Uhr: Jochen Malmsheimer im Ringlokschuppen",
+          "Sa 5.12., 15 bis 21 Uhr: Weihnachtsmarkt Zeche Hugo; 20 Uhr: Simon Stäblein im Ringlokschuppen",
+          "Sa 5./So 6.12.: Weihnachtsmarkt Hagen-Tücking"
+        ],
+        "quellen": [
+          { "name": "Ruhr-Guide", "url": "https://www.ruhr-guide.de/veranstaltung/weihnachtliche-vorfreude-in-gelsenkirchen-maerkte-konzerte-und-winterfeste-laden-zum-adventszauber-ein/" },
+          { "name": "regioactive.de", "url": "https://www.regioactive.de/events/21167/muelheim/veranstaltungen-party-konzerte" }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "Rentenstreit: Kabinettsbeschluss vor Weihnachten wackelt",
+          "unterzeile": "Knackpunkt bleibt die abschlagsfreie Rente nach 45 Beitragsjahren.",
+          "text": "Die Koalition hat sich bei der Rentenreform noch nicht geeinigt. Streitpunkt ist der abschlagsfreie Ruhestand für langjährig Versicherte, dessen Ende die Rentenkommission empfohlen hat. Arbeitsminister Alexander Schweitzer (SPD) sagte im Bundestag, er sei zuversichtlich, dass es eine Lösung gibt. Kanzler Friedrich Merz hat versprochen, einen Kompromiss noch vor Weihnachten ins Kabinett zu bringen.\n\nEin Zeitdruck-Faktor: Die Koalition hat im Bundestag nur eine Mehrheit von zwölf Stimmen. Laut dem Bericht, der sich auf ZDFheute beruft, liegt zudem noch kein Gesetzentwurf der Koalition vor, der alle Seiten einbindet. Gestern haben wir dir die Details des Entwurfs aus dem Arbeitsministerium erklärt, heute geht es um den Zeitplan.",
+          "quellen": [
+            { "name": "evangelisch.de: Koalition ringt weiter um Rente", "url": "https://www.evangelisch.de/inhalte/261478/27-11-2026/koalition-ringt-weiter-um-rente" },
+            { "name": "aktiencheck.de: Kabinettsbeschluss vor Weihnachten wackelt", "url": "https://aktiencheck.de/artikel/rentenstreit-der-koalition-kabinettsbeschluss-vor-weihnachten-wackelt-was" }
+          ]
+        },
+        {
+          "titel": "Bundestag: Zwei Sitzungswochen vor Weihnachten",
+          "unterzeile": "7. bis 11. und 14. bis 18. Dezember, erste Tagesordnung steht.",
+          "text": "Der Bundestag tagt im Dezember in den Wochen vom 7. bis 11. und vom 14. bis 18. Dezember. Für die erste Woche sieht der vorläufige Ablaufplan (Stand 27. November) am Mittwoch die Änderung des Transplantationsgesetzes mit mehreren namentlichen Abstimmungen vor. Am Donnerstag steht unter anderem die Modernisierung des Städtebau- und Raumordnungsrechts auf dem Plan, dazu eine Debatte zur Bekämpfung von Rechtsextremismus. Die Tagesordnung kann sich noch ändern, für die zweite Woche liegen noch keine Punkte vor.",
+          "quellen": [
+            { "name": "Bundestag: Sitzungswochen 2026", "url": "https://www.bundestag.de/parlament/plenum/sitzungskalender/bt2026-1084980" },
+            { "name": "Bundestag: Geplanter Ablauf der Plenarsitzungen", "url": "https://www.bundestag.de/resource/blob/473454/Ablaufplan-kommende-Woche.pdf" }
+          ]
+        },
+        {
+          "titel": "EZB: Lagarde geht früher, Hernández de Cos soll übernehmen",
+          "unterzeile": "Die Dezember-Sitzung leitet Lagarde noch selbst.",
+          "text": "Christine Lagarde soll die Europäische Zentralbank früher verlassen. Als Nachfolger ist laut Berichten Pablo Hernández de Cos vorgesehen. Die Sitzung am 17. Dezember, bei der eine Zinserhöhung erwartet wird, leitet Lagarde noch. Weitere Einzelheiten zum Wechsel stehen in den Berichten von cash-online.",
+          "quellen": [
+            { "name": "cash-online: Lagardes vorzeitiger Rückzug", "url": "https://www.cash-online.de/a/lagardes-vorzeitiger-rueckzug-wer-die-ezb-kuenftig-fuehren-soll-731983/" },
+            { "name": "aktiencheck.de: Zinsentscheide im Dezember", "url": "https://aktiencheck.de/artikel/zinsentscheide-im-dezember-fed-am-9-ezb-am-17-bank-of-japan-am-18-wie-viel" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Arbeitsmarkt: 2,936 Millionen Arbeitslose, keine Trendwende",
+          "unterzeile": "Quote 6,2 Prozent, 646.000 offene Stellen.",
+          "text": "Laut Bundesagentur für Arbeit waren im November 2.936.032 Menschen arbeitslos gemeldet, knapp 19.000 weniger als im Oktober, was für den Herbst üblich ist. Saisonbereinigt stieg die Zahl um 9.000. Die Quote lag bei 6,2 Prozent, 0,1 Punkte über dem Vorjahr. Gemeldet waren 646.000 offene Stellen, 23.000 mehr als vor einem Jahr. Rund 1,068 Millionen Menschen bezogen Arbeitslosengeld, etwa 84.000 mehr als im November 2025. Die BA sieht trotz leichter Konjunkturerholung keine Belebung am Arbeitsmarkt.",
+          "quellen": [
+            { "name": "ad-hoc-news: Arbeitslosigkeit sinkt im November auf 2,936 Millionen", "url": "https://www.ad-hoc-news.de/politik/arbeitslosigkeit-sinkt-im-november-auf-2-936-millionen/70562164" },
+            { "name": "buerger-geld.org: Arbeitsmarkt November 2026", "url": "https://www.buerger-geld.org/news/arbeit/arbeitsmarkt-im-november-2026-2936-millionen-arbeitslose-84-000-mehr-beziehen-arbeitslosengeld" }
+          ]
+        },
+        {
+          "titel": "EZB vor Zinserhöhung: Ökonomen erwarten 2,75 Prozent",
+          "unterzeile": "Alle 71 befragten Fachleute rechnen mit dem Schritt am 17. Dezember.",
+          "text": "In einer Reuters-Umfrage erwarten alle 71 befragten Ökonomen, dass die EZB den Einlagensatz am 17. Dezember von 2,50 auf 2,75 Prozent anhebt. Die Geldmärkte haben den Schritt zu 91 Prozent eingepreist. 46 der Befragten halten 2,75 Prozent für den Höhepunkt, 25 rechnen mit einer weiteren Erhöhung im ersten Quartal 2027. Einzelne Artikel nennen den 16. statt den 17. Dezember als Datum, die Mehrheit der Quellen nennt den 17.",
+          "quellen": [
+            { "name": "aktiencheck.de: EZB vor der dritten Zinserhöhung", "url": "https://aktiencheck.de/artikel/ezb-dritte-zinserhoehung-dezember-2-75-prozent-kw48-2026" },
+            { "name": "aktiencheck.de: 91 Prozent eingepreist", "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-im-dezember-91-prozent-eingepreist-lagarde-nachfolge-steht-wie" }
+          ]
+        },
+        {
+          "titel": "Deutschlandticket: Teurer ab Januar, Kündigungsfristen beachten",
+          "unterzeile": "66,80 statt 63 Euro im Monat.",
+          "text": "Das Deutschlandticket kostet ab Januar 2027 laut teltarif 66,80 statt bisher 63 Euro im Monat. Bei Deutschlandticket.de ist eine Kündigung bis zum 10. Dezember möglich. Bei der Deutschen Bahn ist die Zustimmungsfrist am 30. November abgelaufen, das Abo lässt sich laut ms-aktuell aber noch bis zum 31. Dezember über das Aboportal oder den DB Navigator reaktivieren.",
+          "quellen": [
+            { "name": "teltarif: Ab 1. Dezember, das ändert sich für Verbraucher", "url": "https://www.teltarif.de/dezember-2026-aenderungen-neue-gesetze/news/108095.html?page=5" },
+            { "name": "ms-aktuell: Das ändert sich im Dezember 2026", "url": "https://ms-aktuell.de/welt/aenderungen-verbraucher-29-11-2026/" }
+          ]
+        },
+        {
+          "titel": "Heizkosten: Fernablesbare Zähler ab 2027 Pflicht",
+          "unterzeile": "Die Übergangsfrist läuft am 31. Dezember aus.",
+          "text": "Für Vermieter endet am 31. Dezember 2026 die Übergangsfrist der Heizkostenverordnung: Heizkostenverteiler und Wärmezähler müssen dann fernablesbar sein. Das berichtet web.de in seiner Übersicht der Änderungen im Dezember. Regional steigt außerdem der Grundversorgungstarif beim Anbieter energis im Saarland zum 1. Dezember auf 36,97 Cent je Kilowattstunde. Eine bundesweite Strompreisänderung zum Dezember taucht in den Quellen nicht auf.",
+          "quellen": [
+            { "name": "web.de: Das ändert sich im Dezember 2026", "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/heizkostenzaehler-rundfunkgebuehren-dezember-42967422" },
+            { "name": "netz-trends: energis-Strompreis steigt", "url": "https://www.netz-trends.de/energis-strompreis-grundversorgung-dezember-2026/" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Pflegereform: Bundesrat fordert Änderungen, Entscheidung im Dezember",
+          "unterzeile": "Länder wehren sich gegen Kürzungen bei der häuslichen Pflege.",
+          "text": "Das Pflegeneuordnungsgesetz (PNOG) wurde am 5. November in erster Lesung im Bundestag beraten, der Bundesrat nahm am 20. November Stellung. Die Länder kritisieren vor allem die geplante Streichung des Entlastungsbetrags für Pflegegrad 1 und befürchten eine Schwächung der häuslichen Pflege. Auch die Kostenbeteiligung des Bundes bei der Hilfe zur Pflege für die Kommunen ist ein Streitpunkt.\n\nEinige Länder drohen mit Blockade. Laut Berichten sind die abschließenden Beratungen und Abstimmungen für Dezember angesetzt. Nach dem Beschluss im Bundestag muss das Gesetz erneut in den Bundesrat. Die Termine konnte ich nicht unabhängig bestätigen. Ein Bericht nennt zudem ein drohendes Defizit der Pflegeversicherung von rund acht Milliarden Euro im Jahr 2027, das die Reform verhindern soll.",
+          "quellen": [
+            { "name": "kma-online: Bundesrat fordert Änderungen am Pflegeneuordnungsgesetz", "url": "https://www.kma-online.de/aktuelles/pflege/detail/bundesrat-fordert-aenderungen-am-pflegeneuordnungsgesetz-56562" },
+            { "name": "pflege.de: Pflegereform 2027 (PNOG)", "url": "https://www.pflege.de/pflegegesetz-pflegerecht/pflegeneuordnungsgesetz-pnog/" }
+          ]
+        },
+        {
+          "titel": "VdK: 120.000 Menschen würden keinen Pflegegrad mehr bekommen",
+          "unterzeile": "Strengere Zugangsregeln, 155.000 weitere würden herabgestuft.",
+          "text": "Der Sozialverband VdK kritisiert, dass die Reform den Zugang zur Pflegeversicherung verschärft. Laut VdK würden dadurch jährlich rund 120.000 Menschen keinen Pflegegrad mehr erhalten und weitere 155.000 herabgestuft. VdK-Präsidentin Verena Bentele lehnt auch die Streichung des Entlastungsbetrags (131 Euro im Monat) bei Pflegegrad 1 ab, weil er dort die einzige regelmäßige Leistung sei. Nach Angaben des Gesundheitsministeriums wären rund 950.000 gesetzlich Versicherte betroffen. Beschlossen ist noch nichts, bis zur Verkündung gilt der heutige Anspruch.",
+          "quellen": [
+            { "name": "kobinet: VdK-Kritik zur Pflegereform", "url": "https://kobinet-nachrichten.org/2026/11/05/vdk-kritik-zur-pflegereform-weniger-entlastung-fuer-die-pflege-zu-hause/" },
+            { "name": "cash-online: Verbände warnen vor Kürzung für Pflegegrad 1", "url": "https://www.cash-online.de/a/streit-um-pflegereform-verbaende-warnen-vor-kuerzung-fuer-pflegegrad-1-732045/" }
+          ]
+        },
+        {
+          "titel": "Beiträge in der Reform: Die Quellen widersprechen sich",
+          "unterzeile": "Beitragsbemessungsgrenze, Zuschlag für Ehepartner, Kinderlose: Was gesichert ist.",
+          "text": "Zu den Beiträgen in der Pflegereform gibt es widersprüchliche Angaben. Übereinstimmend heißt es, die Beitragsbemessungsgrenze solle um 300 Euro im Monat steigen. Ein Bericht nennt außerdem einen Beitragszuschlag von 0,52 Prozent für mitversicherte Ehegatten ab 1. Januar 2028, ein anderer einen Zuschlag für Kinderlose, der um 0,3 Punkte auf 0,9 Prozent steigen soll. Wir übernehmen daher nur die 300 Euro als belegt und beobachten die Gesetzesmaterialien weiter.",
+          "quellen": [
+            { "name": "pflege.de: Pflegeneuordnungsgesetz (PNOG)", "url": "https://www.pflege.de/pflegegesetz-pflegerecht/pflegeneuordnungsgesetz-pnog/" },
+            { "name": "diebewertung.de: Pflegereform 2027", "url": "https://www.diebewertung.de/pflegereform-2027-hoehere-beitraege-neue-leistungen-und-weniger-unterstuetzung-fuer-pflegebeduerftige-bundesrat-schlaegt-alarm/" }
+          ]
+        },
+        {
+          "titel": "Pflegemindestlohn: Das gilt seit 1. Juli 2026",
+          "unterzeile": "16,52, 17,80 und 21,03 Euro je nach Qualifikation.",
+          "text": "Seit dem 1. Juli 2026 gilt in der Altenpflege der Pflegemindestlohn von 16,52 Euro für Hilfskräfte, 17,80 Euro für qualifizierte Hilfskräfte und 21,03 Euro für Pflegefachkräfte. Die Pflegekommission hat für 1. Juli 2027 die nächste Stufe empfohlen: 16,95, 18,26 und 21,58 Euro. Der Pflegemindestlohn liegt in allen Stufen über dem allgemeinen Mindestlohn von 13,90 Euro.",
+          "quellen": [
+            { "name": "BMG/BMAS: Mindestlöhne in der Altenpflege sollen erneut steigen", "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bmg-bmas-pflegemindestlohn-25-11-25" },
+            { "name": "lohnklar.de: Pflegemindestlohn 2026", "url": "https://lohnklar.de/blog/pflegemindestlohn-2026" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "Allensbach-Befragung: 57 Prozent der Pflegefachpersonen in NRW sehen Beruf und Privatleben gut vereinbar",
+          "unterzeile": "Trotzdem fühlt sich ein Großteil stark belastet, Zeitdruck und Bürokratie bleiben Hauptprobleme.",
+          "text": "Eine Befragung des Instituts Allensbach im Auftrag der Pflegekammern NRW und Rheinland-Pfalz (September 2026) zeigt ein gemischtes Bild. 57 Prozent der befragten Pflegefachpersonen in NRW bewerten die Vereinbarkeit von Beruf und Privatleben als gut oder sehr gut. Gleichzeitig fühlt sich ein großer Teil weiterhin stark oder sehr stark belastet. Zeitdruck und Verwaltungsaufwand sind laut Pressemitteilung zentrale Probleme. Achtung: Die Quelle ist eine Pressemitteilung der Auftraggeber.",
+          "quellen": [
+            { "name": "uebergabe.de: Gesundheit von Pflegefachpersonen", "url": "https://www.uebergabe.de/wie-steht-es-um-die-gesundheit-von-pflegefachpersonen-in-deutschland/" },
+            { "name": "klamm.de: Pflegekräfte wollen pflegen", "url": "https://www.klamm.de/news/pflegekraefte-wollen-pflegen-nicht-staendig-gegen-schlechte-arbeitsablaeufe-kaempfen-4N1322491.html" }
+          ]
+        },
+        {
+          "titel": "Pflegeheime als Arbeitgeber: beliebter als gedacht",
+          "unterzeile": "Auswertung von über 330.000 Pflegekräften, aber nicht repräsentativ.",
+          "text": "Eine Auswertung der Jobplattform Pflegia unter mehr als 330.000 Pflegekräften zeigt: 31 Prozent bevorzugen Pflegeheime als Arbeitgeber, nur 24 Prozent Krankenhäuser. Der Bericht von Carevor9 ist rund drei Monate alt. Die Zahlen stammen von einer Jobplattform und sind nicht repräsentativ, sie zeigen eher eine Tendenz bei Bewerbern als ein Bild des gesamten Berufs.",
+          "quellen": [
+            { "name": "Carevor9: Altenpflege beliebter als viele Betreiber glauben", "url": "https://www.carevor9.de/inside/altenpflege-beliebter-als-viele-betreiber-glauben" }
+          ]
+        },
+        {
+          "titel": "Personalbemessung: Seit 1.1.2026 verbindlich in Pflegeheimen",
+          "unterzeile": "Hilfskräfte mit Ausbildung können bis Ende 2026 zusätzliche Stellen besetzen.",
+          "text": "Laut Fachbeiträgen ist die Personalbemessung nach § 113c SGB XI für vollstationäre Einrichtungen seit dem 1. Januar 2026 verbindlich. Beschäftigte mit mindestens einjähriger medizinischer, sozialer oder hauswirtschaftlicher Ausbildung können nach einem dieser Beiträge bis Ende 2026 zusätzliche Stellen besetzen, wenn sie das Pflegefachpersonal entlasten. Die Angaben stammen aus Ratgeberseiten, die Rechtsgrundlage solltest du im Gesetzestext prüfen.",
+          "quellen": [
+            { "name": "carerockets: PeBeM Pflege 2026, Personalbemessung § 113c SGB XI", "url": "https://carerockets.com/de/blog/personalbemessung-pflege-2023" }
+          ]
+        },
+        {
+          "titel": "Engpassberuf Pflegefachkraft: 85 Tage dauert die Stellenbesetzung",
+          "unterzeile": "Die Bundesagentur führt Pflegefachkräfte als Engpassberuf.",
+          "text": "Die Bundesagentur für Arbeit führt Pflegefachkräfte als Engpassberuf. Eine offene Stelle bleibt im Median 85 Tage unbesetzt. Eine ältere Erhebung ergab, dass sich 79 Prozent der befragten Krankenpflegekräfte bei der Arbeit gehetzt fühlen, in der Altenpflege waren es 62 Prozent. Beide Zahlen stammen aus älteren Auswertungen und geben die Lage grob wieder.",
+          "quellen": [
+            { "name": "pflegenot-deutschland.de: Arbeitsbedingungen Pflege", "url": "https://www.pflegenot-deutschland.de/ct/arbeitsbedingungen/" },
+            { "name": "Apotheken Umschau: Zu wenig Pflegekräfte", "url": "https://www.apotheken-umschau.de/pflege/fachkraeftemangel-in-der-pflege-was-muss-sich-aendern-1543195.html" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "Dezember auf Steam: Dawn of War IV, Thief Remastered, Path of Exile 2 in 1.0",
+          "unterzeile": "Die größten PC-Releases der ersten Dezemberhälfte.",
+          "text": "Warhammer 40,000: Dawn of War IV erscheint am 3. Dezember für PC, Besitzer der Premium-Edition können laut GamesRadar schon seit dem 30. November spielen. Am 3. Dezember kommen außerdem Thief: The Dark Project Remastered und Dinghai: The Ocean Pillar. Rayman Legends Retold erscheint am selben Tag, auch für PC. Am 10. Dezember folgen Professor Layton and the New World of Steam und Attack on Titan 3 (Termine bei Layton variieren je nach Quelle). Path of Exile 2 verlässt am 11. Dezember den Early Access.",
+          "quellen": [
+            { "name": "GamesRadar via Steam News: Best games to play in December 2026", "url": "https://store.steampowered.com/news/group/38509069/view/668383205706958520" },
+            { "name": "PC Gamer: New 2026 games release calendar", "url": "https://www.pcgamer.com/games/new-pc-games-2026/" }
+          ]
+        },
+        {
+          "titel": "Steam Deck: Preise nach Mai-Erhöhung hoch, kein Black-Friday-Rabatt",
+          "unterzeile": "OLED mit 512 GB kostet 789 Dollar, trotzdem Platz 2 der Wochencharts.",
+          "text": "Valve hat den Steam Deck OLED am 27. Mai 2026 teurer gemacht: Das 512-GB-Modell stieg von 549 auf 789 Dollar, die 1-TB-Version von 649 auf 949 Dollar. Zum Black Friday gab es keinen Rabatt auf die Hardware, die Dockingstation blieb bei 79 Dollar. In den Steam-Wochencharts vom 17. bis 24. November sprang das Steam Deck trotzdem um 17 Plätze auf Rang 2. Neu im Client: Bei kompatiblen Spielen werden jetzt durchschnittliche Bildraten angezeigt.",
+          "quellen": [
+            { "name": "mixed-news: Steam has a plan for Black Friday", "url": "https://mixed-news.com/en/steam-black-friday-discount-hub-november-winter-sale-december/" },
+            { "name": "gamingonsteam: Steam Deck news, Black Friday hardware prices", "url": "https://gamingonsteam.com/2026/11/26/steam-deck-news-black-friday-hardware-guide" }
+          ]
+        },
+        {
+          "titel": "GTA 6 für PC: Weiter keine offizielle Ankündigung",
+          "unterzeile": "Spekuliert wird über 2027, Systemanforderungen gibt es nicht.",
+          "text": "Rockstar hat laut einer Übersicht vom 22. November noch keine PC-Version von GTA 6 bestätigt, Systemanforderungen fehlen ebenfalls. Einige Berichte nennen 2027 als möglichen PC-Start. Ratgeberseiten schätzen 16 GB RAM als Minimum und 32 GB als Empfehlung. Das sind Spekulationen. Auch Preise für RAM und Grafikkarten stammen aus US-Ratgebern und schwanken stark, vergleich vor einem Kauf bei deutschen Händlern.",
+          "quellen": [
+            { "name": "pc4games: GTA 6 PC Requirements 2026, No Official Specs Yet", "url": "https://www.pc4games.com/en/guides/gta-6-pc-requirements" },
+            { "name": "metapcs: Build a Gaming PC Now or Wait for GTA 6 PC?", "url": "https://www.metapcs.com/blogs/news/build-gaming-pc-now-gta-6-pc-port" }
+          ]
+        },
+        {
+          "titel": "2.503 Steam-Spiele im Dezember geplant, Wunschlisten-Spitze: Drunken Goddess Reflux",
+          "unterzeile": "974 davon mit spielbarer Demo.",
+          "text": "Laut PlayRecon sind im Dezember 2026 insgesamt 2.503 Spiele auf Steam angekündigt, 974 davon mit Demo. Das am häufigsten auf Wunschlisten gesetzte PC-Spiel des Monats ist laut ixbt das Spiel um eine „betrunkene“ Dämonin, offenbar Drunken Goddess Reflux (laut PC Gamer am 8. Dezember). Dazu kommen Hela: Of Mice & Magic (1. Dezember) und Blind Descent (2. Dezember, Survival auf dem Mars mit Koop).",
+          "quellen": [
+            { "name": "PlayRecon: Dezember 2026, geplante Steam-Releases", "url": "https://app.playrecon.com/calendar/2026/month/12" },
+            { "name": "ixbt.games: Most wishlisted PC game for December 2026", "url": "https://ixbt.games/en/news/2026/11/30/nazvana-samaia-zelannaia-igra-na-pk-v-steam-v-dekabre-2026-mnogie-zdut-pianuiu-russkuiu-ruletku-s-demonicei.amp.html" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Winter Sale 2026",
+        "punkte": [
+          "Start: 17. Dezember 2026",
+          "Ende: 4. Januar 2027",
+          "Black Friday Hub lief bis 30. November"
+        ],
+        "quellen": [
+          { "name": "shattered.io: Steam Winter Sale 2026", "url": "https://shattered.io/de/steam-winter-sale-2026-epic-gog-termine-rueckgabe/" }
+        ]
+      }
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Switch 2 im Dezember: Xenoblade 3, Monster Hunter Wilds und viel Remake",
+          "unterzeile": "Neun große Titel sind laut Berichten bestätigt, die Termine weichen teils ab.",
+          "text": "Der Dezember wird voll. Den Auftakt macht Hela: of Mice & Magic am 1. Dezember. Am 3. Dezember erscheinen Xenoblade Chronicles 3 (Switch 2 Edition), Dragon Quest Monsters: The Withered World und Rayman Legends Retold. Capcom bringt Monster Hunter Wilds am 4. Dezember nativ auf die Switch 2. Coral Island folgt am 7. Dezember, Yooka-Laylee and the Impossible Lair: Definitive Edition am 15. Dezember. Bei Professor Layton nennen Quellen den 9. oder 10. Dezember, schau im eShop nach.",
+          "quellen": [
+            { "name": "Nintendo: Diese Spiele erscheinen im Dezember 2026", "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Diese-Spiele-erscheinen-im-Dezember-2026--3255475.html" },
+            { "name": "GameRant: Nintendo Switch 2 hat 9 Big Games für Dezember", "url": "https://gamerant.com/nintendo-switch-2-games-coming-out-soon-december-2026/" },
+            { "name": "Nintendo Life: 12 Games im Dezember 2026", "url": "https://www.nintendolife.com/news/2026/11/video-12-exciting-new-games-coming-to-switch-1-and-2-in-december-2026" }
+          ]
+        },
+        {
+          "titel": "PS5 knackt 100 Millionen verkaufte Konsolen",
+          "unterzeile": "Trotz steigender Preise.",
+          "text": "Laut Sony wurden bis zum 10. November 2026 weltweit 100 Millionen PlayStation 5 verkauft. Der Meilenstein fällt in eine Phase steigender Konsolenpreise. Welche Preise genau gelten, haben wir hier nicht neu geprüft, in unserer Ausgabe vom 29. November haben wir dazu einen Überblick gegeben.",
+          "quellen": [
+            { "name": "ChannelNews: Sony's PS5 Crosses 100 Million Sales Despite Rising Console Prices", "url": "https://www.channelnews.com.au/sonys-ps5-crosses-100-million-sales-despite-rising-console-prices/" }
+          ]
+        },
+        {
+          "titel": "Nioh 3 kommt für Xbox, GTA-6-Patch am 30. November",
+          "unterzeile": "Team Ninja kündigt Complete Edition an.",
+          "text": "Team Ninja hat am 24. November angekündigt, dass Nioh 3 für Xbox Series X|S erscheint, zusammen mit einer neuen Complete Edition. Es wäre der erste Nioh-Teil auf Xbox. Rockstar hat laut Berichten für den 30. November einen großen GTA-6-Patch für Xbox Series X|S und PS5 angekündigt, der nur Fehler behebt und keine neuen Funktionen bringt. Außerdem hat Xbox eine Übersicht mit über 40 Spielen für die Woche vom 30. November bis 4. Dezember veröffentlicht, darunter fünf Game-Pass-Titel.",
+          "quellen": [
+            { "name": "ComicBook: One of PS5's Highest-Rated Exclusives Is Coming to Xbox", "url": "https://comicbook.com/gaming/news/one-of-ps5s-highest-rated-exclusives-of-2026-is-finally-coming-to-xbox/" },
+            { "name": "Pure Xbox: Latest Xbox News", "url": "https://www.purexbox.com/news" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Neue Spiele der Woche (Switch 2)",
+        "punkte": [
+          "Di 1.12.: Hela: of Mice & Magic",
+          "Do 3.12.: Xenoblade Chronicles 3 (Switch 2 Edition), Dragon Quest Monsters: The Withered World, Rayman Legends Retold",
+          "Fr 4.12.: Monster Hunter Wilds (nativ)",
+          "Mo 7.12.: Coral Island, Mouse Work"
+        ],
+        "quellen": [
+          { "name": "GameRant: Switch 2 Games im Dezember", "url": "https://gamerant.com/nintendo-switch-2-games-coming-out-soon-december-2026/" }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "KI und Verschlüsselung: Gerüchte um einen Durchbruch",
+          "unterzeile": "21 Kryptografen bilden eine Prüfgruppe. Ob es zusammenhängt, ist unklar.",
+          "text": "Heise berichtet am 30. November von Gerüchten, dass KI etablierte Verschlüsselungsverfahren geknackt haben könnte. Ein Gremium aus 21 Kryptografen hat sich zur „Cryptography Incident Review Group“ (CIRG) zusammengeschlossen. Heise schreibt, es sei unklar, ob beides direkt zusammenhängt. Bestätigt ist bisher nichts, das ist also ein Gerücht.",
+          "quellen": [
+            { "name": "heise: KI und Kryptografie, Gerüchte um geknackte Verschlüsselung", "url": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html" }
+          ]
+        },
+        {
+          "titel": "Coding-Agenten: Kritische Lücke, Plugin4Shell",
+          "unterzeile": "Anthropic und OpenAI haben gepatcht, GitHub reagiert laut heise nicht.",
+          "text": "Laut heise-Security-Übersicht gibt es eine kritische Lücke bei KI-Coding-Agenten wie Claude Code, OpenAI Codex, GitHub Copilot und Gemini CLI. Bei „Plugin4Shell“ missbrauchen Angreifer solche Agenten, um Schadcode auszuführen. Anthropic und OpenAI haben laut heise gepatcht, GitHub reagiert nicht. Wenn du solche Tools nutzt: Updates einspielen.",
+          "quellen": [
+            { "name": "heise security: Alerts und Newsticker", "url": "https://www.heise.de/security?view=zoom&zoom=2" }
+          ]
+        },
+        {
+          "titel": "Palo-Alto-Firewalls werden aktiv angegriffen",
+          "unterzeile": "Zwei Lücken in PAN-OS, Patches liegen vor.",
+          "text": "Laut heise werden Firewalls mit PAN-OS von Palo Alto derzeit über zwei Sicherheitslücken angegriffen. Patches sind verfügbar. Betroffen sind vor allem Firmen und Admins, die solche Geräte betreiben: Sie sollten schnell aktualisieren.",
+          "quellen": [
+            { "name": "heise security: Sicherheitslücken", "url": "https://www.heise.de/thema/Sicherheitsl%C3%BCcken" }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Dezember-Fristen im Kalender",
+    "text": "Trag dir zwei Daten ein: 10. Dezember (Kündigungsfrist beim Deutschlandticket-Anbieter, falls du wechseln willst) und 17. Dezember (Start des Steam Winter Sale und EZB-Entscheid). Und wenn du Coding-Tools nutzt, lohnt sich heute ein kurzer Blick auf Updates."
+  }
+}
