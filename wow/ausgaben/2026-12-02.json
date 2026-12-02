@@ -1,0 +1,540 @@
+{
+ "gruss": "Guten Morgen, Azeroth! Sieben Tage bis zum Raid-Start – und Blizzard hat gestern an den Health-Reglern gedreht.",
+ "aufmacher": {
+  "rubrik": "Hotfixes",
+  "titel": "Mehr Health für alle: Blizzard dreht an Stamina und Gegnerschaden",
+  "unterzeile": "Der Hotfix vom 1. Dezember soll PvP-Burst entschärfen – Healer fühlen sich übergangen",
+  "text": "Mit dem Hotfix vom 1. Dezember gibt jeder Stamina-Punkt über 20 jetzt 15 statt 10 Health. Bandagen, Essen und Heiltränke heilen 25 % mehr, Drinks geben 25 % mehr Mana. Laut Blizzard steigt die Health beim Leveln um rund 25 %, bei Level-60-Spielern in Dungeon- oder Honor-Gear um rund 35 %.\n\nBlizzard begründet das mit PvP-Burst und kündigt weitere PvP-Anpassungen an. Zum Ausgleich schlagen Outdoor-Gegner 20 % härter zu, Gegner in Dungeons ab Stufe 50 um 10 %.\n\nIn der Community regt sich Kritik: Healer bekamen keinen Bonus, ein Forum-Thread fragt, warum. Eine Antwort von Blizzard fanden wir noch nicht. Dazu kommen Class-Fixes für Mage, Priest, Rogue, Shaman und Warlock sowie Dungeon- und Quest-Korrekturen – Details auf den Seiten 2 bis 4.",
+  "quellen": [
+   {
+    "name": "Wowhead: Hotfixes vom 1. Dezember",
+    "url": "https://www.wowhead.com/forever/news/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for-384039"
+   },
+   {
+    "name": "Blizzard-Forum: Hotfix-Thread 1. Dezember",
+    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040"
+   },
+   {
+    "name": "Output Lag: Level-60-Health um rund 35 % erhöht",
+    "url": "https://outputlag.com/news/wow-forever-raises-level-60-health-about-35-to-fix-pvp-burst-and-outdoor-enemies-now-hit-20-harder/"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Mehr Health pro Stamina: Der Hotfix vom 1. Dezember",
+     "unterzeile": "Jeder Stamina-Punkt über 20 gibt jetzt 15 statt 10 Health – Essen, Bandagen und Drinks werden stärker",
+     "text": "Blizzard hat am 1. Dezember einen größeren Hotfix für Forever eingespielt. Der Kern: Jeder Punkt Stamina über 20 gibt jetzt 15 Health statt bisher 10. Health aus Bandagen, Essen und Heiltränken (inklusive Rejuvenation- und Discolored-Potions) steigt um 25 %, Mana aus Drinks ebenfalls um 25 %.\n\nLaut Blizzard wächst die Health eines typischen Leveling-Charakters dadurch um rund 25 %, bei einem Level-60-Spieler in Dungeon- oder Honor-Gear um rund 35 %. Im Hotfix-Thread schreibt Blizzard, das gehöre zu einem größeren Vorhaben gegen die Letalität von Burst-Schaden im PvP; weitere PvP-Balance-Änderungen seien zu erwarten.\n\nDen Gegenpol bilden stärkere Gegner: Outdoor-Gegner machen 20 % mehr Schaden, Gegner in Dungeons ab Stufe 50 machen 10 % mehr. Niedrigstufige Dungeons bleiben unverändert.",
+     "quellen": [
+      {
+       "name": "Wowhead: Hotfixes vom 1. Dezember",
+       "url": "https://www.wowhead.com/forever/news/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for-384039"
+      },
+      {
+       "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+      },
+      {
+       "name": "Blizzard-Forum: Hotfix-Thread 1. Dezember",
+       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040"
+      }
+     ]
+    },
+    {
+     "titel": "Gegner schlagen härter zu: +20 % Outdoor, +10 % in 50+-Dungeons",
+     "unterzeile": "Der Ausgleich für die größeren Health-Pools",
+     "text": "Alle Gegner in der offenen Welt verursachen jetzt 20 % mehr Schaden. In Dungeons ab Stufe 50 sind es 10 % mehr, niedrigere Dungeons bleiben, wie sie waren. Blizzard koppelt diese Anpassung laut Berichten direkt an den Health-Anstieg durch Stamina und Konsumgüter. Wer beim Leveln in Hyjal oder Winterspring unterwegs ist, wird die Änderung also zuerst spüren.",
+     "quellen": [
+      {
+       "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+      },
+      {
+       "name": "Output Lag: Level-60-Health um rund 35 % erhöht",
+       "url": "https://outputlag.com/news/wow-forever-raises-level-60-health-about-35-to-fix-pvp-burst-and-outdoor-enemies-now-hit-20-harder/"
+      }
+     ]
+    },
+    {
+     "titel": "Dungeon-Fixes: Stratholme, Dire Maul, Scholomance, Blackmaw Hold",
+     "unterzeile": "Respawns, Türen und Loot",
+     "text": "In Stratholme gehen Tore und Türen jetzt korrekt auf und zu, wenn Baron Rivendare in den Kampf geht oder ihn verlässt. Loot von Jarien und Sothos geht an die Gruppe statt nur an den Spieler, der die Truhe öffnet. Timmy the Cruel und Ramstein respawnen nach Reset richtig, ebenso Rattlegore in Scholomance sowie Immol'thar und Tsu'zee in Dire Maul. In Blackmaw Hold leashen Blackmaw- und Legashi-Kreaturen im Außenbereich nun auf vernünftige Distanz; in der Excavation Site: Wetlands wurde der Muculet-Rot-Effekt abgeschwächt.",
+     "quellen": [
+      {
+       "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+      },
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Items: Don Rodrigo's Band ohne Klassenbeschränkung",
+     "unterzeile": "Plus Fixes für Rüstungs- und Blutungs-Interaktionen",
+     "text": "Don Rodrigo's Band ist nicht mehr klassengebunden; Don Julio's und Don Rodrigo's Band teilen sich eine Equip-Kategorie, du kannst also nur eines tragen. Die Magician's Cord (Undermine Reals) können jetzt auch Priester und Warlocks kaufen. Der Plated Armorfish bekommt seine Rüstung nicht mehr durch Bear Form multipliziert, und manche Bleed-Effekte (z. B. Barman Shanker) interagieren nicht mehr teilweise mit der Rüstung des Ziels.",
+     "quellen": [
+      {
+       "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Hotfix 1. Dezember auf einen Blick",
+    "punkte": [
+     "Build-Nummer: in den ausgewerteten Quellen nicht genannt",
+     "Stamina über 20: 15 Health pro Punkt (vorher 10)",
+     "Bandagen, Essen, Heiltränke: +25 % Health; Drinks: +25 % Mana",
+     "Outdoor-Gegner: +20 % Schaden; Dungeons 50+: +10 %",
+     "Blizzard kündigt weitere PvP-Anpassungen an",
+     "Post im Hotfix-Thread: 1. Dezember, 13:58 Uhr PST"
+    ],
+    "quellen": [
+     {
+      "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+      "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+     },
+     {
+      "name": "Blizzard-Forum: Hotfix-Thread 1. Dezember",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040"
+     },
+     {
+      "name": "Output Lag: Level-60-Health um rund 35 % erhöht",
+      "url": "https://outputlag.com/news/wow-forever-raises-level-60-health-about-35-to-fix-pvp-burst-and-outdoor-enemies-now-hit-20-harder/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Mage: Arcane, Fire und Frost bekommen Fixes",
+     "unterzeile": "Clearcasting, Heating Up und Fingers of Frost",
+     "text": "Arcane: Frostfire Bolt profitiert nicht mehr doppelt von Arcane-Blast-Stacks. Clearcasting würfelt nicht mehr auf niedrigen Rängen und auf dem höchsten Rang nicht mehr doppelt.\n\nFire: Zwei Pyroblasts hintereinander lassen den zweiten Cast nicht mehr von Heating-Up-Stacks minus 1 profitieren.\n\nFrost: Fingers of Frost würfelt einmal pro Blizzard-Welle statt einmal pro getroffenem Ziel. Der Blizzard-Channel hat laut Patchnotes weiterhin eine hohe Chance, es auszulösen.",
+     "quellen": [
+      {
+       "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+      },
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Priest, Rogue, Shaman, Warlock: Die Fixes im Überblick",
+     "unterzeile": "Soulstone, Hack and Slash, Windfury, Demonic Sacrifice",
+     "text": "Priest: Soulstone greift jetzt korrekt zusammen mit Spirit of Redemption und erlaubt danach keine Wiederbelebung mehr; Shadow Focus erhöht die Trefferchance von Mana Burn. Rogue: Hack and Slash wird nach dem Wiederbeleben im Battleground korrekt neu angewendet, Sap kann keinen Waffenskill mehr steigern. Shaman: Windfury Totem gewährt seinen Attack-Power-Bonus nun direkt auf den Angriff. Warlock: Succubus und Incubus bekommen die richtige Zauber-Crit-Chance, Demonic Sacrifice geht beim Login mit aktivem Demonic-Pact-Pet nicht mehr verloren, und Bane of Havoc funktioniert auch nach Zielwechsel oder Despawn weiter.",
+     "quellen": [
+      {
+       "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Druid, Racials und PvP: Kleinere Korrekturen",
+     "unterzeile": "Demoralizing Roar, Feral Charge, Touch of the Grave, Frigid Power",
+     "text": "Demoralizing Roar tappt Ziele jetzt korrekt. Feral Charge (Cat) bricht Prowl nicht mehr, wenn das Ergebnis „No Path Available“ oder „No Line of Sight“ lautet. Beim Untoten-Racial Touch of the Grave ist die Auslösung auf Ziele mit brechbarem Crowd Control oder Roots, etwa durch Frost Nova, nicht mehr möglich. Und Frigid Power des Mages zählt nun als Magic und kann dispelled werden.",
+     "quellen": [
+      {
+       "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Barrow Deeps: Reputations-Sperre bei den Bossen",
+     "unterzeile": "Blizzards Raid-Teaser zeigt das 10er-Raid",
+     "text": "Barrow Deeps ist ein 10-Spieler-Raid mit 8 Bossen und öffnet am 9. Dezember. Laut Zusammenfassung des Blizzard-Teasers droppen die ersten fünf Bosse Fragmente des Brooch of the Wardens. Zusammengesetzt werden kann es nur mit genug Reputation bei den Watchers.\n\nDas fertige Brooch öffnet offenbar die Tür zu den letzten drei Bossen. Ein Teil des Raids ist also reputations-gesperrt. Wie man die Watchers-Reputation verdient, ist nach den ausgewerteten Quellen nicht bestätigt.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Barrow Deeps mit Reputations-Sperre",
+       "url": "https://www.warcrafttavern.com/forever/news/the-barrow-deeps-raid-will-have-reputation-gated-bosses-in-wow-forever/"
+      },
+      {
+       "name": "Wowhead: Raid-Teaser von Blizzard",
+       "url": "https://www.wowhead.com/forever/news/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser-384036"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal Summit: Das größte Raid in Forever",
+     "unterzeile": "20 Spieler, 13 Bosse",
+     "text": "Hyjal Summit ist ein 20-Spieler-Raid mit 13 Bossen und laut Wowhead-Übersicht ohne Attunement. Voraussetzung ist Level 60. Das Raid-Teaser-Video liefert zur Lore einiges, zu konkreten Mechaniken aber nach Berichten wenig. Die Raids öffnen am Mittwoch, 9. Dezember 2026.",
+     "quellen": [
+      {
+       "name": "Wowhead: Forever Raids Overview",
+       "url": "https://www.wowhead.com/forever/guide/raids-overview-hub-dates-locations"
+      },
+      {
+       "name": "Wowhead: Raid-Teaser von Blizzard",
+       "url": "https://www.wowhead.com/forever/news/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser-384036"
+      }
+     ]
+    },
+    {
+     "titel": "Onyxia's Lair: „Returns as you remember“",
+     "unterzeile": "Keine Änderungen laut Teaser",
+     "text": "Das 40-Spieler-Raid kehrt laut Blizzard-Teaser so zurück, wie man es kennt – Wowhead fasst das mit „keine Onyxia-Änderungen“ zusammen. Für Onyxia braucht jeder Raider ein eigenes Drakefire Amulet; die Attunement-Kette über Blackrock dauert mehrere Runs, also lieber früh anfangen.",
+     "quellen": [
+      {
+       "name": "Wowhead: Raid-Teaser von Blizzard",
+       "url": "https://www.wowhead.com/forever/news/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser-384036"
+      },
+      {
+       "name": "Hardcore Helper: Raid Preparation",
+       "url": "https://www.hardcorehelper.com/forever/guides/wow-forever-raid-preparation"
+      }
+     ]
+    },
+    {
+     "titel": "Dungeon-Tuning vor den Raids",
+     "unterzeile": "Mehr Schaden, Loot-Fix in Stratholme",
+     "text": "Mit +10 % Gegnerschaden in Dungeons ab Stufe 50 zieht Blizzard die Schwierigkeit der Pre-Raid-Instanzen an. Gleichzeitig wurde der Stratholme-Loot-Bug behoben: Jarien und Sothos geben ihre Beute an die Gruppe. Als Pre-Raid-Quellen nennen Guides Blackmaw Hold und The Shaper's Terrace (Guide-Einschätzung).",
+     "quellen": [
+      {
+       "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+      },
+      {
+       "name": "GameWatcher: Raid Prep",
+       "url": "https://www.gamewatcher.com/editorials/wow-forever-raid-prep-what-to-sort-before-the-9-december-unlock/13579"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Raids ab 9. Dezember",
+    "punkte": [
+     "Barrow Deeps: 10 Spieler, 8 Bosse",
+     "Hyjal Summit: 20 Spieler, 13 Bosse",
+     "Onyxia's Lair: 40 Spieler, Drakefire Amulet nötig",
+     "Alle: Level 60"
+    ],
+    "quellen": [
+     {
+      "name": "Wowhead: Forever Raids Overview",
+      "url": "https://www.wowhead.com/forever/guide/raids-overview-hub-dates-locations"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Mount Hyjal: Quest-Zone für 55 bis 60",
+     "unterzeile": "Zugang über Darkwhisper Gorge in Winterspring",
+     "text": "Mount Hyjal ist seit dem Launch am 4. November erreichbar und richtet sich laut Guides an Spieler der Stufen 55 bis 60. Der Weg führt über die Darkwhisper Gorge im Süden von Winterspring. Die Quest-Zahlen gehen auseinander: Ein Guide zählt 158 Quests, die meisten ab Level 54, ein anderer Tracker 102. Fünf Quests geben blaue Ausrüstung, vier davon auf Level 60. Neue Fraktionen sind Guardians of Hyjal und Barkskin Burrow.",
+     "quellen": [
+      {
+       "name": "WoW Boost: Mount Hyjal Guide",
+       "url": "https://wow-boost.com/guides/wow-forever-mount-hyjal"
+      },
+      {
+       "name": "Wowhead: Mount Hyjal",
+       "url": "https://www.wowhead.com/forever/zone=16004/mount-hyjal"
+      }
+     ]
+    },
+    {
+     "titel": "Quest-Fixes vom 1. Dezember",
+     "unterzeile": "Tanaris, Dustwallow Marsh, Furze",
+     "text": "In Tanaris verschwindet die Model 4711-FTZ Power Source nach „Tanaris Field Sampling“ aus den Taschen. In Dustwallow Marsh kann man bei „The Return of the King?“ nicht mehr daran scheitern, Jaina auszuspionieren. Furze, der NPC mit einer Quest für Spieler mit Friendly-Ruf bei Timbermaw Hold, lässt sich nicht mehr in Kämpfe ziehen. Executor Asharell despawnt nach dem Tod nicht mehr sofort.",
+     "quellen": [
+      {
+       "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Leveln wird etwas sicherer – und gefährlicher zugleich",
+     "unterzeile": "Mehr Health, aber Outdoor-Gegner schlagen 20 % härter",
+     "text": "Blizzard rechnet damit, dass die Health eines typischen Leveling-Charakters um rund 25 % steigt. Dazu kommen 25 % mehr Heilung aus Bandagen und Essen und 25 % mehr Mana aus Drinks. Gleichzeitig machen Outdoor-Gegner 20 % mehr Schaden. Wie sich das unterm Strich anfühlt, hängt laut Berichten von Klasse und Ausrüstung ab.",
+     "quellen": [
+      {
+       "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+      },
+      {
+       "name": "Output Lag: Level-60-Health um rund 35 % erhöht",
+       "url": "https://outputlag.com/news/wow-forever-raises-level-60-health-about-35-to-fix-pvp-burst-and-outdoor-enemies-now-hit-20-harder/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "Cooking und Engineering: Rezepte angepasst",
+     "unterzeile": "Mild Spices statt Simple Flour",
+     "text": "Pincer Bites und Skywall Souffle brauchen jetzt Mild Spices statt Simple Flour, das Souffle zusätzlich nur noch ein Small Egg. Bei Engineering verlangen die Patterns für SAF-T Tabs und SAF-T Copper Bomb Linen Cloth statt Linen Cloak. Das steht im Hotfix vom 1. Dezember.",
+     "quellen": [
+      {
+       "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+      },
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Berufe leveln: Preisstand 1. Dezember (US Alliance)",
+     "unterzeile": "Zahlen eines Gold-Anbieters – mit Vorsicht",
+     "text": "Der Rechner von Timesaver nennt für den 1. Dezember (US Alliance): Cooking 3g 42s, First Aid ab 17g 6s, Alchemy ab 30g 36s, Enchanting ab 66g 3s, Engineering 70g 49s, Blacksmithing 394g für 1–300. Wichtig: Timesaver verkauft selbst Gold, die Zahlen sind regions- und fraktionsabhängig und nur eine Momentaufnahme.",
+     "quellen": [
+      {
+       "name": "Timesaver: WoW Forever Prices",
+       "url": "https://timesaver.gg/wow-forever/prices"
+      },
+      {
+       "name": "Umbral Market: Professions",
+       "url": "https://umbralmarket.com/forever/professions"
+      }
+     ]
+    },
+    {
+     "titel": "Raid-Consumables werden billiger",
+     "unterzeile": "Flask of the Titans und Mongoose",
+     "text": "Laut Twisted Voxel lag ein Flask of the Titans am 16. November bei knapp 47 Gold und kostet inzwischen rund 30 Gold, die Materialien etwa 15 Gold. Elixir of the Mongoose fiel von rund 6 Gold am 10. November auf etwa 1 Gold. Ein Einzelbericht – die Preise schwanken je Server.",
+     "quellen": [
+      {
+       "name": "Twisted Voxel: Gold im ersten Monat",
+       "url": "https://twistedvoxel.com/gold-in-wow-forevers-first-month-what-the-auction-house-pays-before-the-first-raids/"
+      }
+     ]
+    },
+    {
+     "titel": "Arcanite Bar fast verdoppelt",
+     "unterzeile": "Gegenläufiger Trend",
+     "text": "Im selben Bericht heißt es, Arcanite Bar sei von rund 30 Gold auf 57 Gold 41 Silber gestiegen. Der Artikel nennt keine Ursache; vermutlich spielt Raid-Vorbereitung eine Rolle, das ist aber eine Vermutung.",
+     "quellen": [
+      {
+       "name": "Twisted Voxel: Gold im ersten Monat",
+       "url": "https://twistedvoxel.com/gold-in-wow-forevers-first-month-what-the-auction-house-pays-before-the-first-raids/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Healer-Frust nach dem Stamina-Hotfix",
+     "unterzeile": "Kein Heal-Buff, aber größere Health-Balken",
+     "text": "Nach dem Hotfix beschweren sich Spieler, dass Healer keinen Heilungsbonus bekommen haben. Im Blizzard-Forum fragt ein Thread „Why is there no buff to healing w this change?“. Berichte nennen schlechte Stimmung auf r/wowforever und r/classicwow; andere Spieler halten Healing für bereits stark. Eine Antwort von Blizzard auf die Healer-Kritik fanden wir nicht. Das sind Community-Meinungen, keine Fakten.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: Why is there no buff to healing?",
+       "url": "https://us.forums.blizzard.com/en/wow/t/why-is-there-no-buff-to-healing-w-this-change/2435143"
+      },
+      {
+       "name": "Output Lag: Level-60-Health um rund 35 % erhöht",
+       "url": "https://outputlag.com/news/wow-forever-raises-level-60-health-about-35-to-fix-pvp-burst-and-outdoor-enemies-now-hit-20-harder/"
+      }
+     ]
+    },
+    {
+     "titel": "First-to-60: Tracker nennen den 7. November",
+     "unterzeile": "Quellen widersprechen sich bei Details",
+     "text": "Zwei inoffizielle Tracker listen den ersten Level-60-Spieler am 7. November gegen 03:10 Uhr. Wer genau es war, ist nicht eindeutig: Ein Tracker nennt cloudbells, eine andere Seite das Team NOVAEEING. Die Tracker weisen selbst darauf hin, dass sie Spieler abseits von Streams nicht erfassen.",
+     "quellen": [
+      {
+       "name": "World First 60",
+       "url": "https://worldfirst60.com/"
+      },
+      {
+       "name": "AOTC.gg: First to 60",
+       "url": "https://race.aotc.gg/"
+      },
+      {
+       "name": "RestedXP Community",
+       "url": "https://community.restedxp.com/world-of-warcraft-forever-world-first-race-11-4-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Progress-Gilde: Roster mit Raid-Veteranen",
+     "unterzeile": "Roster, keine Ergebnisse",
+     "text": "Mobalytics führt ein Roster der Gilde Progress, in dem Spieler mit World-First-Kills und Speedruns aus Classic stehen. Eine Raid-Progress-Meldung ist das nicht; Forever-Raids öffnen erst am 9. Dezember.",
+     "quellen": [
+      {
+       "name": "Mobalytics: Progress Roster",
+       "url": "https://mobalytics.gg/wow-forever/progress-team"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Raid-Prep: Die Checkliste bis zum 9. Dezember",
+     "unterzeile": "Level, Attunement, Consumables, Gold",
+     "text": "Mehrere Guides raten zu vier Dingen: Level 60 (alle drei Raids brauchen es), Onyxia-Attunement früh anfangen, Consumables vor dem Run auf den Markt kaufen und eine Gold-Reserve für Reparaturen anlegen. Für Onyxia gilt Fire Resistance als wichtig; Blizzard nennt dazu laut Guides keine feste Zahl. Ein Guide warnt davor, komplette Resistance-Sets für noch nicht angekündigte Mechaniken zu kaufen.",
+     "quellen": [
+      {
+       "name": "GameWatcher: Raid Prep",
+       "url": "https://www.gamewatcher.com/editorials/wow-forever-raid-prep-what-to-sort-before-the-9-december-unlock/13579"
+      },
+      {
+       "name": "Hardcore Helper",
+       "url": "https://www.hardcorehelper.com/forever/guides/wow-forever-raid-preparation"
+      },
+      {
+       "name": "TheClick.gg: Attunement Checklist",
+       "url": "https://www.theclick.gg/wow-forever-raid-attunement-checklist/"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal Summit organisieren: 20 Leute, kein Raid Finder",
+     "unterzeile": "Guild-Planung statt Queue",
+     "text": "Einen Raid Finder gibt es nicht, Gruppen entstehen über Gilden und Chat. Für Hyjal Summit schlägt ein Guide 2 Tanks, 5 Healer und 13 DPS in vier Gruppen vor – eine Empfehlung, keine Vorgabe.",
+     "quellen": [
+      {
+       "name": "Bald.gg: Raid Prep",
+       "url": "https://bald.gg/wow-forever/blog/wow-forever-raid-release-date-prep"
+      },
+      {
+       "name": "GuildManager: Hyjal Summit Prep",
+       "url": "https://guildmanager.app/blog/wow-forever-hyjal-summit-raid-prep"
+      }
+     ]
+    },
+    {
+     "titel": "Weg nach Mount Hyjal",
+     "unterzeile": "Über Winterspring",
+     "text": "Hyjal erreichst du über die Darkwhisper Gorge im Süden von Winterspring, ab etwa Level 55. Quests starten laut Guides schon ab Level 54. Nimm vorher Flugpunkte und Hearthstone-Bindung mit.",
+     "quellen": [
+      {
+       "name": "Epic Carry: Mount Hyjal",
+       "url": "https://epiccarry.com/blogs/mount-hyjal-wow-forever/"
+      },
+      {
+       "name": "WoW Handbook: Mount Hyjal",
+       "url": "https://wowhandbook.com/zones/kalimdor/mount-hyjal/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Blizzard: Ankündigungen & Entwickler",
+   "artikel": [
+    {
+     "titel": "Ion Hazzikostas wird Executive Producer für ganz WoW",
+     "unterzeile": "Holly Longdale wechselt in neue Rolle",
+     "text": "Ion Hazzikostas ist zum Executive Producer für World of Warcraft insgesamt befördert worden und leitet weiter die Teams der drei Kernversionen, darunter Forever. Holly Longdale übernimmt laut Berichten eine neue Rolle für Franchise Development & Strategic Ventures, mit einem Team für Legacy-Spiele.\n\nHazzikostas sagte, in den kommenden Wochen und Monaten gebe es mehr zu hören. Die Quellen nennen Longdales früheren Titel unterschiedlich.",
+     "quellen": [
+      {
+       "name": "MassivelyOP",
+       "url": "https://massivelyop.com/2026/12/01/world-of-warcraft-promotes-holly-longdale-and-ion-hazzikostas-to-new-roles/"
+      },
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/blizzard/news/hazzikostas-takes-over-ep-role-for-warcraft-longdale-in-new-role-at-blizzard/"
+      }
+     ]
+    },
+    {
+     "titel": "Blizzard zu PvP-Burst: Mehr Health statt Nerfs",
+     "unterzeile": "Weitere Änderungen angekündigt",
+     "text": "Im Hotfix-Thread schreibt Blizzard, die Stamina-Änderung sei Teil einer größeren Strategie gegen die schnelle Letalität von Burst im PvP. Man beobachte PvP genau und erwarte weitere Balance-Änderungen. Konkrete Maßnahmen nennt der Post nicht.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: Hotfix-Thread 1. Dezember",
+       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040"
+      },
+      {
+       "name": "MMO-Champion: WoW: Forever Hotfixes, 1. Dezember",
+       "url": "https://www.mmo-champion.com/content/14738-WoW-Forever-Hotfixes-December-1-2026"
+      }
+     ]
+    },
+    {
+     "titel": "WoW Weekly: Celebration Pass und Comic „Al'Aketh Rising“",
+     "unterzeile": "365 Tage Spielzeit, Comic als PDF",
+     "text": "Blizzard bietet im Celebration Pass 365 Tage Spielzeit zum Sonderpreis, nutzbar für Forever, Classic und das moderne WoW; ein Enddatum nennt der Artikel nicht. Das Comic „Al'Aketh Rising“ folgt Constable Aonda der Skyborne und steht als PDF zum Download bereit. (Der Artikel enthält auch Retail-Inhalte, die hier nicht aufgeführt sind.)",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Weekly",
+       "url": "https://news.blizzard.com/en-gb/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Raid-Woche: Noch sieben Tage bis zum 9. Dezember",
+     "unterzeile": "Barrow Deeps, Hyjal Summit und Onyxia öffnen weltweit gleichzeitig",
+     "text": "Am Mittwoch, 9. Dezember 2026, öffnen Barrow Deeps, Hyjal Summit und Onyxia's Lair. Laut einem Bericht über ein Entwickler-Interview startet der Raid-Launch global zum selben Zeitpunkt; eine Uhrzeit ist laut Berichten noch nicht genannt. Nutze die Woche für Attunement, Consumables und Gildenplanung.",
+     "quellen": [
+      {
+       "name": "Wowhead: Forever Raids Overview",
+       "url": "https://www.wowhead.com/forever/guide/raids-overview-hub-dates-locations"
+      },
+      {
+       "name": "EndgameTools: Entwickler zu Raids",
+       "url": "https://endgametools.com/en/wow-forever/news/wow-forever-developers-raids-black-market"
+      }
+     ]
+    },
+    {
+     "titel": "Darkmoon Faire: 7. bis 13. Dezember in Mulgore",
+     "unterzeile": "Sayge-Buff und Darkmoon Storage Box",
+     "text": "Die Dezember-Runde des Darkmoon Faire läuft laut Guides vom 7. bis 13. Dezember in Mulgore; Sayge bietet den Buff. Die Darkmoon Storage Box kostet 50 Tickets und ist eine 14-Slot-Tasche. Bei den November-Daten widersprechen sich die Quellen, die Dezember-Termine stimmen überein.",
+     "quellen": [
+      {
+       "name": "WoW Forever Hub: Darkmoon Faire",
+       "url": "https://wowforever.be/guides/darkmoon-faire/"
+      },
+      {
+       "name": "Wowhead: Darkmoon Faire Guide",
+       "url": "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Twitch Drop läuft bis 29. Dezember",
+     "unterzeile": "Cuddly Seafoam Grrgle",
+     "text": "Das Housing-Decor-Item Cuddly Seafoam Grrgle gibt es für 4 Stunden eligible WoW-Content auf Twitch. Die Aktion läuft vom 1. Dezember, 10 Uhr PST, bis 29. Dezember, 10 Uhr PST.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW Weekly",
+       "url": "https://news.blizzard.com/en-gb/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Ruf vor dem Raid prüfen",
+  "text": "Barrow Deeps hat reputations-gesperrte Bosse. Wirf einen Blick auf deine Fraktionsliste und überlege mit deiner Gilde, wer wo anfängt – das ist ein eigener Tipp, keine Quellenaussage."
+ }
+}
