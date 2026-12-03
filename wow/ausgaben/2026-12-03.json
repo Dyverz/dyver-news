@@ -1,0 +1,731 @@
+{
+ "gruss": "Guten Morgen, Azeroth! Noch sechs Tage bis zum Raid-Start – und im Forum brodelt es wegen des Health-Hotfixes.",
+ "aufmacher": {
+  "rubrik": "Hotfixes",
+  "titel": "Hotfix-Streit: Spieler fordern Rücknahme, Blizzard schweigt",
+  "unterzeile": "Mehr Stamina-Health und härtere Gegner spalten die Forever-Community",
+  "text": "Zwei Tage nach dem Hotfix vom 1. Dezember reißt die Kritik nicht ab. Laut GameFragger sammelte ein Thread zum 20 % höheren Outdoor-Schaden bis Mittwoch über 200 Beiträge, mehrere weitere fordern eine Rücknahme. Spieler klagen, dass Low-Level-Chars, Caster und Pets verlieren, Heilzauber unverändert blieben und Hunter profitieren.\n\nBlizzard begründet die Änderung mit der Letalität von Burst-Schaden im PvP und kündigt weitere PvP-Anpassungen an. Auf die Rollback-Forderungen gab es bis Mittwoch keine Antwort. Es gibt auch Zustimmung – manche wollten gefährlichere Weltmobs.\n\nDie Details zu Klassen, Raids und Terminen findest du auf den folgenden Seiten.",
+  "quellen": [
+   {
+    "name": "GameFragger: Spieler fordern Rücknahme des Hotfix",
+    "url": "https://gamefragger.com/pc/warcraft/wow-forever-players-are-asking-blizzard-to-revert-the-recent-hotfix-that-raised-health-and-enemy-damage-a30270"
+   },
+   {
+    "name": "GamesRadar: „RIP casuals“",
+    "url": "https://www.gamesradar.com/games/world-of-warcraft/blizzard-tries-to-fix-world-of-warcraft-forever-pvp-with-health-and-damage-buffs-ends-up-deeply-affecting-low-level-pve-players-instead-rip-casuals/"
+   },
+   {
+    "name": "Blizzard News: Hotfixes 1. Dezember",
+    "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Rücknahme gefordert: Der Stamina-Hotfix spaltet Forever",
+     "unterzeile": "Über 200 Posts in einem Thread – Blizzard schweigt bislang",
+     "text": "Der Hotfix vom 1. Dezember hat im Forum eine Welle der Kritik ausgelöst. Laut GameFragger wuchs ein Thread zum 20 % höheren Outdoor-Schaden bis Mittwochnachmittag auf mehr als 200 Beiträge, mehrere weitere Threads fordern eine Rücknahme.\n\nDie Kritik im Einzelnen: Die zusätzliche Health kommt nur aus Stamina über 20, Low-Level-Charaktere und Caster-Gear mit wenig Stamina profitieren weniger. Hunter- und Warlock-Pets sterben laut Spielern an Gegnern, die sie vorher gepackt haben, weil Pet-Health, Healthstone und Demon Armor nicht angehoben wurden. Andere Spieler begrüßen die Änderung, weil Weltmobs endlich bedrohlicher seien.\n\nBlizzard hat laut GameFragger weder in den Threads geantwortet noch einen Rollback angekündigt. In den Hotfix-Notes steht, man werde PvP „closely monitor“ und weitere PvP-Änderungen erwarten. Quelle der Stimmungslage sind Forum-Beiträge und Presseberichte – sie bilden nicht alle Spieler ab.",
+     "quellen": [
+      {
+       "name": "GameFragger: Spieler fordern Rücknahme des Hotfix",
+       "url": "https://gamefragger.com/pc/warcraft/wow-forever-players-are-asking-blizzard-to-revert-the-recent-hotfix-that-raised-health-and-enemy-damage-a30270"
+      },
+      {
+       "name": "GamesRadar: „RIP casuals“",
+       "url": "https://www.gamesradar.com/games/world-of-warcraft/blizzard-tries-to-fix-world-of-warcraft-forever-pvp-with-health-and-damage-buffs-ends-up-deeply-affecting-low-level-pve-players-instead-rip-casuals/"
+      },
+      {
+       "name": "Kicks & Grips: PvP-Patch und Kritik von Low-Level-PvE-Spielern",
+       "url": "https://kicksandgrips.com/news/wow-forever-s-pvp-patch-draws-complaints-from-low-level-pve-players"
+      }
+     ]
+    },
+    {
+     "titel": "Hotfix-Rückblick: Nov. 13 bis 20 – XP, Resets, Totems",
+     "unterzeile": "Was in der ersten Launch-Woche an den Regeln gedreht wurde",
+     "text": "Laut Conquest Cappeds Patch-Notes-Sammlung gab es zwischen 13. und 20. November eine Reihe von Regeländerungen. Am 13. November bekam eine Gruppe keine Dungeon-XP mehr für Gegner, die für ein Mitglied trivial sind; am 14. wurde das so eingegrenzt, dass nur noch dann keine XP fließen, wenn das höchste Gruppenmitglied mehr als 12 Level über dem Gegner liegt. Am 16. November respektierte Windfury Totem Rüstung und bekam einen internen Cooldown. Am 20. November wurden Dungeon-Resets und -Eintritte auf 5 pro Stunde begrenzt (vorher 10).\n\nDie Sammlung nennt an keiner Stelle eine Build-Nummer.",
+     "quellen": [
+      {
+       "name": "Conquest Capped: WoW Forever Patch Notes (Stand 2. Dezember)",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-patch-notes/"
+      }
+     ]
+    },
+    {
+     "titel": "Alterac Valley: Reputation für Ziele statt für Generals",
+     "unterzeile": "Hotfix vom 25. November lenkt Spieler zu den Zielen",
+     "text": "Am 25. November verschob Blizzard die Alterac-Valley-Reputation vom Töten des gegnerischen Generals hin zu Zielen im Schlachtfeld; am 1. Dezember wurde die Verteilung laut Hotfix-Zusammenfassungen nochmals nachgezogen. Blizzards PvP-Erklärung sagt, Honor-Raten wurden zwischen den Schlachtfeldern so ausbalanciert, dass Alterac Valley nicht die einzig effiziente Wahl ist. Die genauen Zahlen nennen die ausgewerteten Quellen nicht.",
+     "quellen": [
+      {
+       "name": "Conquest Capped: WoW Forever Patch Notes (Stand 2. Dezember)",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-patch-notes/"
+      },
+      {
+       "name": "Blizzard News: How PvP Progression Works",
+       "url": "https://news.blizzard.com/en-us/article/24303316/pvp"
+      }
+     ]
+    },
+    {
+     "titel": "Ausblick: Beta-Client ersetzt, nächstes Content-Update im Frühjahr",
+     "unterzeile": "Was als Nächstes im Kalender steht",
+     "text": "Laut Conquest Capped ersetzte am 30. November ein WoW-Forever-PTR die Beta im Battle.net-Launcher, hat aber noch keinen neuen Build. Weitere Klassen-Anpassungen seien für spätere Dienstage geplant, das nächste Content-Update werde für Frühjahr 2027 erwartet. Das sind Angaben der Fan-Seite; eine offizielle Blizzard-Terminankündigung dazu fanden wir nicht.",
+     "quellen": [
+      {
+       "name": "Conquest Capped: WoW Forever Patch Notes (Stand 2. Dezember)",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-patch-notes/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Hotfix 1. Dezember – Stichpunkte",
+    "punkte": [
+     "Build-Nummer: in keiner ausgewerteten Quelle genannt",
+     "Stamina über 20: 15 Health pro Punkt (vorher 10)",
+     "Bandagen/Essen/Heiltränke +25 % Heilung, Drinks +25 % Mana",
+     "Outdoor-Gegner +20 % Schaden, Dungeons ab Stufe 50 +10 %",
+     "Undead: Touch of the Grave löst nicht mehr bei Zielen unter CC aus",
+     "Windfury-Totem-Angriffskraft wirkt wieder auf den Extra-Angriff",
+     "Blizzard: „further changes to PvP balance“ erwartet"
+    ],
+    "quellen": [
+     {
+      "name": "Conquest Capped: WoW Forever Patch Notes (Stand 2. Dezember)",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-patch-notes/"
+     },
+     {
+      "name": "Blizzard News: Hotfixes 1. Dezember",
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Melee-Frust: Warrior und Rogue fühlen sich abgehängt",
+     "unterzeile": "Forum-Stimmen nach dem Health-Hotfix – anekdotisch",
+     "text": "Seit dem Hotfix mehren sich Forum-Threads zu den Klassen. Warrior-Spieler klagen über „Again no Warrior buffs“, ein Poster berichtet von einem Rogue mit nur noch rund 4.500 HP ungebufft. Andere argumentieren, die zusätzliche Health verschärfe das Matchup von Frost Mages gegen Warrior und Rogue.\n\nHunter gelten in mehreren Beiträgen als Gewinner der Änderung, ein Thread bezeichnet Survival Hunter als „rogue with mail armor“. Wichtig: Das sind Meinungen einzelner Spieler, keine Messdaten – und Blizzard hat angekündigt, weiter am PvP-Balance zu schrauben.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: „New HP changes are insane“",
+       "url": "https://us.forums.blizzard.com/en/wow/t/new-hp-changes-are-insane/2435231"
+      },
+      {
+       "name": "Blizzard-Forum: „PvP Worse After HP Change“",
+       "url": "https://us.forums.blizzard.com/en/wow/t/pvp-worse-after-hp-change/2436533"
+      },
+      {
+       "name": "Blizzard-Forum: „Again no Warrior buffs“",
+       "url": "https://us.forums.blizzard.com/en/wow/t/again-no-warrior-buffs-more-nerfs/2435605"
+      }
+     ]
+    },
+    {
+     "titel": "Healer: Essen heilt mehr, Zauber nicht",
+     "unterzeile": "Warum das Mana-Thema jetzt wichtiger wird",
+     "text": "Der Hotfix hebt Health aus Essen, Bandagen und Heiltränken um 25 %, die Heilzauber selbst blieben unverändert. Hotspawn fasst es so zusammen: Heilung durch Consumables steigt, die eigentliche Heilleistung nicht – Dungeon-Healer könnten dadurch mehr Mana pro Run brauchen. Ein Forum-Thread fragt direkt, warum es keinen Heilungs-Buff zum Schadens-Plus der Gegner gibt; die Debatte um einen Ausgleich von etwa 20 % ist Spielerwunsch, keine Ankündigung.",
+     "quellen": [
+      {
+       "name": "Hotspawn: Hotfixes 1. Dezember – More Health, Harder Mobs, Angry Healers",
+       "url": "https://www.hotspawn.com/world-of-warcraft/news/wow-forever-hotfixes-december-1"
+      },
+      {
+       "name": "MMO.Net: Dezember-Hotfix zeigt Risse",
+       "url": "https://mmo.net/2026/12/02/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot/"
+      },
+      {
+       "name": "Blizzard-Forum: „Why is there no buff to healing?“",
+       "url": "https://us.forums.blizzard.com/en/wow/t/why-is-there-no-buff-to-healing-w-this-change/2435143"
+      }
+     ]
+    },
+    {
+     "titel": "Pets unter Druck: Hunter und Warlock nach dem Hotfix",
+     "unterzeile": "Pet-Health wurde nicht mitangehoben",
+     "text": "Laut GameFragger melden Spieler, dass Hunter- und Warlock-Pets nach dem Hotfix an Gegnern sterben, die sie zuvor bewältigten. Ob Blizzard Pet-Health nachzieht, ist offen.",
+     "quellen": [
+      {
+       "name": "GameFragger: Spieler fordern Rücknahme des Hotfix",
+       "url": "https://gamefragger.com/pc/warcraft/wow-forever-players-are-asking-blizzard-to-revert-the-recent-hotfix-that-raised-health-and-enemy-damage-a30270"
+      }
+     ]
+    },
+    {
+     "titel": "Holy Paladin als Tank-Healer: Was Guides empfehlen",
+     "unterzeile": "Fan-Guides, keine Blizzard-Aussage",
+     "text": "Gamertag Mythras nennt Holy Paladin als Tank-Healer-Option; ein Conquest-Capped-Guide beschreibt Holy Light mit Infusion of Light als starken Heal. Eine Einordnung: Mehr Stamina gibt einem Tank mehr Puffer, senkt aber nicht den Schaden pro Treffer.",
+     "quellen": [
+      {
+       "name": "Gamertag Mythras: Tank & Healer Guide (Fan-Seite)",
+       "url": "https://gamertagmythras.com/blog/world-of-warcraft/wow-forever-tank-healer-guide"
+      },
+      {
+       "name": "Conquest Capped: Holy Paladin Guide",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-holy-paladin-guide/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kurz gemeldet",
+    "punkte": [
+     "25. Nov.: Paladin und Warlock bekommen Journeyman Riding über ihre Mount-Quests",
+     "1. Dez.: Warlock-Fixes u. a. für Succubus/Incubus-Crit"
+    ],
+    "quellen": [
+     {
+      "name": "Conquest Capped: WoW Forever Patch Notes (Stand 2. Dezember)",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-patch-notes/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Drei Raids, drei Größen: Blizzards Überblick zum 9. Dezember",
+     "unterzeile": "10, 20 und 40 Spieler – ohne Flex",
+     "text": "Laut Blizzard öffnen am 9. Dezember drei Raids für Level-60-Charaktere: Barrow Deeps (10 Spieler, 8 Bosse), Hyjal Summit (20 Spieler, 13 Bosse) und Onyxia's Lair (40 Spieler). Die Lockouts sind als wöchentlich geplant. Für Onyxia gilt eine fraktionsspezifische Questreihe zum Drakefire Amulet; für die beiden anderen Raids nennt Blizzard keine Attunement.\n\nPullCount ergänzt: Die Raidgröße ist fest, einen Flex-Modus gibt es zum Start nicht. Künftige Tiers sollen mindestens je einen 10er- und einen 20er-Raid enthalten, in manchen Tiers auch 40er.",
+     "quellen": [
+      {
+       "name": "Blizzard News: Raid Overview (Orte, Größen, Attunement)",
+       "url": "https://news.blizzard.com/en-us/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement"
+      },
+      {
+       "name": "PullCount: Race to World First",
+       "url": "https://www.pullcount.gg/blog/wow-forever-race-to-world-first"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal Summit: Wer ist der letzte Boss?",
+     "unterzeile": "Die Boss-Listen der Guides widersprechen sich",
+     "text": "Method nennt in seinem Raid-Überblick „The Wild King“ als finalen Boss des 20er-Raids, ein anderer Guide listet ihn als Teil einer abweichenden Reihenfolge. Boostroom warnt ausdrücklich, dass jeder Artikel, der den letzten Boss kenne, spekuliert. Blizzard hat nach unseren Quellen keine vollständige Bossliste veröffentlicht; Mechaniken und Loot sind laut Guides unbestätigt oder datamined. Blizzards Legacy-System gibt einen Legacy Point für alle 13 Hyjal-Summit-Bosse.",
+     "quellen": [
+      {
+       "name": "Method: Raids im Überblick",
+       "url": "https://www.method.gg/wow-forever/wow-forever-raids-a-look-at-barrow-deeps-hyjal-summit-and-onyxias-lair"
+      },
+      {
+       "name": "Boostroom: Hyjal-Summit-Guide",
+       "url": "https://boostroom.com/blog/wow-forever-hyjal-summit-raid-guide-bosses-loot-and-preparation"
+      },
+      {
+       "name": "AllThings.how: Hyjal Summit",
+       "url": "https://allthings.how/wow-forever-hyjal-summit/"
+      }
+     ]
+    },
+    {
+     "titel": "Barrow Deeps: Brooch, Tür und drei Eingänge",
+     "unterzeile": "Inspiriert von „Brothers in Blood“ aus Warcraft III",
+     "text": "Barrow Deeps ist laut Blizzard in Mount Hyjal verankert, mit Eingängen über Mount Hyjal, Winterspring und Blackmaw Hold. Die ersten fünf Bosse droppen je ein Fragment der Brooch of the Wardens; sie öffnet nach Reputation bei den Watchers eine versiegelte Tür. Dass dahinter die letzten drei Bosse liegen, ist eine Schlussfolgerung der Community. Wie viel Reputation nötig ist, hat Blizzard nicht gesagt.",
+     "quellen": [
+      {
+       "name": "Blizzard News: Raid Overview (Orte, Größen, Attunement)",
+       "url": "https://news.blizzard.com/en-us/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement"
+      },
+      {
+       "name": "Output Lag: Barrow Deeps und Onyxia",
+       "url": "https://outputlag.com/news/wow-forevers-barrow-deeps-hides-its-last-three-bosses-behind-a-watchers-reputation-grind-and-onyxia-returns-unchanged/"
+      },
+      {
+       "name": "Warcraft Tavern: Barrow Deeps mit Reputations-Sperre",
+       "url": "https://www.warcrafttavern.com/forever/news/the-barrow-deeps-raid-will-have-reputation-gated-bosses-in-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Onyxia: „Wie du sie kennst“ – und die Debatte, ob das reicht",
+     "unterzeile": "Die Community ist gespalten",
+     "text": "Onyxia kehrt als dreiphasiger 40er-Fight zurück, laut Blizzard ohne Änderungen. Output Lag fasst die Reaktionen zusammen: Manche halten das für einen Fehler, weil der Kampf schon in Classic leicht war und Forever-Charaktere härter treffen; andere finden die Reputations-Sperre in Barrow Deeps eher mit Molten Cores Rep-Gating vergleichbar als mit künstlichem Padding.",
+     "quellen": [
+      {
+       "name": "Output Lag: Barrow Deeps und Onyxia",
+       "url": "https://outputlag.com/news/wow-forevers-barrow-deeps-hides-its-last-three-bosses-behind-a-watchers-reputation-grind-and-onyxia-returns-unchanged/"
+      },
+      {
+       "name": "Blizzard News: Raid Overview (Orte, Größen, Attunement)",
+       "url": "https://news.blizzard.com/en-us/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Raids am 9. Dezember",
+    "punkte": [
+     "Barrow Deeps: 10 Spieler, 8 Bosse",
+     "Hyjal Summit: 20 Spieler, 13 Bosse",
+     "Onyxia's Lair: 40 Spieler, Drakefire Amulet nötig",
+     "Lockout: wöchentlich (geplant)",
+     "Startuhrzeit: bis dato nicht bekannt gegeben"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard News: Raid Overview (Orte, Größen, Attunement)",
+      "url": "https://news.blizzard.com/en-us/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement"
+     },
+     {
+      "name": "AllThings.how: Hyjal Summit",
+      "url": "https://allthings.how/wow-forever-hyjal-summit/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Mount Hyjal: Was die Guides zu Levels und Anreise sagen",
+     "unterzeile": "Zugang über Winterspring und Darkwhisper Gorge",
+     "text": "Mount Hyjal gilt als Questgebiet für etwa 55 bis 60. Laut Fan-Guides listet die Gruppensuche das Gebiet mit 55–60, eine offizielle Level-Spanne hat Blizzard nicht genannt; die meisten Quests liegen bei 56–60, manche sind schon ab 54 oder 55 annehmbar. Als Startpunkt für normales Questen empfehlen Guides etwa Level 57.\n\nDer Zugang führt von Süd-Winterspring durch Darkwhisper Gorge, ohne Einstiegsquest oder Attunement. Mit Hyjal Summit und Barrow Deeps öffnen am 9. Dezember auch zwei Raids in der Zone. Alles beruht auf Fan-Seiten, prüft das im Questlog.",
+     "quellen": [
+      {
+       "name": "Classic WoW Forever: Mount-Hyjal-Guide (Fan-Seite)",
+       "url": "https://classicwowforever.com/zones/mount-hyjal/"
+      },
+      {
+       "name": "Timesaver: Mount-Hyjal-Guide (Fan-Seite)",
+       "url": "https://timesaver.gg/blog/wow-forever-mount-hyjal-zone-guide"
+      },
+      {
+       "name": "Games.gg: Mount-Hyjal-Guide (Fan-Seite)",
+       "url": "https://games.gg/world-of-warcraft/guides/wow-forever-mount-hyjal-guide-level-quests-rewards-and-raids/"
+      }
+     ]
+    },
+    {
+     "titel": "Leveln nach dem Hotfix: +20 % Outdoor-Schaden",
+     "unterzeile": "Mehr Health, aber auch härtere Mobs",
+     "text": "Blizzard rechnet damit, dass Leveling-Charaktere rund 25 % mehr Health haben. Gleichzeitig verursachen Outdoor-Gegner 20 % mehr Schaden. Laut GameFragger sagen Spieler, dass Tanks auf niedrigen Leveln beim Pullen mehrerer Mobs Probleme bekommen; andere bemerken keinen Unterschied. Dungeons unter Stufe 50 sind vom Schadensplus ausgenommen.",
+     "quellen": [
+      {
+       "name": "GameFragger: Spieler fordern Rücknahme des Hotfix",
+       "url": "https://gamefragger.com/pc/warcraft/wow-forever-players-are-asking-blizzard-to-revert-the-recent-hotfix-that-raised-health-and-enemy-damage-a30270"
+      },
+      {
+       "name": "Blizzard News: Hotfixes 1. Dezember",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Reitkosten: Apprentice 100 g, Journeyman 1.000 g",
+     "unterzeile": "Goldplanung fürs Leveln (Preisstand 17. November)",
+     "text": "Twisted Voxel nennt für Apprentice Riding 100 Gold (90 Gold mit Honored bei der Heimatfraktion) und für Journeyman Riding 1.000 Gold beim Trainer. Alle Klassen-Zauberränge von 1 bis 60 kosten etwa 206 Gold, Dual Specialization 50 Gold. Paladine und Warlocks bekommen seit dem Hotfix vom 25. November Journeyman Riding über ihre Mount-Quests.",
+     "quellen": [
+      {
+       "name": "Twisted Voxel: Gold im ersten Monat (Preisstand 17. November)",
+       "url": "https://twistedvoxel.com/gold-in-wow-forevers-first-month-what-the-auction-house-pays-before-the-first-raids/"
+      },
+      {
+       "name": "Conquest Capped: WoW Forever Patch Notes (Stand 2. Dezember)",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-patch-notes/"
+      }
+     ]
+    },
+    {
+     "titel": "Dungeon-XP: Die Regeln im Überblick",
+     "unterzeile": "Wann Gruppen keine Erfahrung mehr bekommen",
+     "text": "Seit dem Hotfix vom 14. November bekommen Gruppen keine Dungeon-XP für Gegner, wenn das höchste Gruppenmitglied mehr als 12 Level über dem Gegner liegt. Am 8. November wurde die Dungeon-Kill-XP um 50 % erhöht. Zusätzlich sind Resets und Eintritte seit dem 20. November auf 5 pro Stunde begrenzt.",
+     "quellen": [
+      {
+       "name": "Conquest Capped: WoW Forever Patch Notes (Stand 2. Dezember)",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-patch-notes/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "So tickt das Auktionshaus: Regeln, Cut und Black-Market-Deckel",
+     "unterzeile": "Neutrale Häuser sind teurer",
+     "text": "Laut Twisted Voxel teilen sich Region, Ruleset und Fraktion jeweils ein Auktionshaus. Neutrale Häuser nehmen 15 % Cut und das Fünffache der Fraktions-Deposits (Fraktionshaus: 5 %). Die Mindest-Deposit wurde am 17. November von 1 Silber auf 1 Kupfer gesenkt. Der Black-Market-Händler Mister Graphed in Powderfuse Port verkauft Black Lotus, Arcane Crystal, Death Lotus und Fel Crystal für 50 Gold – das deckelt deren Marktpreise. Forever hat keinen WoW Token.\n\nDie Preise stammen von einem einzigen europäischen PvP-Alliance-Auktionshaus am 17. November und sind ein Schnappschuss.",
+     "quellen": [
+      {
+       "name": "Twisted Voxel: Gold im ersten Monat (Preisstand 17. November)",
+       "url": "https://twistedvoxel.com/gold-in-wow-forevers-first-month-what-the-auction-house-pays-before-the-first-raids/"
+      }
+     ]
+    },
+    {
+     "titel": "Wo das Gold herkommt: Farm-Zahlen aus dem ersten Monat",
+     "unterzeile": "Alle Werte stammen von einem Server und sind Schätzungen",
+     "text": "Twisted Voxel nennt als Quellen: Surf Gliders in Tanaris (Level 48–50) rund 42 Gold pro Stunde mit Skinning und Mining, Eulenbestien in den Hinterlands etwa 13 Gold pro Stunde, Devilsaurs in Un'Goro (Level 60) etwa 1 Gold 70 Silber pro Kill mit Skinning, Gruppen-Dungeons auf Level 60 rund 24 Gold pro Stunde und Spieler. Die Scarlet-Monastery-Truhenfarm wurde laut Quelle gehotfixt.",
+     "quellen": [
+      {
+       "name": "Twisted Voxel: Gold im ersten Monat (Preisstand 17. November)",
+       "url": "https://twistedvoxel.com/gold-in-wow-forevers-first-month-what-the-auction-house-pays-before-the-first-raids/"
+      }
+     ]
+    },
+    {
+     "titel": "Welcher Beruf bringt am meisten? Guides widersprechen sich",
+     "unterzeile": "Zwei Gatherer gelten als sicherer Start",
+     "text": "Wowhead und Timesaver empfehlen zum Start zwei Sammelberufe, weil alle Realms am 4. November mit leerem Auktionshaus starteten. Mobalytics sieht Alchemy und Mining vorn, Enchanting als stark für Kraft und Gold; GameLeap rät zu Cooking für den Auktionshaus-Handel, da Well Fed ständig gebraucht wird. Timesaver nennt für den 2. Dezember Levelkosten von 3 g 8 s für Cooking und ab 31 g 29 s für Alchemy (1–300). Einige Anbieter verkaufen Gold-Dienste – die Ranglisten sind Meinungen.",
+     "quellen": [
+      {
+       "name": "GameLeap: Professions & Gold Guide",
+       "url": "https://www.gameleap.com/articles/wow-forever-professions-gold-guide"
+      },
+      {
+       "name": "Wowhead: Profession Pairings by Class",
+       "url": "https://www.wowhead.com/forever/guide/wow-forever-profession-pairings-by-class-35082"
+      },
+      {
+       "name": "Mobalytics: Best Professions",
+       "url": "https://mobalytics.gg/wow-forever/profile/whiter/guides/my-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Natural Flasks: Nur für Hyjal, Alchemy 300 nötig",
+     "unterzeile": "Wichtig für die Raid-Vorbereitung",
+     "text": "Laut Overgear funktionieren die neuen Natural Flasks nur in den Hyjal-Raidzonen, erfordern Level 55 und Alchemy 300, halten 2 Stunden und überleben den Tod. Jede braucht eine Death Lotus. Das ist nur eine Quelle, die selbst Gold-Dienste verkauft – bitte im Spiel prüfen.",
+     "quellen": [
+      {
+       "name": "Overgear: Raid-Vorbereitung (Anbieter von Gold-Diensten)",
+       "url": "https://overgear.com/guides/wow-forever/how-to-prepare-for-raids/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Preise-Auszug (17. Nov., EU PvP Alliance)",
+    "punkte": [
+     "Black Lotus ca. 8 g 46 s (Nov. 10: ca. 40 g)",
+     "Arcanite Bar ca. 57 g 41 s",
+     "Flask of the Titans ca. 30 g",
+     "Greater Fire Protection Potion ca. 97 s",
+     "Thorium Bar unter 19 s"
+    ],
+    "quellen": [
+     {
+      "name": "Twisted Voxel: Gold im ersten Monat (Preisstand 17. November)",
+      "url": "https://twistedvoxel.com/gold-in-wow-forevers-first-month-what-the-auction-house-pays-before-the-first-raids/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Twitch-Zahlen: Vom Launch-Hoch zur Normalität",
+     "unterzeile": "Etwa 44.000 Zuschauer am 1. Dezember",
+     "text": "Zum Launch zählte Streams Charts 1.119.734 Peak-Zuschauer auf Twitch. Inzwischen hat sich das beruhigt: MMOStats meldet für den 1. Dezember 43.823 Live-Zuschauer in 1.232 Streams, einen jüngsten Peak von 59.776 am 30. November und ein Minus von 11 % in der Woche. Die dort genannten rund 580.000 täglichen Spieler sind ein Modellwert (Spanne 310.000 bis 1,5 Mio.), keine Blizzard-Zahl.",
+     "quellen": [
+      {
+       "name": "MMOStats: WoW Forever Player Count (Schätzung)",
+       "url": "https://mmostats.com/game/world-of-warcraft-forever"
+      },
+      {
+       "name": "Icy Veins: Fast 1,12 Mio. Zuschauer auf Twitch",
+       "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-brings-nearly-1-12-million-viewers-to-twitch/"
+      },
+      {
+       "name": "Streams Charts: Launch-Viewership",
+       "url": "https://streamscharts.com/news/world-warcraft-forever-launch-viewership"
+      }
+     ]
+    },
+    {
+     "titel": "Race to World First: Tracker steht, Teilnehmer unklar",
+     "unterzeile": "Die Zahlen kommen erst mit dem Raid-Start",
+     "text": "PullCount will ab dem 9. Dezember Gilden-Fortschritt, Pull-Counts und Boss-Reihenfolge live zeigen. Wer teilnimmt, nennt die Seite nicht; auch Regeln oder Dauer des Rennens fehlen. Bei festen Raidgrößen und ohne Flex ist die Rekrutierung von 20 und 40 Spielern ein organisatorischer Faktor – das ist unsere Einordnung, keine Quellenaussage.",
+     "quellen": [
+      {
+       "name": "PullCount: Race to World First",
+       "url": "https://www.pullcount.gg/blog/wow-forever-race-to-world-first"
+      }
+     ]
+    },
+    {
+     "titel": "Stimmung: Zwischen „RIP casuals“ und „längst überfällig“",
+     "unterzeile": "Das Forum ist gespalten",
+     "text": "GamesRadar zitiert die Reaktion „RIP casuals“ auf den Hotfix. GameFragger berichtet auch von Zustimmung: Ein Spieler sagt, die Weltmobs müssten gefährlicher sein. MMO.Net spricht von „Cracks in Blizzard's reboot“. Die Quellen zeigen Stimmungsbilder, keine Umfragen.",
+     "quellen": [
+      {
+       "name": "GamesRadar: „RIP casuals“",
+       "url": "https://www.gamesradar.com/games/world-of-warcraft/blizzard-tries-to-fix-world-of-warcraft-forever-pvp-with-health-and-damage-buffs-ends-up-deeply-affecting-low-level-pve-players-instead-rip-casuals/"
+      },
+      {
+       "name": "GameFragger: Spieler fordern Rücknahme des Hotfix",
+       "url": "https://gamefragger.com/pc/warcraft/wow-forever-players-are-asking-blizzard-to-revert-the-recent-hotfix-that-raised-health-and-enemy-damage-a30270"
+      },
+      {
+       "name": "MMO.Net: Dezember-Hotfix zeigt Risse",
+       "url": "https://mmo.net/2026/12/02/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot/"
+      }
+     ]
+    },
+    {
+     "titel": "Reputations-Sperre in Barrow Deeps: Ja oder Nein?",
+     "unterzeile": "Reaktionen aus der Community",
+     "text": "Output Lag zufolge sind die Meinungen geteilt: Für manche ist die Watchers-Reputation künstliches Padding, andere sehen sie in einer Reihe mit Molten Cores Rep-Gating. Blizzard hat noch nicht gesagt, wie schnell sich die Reputation aufbaut.",
+     "quellen": [
+      {
+       "name": "Output Lag: Barrow Deeps und Onyxia",
+       "url": "https://outputlag.com/news/wow-forevers-barrow-deeps-hides-its-last-three-bosses-behind-a-watchers-reputation-grind-and-onyxia-returns-unchanged/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Zahlen",
+    "punkte": [
+     "Launch-Peak Twitch: 1.119.734 (Streams Charts)",
+     "1. Dez.: 43.823 Zuschauer (MMOStats)",
+     "Tagesspieler: ca. 580.000 (Modellschätzung)"
+    ],
+    "quellen": [
+     {
+      "name": "MMOStats: WoW Forever Player Count (Schätzung)",
+      "url": "https://mmostats.com/game/world-of-warcraft-forever"
+     },
+     {
+      "name": "Icy Veins: Fast 1,12 Mio. Zuschauer auf Twitch",
+      "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-brings-nearly-1-12-million-viewers-to-twitch/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Onyxia-Attunement: Was alle Guides gemeinsam haben",
+     "unterzeile": "Drakefire Amulet in die Tasche – nicht account-weit",
+     "text": "Jeder Raider braucht das Drakefire Amulet im Inventar (nicht angelegt), es ist nicht account-weit. Alliance starten laut Guides mit „Dragonkin Menace“ bei Helendis Riverhorn in den Burning Steppes, Horde mit „Warlord's Command“ bei Warlord Goretooth; beide Ketten enden mit dem Kill von General Drakkisath in der Upper Blackrock Spire. Bei der Zahl der Schritte und dem Horde-Startpunkt widersprechen sich die Fan-Seiten – im Questlog prüfen.",
+     "quellen": [
+      {
+       "name": "Zockify: Onyxia Attunement",
+       "url": "https://www.zockify.com/forever/raids/onyxia-attunement/"
+      },
+      {
+       "name": "Bald.gg: Onyxia Attunement Guide",
+       "url": "https://bald.gg/wow-forever/blog/wow-forever-onyxia-attunement-guide"
+      },
+      {
+       "name": "MMONerds: Onyxia Attunement Guide",
+       "url": "https://mmonerds.com/guides/wow-forever-onyxia-attunement-guide/"
+      }
+     ]
+    },
+    {
+     "titel": "Darkmoon Faire ab 7. Dezember in Mulgore",
+     "unterzeile": "Ticket-Tipps und ein Mageweave-Bag",
+     "text": "Die Faire zieht am 7. Dezember nach Mulgore (Fuß von Thunder Bluff). Sayge gibt einen 2-Stunden-Buff. Conquest Capped weist darauf hin, dass Schneider seit dem 11. November eine 14-Slot-Red-Mageweave-Bag aus 5 Bolts Mageweave herstellen können – vor dem Ticket-Einsatz Preis prüfen. In den Forever-Raids sollen World Buffs nicht aktiv sein. Ein Enddatum nennen die Quellen unterschiedlich (13. oder 14. Dezember).",
+     "quellen": [
+      {
+       "name": "Mein-MMO: Darkmoon Faire in WoW Forever",
+       "url": "https://mein-mmo.de/en/wow-forever-darkmoon-faire-all-about-dates-rewards-duration-and-more,1595635/"
+      },
+      {
+       "name": "Conquest Capped: Darkmoon-Faire-Guide",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-darkmoon-faire/"
+      }
+     ]
+    },
+    {
+     "titel": "PvP-Ränge: Was Blizzard erklärt",
+     "unterzeile": "14 Ränge, wöchentliches Limit",
+     "text": "Honor ist Währung, Rank Points bringen den Rang. Ränge gehen bis High Warlord/Grand Marshal, Rank Points haben ein Wochenlimit. Honor kauft ein blaues und ein episches Set; für das Upgrade braucht es ein Emboldened Seal mit Rangvoraussetzung. Rang 14 verlangt laut Icy Veins insgesamt 24.750 Rank Points.",
+     "quellen": [
+      {
+       "name": "Blizzard News: How PvP Progression Works",
+       "url": "https://news.blizzard.com/en-us/article/24303316/pvp"
+      },
+      {
+       "name": "Icy Veins: Ranks, Honor, Rewards",
+       "url": "https://www.icy-veins.com/wow-forever/news/ranks-honor-rewards-how-revamped-pvp-works-in-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Raid-Einkaufsliste: Drei Stunden Pull-Zeit",
+     "unterzeile": "Faustformel zweier Guides",
+     "text": "MMOExp rechnet für drei Stunden mit 12 Portionen 15-Minuten-Food, 6 Elixieren à 30 Minuten und bei Bedarf 2 Zwei-Stunden-Flasks; Tanks sollen Elixir of the Phalanx, Savory Turtle Stew und Major Healing Potion einplanen. Beide Guides stammen von Anbietern von Gold-Diensten.",
+     "quellen": [
+      {
+       "name": "MMOExp: Raid-Prep-Guide (Anbieter von Gold-Diensten)",
+       "url": "https://www.mmoexp.com/News/wow-forever-raid-prep-guide-hyjal-onyxia-before-dec-9.html"
+      },
+      {
+       "name": "Overgear: Raid-Vorbereitung (Anbieter von Gold-Diensten)",
+       "url": "https://overgear.com/guides/wow-forever/how-to-prepare-for-raids/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Greenfield zu den Beförderungen: „High fives all around“",
+     "unterzeile": "Forever-Lead unterstützt Hazzikostas und Longdale",
+     "text": "Nach der Bekanntgabe, dass Ion Hazzikostas Executive Producer von World of Warcraft wird und Holly Longdale die Leitung von „Franchise Development & Strategic Ventures“ übernimmt, äußerte sich Forever-Lead Josh Greenfield zustimmend. MassivelyOP titelt mit dem Zitat „High fives all around“. Die Seite war uns nicht abrufbar, wir stützen uns auf Überschrift und Suchzusammenfassung.",
+     "quellen": [
+      {
+       "name": "MassivelyOP: Forever-Lead „High fives all around“",
+       "url": "https://massivelyop.com/2026/12/02/wow-forever-lead-says-hes-excited-about-blizzard-promotions-high-fives-all-around/"
+      },
+      {
+       "name": "MassivelyOP: Longdale und Hazzikostas in neuen Rollen",
+       "url": "https://massivelyop.com/2026/12/01/world-of-warcraft-promotes-holly-longdale-and-ion-hazzikostas-to-new-roles/"
+      },
+      {
+       "name": "Icy Veins: Hazzikostas übernimmt EP-Rolle",
+       "url": "https://www.icy-veins.com/blizzard/news/hazzikostas-takes-over-ep-role-for-warcraft-longdale-in-new-role-at-blizzard/"
+      }
+     ]
+    },
+    {
+     "titel": "BlizzCon-Interview: Forever als dritte Säule",
+     "unterzeile": "„Grow the audience, not to fracture it“",
+     "text": "Hazzikostas sagte laut GamesRadar: „Our hope is to grow the audience, not to fracture it.“ Forever sei als dritte Säule neben Retail und Classic gedacht. Ein Steam- oder Konsolen-Release von World of Warcraft sei derzeit nicht geplant. Im Warcraft-Tavern-Interview vom 14. September betonte er außerdem das gemeinsame Abo für Forever und Modern WoW.",
+     "quellen": [
+      {
+       "name": "GamesRadar: „grow the audience, not to fracture it“",
+       "url": "https://www.gamesradar.com/games/world-of-warcraft/as-blizzard-launches-yet-another-version-of-world-of-warcraft-lead-says-our-hope-is-to-grow-the-audience-not-to-fracture-it/"
+      },
+      {
+       "name": "Warcraft Tavern: Ion & Holly Interview (BlizzCon 2026)",
+       "url": "https://www.warcrafttavern.com/forever/news/ion-holly-interview-blizzcon-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Blizzard zum Hotfix: „Larger strategy“ gegen PvP-Burst",
+     "unterzeile": "Offizielle Begründung",
+     "text": "Blizzard nennt die Stamina- und Consumable-Änderungen „a part of a larger strategy to address PvP balance concerns, specifically the quick lethality of burst damage“. Man erwarte weitere PvP-Balance-Änderungen und beobachte PvP genau. Zu Rollback-Forderungen gab es bis Mittwoch laut GameFragger keine Antwort.",
+     "quellen": [
+      {
+       "name": "Blizzard News: Hotfixes 1. Dezember",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026"
+      },
+      {
+       "name": "GameFragger: Spieler fordern Rücknahme des Hotfix",
+       "url": "https://gamefragger.com/pc/warcraft/wow-forever-players-are-asking-blizzard-to-revert-the-recent-hotfix-that-raised-health-and-enemy-damage-a30270"
+      }
+     ]
+    },
+    {
+     "titel": "Comic „Al'Aketh Rising“: Constable Aonda ermittelt",
+     "unterzeile": "Blizzard verweist auf PDF und Lesung",
+     "text": "Der Motion Comic folgt Constable Aonda der Skyborne bei Ermittlungen in einer streng kontrollierten Siedlung. Text von Robert Brooks, Art und Cover von Stefano Porcu, Colors von Mauro Gulma; eine Lesung spricht Sam Slade, der Constable Aonda vertont. Es gibt ein PDF zum Download.",
+     "quellen": [
+      {
+       "name": "Blizzard News: Al'Aketh Rising",
+       "url": "https://news.blizzard.com/en-us/article/24317680/dont-miss-the-world-of-warcraft-forever-comic-al-aketh-rising"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Noch sechs Tage: Raids öffnen am 9. Dezember",
+     "unterzeile": "Die Uhrzeit ist offen",
+     "text": "Hyjal Summit, Barrow Deeps und Onyxia's Lair öffnen am 9. Dezember. Eine genaue Uhrzeit nennen die ausgewerteten Quellen nicht; AllThings.how schreibt, ein koreanischer Hinweis spreche vom 10. Dezember, was für Europa die Nacht auf den 10. bedeuten könne. Das ist ungesichert. Bis dahin: Attunement für Onyxia, Consumables bunkern, Roster klären.",
+     "quellen": [
+      {
+       "name": "Blizzard News: Raid Overview (Orte, Größen, Attunement)",
+       "url": "https://news.blizzard.com/en-us/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement"
+      },
+      {
+       "name": "AllThings.how: Hyjal Summit",
+       "url": "https://allthings.how/wow-forever-hyjal-summit/"
+      }
+     ]
+    },
+    {
+     "titel": "Darkmoon Faire: 7. bis 13./14. Dezember",
+     "unterzeile": "Mulgore",
+     "text": "Montag, 7. Dezember, zieht die Darkmoon Faire nach Mulgore; die Dauer geben Quellen mit sieben bis acht Tagen an. Der In-Game-Kalender klärt das Enddatum.",
+     "quellen": [
+      {
+       "name": "Mein-MMO: Darkmoon Faire in WoW Forever",
+       "url": "https://mein-mmo.de/en/wow-forever-darkmoon-faire-all-about-dates-rewards-duration-and-more,1595635/"
+      },
+      {
+       "name": "Conquest Capped: Darkmoon-Faire-Guide",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-darkmoon-faire/"
+      }
+     ]
+    },
+    {
+     "titel": "Dienstags-Hotfixes: Der Rhythmus vor dem Raid-Start",
+     "unterzeile": "Der 8. Dezember ist ein Dienstag",
+     "text": "Der große Hotfix kam am Dienstag, 1. Dezember; laut Conquest Capped sind weitere Klassen-Anpassungen für spätere Dienstage geplant. Falls Blizzard den Rhythmus beibehält, könnte am 8. Dezember eine weitere Runde mit PvP-Anpassungen kommen – das ist eine Einordnung, keine Ankündigung.",
+     "quellen": [
+      {
+       "name": "Conquest Capped: WoW Forever Patch Notes (Stand 2. Dezember)",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-patch-notes/"
+      },
+      {
+       "name": "Blizzard News: Hotfixes 1. Dezember",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026"
+      }
+     ]
+    },
+    {
+     "titel": "The Game Awards am 10. Dezember",
+     "unterzeile": "Forever-Nominierung nicht belegt",
+     "text": "Dexerto nennt den 10. Dezember als Termin der Game Awards 2026. Auf der Wowhead-Seite taucht eine Überschrift „WoW: Forever Nominated for Players' Voice Award“ auf; Details oder die Kategorie bestätigten unsere Suchergebnisse nicht.",
+     "quellen": [
+      {
+       "name": "Dexerto: The Game Awards 2026 Nominees",
+       "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
+      },
+      {
+       "name": "Wowhead: Forever News",
+       "url": "https://www.wowhead.com/forever/news"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kalender",
+    "punkte": [
+     "Do 3. Dez.: heute",
+     "Mo 7. Dez.: Darkmoon Faire Mulgore",
+     "Di 8. Dez.: möglicher Hotfix-Dienstag (nicht angekündigt)",
+     "Mi 9. Dez.: Raids öffnen",
+     "Do 10. Dez.: The Game Awards"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard News: Raid Overview (Orte, Größen, Attunement)",
+      "url": "https://news.blizzard.com/en-us/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement"
+     },
+     {
+      "name": "Mein-MMO: Darkmoon Faire in WoW Forever",
+      "url": "https://mein-mmo.de/en/wow-forever-darkmoon-faire-all-about-dates-rewards-duration-and-more,1595635/"
+     },
+     {
+      "name": "Dexerto: The Game Awards 2026 Nominees",
+      "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Sayge-Buff und Tickets planen",
+  "text": "Die Darkmoon Faire kommt am Montag nach Mulgore. Mach dir eine kurze Liste, was du für Tickets abgeben willst, und vergleiche die Preise im Auktionshaus, bevor du Tickets ausgibst – das ist ein eigener Tipp, keine Quellenaussage."
+ }
+}
