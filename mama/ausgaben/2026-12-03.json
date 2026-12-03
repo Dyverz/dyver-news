@@ -1,0 +1,672 @@
+{
+  "gruss": "Guten Morgen! Heute ist Donnerstag, der 3. Dezember. Draußen wird es frostig. Zieh dir Mütze und Schal an. Drinnen warten Kerze, Tee und ein paar nette Nachrichten.",
+  "aufmacher": {
+    "rubrik": "Wetter und Advent",
+    "titel": "Frostige Tage und warme Weihnachtsmärkte",
+    "unterzeile": "Am Wochenende wird es kalt und stellenweise glatt – in Mülheim lockt der Markt am Schloss Broich",
+    "text": "Die nächsten Tage werden kalt. Nach Berichten, die sich auf den Deutschen Wetterdienst berufen, kann es in Nordrhein-Westfalen am Wochenende bis zu minus sechs Grad geben. In der Mitte und im Osten des Landes kann es stellenweise glatt werden. Schnee im Flachland ist dagegen eher unwahrscheinlich. Für Mittwoch, den 9. Dezember, wird Regen mit Glatteisgefahr erwartet.\n\nDa tut ein Besuch auf dem Weihnachtsmarkt gut. Am Samstag und Sonntag öffnet die Broicher Schlossweihnacht am Schloss Broich. Samstags ist von 13 bis 22 Uhr geöffnet, sonntags von 11 bis 20 Uhr.\n\nZieh dich warm an und geh langsam. Gerade bei Frost sind feste Schuhe mit gutem Profil wichtig. So kommst du sicher zum Glühwein und wieder nach Hause.",
+    "quellen": [
+      {
+        "name": "t-online: Eisregen und Frost in Köln und NRW",
+        "url": "https://koeln.t-online.de/region/koeln/id_101557220/wetter-koeln-und-nrw-gefaehrlicher-eisregen-dann-nur-noch-6-grad.html"
+      },
+      {
+        "name": "Berliner Zeitung: Kältesee im Osten",
+        "url": "https://www.berliner-zeitung.de/article/fast-minus-46-grad-riesiger-kaeltesee-im-osten-jetzt-entscheidet-sich-ob-er-uns-vor-weihnachten-erreicht-10660203"
+      },
+      {
+        "name": "Stadt Mülheim: Weihnachtsmärkte",
+        "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Ruhrpreis für eine Chemikerin und ein Theater-Team",
+          "unterzeile": "Serena DeBeer und das Kollektiv Subbotnik wurden geehrt",
+          "text": "Der Ruhrpreis für Kunst und Wissenschaft 2026 ist vergeben. Er ging an die Chemikerin Prof. Dr. Serena DeBeer und an das Theaterkollektiv Subbotnik.\n\nOberbürgermeister Marc Buchholz hat die Preise überreicht. Der Preis ehrt Menschen, die in Kunst und Wissenschaft etwas Besonderes leisten.\n\nSo zeigt Mülheim, dass hier kluge und kreative Köpfe zu Hause sind.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Verleihung Ruhrpreis 2026",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        },
+        {
+          "titel": "Lokalrunde: Heute ziehen Gäste von Kneipe zu Kneipe",
+          "unterzeile": "Die dritte und letzte Runde des Jahres",
+          "text": "Heute Abend startet die dritte und letzte „Lokalrunde“ in diesem Jahr. Dabei ziehen Gäste durch Restaurants und Bars im Wallviertel und in der Altstadt. Die Gastronomen der Stadt veranstalten das gemeinsam.\n\nWer gern Neues probiert, kann so mehrere Lokale an einem Abend kennenlernen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Schön hier! – Lokalrunde",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        },
+        {
+          "titel": "Orange your City: Mülheim setzt ein Zeichen",
+          "unterzeile": "Aktionsmonat gegen Gewalt an Frauen",
+          "text": "Im November gab es in Mülheim einen Aktionsmonat gegen Gewalt an Frauen. Dazu gehörten mehrere Veranstaltungen. Auch ein Fachtag des Runden Tisches gegen häusliche Gewalt war dabei.\n\nAm 25. November machte die Stadt bei der UN-Aktion „Orange your City“ mit. Wer Hilfe braucht, findet sie bei den Beratungsstellen der Stadt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktionsmonat gegen Gewalt an Frauen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        },
+        {
+          "titel": "Das Stadtmagazin KULT im Dezember",
+          "unterzeile": "Neue Ausgabe zum Lesen am Bildschirm",
+          "text": "Die Dezember-Ausgabe von „KULT“ ist erschienen. Das ist das Online-Stadtmagazin von Mülheim. Dort findest du Tipps für Veranstaltungen und Neuigkeiten aus der Stadt. Du liest es bequem am Computer oder Handy.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: KULT – Das Online-Stadtmagazin",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Broicher Schlossweihnacht: Markt wie früher",
+          "unterzeile": "Drei Wochenenden am Schloss Broich",
+          "text": "Am Schloss Broich und im MüGa-Park gibt es die Broicher Schlossweihnacht. Sie ist ein Markt in besonderer Stimmung. Los geht es an diesem Wochenende, am 5. und 6. Dezember.\n\nWeitere Termine sind der 12. und 13. sowie der 19. und 20. Dezember. Samstags ist von 13 bis 22 Uhr geöffnet. Sonntags ist von 11 bis 20 Uhr geöffnet.\n\nDie Stadt empfiehlt: Schau vor dem Besuch noch einmal nach den aktuellen Zeiten.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            },
+            {
+              "name": "Eventkalender Mülheim",
+              "url": "https://www.mein-muelheim.de/event-kultur/events"
+            }
+          ]
+        },
+        {
+          "titel": "Nikolausfahrten auf der Ruhr",
+          "unterzeile": "Mit der Weißen Flotte durch den Advent",
+          "text": "Die Weiße Flotte fährt in diesen Tagen zu Nikolaus. Die Termine laut Stadt: Freitag, 4. Dezember, von 17 bis 19 Uhr. Samstag, 5. Dezember, von 17 bis 19 Uhr. Sonntag, 6. Dezember, gibt es morgens von 10 bis 13 Uhr eine Frühstücksfahrt. Am Nachmittag fährt das Schiff von 16 bis 18 Uhr.\n\nPreise stehen auf der Seite der Weißen Flotte.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            }
+          ]
+        },
+        {
+          "titel": "Der Weihnachtstreff vor dem FORUM",
+          "unterzeile": "Jeden Tag geöffnet, bis zum 23. Dezember",
+          "text": "Der Mülheimer Weihnachtstreff steht auf dem Kurt-Schumacher-Platz vor dem FORUM. Er ist noch bis zum 23. Dezember offen. Jeden Tag kannst du von 11 bis 20 Uhr vorbeikommen. Das ist praktisch, wenn du nach dem Einkaufen noch eine warme Tasse trinken möchtest.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            }
+          ]
+        },
+        {
+          "titel": "Bilder von Marc, Macke und Jawlensky im Kunstmuseum",
+          "unterzeile": "Die Sammlung Karl und Maria Ziegler, Teil 2",
+          "text": "Im Kunstmuseum am Synagogenplatz steht im Veranstaltungskalender die Ausstellung „Im Garten der Kunst“. Sie zeigt Werke von Marc, Macke, Heckel und Jawlensky aus der Sammlung von Karl und Maria Ziegler. Es ist der zweite Teil der Schau.\n\nEin Besuch im warmen Museum passt gut zu kalten Tagen.",
+          "quellen": [
+            {
+              "name": "Eventkalender Mülheim",
+              "url": "https://www.mein-muelheim.de/event-kultur/events"
+            }
+          ]
+        },
+        {
+          "titel": "Rock-Musik mit Orchester in der Stadthalle",
+          "unterzeile": "Prime Orchestra am 14. Dezember",
+          "text": "Am Montag, 14. Dezember, kommt das Prime Orchestra mit einer „Rock Symphonic Show“ in die Stadthalle. Beginn ist um 20 Uhr. So eine Show verbindet bekannte Rockmusik mit Orchesterklang. Das ist vielleicht ein schönes Geschenk für Musikfreunde.",
+          "quellen": [
+            {
+              "name": "Konzerte in Mülheim (mvp.de)",
+              "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/konzerte/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Täglich bis 23.12., 11–20 Uhr: Weihnachtstreff am FORUM",
+          "Bis 13.12.: Adventsmarkt in der Altstadt (montags zu, Sa 14–21 Uhr, So 14–20 Uhr)",
+          "Fr 4.12., 17 Uhr: Nikolausfahrt der Weißen Flotte",
+          "Sa/So 5./6.12.: Broicher Schlossweihnacht",
+          "So 13.12., 17 Uhr: Baltic Sea Philharmonic, Stadthalle",
+          "Mo 14.12., 20 Uhr: Prime Orchestra, Stadthalle"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Weihnachtsmärkte",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+          },
+          {
+            "name": "Reservix: Baltic Sea Philharmonic",
+            "url": "https://muelheim-theater-konzertbuero.reservix.de/tickets-baltic-sea-philharmonic-in-muelheim-stadthalle-theatersaal-am-13-12-2026/e2517443"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Die Innenminister beraten in Hamburg",
+          "unterzeile": "Drei Tage Treffen zur Sicherheit im Land",
+          "text": "In Hamburg treffen sich seit gestern die Innenminister der Länder. Die Tagung dauert drei Tage. Den Vorsitz hat Andy Grote von der SPD. Es sind mehr als 80 Vorlagen zu besprechen.\n\nEs geht zum Beispiel um den Schutz vor Drohnen und vor Angriffen auf wichtige Einrichtungen. Auch ein mögliches Böllerverbot steht auf der Tagesordnung.\n\nBeschlüsse gibt es noch nicht. Wir berichten, sobald die Ergebnisse da sind.",
+          "quellen": [
+            {
+              "name": "Handelsblatt: Ministerkonferenz in Hamburg",
+              "url": "https://www.handelsblatt.com/politik/deutschland/ministerkonferenz-in-hamburg-innenminister-beraten-zu-sabotage-und-obdachlosen-aus-der-eu/100274312.html"
+            },
+            {
+              "name": "Yahoo Nachrichten: Innenminister beraten in Hamburg",
+              "url": "https://de.nachrichten.yahoo.com/innenminister-beraten-hamburg-%C3%BC-angespannte-030913837.html"
+            },
+            {
+              "name": "ZDFheute Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Angela Merkel wünscht sich mehr Gespräche",
+          "unterzeile": "Die frühere Kanzlerin zum Krieg in der Ukraine",
+          "text": "Die frühere Kanzlerin Angela Merkel hat sich zum Krieg in der Ukraine geäußert. Sie wünscht sich, dass Europa bei den Friedensgesprächen mehr mitredet. Man dürfe das nicht allein den USA überlassen. Das sagte sie bei einer Veranstaltung des „Tagesspiegel“ in Berlin.\n\nSchutz und Abschreckung seien weiter wichtig. Aber Kriege würden selten ganz ohne Gespräche enden.",
+          "quellen": [
+            {
+              "name": "Handelsblatt: Merkel für mehr europäische Diplomatie",
+              "url": "https://www.handelsblatt.com/politik/deutschland/sicherheit-merkel-fuer-mehr-europaeische-diplomatie-zu-ukraine-krieg/100274584.html"
+            },
+            {
+              "name": "ZDFheute Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Klingbeil fragt: Wie sieht Deutschland 2035 aus?",
+          "unterzeile": "Eine Ideen-Runde des Vizekanzlers",
+          "text": "Vizekanzler Lars Klingbeil von der SPD startet die Initiative „Deutschland 2035“. Er möchte darüber sprechen, wie das Land in zehn Jahren aussehen kann. Es geht um neue Ideen für mehr Wirtschaftskraft und für eine gerechte Verteilung des Wohlstands.\n\nEr grenzt sich dabei von alten Ideen ab. Manche in seiner Partei dürften das kritisch sehen, berichtet die Nachrichtenagentur dpa.",
+          "quellen": [
+            {
+              "name": "Der Patriot (dpa): Klingbeil distanziert sich",
+              "url": "https://www.derpatriot.de/detail/klingbeil-distanziert-sich-von-sozialromantischen-ideen.html"
+            },
+            {
+              "name": "ZDFheute Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Frost und Glätte: Vorsicht auf den Wegen",
+          "unterzeile": "Kaum Schnee, aber Eisgefahr",
+          "text": "Die Wetterberichte melden für die nächsten Tage Frost. Am Freitag bleibt es vielerorts neblig und trüb. Die Höchstwerte liegen zwischen null und sieben Grad. In der Mitte und im Osten kann es stellenweise glatt sein.\n\nSchnee im Flachland ist eher unwahrscheinlich. Für Mittwoch, den 9. Dezember, wird Regen mit Glatteis erwartet. Geh also lieber langsam und mit festen Schuhen.",
+          "quellen": [
+            {
+              "name": "Berliner Zeitung: Kältesee im Osten",
+              "url": "https://www.berliner-zeitung.de/article/fast-minus-46-grad-riesiger-kaeltesee-im-osten-jetzt-entscheidet-sich-ob-er-uns-vor-weihnachten-erreicht-10660203"
+            },
+            {
+              "name": "t-online: Eisregen und Frost",
+              "url": "https://koeln.t-online.de/region/koeln/id_101557220/wetter-koeln-und-nrw-gefaehrlicher-eisregen-dann-nur-noch-6-grad.html"
+            }
+          ]
+        },
+        {
+          "titel": "Riester-Verträge: Neuabschluss nur noch bis Jahresende",
+          "unterzeile": "Danach kommt das Altersvorsorgedepot",
+          "text": "Wer noch einen neuen Riester-Vertrag abschließen möchte, hat dafür laut t-online nur noch bis zum 31. Dezember 2026 Zeit. Ab 2027 gibt es ein neues Altersvorsorgedepot. Dafür muss man mindestens 120 Euro im Jahr einzahlen, um Zulagen zu bekommen.\n\nHast du schon einen Riester-Vertrag, musst du nach diesen Angaben nichts tun. Bei Fragen hilft die Verbraucherzentrale.",
+          "quellen": [
+            {
+              "name": "t-online: Änderungen im Dezember 2026",
+              "url": "https://t-online.de/finanzen/aktuelles/verbraucher/id_101544302/aenderungen-im-dezember-2026-die-neuerungen-auf-einen-blick.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Bis zu 25.000 kleine Mitbewohner im Weihnachtsbaum",
+          "unterzeile": "Meist harmlos, aber gut zu wissen",
+          "text": "Ein frisch gekaufter Tannenbaum bringt manchmal Gäste mit. In manchen Bäumen wurden bis zu 25.000 kleine Tiere gefunden, etwa Läuse, Spinnen oder Zecken. Das berichtet unter anderem „ludwigshafen24“. Meist sind sie harmlos.\n\nTipp: Lass den Baum vor dem Aufstellen ein bis zwei Tage an einem kühlen Ort stehen.",
+          "quellen": [
+            {
+              "name": "ludwigshafen24: Tiere im Weihnachtsbaum",
+              "url": "https://www.ludwigshafen24.de/ratgeber/tiere-im-weihnachtsbaum-meist-harmlos-laeuse-spinnen-zecken-94612763.html"
+            },
+            {
+              "name": "Yahoo Nachrichten: Krabbel-Alarm am Weihnachtsbaum",
+              "url": "https://de.nachrichten.yahoo.com/krabbel-alarm-weihnachtsbaum-25-000-154431240.html"
+            }
+          ]
+        },
+        {
+          "titel": "Kein Tier unterm Weihnachtsbaum",
+          "unterzeile": "Tierschutzzentrum Dortmund pausiert die Vermittlung",
+          "text": "Ein Tier ist kein Geschenk, das man schnell auspackt. Das Tierschutzzentrum Dortmund vermittelt vom 18. Dezember bis zum 2. Januar keine Tiere. So soll niemand ein Tier aus einer Weihnachtslaune heraus mitnehmen.\n\nDie Idee ist schön: Ein Tier braucht Zeit, Ruhe und ein langes Zuhause.",
+          "quellen": [
+            {
+              "name": "Stadt Dortmund: Vermittlungsstopp",
+              "url": "https://www.dortmund.de/newsroom/presse-mitteilungen/kein-tier-unterm-weihnachtsbaum-tierschutzzentrum-stoppt-vermittlung-ab-mitte-dezember.html"
+            }
+          ]
+        },
+        {
+          "titel": "Earthshot Prize: Fünf Ideen für unsere Erde",
+          "unterzeile": "Eine Million Pfund für jeden Gewinner",
+          "text": "In Mumbai wurden am 17. November die Gewinner des Earthshot Prize 2026 bekannt gegeben. Zum ersten Mal fand die Feier in Indien statt. Fünf Projekte bekamen je eine Million Pfund.\n\nGewonnen haben Bhutan für den Naturschutz, das indische Projekt Mahindra Last Mile Mobility für saubere Luft, der Niue Ocean Wide Trust für die Meere, PFAS-Free France gegen Müll und Ørsted für das Klima.",
+          "quellen": [
+            {
+              "name": "Earthshot Prize: Winners 2026",
+              "url": "https://earthshotprize.org/winners-finalists/2026/"
+            },
+            {
+              "name": "News for Kids: Earthshot Prize Announces 2026 Winners",
+              "url": "https://newsforkids.net/articles/2026/11/26/earthshot-prize-announces-2026-winners/"
+            }
+          ]
+        },
+        {
+          "titel": "Bootsunglück vor Mauretanien",
+          "unterzeile": "Die Zahl der Toten ist gestiegen",
+          "text": "Vor Mauretanien ist ein Boot verunglückt. Nach Angaben der Meldung waren 395 Menschen an Bord. Es gelten 171 als überlebend. Die Zahl der mutmaßlichen Todesopfer stieg auf 224. Das ist eine traurige Nachricht.",
+          "quellen": [
+            {
+              "name": "ZDFheute Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Paderborn schlägt Schalke 8:1",
+          "unterzeile": "Der höchste Bundesliga-Sieg der Vereinsgeschichte",
+          "text": "Das war ein Schützenfest. Der SC Paderborn hat am 11. Spieltag den FC Schalke 04 mit 8:1 besiegt. Für Paderborn ist das der höchste Bundesliga-Sieg der Vereinsgeschichte.\n\nFür Schalke ist es eine schwere Zeit. Die Mannschaft steht mit 7 Punkten ganz unten in der Tabelle. Am Sonntag wartet das Spiel gegen Borussia Dortmund.",
+          "quellen": [
+            {
+              "name": "sport.news.am: Matchday 11 results",
+              "url": "https://sport.news.am/eng/news/170571/bundesliga-matchday-11-results-and-standings.html"
+            },
+            {
+              "name": "sport.de: Tops und Flops",
+              "url": "https://www.sport.de/news/ne17492312/tops-und-flops-vom-11-spieltag-der-bundesliga/"
+            },
+            {
+              "name": "Sportschau: Tabelle",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+            }
+          ]
+        },
+        {
+          "titel": "Dortmund verliert, bleibt aber vorn",
+          "unterzeile": "Leverkusen gewinnt 2:1",
+          "text": "Borussia Dortmund hat sein erstes Saisonspiel verloren. Gegen Bayer Leverkusen hieß es am Ende 1:2. Trotzdem steht der BVB mit 24 Punkten weiter an der Spitze.\n\nDahinter wird es eng. Bayern und Freiburg haben 23 Punkte, Leipzig und Leverkusen 22.",
+          "quellen": [
+            {
+              "name": "sport.news.am: Matchday 11 results",
+              "url": "https://sport.news.am/eng/news/170571/bundesliga-matchday-11-results-and-standings.html"
+            },
+            {
+              "name": "Sportschau: Tabelle",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+            }
+          ]
+        },
+        {
+          "titel": "Bayern holt beim HSV nur ein 0:0",
+          "unterzeile": "Rote Karte für Joshua Kimmich",
+          "text": "Der FC Bayern hat beim Hamburger SV nicht über ein 0:0 hinausgeholt. Laut Berichten sah Joshua Kimmich noch vor der Pause die Rote Karte. Der Rekordmeister spielte also lange nur zu zehnt. Heute Abend wartet das nächste Spiel.",
+          "quellen": [
+            {
+              "name": "sport.news.am: Matchday 11 results",
+              "url": "https://sport.news.am/eng/news/170571/bundesliga-matchday-11-results-and-standings.html"
+            },
+            {
+              "name": "sport.de: Tops und Flops",
+              "url": "https://www.sport.de/news/ne17492312/tops-und-flops-vom-11-spieltag-der-bundesliga/"
+            }
+          ]
+        },
+        {
+          "titel": "Hoffenheim verliert 0:4 gegen Augsburg",
+          "unterzeile": "Köln gewinnt 5:0 in Elversberg",
+          "text": "Die TSG Hoffenheim hat zu Hause 0:4 gegen den FC Augsburg verloren. Hoffenheim steht mit 12 Punkten auf Platz 15. Der 1. FC Köln gewann dagegen mit 5:0 gegen Elversberg.\n\nUnentschieden gab es zwischen Bremen und Gladbach (3:3), Stuttgart und Frankfurt (2:2) sowie Freiburg und Leipzig (2:2).",
+          "quellen": [
+            {
+              "name": "sport.news.am: Matchday 11 results",
+              "url": "https://sport.news.am/eng/news/170571/bundesliga-matchday-11-results-and-standings.html"
+            },
+            {
+              "name": "Sportschau: Tabelle",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+            }
+          ]
+        },
+        {
+          "titel": "Der 12. Spieltag beginnt morgen",
+          "unterzeile": "Bayern gegen Paderborn, Schalke gegen Dortmund",
+          "text": "Am Freitag um 20:30 Uhr spielt Bayern gegen Paderborn. Am Samstag um 15:30 Uhr gibt es unter anderem Leverkusen gegen Gladbach und Leipzig gegen Mainz. Um 18:30 Uhr spielt Frankfurt gegen Bremen. Sonntag um 15:30 Uhr trifft Schalke auf Dortmund.",
+          "quellen": [
+            {
+              "name": "Sportschau: Spiele und Ergebnisse",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/spiele-und-ergebnisse"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Tabellenspitze (nach 11 Spielen)",
+        "punkte": [
+          "1. Dortmund 24 Punkte",
+          "2. Bayern 23",
+          "3. Freiburg 23",
+          "4. Leipzig 22",
+          "5. Leverkusen 22",
+          "6. Bremen 19"
+        ],
+        "quellen": [
+          {
+            "name": "Sportschau: Tabelle",
+            "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten und Vereine",
+      "artikel": [
+        {
+          "titel": "Rodeln in Winterberg: Loch, Langenhan und Taubitz auf dem Podest",
+          "unterzeile": "Starkes Wochenende für die deutschen Rodler",
+          "text": "Die deutschen Rodler waren in Winterberg stark. Bei den Männern wurde Felix Loch Zweiter, Max Langenhan Dritter. Bei den Frauen kam Julia Taubitz auf Platz zwei, Merle Fräbel wurde Vierte.",
+          "quellen": [
+            {
+              "name": "Sportschau: Liveblog Wintersport",
+              "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Skispringen: Pius Paschke auf Platz fünf",
+          "unterzeile": "Agnes Reisch springt aufs Podest",
+          "text": "In Ruka sprang Pius Paschke auf Platz fünf. Das war das erste Top-Ten-Ergebnis der deutschen Männer in diesem Winter. Andreas Wellinger wurde 24. Bei den Frauen in Hinzenbach wurde Agnes Reisch Dritte. Karl Geiger ist für Wisła wieder im Weltcup-Team.",
+          "quellen": [
+            {
+              "name": "Sportschau: Liveblog Wintersport",
+              "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Ski alpin: Gute Plätze in Killington",
+          "unterzeile": "Jana Fritz fährt auf Rang sechs",
+          "text": "Beim Riesenslalom in Killington (USA) wurde Jana Fritz Sechste. Das ist ihr bestes Weltcup-Ergebnis. Im Slalom wurde Emma Aicher Siebte, 1,52 Sekunden hinter Siegerin Camille Rast.",
+          "quellen": [
+            {
+              "name": "Sportschau: Liveblog Wintersport",
+              "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Biathlon: Justus Strelow starker Zweiter",
+          "unterzeile": "Auch die Mixed-Staffel fährt aufs Podest",
+          "text": "Beim Weltcup in Kontiolahti wurde Justus Strelow im Einzel Zweiter, hinter dem US-Amerikaner Campbell Wright. Im Sprint war er Fünfter. Die deutsche Mixed-Staffel wurde trotz zweier Strafrunden Dritte, hinter Norwegen und Frankreich. Julia Tannheimer wurde im Einzel Siebte.",
+          "quellen": [
+            {
+              "name": "Sportschau: Biathlon-Ergebnisse",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/biathlon/alle-ergebnisse/"
+            },
+            {
+              "name": "Sportschau: Strelows Traumstart",
+              "url": "https://sportschau.de/wintersport/biathlon/strelows-traumstart-ploetzlich-auch-in-der-loipe-vorn-dabei,biathlon-strelow-traumstart-100.html"
+            },
+            {
+              "name": "Eurosport: Mixed-Staffel",
+              "url": "https://www.eurosport.de/biathlon/kontiolahti/2026/mixed-staffel-deutschland-auf-podest-sieg-norwegen-janina-hettich-walz-strafrunde-voigt-nawrath-horn_sto23359617/story.shtml"
+            }
+          ]
+        },
+        {
+          "titel": "Handball: Magdeburg, Flensburg und die Füchse gewinnen",
+          "unterzeile": "Klare Siege am Wochenende",
+          "text": "In der Handball-Bundesliga gewann der SC Magdeburg 36:29 gegen Eisenach. Die SG Flensburg-Handewitt siegte 34:31 in Stuttgart. Die Füchse Berlin besiegten Hannover-Burgdorf mit 35:27.",
+          "quellen": [
+            {
+              "name": "Sportschau: HBL Spiele und Ergebnisse",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/spiele-und-ergebnisse"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Aus der Region",
+        "punkte": [
+          "Rot-Weiss Essen (3. Liga): am 28.11. 2:0 gegen Hoffenheim II, Platz drei",
+          "Sa 5.12., 14 Uhr: Meppen – Rot-Weiss Essen",
+          "Sa 12.12., 14 Uhr: RWE – MSV Duisburg (Stadion ausverkauft)"
+        ],
+        "quellen": [
+          {
+            "name": "Rot-Weiss Essen: Spielplan (Sportschau)",
+            "url": "https://www.sportschau.de/live-und-ergebnisse/verein/te1583/rot-weiss-essen/spielplan-team"
+          },
+          {
+            "name": "Rot-Weiss Essen",
+            "url": "https://www.rot-weiss-essen.de/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klatsch & Tratsch",
+      "artikel": [
+        {
+          "titel": "Helene Fischer bei „The Voice of Germany“",
+          "unterzeile": "Und was ist mit „Wetten, dass..?“",
+          "text": "Helene Fischer tritt am 4. Dezember live bei „The Voice of Germany“ auf. Einen Tag später läuft „Wetten, dass..?“ mit Bill und Tom Kaulitz. TV Movie fragt, ob sie dort fehlt. Eine Antwort gibt es in der Meldung noch nicht.",
+          "quellen": [
+            {
+              "name": "TV Movie: Helene Fischer",
+              "url": "https://www.tvmovie.de/news/statt-wetten-dass-helene-fischer-zu-gast-in-dieser-show-the-voice-of-germany-163032"
+            },
+            {
+              "name": "TV Movie: Stars",
+              "url": "https://www.tvmovie.de/stars"
+            }
+          ]
+        },
+        {
+          "titel": "Amira Aly hält den Namen ihrer Tochter geheim",
+          "unterzeile": "Der große Bruder war nicht ganz so verschwiegen",
+          "text": "Moderatorin Amira Aly möchte den Namen ihrer Tochter noch nicht verraten. Ihr jüngster Sohn hat ihn aber in der Schule erwähnt. So berichtet TV Movie. Kinder plaudern eben gern.",
+          "quellen": [
+            {
+              "name": "TV Movie: Amira Aly",
+              "url": "https://www.tvmovie.de/news/amira-aly-hat-ihr-sohn-den-babynamen-verraten-163031"
+            }
+          ]
+        },
+        {
+          "titel": "Florian Silbereisen: Neue Orte für seine Shows",
+          "unterzeile": "2027 kein Open Air in Kitzbühel",
+          "text": "Schlager-Fans müssen sich umstellen. 2027 gibt es kein „Schlagerboom Open Air“ in Kitzbühel. Außerdem zieht Florian Silbereisens ARD-Show nach München um. Das meldet TV Movie.",
+          "quellen": [
+            {
+              "name": "TV Movie: Silbereisen 2027",
+              "url": "https://www.tvmovie.de/news/florian-silbereisen-schlager-shows-2027-vor-grossen-veraenderungen-163016"
+            }
+          ]
+        },
+        {
+          "titel": "Nachwuchs bei „Sommerhaus der Stars“",
+          "unterzeile": "Ein Paar erwartet ein Baby",
+          "text": "Ein Paar aus „Sommerhaus der Stars“ bekommt ein Kind. Die frohe Botschaft haben die beiden am ersten Advent verkündet. Es handelt sich um Pia Tillmann und Zico Banach. Herzlichen Glückwunsch!",
+          "quellen": [
+            {
+              "name": "TV Movie: Baby-Überraschung",
+              "url": "https://www.tvmovie.de/news/baby-ueberraschung-sommerhaus-der-stars-paar-bekommt-nachwuchs-pia-tillmann-zico-banach-162987"
+            }
+          ]
+        },
+        {
+          "titel": "Heino Ferch kehrt zu „Spuren des Bösen“ zurück",
+          "unterzeile": "Nach fünf Jahren Pause als Richard Brock",
+          "text": "Schauspieler Heino Ferch spielt wieder den Psychologen Richard Brock in „Spuren des Bösen“ im ZDF. Fünf Jahre lang hatte er pausiert. Im Gespräch erklärt er, warum er zurückkehrt und warum der Dreh trotzdem schwierig war.",
+          "quellen": [
+            {
+              "name": "TV Movie: Heino Ferch",
+              "url": "https://www.tvmovie.de/news/spuren-des-boesen-suehne-heino-ferch-fuenf-jahre-pause-rueckkehr-zdf-2026-162995"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "Kate spricht in einer Doku über ihre Krankheit",
+          "unterzeile": "BBC-Film „Heal“",
+          "text": "In der BBC-Dokumentation „Heal“ spricht Kate, Prinzessin von Wales, über ihre Krebserkrankung, ihre Kinder und ihre Genesung. TV Movie schreibt, so habe man sie noch nie gesehen.",
+          "quellen": [
+            {
+              "name": "TV Movie: Kate-Doku",
+              "url": "https://www.tvmovie.de/news/enthuellungen-in-neuer-doku-so-hat-man-herzogin-kate-noch-nie-gesehen-heal-bbc-162993"
+            }
+          ]
+        },
+        {
+          "titel": "Alicia Keys singt vor dem Super Bowl",
+          "unterzeile": "Am 14. Februar",
+          "text": "Sängerin Alicia Keys tritt beim Programm vor dem Super Bowl auf. Es ist ihr zweiter Auftritt dort. Sie sagt: „Ich freue mich wirklich sehr.“",
+          "quellen": [
+            {
+              "name": "ZDFheute: Promi-News",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Herbert Grönemeyer kündigt ein neues Album an",
+          "unterzeile": "Gute Nachricht für Fans",
+          "text": "Herbert Grönemeyer hat ein neues Album angekündigt. ZDFheute zeigt dazu ein kurzes Video. Mehr Einzelheiten nennt die Meldung nicht.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Promi-News",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Arnold Schwarzenegger bei einer Filmpremiere",
+          "unterzeile": "Weltpremiere in New York",
+          "text": "Arnold Schwarzenegger war bei der Weltpremiere seines Actionfilms „The Man with the Bag“ in New York. Die Band US5 feierte eine Filmpremiere in Berlin. Beides zeigt ZDFheute in Videos.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Promi-News",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend",
+        "punkte": [
+          "20:15 Uhr, ARD: „Steirerbiest“ (Krimi)",
+          "20:15 Uhr, ONE: „Der bewegte Mann“ (Komödie)",
+          "20:15 Uhr, arte: „Westend Girl“ (Serie)",
+          "20:15 Uhr, VOX: „Jurassic World“ (Abenteuer)"
+        ],
+        "quellen": [
+          {
+            "name": "TV-Programm Dezember 2026",
+            "url": "https://www.film-rezensionen.de/2026/12/tv-programm-dezember-2026"
+          },
+          {
+            "name": "tvheute.at: TV-Programm 3.12.",
+            "url": "https://tvheute.at/fernsehprogramm/Alle/03-12-2026-im-tv"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Bei einer Erkältung lieber zu Hause bleiben",
+          "unterzeile": "Der Rat des Robert Koch-Instituts",
+          "text": "Das Robert Koch-Institut rät bei Husten, Schnupfen und Halsweh: nach Möglichkeit drei bis fünf Tage zu Hause bleiben. Und zwar so lange, bis es dir deutlich besser geht. So steckst du andere nicht an.\n\nEine Erkältung dauert meist sieben bis zehn Tage. Bei Vorerkrankungen kann es länger dauern.",
+          "quellen": [
+            {
+              "name": "monrose.de: Erkältung vorbeugen",
+              "url": "https://monrose.de/2026/09/26/erkaeltung-vorbeugen-herbst-2026/"
+            },
+            {
+              "name": "praktischarzt.de: Erkältungen",
+              "url": "https://www.praktischarzt.de/ratgeber/erkaeltungen-vorbeugen/"
+            }
+          ]
+        },
+        {
+          "titel": "Händewaschen: Das warme Wasser ist nicht so wichtig",
+          "unterzeile": "Seife und Zeit zählen",
+          "text": "Nach Angaben aus aktualisierten Infos des Robert Koch-Instituts kommt es beim Händewaschen nicht auf besonders heißes Wasser an. Wichtig sind Seife, gründliches Reiben und genug Zeit. Das gilt besonders nach Bus und Bahn und vor dem Essen.",
+          "quellen": [
+            {
+              "name": "monrose.de: Erkältung vorbeugen",
+              "url": "https://monrose.de/2026/09/26/erkaeltung-vorbeugen-herbst-2026/"
+            }
+          ]
+        },
+        {
+          "titel": "Bewegung tut auch im Winter gut",
+          "unterzeile": "Aber nicht bei Fieber",
+          "text": "Ein Spaziergang an der frischen Luft hilft auch im Winter. Die Deutsche Gesellschaft für Innere Medizin rät, aktiv zu bleiben. Bei Fieber oder großer Erschöpfung solltest du aber pausieren. Dass man eine Erkältung „ausschwitzen“ kann, gilt als Irrtum.",
+          "quellen": [
+            {
+              "name": "Biermann Medizin: Aktiv bleiben im Winter",
+              "url": "https://biermann-medizin.de/erkaeltungszeit-warum-bewegung-jetzt-wichtig-ist/"
+            }
+          ]
+        },
+        {
+          "titel": "Stoßlüften statt Fenster kippen",
+          "unterzeile": "Das spart Heizenergie und hilft gegen Schimmel",
+          "text": "Die Verbraucherzentrale rät: Mehrmals am Tag das Fenster ganz öffnen, für fünf bis zehn Minuten. Ein dauerhaft gekipptes Fenster verschwendet viel Wärme. Wer kaum lüftet, riskiert feuchte Luft und Schimmel.\n\nEin Grad weniger Raumtemperatur spart laut Faustregel etwa sechs Prozent Heizenergie.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Heizkosten sparen",
+              "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
+            },
+            {
+              "name": "test.de: Richtig heizen und lüften",
+              "url": "https://www.test.de/Richtig-heizen-und-lueften-So-sparen-Sie-Heizkosten-1815616-0/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Die Kerze im Fenster",
+    "text": "Frau Lindner wohnte im dritten Stock. Jeden Abend im Dezember stellte sie eine Kerze ins Fenster. Sie wusste selbst nicht genau, warum. Es gefiel ihr einfach. Eines Abends klingelte es an der Tür. Draußen stand ein kleines Mädchen aus dem Haus gegenüber. Es hatte eine rote Mütze auf und rote Wangen. „Ich sehe Ihr Licht jeden Abend“, sagte das Mädchen. „Es ist das erste, was ich sehe, wenn ich vom Fenster aus nach draußen schaue.“ Frau Lindner musste lächeln. Sie bat die Kleine herein und kochte Kakao. Sie backte noch schnell ein paar Plätzchen auf. Am Ende des Abends hatten beide eine Tüte voll. Das Mädchen ging nach Hause und winkte vom Fenster. Gegenüber stand nun auch eine Kerze. Frau Lindner winkte zurück. Sie dachte: So klein kann ein Licht sein, und es wärmt doch zwei Häuser."
+  }
+}
