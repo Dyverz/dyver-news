@@ -1,0 +1,671 @@
+{
+  "gruss": "Guten Morgen, Tim! Donnerstag, 3. Dezember: Heute geht's um den Barmer-Pflegereport, Dawn of War IV, acht Switch-2-Spiele an einem Tag und falsche Polizisten in Mülheim-Heißen.",
+  "aufmacher": {
+    "rubrik": "Altenpflege",
+    "titel": "Über 6 Millionen Pflegebedürftige: Barmer-Report zeigt Lücken und ein Finanzloch",
+    "unterzeile": "Fachärzte erreichen Heimbewohner seltener, und auch das neue Gesetz schließt die Finanzlücke nicht",
+    "text": "Mehr als 6 Millionen Menschen in Deutschland sind pflegebedürftig, mehr als doppelt so viele wie 2015. Die Pflege-Kapazitäten sind deutlich langsamer gewachsen. Das zeigt der Barmer Pflegereport 2026 der Unis Bremen und Würzburg, veröffentlicht am 1. Dezember.\n\nIm Heim ist die fachärztliche Versorgung dünner: Beim Internisten hatten 20,9 % der Menschen ohne Pflegebedarf Kontakt, aber nur 5,5 % der Heimbewohner. Die Autoren sagen selbst, das deute auf mögliche Lücken hin, beweise sie aber nicht. Kooperationsverträge zwischen Heimen und Ärzten könnten helfen.\n\nUnd das Geld? Ohne Reform fehlen der Pflegeversicherung laut Report 4,4 Milliarden Euro 2026 und 8 bis 10 Milliarden 2027. Der Kabinettsentwurf des Pflegeneuordnungsgesetzes lässt laut Finanzplan noch 1,4 Milliarden Euro 2027 offen. Der durchschnittliche Eigenanteil im Heim liegt im ersten Jahr bei rund 3.400 Euro im Monat. Am 11. Dezember soll der Bundestag abstimmen.",
+    "quellen": [
+      {
+        "name": "Uni Würzburg: Barmer Pflegereport 2026",
+        "url": "https://uni-wuerzburg.de/aktuelles/einblick/single/news/barmer-pflegereport-2026"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Falsche Polizisten: 87-Jähriger aus Heißen lässt sich nicht ausnehmen",
+          "unterzeile": "Zwei Maschen, ein Ziel: das Geld älterer Menschen",
+          "text": "Am 25. November waren in Essen und Mülheim falsche Polizeibeamte unterwegs. Die Anrufer behaupteten, in der Nähe sei ein Raub oder Einbruch passiert und die Täter hätten einen Zettel mit der Adresse der Opfer dabeigehabt. Dann wurde ein Passwort für einen angeblichen Hausbesuch vereinbart.\n\nIn Essen gab es laut Polizei drei Fälle (85, 77 und 79 Jahre alt, Schaden zusammen rund 100.000 Euro). Dort sollten Geld und Wertsachen in einen mit Alufolie umwickelten Kochtopf, sonst könne eine Drohne die Beute ausspähen. In Mülheim-Heißen fotografierten die Täter Bargeld und Schmuck eines 87-Jährigen. Als sie alles angeblich zur Sicherung mitnehmen wollten, widersprach er und verhinderte den Diebstahl.\n\nDie Tipps der Polizei: Gespräch sofort beenden, 110 wählen, nie Geld, Karten, PINs oder Wertsachen an Unbekannte geben, auch nicht an angebliche Polizisten oder Bankleute. Und: Sag es deinen älteren Verwandten und Nachbarn weiter.",
+          "quellen": [
+            {
+              "name": "Polizei Essen auf Presseportal (26.11.)",
+              "url": "https://www.presseportal.de/blaulicht/pm/11562/6398595"
+            }
+          ]
+        },
+        {
+          "titel": "Gefälschter Bankbrief mit QR-Code: Mülheimer verliert sechsstellige Summe",
+          "unterzeile": "Polizei sucht Zeugen",
+          "text": "Ein Mülheimer bekam am 16. November an seiner Arbeitsstelle einen angeblichen Bankbrief: Sein Konto müsse legitimiert werden, sonst werde es gesperrt. Er scannte den QR-Code und gab Daten ein. Kurz darauf rief ein angeblicher Bankmitarbeiter an und sprach von illegalen Abbuchungen. Am 17. November holte ein Kurier die alte Kreditkarte samt PIN bei ihm zu Hause ab. Als weitere Karten und PINs verlangt wurden, wurde er misstrauisch und rief den Kundenservice seiner Bank an. Da war schon eine niedrige sechsstellige Summe abgebucht. Hinweise nimmt die Polizei Essen unter 0201/829-0 entgegen.",
+          "quellen": [
+            {
+              "name": "Polizei Essen auf Presseportal (18.11.)",
+              "url": "https://www.presseportal.de/blaulicht/pm/11562/6393317"
+            }
+          ]
+        },
+        {
+          "titel": "Walkmühlenstraße: Neue Fahrbahndecke fertig – eventuell am 5. Dezember",
+          "unterzeile": "Starkregen und Frost bremsen die Bauarbeiter",
+          "text": "Die Instandsetzung der Walkmühlenstraße zwischen der B1-Brücke und der Essener Straße verzögert sich laut Stadt wegen Starkregens und Frosts. Fertig werden soll sie voraussichtlich am 5. Dezember, wetterabhängig. Die Buslinie 151 der Ruhrbahn wird umgeleitet, Aushänge an den Haltestellen und die Ruhrbahn-Website sagen dir, wie. Fußgänger sind nicht betroffen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim (26.11.)",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/zwischen-bruecke-b1-und-essener-strasse-instandsetzung-der"
+            }
+          ]
+        },
+        {
+          "titel": "Nachtbaustellen auf A40 und A3 in Mülheim",
+          "unterzeile": "Meldungen des Landes NRW für die Nacht zum 3. Dezember",
+          "text": "Das NRW-Verkehrsministerium meldete für die Nacht vom 2. auf den 3. Dezember Baustellen auf der A40 bei Rechtsruhr-Nord und Rechtsruhr-Süd (Richtung Duisburg, linker Fahrstreifen) und auf der A3 bei Linksruhr (Richtung Oberhausen, rechter Fahrstreifen). Es droht erhöhtes Verkehrsaufkommen und zeitweise Stau. Die Zeitangaben schwanken je nach Meldung zwischen 19 und 20 Uhr als Beginn. Ähnliche Meldungen erscheinen fast täglich, ein Blick in die Verkehrs-App vor der Fahrt lohnt sich.",
+          "quellen": [
+            {
+              "name": "news.de Verkehrsmeldung A40",
+              "url": "https://www.news.de/auto/860225824/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-von-02-12-2026-bis-03-12-2026-beschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-rechtsruhr-nord-auf-a40/1/"
+            },
+            {
+              "name": "news.de Verkehrsmeldung A3",
+              "url": "https://www.news.de/auto/860226763/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-von-02-12-2026-bis-03-12-2026-beschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-linksruhr-auf-a3/1/"
+            }
+          ]
+        },
+        {
+          "titel": "Ruhrpreis 2026: Chemikerin Serena DeBeer und Theaterkollektiv Subbotnik ausgezeichnet",
+          "unterzeile": "Je 3.000 Euro, übergeben von OB Buchholz",
+          "text": "Den Ruhrpreis für Kunst und Wissenschaft 2026 bekamen Prof. Dr. Serena DeBeer, Leiterin des Max-Planck-Instituts für Chemische Energiekonversion, und das Theaterkollektiv Subbotnik. DeBeer erforscht, wie Enzyme chemische Prozesse in Organismen steuern, etwa bei der Stickstoffaufnahme von Pflanzen. Subbotnik ist eng mit dem Theater an der Ruhr verbunden. Jeder Preis ist mit 3.000 Euro dotiert, Sponsor ist die Sparkasse Mülheim. Die Verleihung war am 29. November im Kammermusiksaal der Stadthalle.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim (29.11.)",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/verleihung-ruhrpreis-fuer-kunst-und-wissenschaft-2026"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Rathausturm: Weihnachtsbeleuchtung seit 27.11. mit vier Lichterketten in Tannenbaumform",
+          "Gesundheitsamt verkauft Aids-Teddys rund um den Welt-Aids-Tag",
+          "„Schön hier! – Lokalrunde“: letzte Runde des Jahres am 3.12. in Wallviertel und Altstadt"
+        ],
+        "quellen": [
+          {
+            "name": "Pressemitteilungen Stadt Mülheim",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/presse-und-online-kommunikation/pressemitteilungen"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Broicher Schlossweihnacht: Mittelaltermarkt an drei Dezember-Wochenenden",
+          "unterzeile": "Los geht's am 5. und 6. Dezember",
+          "text": "Die Schlossweihnacht an Schloss Broich und im MüGa-Park läuft samstags und sonntags am 5./6., 12./13. und 19./20. Dezember. Samstags ist von 13 bis 22 Uhr geöffnet, sonntags von 11 bis 20 Uhr. Laut Stadt gibt es einen mittelalterlich angehauchten Markt mit Feuer, Essen, Musikern und kurzen Szenen der Weihnachtsgeschichte. Eintrittspreise stehen auf der Veranstaltungsseite der Stadt.\n\nWer es ruhiger mag: Der Altstadt-Adventsmarkt läuft noch bis 13. Dezember und der Mülheimer Weihnachtstreff am Kurt-Schumacher-Platz sogar bis 23. Dezember.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            }
+          ]
+        },
+        {
+          "titel": "Nikolausfahrten und Frühstückstour auf der Ruhr",
+          "unterzeile": "Weiße Flotte fährt am Wochenende",
+          "text": "Die Weiße Flotte bietet Nikolausfahrten am Freitag, 4. Dezember, und Samstag, 5. Dezember, jeweils 17 bis 19 Uhr an. Sonntag, 6. Dezember, gibt es eine Frühstücksfahrt (10 bis 13 Uhr) und eine Fahrt von 16 bis 18 Uhr. Ticketpreise stehen auf der Veranstaltungsseite der Stadt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            }
+          ]
+        },
+        {
+          "titel": "NRW-Haushalt 2027: Rekordetat, Streit um Schulden und Kita",
+          "unterzeile": "Landtagswahl ist am 25. April 2027",
+          "text": "Der Landeshaushalt 2027 der schwarz-grünen Regierung umfasst laut Berichten 116,6 Milliarden Euro, ein Rekord. Geplant sind rund 4,7 Milliarden Euro neue Kredite und strukturelle Einsparungen von 1,45 Milliarden Euro. Für Schulen sind 1.323 zusätzliche Lehrerstellen vorgesehen. Die SPD kritisiert, das versprochene dritte beitragsfreie Kita-Jahr fehle, und die regelmäßige Straßenbau-Zuweisung für Kommunen sinkt von 67 auf 57 Millionen Euro. Beschlossen werden soll der Etat kurz vor Weihnachten. Die Zahlen stammen aus Medienberichten über die Debatte, prüf sie im Zweifel beim Landtag.",
+          "quellen": [
+            {
+              "name": "Neue Westfälische",
+              "url": "https://www.nw.de/nachrichten/zwischen_weser_und_rhein/24470980_Debatte-im-NRW-Landtag-Opposition-greift-Haushaltspolitik-an.html"
+            },
+            {
+              "name": "it-boltwise",
+              "url": "https://www.it-boltwise.de/nrw-haushalt-2027-opposition-kritisiert-rekordetat-und-schuldenplaene.html"
+            }
+          ]
+        },
+        {
+          "titel": "Bahn im Ruhrgebiet: RE 44 fällt teilweise aus, RB 36 mit Ersatzfahrplan",
+          "unterzeile": "Stand der Störungsinfos vom 2. und 3. Dezember",
+          "text": "Laut zuginfo.nrw fallen am 2. und 3. Dezember Fahrten des RE 44 zwischen Oberhausen Hbf und Moers teilweise aus, weil mehrere Züge repariert werden müssen. Für die RB 36 zwischen Oberhausen und Duisburg gilt ein Ersatzfahrplan. Essen Hbf und Essen West waren wegen einer Weichenreparatur bis 2. Dezember beeinträchtigt. Vor der Fahrt kurz auf zuginfo.nrw schauen.",
+          "quellen": [
+            {
+              "name": "zuginfo.nrw",
+              "url": "https://www.zuginfo.nrw/"
+            }
+          ]
+        },
+        {
+          "titel": "Ruhr Museum: Führungen am Sonntag",
+          "unterzeile": "Ruhrgebiets-Geschichte und Eiszeit",
+          "text": "Das Ruhr Museum in Essen bietet am Sonntag, 6. Dezember, öffentliche Führungen an: um 11 Uhr für Erwachsene zur Geschichte des Ruhrgebiets, um 13 Uhr (bis 15 Uhr) einen Termin zur Eiszeit. Die Angaben stammen aus dem Veranstaltungskalender des Museums.",
+          "quellen": [
+            {
+              "name": "Ruhr Museum Kalender",
+              "url": "https://ruhrmuseum.de/veranstaltungen/kalender"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "bis 13.12.: Altstadt-Adventsmarkt (Di–Do 16–20, Fr 16–21, Sa 14–21, So 14–20 Uhr, Mo zu)",
+          "bis 23.12.: Mülheimer Weihnachtstreff, Kurt-Schumacher-Platz, täglich 11–20 Uhr",
+          "Fr 4.12. & Sa 5.12., 17–19 Uhr: Nikolausfahrten Weiße Flotte; So 6.12. 10–13 und 16–18 Uhr",
+          "Sa 5./So 6.12.: Broicher Schlossweihnacht (Sa 13–22, So 11–20 Uhr)",
+          "7.–11.12.: Wanderausstellung des Bundestages im Historischen Rathaus",
+          "So 6.12., 11 und 13 Uhr: Führungen im Ruhr Museum Essen"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Weihnachtsmärkte",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+          },
+          {
+            "name": "Pressemitteilungen Stadt Mülheim",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/presse-und-online-kommunikation/pressemitteilungen"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "Rente mit 63: Kabinettsbeschluss im Dezember, Bundestag wohl erst 2027",
+          "unterzeile": "Die Berichte zum Stand sind widersprüchlich",
+          "text": "Die Koalition hat sich im Koalitionsausschuss in der Nacht zum 18. November nicht auf die Zukunft der Rente mit 63 geeinigt und die Entscheidung auf Dezember vertagt. Ein Kabinettsbeschluss wurde für den 9. oder 16. Dezember erwartet, der Bundestag soll voraussichtlich im ersten Quartal 2027 abstimmen.\n\nDie jüngste Meldung (vorwärts, 2. Dezember) spricht dagegen von einem Kompromiss: Die abschlagsfreie Rente nach 45 Beitragsjahren zwei Jahre vor der Regelaltersgrenze bleibe erhalten, und eine Kommission empfehle, die Altersgrenze für langjährig Versicherte von 63 auf 64 anzuheben. Weil sich die Quellen widersprechen, gilt als gesichert nur: Eine Entscheidung steht im Dezember an. Ein früher diskutierter Vorschlag war eine Schutzrente für alle mit mindestens 35 Beitragsjahren.",
+          "quellen": [
+            {
+              "name": "cash-online: Koalition vertagt Entscheidung",
+              "url": "https://www.cash-online.de/a/rentenreform-rente-mit-63-koalition-vertagt-entscheidung-auf-dezember-731285/"
+            },
+            {
+              "name": "vorwärts",
+              "url": "https://www.vorwaerts.de/inland/rentenreform-2026-kompromiss-spd-union"
+            }
+          ]
+        },
+        {
+          "titel": "Bundestag: Merz stellt sich am 9. Dezember den Fragen",
+          "unterzeile": "Regierungsbefragung um 15.10 Uhr",
+          "text": "In der Sitzungswoche vom 7. bis 11. Dezember steht am Mittwoch, 9. Dezember, die Regierungsbefragung mit Bundeskanzler Friedrich Merz an. Sie dauert eine Stunde und beginnt um 15.10 Uhr mit der Fragestunde. Danach folgt laut Tagesordnung eine Debatte zur Änderung des Transplantationsgesetzes. Die nächste Sitzungswoche ist vom 14. bis 18. Dezember.",
+          "quellen": [
+            {
+              "name": "Bundestag: Regierungsbefragung",
+              "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-regierungsbefragung-1154862"
+            },
+            {
+              "name": "Bundestag: Fragestunde",
+              "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-fragestunde-1154864"
+            }
+          ]
+        },
+        {
+          "titel": "Donnerstag im Bundestag: Baurecht, Reserve, Fluglärm",
+          "unterzeile": "Abstimmungen am 10. Dezember",
+          "text": "Am 10. Dezember stehen laut Bundestag unter anderem das Baugesetzbuch-Upgrade (Modernisierung des Städtebau- und Raumordnungsrechts), das Reservestärkungsgesetz, die Novelle des Luftverkehrsgesetzes für mehr Fluglärmschutz und die Reform der Unternehmensstatistik an. Einzelne Bundestagsseiten nennen abweichende Wochentage, die genaue Reihenfolge solltest du in der amtlichen Tagesordnung prüfen. Öffentliche Ausschussanhörungen gibt es am 7., 9. und 14. Dezember, etwa zur Neubaustrecke Frankfurt–Mannheim am 14. Dezember.",
+          "quellen": [
+            {
+              "name": "Bundestag: Plenum",
+              "url": "https://www.bundestag.de/parlament/plenum"
+            },
+            {
+              "name": "Bundestag: Abschließende Beratungen",
+              "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-abschliessende-beratungen-1154866"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Tankrabatt endet am 31. Dezember, Spritpreisdeckel soll folgen",
+          "unterzeile": "Was an der Zapfsäule 2027 geplant ist",
+          "text": "Die Energiesteuer auf Benzin und Diesel ist seit dem 1. Oktober um 14,04 Cent je Liter gesenkt, mit Umsatzsteuer etwa 17 Cent. Diese Entlastung endet am 31. Dezember. Ab 1. Januar 2027 ist ein vorübergehender Spritpreisdeckel gegen missbräuchliche Aufschläge geplant, zunächst für drei Monate. Berechnung und genauer Starttermin sind laut finanzen.net noch offen. Ob die Entlastung vollständig an der Zapfsäule ankommt, entscheiden die Lieferanten.",
+          "quellen": [
+            {
+              "name": "finanzen.net",
+              "url": "https://www.finanzen.net/nachricht/aktien/neuerungen-und-gesetze-verbraucher-aufgepasst-das-aendert-sich-ab-dezember-2026-bei-tanken-haftung-und-steuern-00-16086072"
+            }
+          ]
+        },
+        {
+          "titel": "Neuer Bahn-Fahrplan ab 13. Dezember",
+          "unterzeile": "Mehr Sprinter, aber NRW–Berlin dauert länger",
+          "text": "Zum 13. Dezember gilt der Fahrplan 2027, die Preise bleiben laut Bahn stabil. Der Sprinter Hamburg–München fährt dreimal täglich und ist 20 Minuten schneller, Berlin–Stuttgart bekommt drei statt einen Sprinter pro Tag, Berlin–Hamburg fährt wieder im Halbstundentakt. Wegen Bauarbeiten dauert die Fahrt zwischen NRW und Berlin etwa 80 Minuten länger. Zudem sollen Flixtrain-Tickets für Fahrten ab 13. Dezember auch über bahn.de und den DB Navigator buchbar sein.",
+          "quellen": [
+            {
+              "name": "finanzen.net",
+              "url": "https://www.finanzen.net/nachricht/aktien/neuerungen-und-gesetze-verbraucher-aufgepasst-das-aendert-sich-ab-dezember-2026-bei-tanken-haftung-und-steuern-00-16086072"
+            },
+            {
+              "name": "regionalheute.de",
+              "url": "https://regionalheute.de/produkthaftung-und-bahn-sanierung-das-aendert-sich-im-dezember-1796126403/"
+            }
+          ]
+        },
+        {
+          "titel": "Riester: Neuabschluss nur noch bis 31. Dezember",
+          "unterzeile": "Ab 2027 startet die reformierte private Altersvorsorge",
+          "text": "Nach Berichten über die Dezember-Änderungen sind Riester-Neuabschlüsse nur noch bis zum 31. Dezember 2026 möglich. Ab dem 1. Januar 2027 startet die reformierte private Altersvorsorge, unter anderem mit einem staatlich geförderten Altersvorsorgedepot. Die Details stehen nur in Ratgeber-Übersichten, prüf Verträge vor einer Entscheidung beim Anbieter oder bei der Verbraucherzentrale.",
+          "quellen": [
+            {
+              "name": "Yahoo Nachrichten",
+              "url": "https://de.nachrichten.yahoo.com/wichtige-%C3%A4nderungen-dezem-2026-worauf-070835185.html"
+            },
+            {
+              "name": "t-online",
+              "url": "https://www.t-online.de/finanzen/aktuelles/verbraucher/id_101544302/aenderungen-im-dezember-2026-alle-neuerungen-auf-einen-blick.html"
+            }
+          ]
+        },
+        {
+          "titel": "Deutschlandticket und Mindestlohn: Erhöhungen zum Jahreswechsel",
+          "unterzeile": "Nur eine Quelle nennt die Beträge",
+          "text": "Laut web.de kostet das Deutschlandticket nur noch im Dezember 63 Euro, ab Januar 66,80 Euro. Der Mindestlohn von 13,90 Euro gelte bis Ende Dezember und steige im Januar um 70 Cent. Beides stammt aus einer einzelnen Ratgeber-Quelle, deshalb mit Vorsicht lesen. Außerdem soll die elektronische An- und Ummeldung einer Wohnung bundesweit verbindlicher Standard werden.",
+          "quellen": [
+            {
+              "name": "web.de",
+              "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/tankrabatt-laeuft-dezember-verbraucher-aendert-42967422"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Pflegereform: Abstimmung am 11. Dezember, Nachbesserungen noch unklar",
+          "unterzeile": "Konkrete Änderungsanträge der Koalition fehlen bislang",
+          "text": "Das Kabinett hat das Pflegeneuordnungsgesetz (PNOG) am 30. September beschlossen, die erste Lesung war am 5. November, am 25. November hörte der Gesundheitsausschuss Sachverständige an. Die zweite und dritte Lesung im Bundestag ist für den 11. Dezember geplant, die Quellen nennen den Termin aber als verschiebbar. Als Bundesrat-Termin wird der 18. Dezember genannt, auch das ist nicht überall bestätigt.\n\nDie Koalition hat Nachbesserungen signalisiert. Laut Ratgeberberichten lagen bis Ende November aber keine verbindlichen Änderungsanträge vor. Maßgeblich sind die Bundestags-Drucksachen. Die wesentlichen Änderungen sollen zum 1. Januar 2027 greifen, bis dahin gilt das bisherige Recht.",
+          "quellen": [
+            {
+              "name": "Bundestag: Pflegeneuordnungsgesetz",
+              "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw45-de-pflegeneuordnungsgesetz-1225076"
+            },
+            {
+              "name": "Ärzteblatt",
+              "url": "https://www.aerzteblatt.de/news/koalition-plant-nachbesserungen-am-pflegegesetz-f1e2509b-7873-4d3d-8a03-fd180b1be9d5"
+            },
+            {
+              "name": "Stuttgarter Zeitung",
+              "url": "https://www.stuttgarter-zeitung.de/politik/pflegereform-2027-was-ist-geplant-und-wann-wird-entschieden-79668296.html"
+            }
+          ]
+        },
+        {
+          "titel": "Barmer-Report: Finanzloch bleibt auch mit dem Gesetz",
+          "unterzeile": "4,4 Milliarden Defizit 2026, 8 bis 10 Milliarden 2027",
+          "text": "Ohne Reform rechnet der Barmer Pflegereport 2026 für die Pflegeversicherung mit einem Defizit von 4,4 Milliarden Euro in diesem und 8 bis 10 Milliarden Euro im nächsten Jahr. Der Kabinettsentwurf des PNOG schließt die Lücke laut Report nicht: Nach dem Finanzplan bleiben etwa 1,4 Milliarden Euro 2027 und 3,0 Milliarden Euro 2030 offen. Der PKV-Verband warnt außerdem vor 7,6 Milliarden Euro Defizit 2027, falls das Gesetz nicht rechtzeitig kommt. Heinz Rothgang, einer der Autoren, wurde laut Uni Würzburg in die Pflegestrukturkommission der Bundesregierung berufen.",
+          "quellen": [
+            {
+              "name": "Uni Würzburg: Barmer Pflegereport 2026",
+              "url": "https://uni-wuerzburg.de/aktuelles/einblick/single/news/barmer-pflegereport-2026"
+            },
+            {
+              "name": "cash-online: PKV-Verband",
+              "url": "https://www.cash-online.de/a/pflegereform-2027-aktueller-stand-pkv-verband-warnt-vor-milliardendefizit-732180/"
+            }
+          ]
+        },
+        {
+          "titel": "Entlastungsbetrag: Lücke zwischen 2027 und 2029",
+          "unterzeile": "Streit ums Sozialraumbudget",
+          "text": "Im Entwurf entfällt der Entlastungsbetrag von 131 Euro für Pflegegrad 1, in den Pflegegraden 2 bis 5 soll er im neuen Sozialraumbudget aufgehen. Die Grünen weisen laut Bericht auf eine Lücke hin: Der Entlastungsbetrag falle 2027 weg, die neue Pflegebegleitung starte aber erst 2029. Der Gesundheitsminister hat Änderungen angekündigt, die Koalition will beim Sozialraumbudget nachbessern. Was genau, steht noch nicht fest.",
+          "quellen": [
+            {
+              "name": "Häusliche Pflege",
+              "url": "https://www.haeusliche-pflege.net/pnog-koalition-will-beim-sozialraumbudget-nachbessern/"
+            },
+            {
+              "name": "Ärzteblatt",
+              "url": "https://www.aerzteblatt.de/news/koalition-plant-nachbesserungen-am-pflegegesetz-f1e2509b-7873-4d3d-8a03-fd180b1be9d5"
+            }
+          ]
+        },
+        {
+          "titel": "Verhinderungspflege: Linke wollen sie als eigene Leistung sichern",
+          "unterzeile": "Antrag 21/8927, Koalition will nachbessern",
+          "text": "Die Linke hat den Antrag 21/8927 eingebracht, der die Verhinderungspflege als eigenständige Leistung erhalten soll. Die Koalition will hier ebenfalls nachbessern, ein Erhalt in bisheriger Form ist aber nicht beschlossen. Auch die Kürzung der Rentenbeiträge für pflegende Angehörige soll nach den Berichten entfallen. Betroffene Familien sollten bis zur Abstimmung am 11. Dezember nichts als gesichert annehmen.",
+          "quellen": [
+            {
+              "name": "Rentenbescheid24",
+              "url": "https://rentenbescheid24.de/pflegereform-2027-entlastungsbetrag-und-verhinderungspflege-sollen-bleiben-fordern-die-linke/"
+            },
+            {
+              "name": "cash-online",
+              "url": "https://www.cash-online.de/a/pflegereform-2027-aktueller-stand-pkv-verband-warnt-vor-milliardendefizit-732180/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "Barmer-Studie: Im Pflegeheim kommen Fachärzte seltener vor",
+          "unterzeile": "Internisten: 20,9 % ohne Pflegebedarf, 5,5 % im Heim",
+          "text": "Mehr als 6 Millionen Menschen in Deutschland sind pflegebedürftig, mehr als doppelt so viele wie 2015, die Kapazitäten wuchsen deutlich langsamer. Der Barmer Pflegereport 2026 (Unis Bremen und Würzburg) zeigt: Fast alle Pflegebedürftigen hatten 2024 durchgehend hausärztliche Betreuung. Fachärzte sehen sie aber seltener. Beim Internisten hatten 20,9 % der Menschen ohne Pflegebedarf Kontakt, 16,7 % der zu Hause Gepflegten und nur 5,5 % der Heimbewohner. Ähnlich ist es bei Kardiologie, Augenheilkunde, Orthopädie, Urologie und weiteren Fächern.\n\nNeurologie/Psychiatrie und HNO werden dagegen häufiger genutzt. Die Autoren betonen: Die Zahlen deuten auf mögliche Versorgungslücken hin, beweisen sie aber nicht.",
+          "quellen": [
+            {
+              "name": "Uni Würzburg: Barmer Pflegereport 2026",
+              "url": "https://uni-wuerzburg.de/aktuelles/einblick/single/news/barmer-pflegereport-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Kooperationsverträge: Mehr Fachärzte im Heim",
+          "unterzeile": "Und fast 80 % der Bewohner bekommen eine neue Hausarztpraxis",
+          "text": "Fast 80 % der Heimbewohner werden nach dem Einzug zusätzlich von einer neuen Hausarztpraxis betreut, meist neben der bisherigen. Kooperationsverträge zwischen Heimen und Ärzten gehen laut Report mit häufigerer fachärztlicher Betreuung in Neurologie/Psychiatrie und HNO einher. Die Autoren empfehlen, solche Verträge und multiprofessionelle Versorgungsmodelle weiterzuentwickeln.",
+          "quellen": [
+            {
+              "name": "Uni Würzburg: Barmer Pflegereport 2026",
+              "url": "https://uni-wuerzburg.de/aktuelles/einblick/single/news/barmer-pflegereport-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Hintergrund: Fast jede zweite Fachkraft denkt ans Aufhören",
+          "unterzeile": "Trendstudie Pflege & Soziales 2025",
+          "text": "Die Trendstudie Pflege & Soziales 2025 (myneva Group, Civey, 2.505 Fachkräfte in sieben europäischen Ländern) fand: Fast jede zweite Fachkraft denkt über einen Ausstieg nach. Gefordert werden bessere Bedingungen, faire Bezahlung und digitale Entlastung. Die Studie ist nicht neu, bleibt aber ein Hintergrund zur aktuellen Debatte.",
+          "quellen": [
+            {
+              "name": "altenpflege-online.net",
+              "url": "https://www.altenpflege-online.net/studie-fast-jede-zweite-pflegekraft-denkt-ans-aufhoeren/"
+            }
+          ]
+        },
+        {
+          "titel": "Fraunhofer IAO: Dienste per App tauschen, flexiblere Arbeitszeiten",
+          "unterzeile": "Projekt „New Work in der Altenpflege“ (FuCaSe)",
+          "text": "Das Fraunhofer IAO fordert in seinem Projekt zu New Work in der Altenpflege flexiblere, verlässlichere Arbeitszeiten und mehr Eigenverantwortung. Befragte in der Altenhilfe wünschen sich unter anderem, Dienste über eine App zu tauschen und Teammeetings virtuell abzuhalten. Angaben zu Stichprobe und Methode fehlen in der Kurzbeschreibung, schau also ins Original.",
+          "quellen": [
+            {
+              "name": "Fraunhofer IAO",
+              "url": "https://www.iao.fraunhofer.de/de/presseservice/aktuelles/mit-new-work-in-die-zukunft-der-altenpflege.html"
+            },
+            {
+              "name": "Fraunhofer IAO: FuCaSe",
+              "url": "https://pflege.iao.fraunhofer.de/fucase-chancen-und-potenziale-von-new-work-in-der-altenpflege/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Zahlen aus dem Barmer-Report",
+        "punkte": [
+          "Über 6 Mio. Pflegebedürftige, mehr als doppelt so viele wie 2015",
+          "Eigenanteil Heim 2026 im 1. Jahr im Schnitt rund 3.400 € pro Monat",
+          "Pflegebedingte Kosten +81 % von 2017 bis 2026",
+          "Prognose: rund 4.600 € pro Monat bis 2035 (Preise 2026), selbst bei 2 Punkten weniger Anstieg"
+        ],
+        "quellen": [
+          {
+            "name": "Uni Würzburg: Barmer Pflegereport 2026",
+            "url": "https://uni-wuerzburg.de/aktuelles/einblick/single/news/barmer-pflegereport-2026"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "Dawn of War IV: Serienrekord mit knapp 43.000 gleichzeitigen Spielern",
+          "unterzeile": "Vollstart ist am 3. Dezember",
+          "text": "Am 30. November, dem Tag des Early Access für Besitzer der Commander Edition, erreichte Warhammer 40,000: Dawn of War IV laut SteamDB-Auswertungen einen Spitzenwert von 42.992 gleichzeitigen Spielern. Das ist Serienrekord: Dawn of War III kam 2017 auf 25.676, die Definitive Edition 2025 auf 18.262.\n\nKritiken sind gut: Metacritic zeigt 83 (33 Kritiken), OpenCritic 84. Bei Steam liegen die Nutzerreviews bei rund 86 % positiv („Sehr positiv“), die Zahl der Reviews variiert je nach Bericht. Der reguläre Release ist der 3. Dezember, Zahlen der Standardausgabe stehen also noch aus.",
+          "quellen": [
+            {
+              "name": "gg.deals",
+              "url": "https://gg.deals/gaming-news/dawn-of-war-iv-enjoys-a-successful-early-access-launch-with-nearly-43000-concurrent-players/"
+            },
+            {
+              "name": "mezha.net",
+              "url": "https://mezha.net/eng/news/mezha-48f22ebf2e0a3eb2c208c975_dawn_of_war"
+            },
+            {
+              "name": "everythingedinburgh",
+              "url": "https://everythingedinburgh.com/games/gaming/dawn-of-war-4-reviews/"
+            }
+          ]
+        },
+        {
+          "titel": "Steam-Wochensale läuft bis 7. Dezember",
+          "unterzeile": "Über 3.000 Angebote laut gg.deals",
+          "text": "Der Steam Weeklong Sale läuft vom 30. November bis 7. Dezember. Zu den genannten Preissenkungen zählen etwa Baldur's Gate 3 und Detroit: Become Human. Eine weitere Liste nennt die Aktion „Midwinter Spirits Sale“, die Quellen benennen sie also unterschiedlich. Die Rabatthöhe im Einzelfall siehst du im Steam-Shop.",
+          "quellen": [
+            {
+              "name": "gg.deals: Steam Weeklong Deals",
+              "url": "https://gg.deals/news/steam-weeklong-deals/"
+            },
+            {
+              "name": "gg.deals",
+              "url": "https://gg.deals/deal/novembers-final-steam-weeklong-sale-offers-over-3000-deals-and-up-to-95-off"
+            }
+          ]
+        },
+        {
+          "titel": "Steam Hardware Survey November: RTX 5070 vorn, Linux bei 4,18 %",
+          "unterzeile": "SteamOS überholt CachyOS",
+          "text": "Laut der Hardware-Umfrage von Valve ist die RTX 5070 mit 3,68 % jetzt die häufigste Grafikkarte. Windows 11 liegt bei 73,17 %, Windows 10 bei 20,28 %. Linux steigt von 3,95 auf 4,18 %, SteamOS legt auf 0,91 % zu und überholt CachyOS. Die Steam Frame landet bei den VR-Headsets auf Platz fünf, hinter Quest 2, Quest 3, Quest 3S und Valve Index. Das sind Umfragewerte, keine Absatzzahlen.",
+          "quellen": [
+            {
+              "name": "Neowin",
+              "url": "https://www.neowin.net/news/rtx-5070-becomes-steams-most-popular-gpu-as-linux-surpasses-4-market-share/"
+            },
+            {
+              "name": "PC Games Hardware",
+              "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/News/Steam-Hardware-Survey-November-2026-16-GiB-1561701/"
+            }
+          ]
+        },
+        {
+          "titel": "RAM-Preise: 32 GB kosten über 680 Euro",
+          "unterzeile": "16 GB bleiben bei Steam vorn",
+          "text": "Laut PC Games Hardware liegt 16 GiB RAM in der Steam-Umfrage mit 41,39 % weiter vor 32 GiB mit 37,38 %. Ein 32-GiB-Kit Kingston Fury DDR5-6000 CL30 kostete am 23. November in Deutschland mindestens 683,29 Euro, im September 2025 waren es 114 Euro. Die Steam Machine kommt mit nur einem 16-GiB-Modul; Gamers Nexus maß im Dual-Channel-Betrieb bis zu 15 % mehr FPS.",
+          "quellen": [
+            {
+              "name": "PC Games Hardware",
+              "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/News/Steam-Hardware-Survey-November-2026-16-GiB-1561701/"
+            }
+          ]
+        },
+        {
+          "titel": "Humble Choice im Dezember: Drei Steam-Deck-Titel",
+          "unterzeile": "Echo Point Nova, Neva, Star Trucker",
+          "text": "Das Humble-Choice-Bundle für Dezember enthält laut Steam Deck HQ unter anderem Echo Point Nova, Neva und Star Trucker, alle als Steam-Deck-kompatibel geführt. Preis und volle Titelliste stehen auf der Humble-Seite.",
+          "quellen": [
+            {
+              "name": "Steam Deck HQ",
+              "url": "https://steamdeckhq.com/news/the-humble-choice-december-2026-bundle"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "30.11.–7.12.: Steam Weeklong Sale",
+          "3.12.: Dawn of War IV, regulärer Release",
+          "Rückblick: Steam-Umfrage November, Linux 4,18 %"
+        ],
+        "quellen": [
+          {
+            "name": "gg.deals",
+            "url": "https://gg.deals/news/steam-weeklong-deals/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Monster Hunter Wilds auf Switch 2: Gute Wertungen, sichtbare Abstriche",
+          "unterzeile": "Release am 4. Dezember",
+          "text": "Nintendo Life gibt der Switch-2-Version 8/10 und nennt sie die beste Art, Wilds zu spielen. Es gibt einen stabilen 30-FPS-Modus oder einen entsperrten Modus, der docked etwa zwischen niedrigen 40ern und hohen 50ern schwankt, im Handheld darunter. Dafür gibt es weniger Auflösung, einfachere Texturen, flachere Beleuchtung und weniger Effekte. Docked fehlen ein gesperrter 40-FPS-Modus und VRR. RPGSite kritisiert die fehlende Cross-Save-Funktion. Die Switch-2-Version kostet laut Nintendo Life 39,99 US-Dollar.\n\nAndere Tester wie The Sixth Axis und Pure Nintendo loben die Performance ebenfalls, Lootlevelchill findet den Performance-Modus docked dagegen hässlich.",
+          "quellen": [
+            {
+              "name": "Nintendo Life",
+              "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/monster-hunter-wilds"
+            },
+            {
+              "name": "The Sixth Axis",
+              "url": "https://www.thesixthaxis.com/2026/12/02/monster-hunter-wilds-switch-2-review-handheld-hunting-that-keeps-its-sense-of-scale/"
+            },
+            {
+              "name": "RPGSite",
+              "url": "https://www.rpgsite.net/feature/21827-monster-hunter-wilds-switch-2-review-performance-impressions-port-handheld-docked"
+            }
+          ]
+        },
+        {
+          "titel": "3. Dezember: Acht Switch-2-Spiele auf einmal",
+          "unterzeile": "Xenoblade 3, Dragon Quest Monsters, Rayman und mehr",
+          "text": "Laut GameRant erscheinen heute unter anderem Xenoblade Chronicles 3: Nintendo Switch 2 Edition, Dragon Quest Monsters: The Withered World, Rayman Legends Retold, Thief: The Dark Project Remastered, Eriksholm: The Stolen Dream, The Dark Queen of Mortholme, Fall Up und Waltz and Jam. GameRant nennt die Liste eine Auswahl, sie kann also unvollständig sein.",
+          "quellen": [
+            {
+              "name": "GameRant",
+              "url": "https://gamerant.com/new-switch-2-games-releasing-this-month"
+            }
+          ]
+        },
+        {
+          "titel": "Xenoblade Chronicles 3: Switch 2 Edition zielt auf 60 fps",
+          "unterzeile": "RPGSite-Eindruck, kein vollständiger Test",
+          "text": "Die Switch-2-Edition bringt laut Nintendo 4K-Ausgabe im TV-Modus und 60 fps. RPGSite beschreibt bessere Bildqualität bei einem 60-fps-Ziel, bemängelt aber ähnliche Upscaling-Probleme wie bei früheren Xenoblade-Editionen. Einen formalen Test haben wir bislang nicht gefunden.",
+          "quellen": [
+            {
+              "name": "RPGSite",
+              "url": "https://www.rpgsite.net/feature/21826-xenoblade-chronicles-3-nintendo-switch-2-edition-review-vs-switch-1-impressions-comparison-upgrade"
+            },
+            {
+              "name": "Notebookcheck",
+              "url": "https://notebookcheck.net/Every-Nintendo-Switch-2-game-arriving-in-December-2026.1464175.0.html"
+            }
+          ]
+        },
+        {
+          "titel": "The Game Awards am 10. Dezember: PS5 streamt mit, Xbox mit acht Nominierungen",
+          "unterzeile": "Kein Platz im Game-of-the-Year-Feld für Xbox und PlayStation",
+          "text": "Die Show findet am 10. Dezember im Peacock Theater in Los Angeles statt. Laut Variety gehört die PlayStation 5 zu den Livestream-Plattformen. GTA 6 führt mit acht Nominierungen. Laut LevelUp kommt Xbox auf acht Nominierungen, vor allem für Forza Horizon 6 und Gears of War: E-Day, schafft es aber nicht in die GOTY-Kategorie; PlayStation fehlt dort zum ersten Mal seit zwölf Jahren. Gerüchte über ein God-of-War-Remake-Teaser stammen nur von GameGPU und sind unbestätigt.",
+          "quellen": [
+            {
+              "name": "Variety",
+              "url": "https://variety.com/2026/tv/news/game-awards-nominees-special-ps5-livestream-winners-1236946910/"
+            },
+            {
+              "name": "LevelUp",
+              "url": "https://www.levelup.com/en/news/xbox-goes-another-year-without-the-goty-yet-ranks-among-the-most-nominated-publishers-at-the-game-awards-2026/"
+            },
+            {
+              "name": "GameGPU (Gerücht)",
+              "url": "https://en.gamegpu.com/news/igry/remejki-pervykh-trekh-god-of-war-mogut-poluchit-novyj-tizer-na-the-game-awards-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Metroid Ravenous: Neues 2D-Abenteuer mit Samus für Switch 2",
+          "unterzeile": "Aus einem aktuellen Nintendo Direct",
+          "text": "Nintendo hat in einem Direct Metroid Ravenous angekündigt, ein neues 2D-Abenteuer mit Samus Aran für Switch 2. Gezeigt wurden außerdem Fatal Fury: City of the Wolves für die Konsole sowie neue Inhalte für Pokémon Pokopia, Mario Kart World und Star Fox. Das genaue Datum des Directs nennen die Suchergebnisse nicht, ein neuer Direct für diese Woche wurde nicht gefunden.",
+          "quellen": [
+            {
+              "name": "Nintendo",
+              "url": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Neue Spiele der Woche (Switch 2)",
+        "punkte": [
+          "Do 3.12.: Xenoblade Chronicles 3 Switch 2 Edition, Dragon Quest Monsters: The Withered World, Rayman Legends Retold, Thief Remastered u. a.",
+          "Fr 4.12.: Monster Hunter Wilds",
+          "Mo 7.12.: Mouse Work",
+          "Mi 9.12.: Riders Republic Premium Edition",
+          "Do 10.12.: Professor Layton and the New World of Steam, Stage Tour"
+        ],
+        "quellen": [
+          {
+            "name": "GameRant",
+            "url": "https://gamerant.com/new-switch-2-games-releasing-this-month"
+          },
+          {
+            "name": "Notebookcheck",
+            "url": "https://notebookcheck.net/Every-Nintendo-Switch-2-game-arriving-in-December-2026.1464175.0.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "Microsoft: KI-gestützter Angriff auf Internetprovider in 13 Minuten",
+          "unterzeile": "Tempo ist das Neue, die Techniken sind bekannt",
+          "text": "Microsoft beschreibt einen Angriff auf einen nicht genannten Internetprovider. Die Angreifer nutzten die für autorisierte Pentests gedachte Plattform CyberStrikeAI, kamen über eine individuell entwickelte PHP-Anwendung auf einem Linux-Server rein, erbeuteten Datenbank-Zugangsdaten und fragten Kundendaten ab (Namen, Adressen, Telefonnummern, Netzwerkkennungen). Innerhalb von 13 Minuten wurden drei Peer-Server mit PHP-Webshells kompromittiert, die Kundendatenabfrage lief etwa sieben Minuten nach dem ersten erbeuteten Befehl.\n\nMicrosoft sieht keinen Beleg für einen vollständig autonomen Angriff, die Taktiken seien größtenteils bekannt. Der Konzern beobachtete sieben weitere Angriffe mit ähnlichem Muster, etwa auf Behörden, Handel, Telekommunikation und Hochschulen. Das FBI startete die 90-Tage-Kampagne „Countershift“.",
+          "quellen": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+            }
+          ]
+        },
+        {
+          "titel": "CISA warnt vor KI-Angriffswerkzeugen und fordert Patch für Rejetto HFS",
+          "unterzeile": "Frist für Behörden: 3. Dezember",
+          "text": "Laut Briefings der Cloud Security Alliance hat die US-Behörde CISA agentische Offensiv-Tools wie ArtEx, Cairn, PentAGI, HexStrike und Cyber Strike AI benannt. Zudem sollen US-Behörden eine kritische, aktiv ausgenutzte Lücke in Rejetto-HFS-Webservern bis zum 3. Dezember patchen. Die Quelle ist ein Aggregator, bei Bedarf Originaladvisories prüfen.",
+          "quellen": [
+            {
+              "name": "CISO Daily Briefing (CSA)",
+              "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261202/"
+            }
+          ]
+        },
+        {
+          "titel": "Docker Sandboxes: Lücke kann API-Schlüssel von KI-Agenten abgreifen",
+          "unterzeile": "Update auf 0.55.0 empfohlen",
+          "text": "In Docker Sandboxes, die KI-Coding-Agenten isolieren sollen, kann laut Briefings ein Angreifer mit bösartigen Updates von Drittanbieter-Agent-Kits die API-Schlüssel von Entwicklern abgreifen. Empfohlen werden das Update auf Version 0.55.0 und das Rotieren möglicherweise betroffener Schlüssel. Auch hier stammt die Information aus Aggregator-Briefings.",
+          "quellen": [
+            {
+              "name": "Frontier Ready Daily (CSA)",
+              "url": "https://labs.cloudsecurityalliance.org/research/frontier-ready-daily-20261202/"
+            },
+            {
+              "name": "ZeroHour",
+              "url": "https://zerohour.day/brief/2026-12-02"
+            }
+          ]
+        },
+        {
+          "titel": "EU: Verbot für KI-Apps zur Erstellung sexualisierter Deepfakes",
+          "unterzeile": "Gilt seit 2. Dezember",
+          "text": "Seit dem 2. Dezember gilt in der EU ein Verbot für KI-Anwendungen, mit denen sich sexualisierte Deepfakes erstellen lassen. Durchsetzen soll es vor allem das KI-Amt der EU.",
+          "quellen": [
+            {
+              "name": "finanzen.net",
+              "url": "https://www.finanzen.net/nachricht/aktien/neuerungen-und-gesetze-verbraucher-aufgepasst-das-aendert-sich-ab-dezember-2026-bei-tanken-haftung-und-steuern-00-16086072"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Update-Check mit Plan",
+    "text": "Die Meldungen zu Docker, Browsern und Co. zeigen: Updates sind selten spannend, aber oft wichtig. Leg dir einen festen Termin pro Woche fest, zum Beispiel Donnerstagabend, und prüf Browser, Betriebssystem und wichtige Tools in einem Rutsch. Und wenn du API-Schlüssel nutzt: lieber einmal zu oft rotieren als einmal zu wenig."
+  }
+}
