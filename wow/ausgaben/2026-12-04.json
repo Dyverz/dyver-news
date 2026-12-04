@@ -1,0 +1,662 @@
+{
+  "gruss": "Guten Morgen, Held! Noch fünf Tage bis zum Raid-Start in Forever.",
+  "aufmacher": {
+    "rubrik": "Raids",
+    "titel": "Raid-Podcast: Keine Immunitäten, ein Wochen-Lockout und ein Healer-Legendary",
+    "unterzeile": "Fünf Tage vor dem Start der ersten drei Raids lüften die Entwickler Details",
+    "text": "Die Entwickler von WoW: Forever haben in Episode 9 des offiziellen Podcasts viele Fragen zu den Raids beantwortet. Laut Warcraft Tavern hat kein Boss der drei Launch-Raids Schadensimmunitäten, Bleed-Klassen wie Rogue und Feral Druid sind also nicht benachteiligt. Alle drei Raids laufen zudem auf demselben einwöchigen Lockout, auch der 10-Spieler-Raid Barrow Deeps.\n\nDie Reputations-Bosse in Barrow Deeps werden in der ersten Woche nicht erreichbar sein: Lead Encounter Designer Michael Nuthals rechnet mit „probably more than a week“. Außerdem bestätigten die Entwickler ein Healer-Legendary, den Stab Taldramir, the Whispering Wood. Stats sind unbekannt.\n\nDie Raids öffnen am 9. Dezember um 15 Uhr PST, bei uns also um Mitternacht in der Nacht auf den 10. Dezember. Wer in Onyxia's Lair will, braucht vorher das Drakefire Amulet.",
+    "quellen": [
+      {
+        "name": "Warcraft Tavern: Podcast Episode 9",
+        "url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/"
+      },
+      {
+        "name": "Warcraft Tavern: 1-Wochen-Lockout",
+        "url": "https://www.warcrafttavern.com/forever/news/all-wow-forever-launch-raids-will-have-a-1-week-lockout/"
+      },
+      {
+        "name": "Warcraft Tavern: Reputations-Bosse",
+        "url": "https://www.warcrafttavern.com/forever/news/reputation-gated-bosses-wont-be-accessible-week-1-of-wow-forever-raids/"
+      },
+      {
+        "name": "Warcraft Tavern: Taldramir",
+        "url": "https://www.warcrafttavern.com/forever/news/wow-forevers-first-legendary-taldramir-is-a-healer-staff/"
+      },
+      {
+        "name": "Blizzard News: Raids Go Live December 9",
+        "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Hotfixes & Patches",
+      "artikel": [
+        {
+          "titel": "Hotfixes vom 3. Dezember: Paladin, Rogue, Warlock und eine Stratholme-Tür",
+          "unterzeile": "Blizzard schiebt kleine Korrekturen nach, die großen Eingriffe bleiben aus",
+          "text": "Am 3. Dezember hat Blizzard die jüngsten Forever-Hotfixes veröffentlicht, und sie fallen deutlich kleiner aus als der Stamina-Eingriff vom 1. Dezember. Bei den Klassen trifft es drei Specs: Retribution Paladin, Rogue und Demonology Warlock. Außerdem gibt es kleinere Fixes für Dungeons, Quests und Items.\n\nFür Retribution Paladins gilt: Eye for an Eye schlägt jetzt den Gegner, der den Paladin getroffen hat, und nicht mehr das aktuelle Ziel. Der Talent-Effekt löst zudem nicht mehr durch kritische Heilungen eines Heal-over-Time-Effekts aus. Sanctified Judgements gibt in Kombination mit Benediction nicht mehr mehr Mana zurück als vorgesehen.\n\nBei Rogues wurde Relentless Strikes bei Assassination fälschlich als immer auf 5/5 behandelt, das ist behoben. Bei Subtlety setzt Preparation jetzt korrekt die Abklingzeit von Shank zurück. Warlocks mit Demonology behalten Demon Skin und Demon Armor beim Betreten oder Verlassen von Instanzen (Demonic Aegis hatte sie zuvor fallen lassen).",
+          "quellen": [
+            {
+              "name": "Blizzard News: Hotfixes 3. Dezember",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026"
+            },
+            {
+              "name": "Warcraft Tavern: Hotfixes 3. Dezember",
+              "url": "https://www.warcrafttavern.com/forever/news/class-fixes-tastyfish-schools-wow-forever-hotfixes-for-december-3/"
+            },
+            {
+              "name": "Wowhead: Hotfixes 3. Dezember",
+              "url": "https://wowhead.com/forever/news/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd-384091"
+            }
+          ]
+        },
+        {
+          "titel": "Stratholme: Baron Rivendare öffnet das Fallgitter",
+          "unterzeile": "Kleine Dungeon-Korrektur",
+          "text": "Im Dungeon Stratholme öffnet Baron Rivendare jetzt das äußere Fallgitter, wenn er stirbt oder zurückgesetzt wird. Die Änderung steht in den Hotfixes vom 3. Dezember und betrifft den Ablauf von Läufen durch die Instanz. Weitere Dungeon-Details nennt Blizzard in dieser Runde nicht.",
+          "quellen": [
+            {
+              "name": "Blizzard News: Hotfixes 3. Dezember",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026"
+            },
+            {
+              "name": "Warcraft Tavern: Hotfixes 3. Dezember",
+              "url": "https://www.warcrafttavern.com/forever/news/class-fixes-tastyfish-schools-wow-forever-hotfixes-for-december-3/"
+            }
+          ]
+        },
+        {
+          "titel": "Dire Maul Tribute: Buffs bleiben nicht mehr über den Tod",
+          "unterzeile": "Angleichung an andere World Buffs",
+          "text": "Die Buffs aus Dire Maul Tribute bleiben nach einem Tod nicht mehr erhalten. Laut Warcraft Tavern gleicht Blizzard sie damit an die übrigen World Buffs an, die bereits so funktionieren. Wer vor dem Raid-Start auf Buff-Ketten setzt, sollte das einplanen.",
+          "quellen": [
+            {
+              "name": "Warcraft Tavern: Hotfixes 3. Dezember",
+              "url": "https://www.warcrafttavern.com/forever/news/class-fixes-tastyfish-schools-wow-forever-hotfixes-for-december-3/"
+            },
+            {
+              "name": "Blizzard News: Hotfixes 3. Dezember",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Tastyfish Schools: Der Fishing-Event läuft weiter",
+          "unterzeile": "Schwärme spawnen auch nach den Gewinnern",
+          "text": "Beim Stranglethorn Fishing Extravaganza spawnen die Tastyfish Schools laut Warcraft Tavern für den Rest des Events weiter, auch nachdem Gewinner bekannt gegeben wurden. So können Spieler weiter Belohnungen sammeln. Zusätzlich verkündet jetzt ein Stormwind Crier den Tod von Rend Blackhand, und der Discombobulator Ray entreißt Zielen wieder ihr Reittier.",
+          "quellen": [
+            {
+              "name": "Warcraft Tavern: Hotfixes 3. Dezember",
+              "url": "https://www.warcrafttavern.com/forever/news/class-fixes-tastyfish-schools-wow-forever-hotfixes-for-december-3/"
+            },
+            {
+              "name": "Blizzard News: Hotfixes 3. Dezember",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Build & Stand",
+        "punkte": [
+          "Letzte Hotfix-Runde: 3. Dezember (Blizzard News)",
+          "Build-Nummer: von Blizzard nicht genannt. Fremdquellen widersprechen sich: Zockify nennt 1.60.1.71139 (Hotfix 26. Nov), LFCarry 1.60.1.70938",
+          "Klassen: Ret Paladin, Assassination/Subtlety Rogue, Demonology Warlock",
+          "Dire Maul Tribute: Buffs nicht mehr über den Tod",
+          "Stratholme: Fallgitter öffnet bei Rivendares Tod/Reset"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard News: Hotfixes 3. Dezember",
+            "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026"
+          },
+          {
+            "name": "Zockify: WoW Forever",
+            "url": "https://www.zockify.com/forever/"
+          },
+          {
+            "name": "LFCarry: Patch Notes (Booster-Seite)",
+            "url": "https://lfcarry.com/guides/wow-forever-patch-notes"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klassen & Balance",
+      "artikel": [
+        {
+          "titel": "Dev-Podcast: Keine Immunitäten bei den Launch-Bossen",
+          "unterzeile": "Bleed-Klassen können aufatmen",
+          "text": "Rogues und Feral Druids dürfen aufatmen: Laut Warcraft Tavern haben die Entwickler im Podcast zu den Raids gesagt, dass kein Boss der drei Launch-Raids Schadensimmunitäten hat. Das betrifft auch Bleeds, die in Classic bei manchen Bossen wirkungslos waren. Trash-Gegner können weiterhin Immunitäten haben.\n\nDamit kann man mit der bevorzugten Spezialisierung in die Raids gehen, ohne dass einzelne Fähigkeiten wegen des Gegnertyps ausfallen.",
+          "quellen": [
+            {
+              "name": "Warcraft Tavern: Keine Immunitäten",
+              "url": "https://www.warcrafttavern.com/forever/news/no-launch-raid-bosses-will-have-damage-immunities-in-wow-forever/"
+            },
+            {
+              "name": "Warcraft Tavern: Podcast Episode 9",
+              "url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/"
+            }
+          ]
+        },
+        {
+          "titel": "Manche Bosse sind mit bestimmten Klassen deutlich leichter",
+          "unterzeile": "Kein Pflicht-Klassen-Zwang, aber Utility zählt",
+          "text": "Auf die Frage, ob Bosse bestimmte Klassen verlangen, sagten die Entwickler erst, kein Boss der ersten Stufe tue das, und korrigierten sich dann: Mindestens ein Boss ist mit einer bestimmten Klasse „much easier“. Das sei aber keine harte Pflicht. In 10er-Raids sollen die Anforderungen lockerer sein als in 20er-Raids. Auch dort könne man etwa Slow, Decurse oder Poison-Cleanse brauchen, die mehrere Klassen mitbringen.",
+          "quellen": [
+            {
+              "name": "Warcraft Tavern: Klassen-Vorteile in Raids",
+              "url": "https://www.warcrafttavern.com/forever/news/some-raid-encounters-will-be-easier-with-certain-classes-in-wow-forever/"
+            },
+            {
+              "name": "Warcraft Tavern: Podcast Episode 9",
+              "url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/"
+            }
+          ]
+        },
+        {
+          "titel": "Taldramir: Das erste Legendary ist ein Healer-Stab",
+          "unterzeile": "Stats und Klassen noch unbekannt",
+          "text": "Das erste Legendary in Forever heißt Taldramir, the Whispering Wood und ist ein Stab, der laut Entwicklern speziell für Healer gedacht ist. Die Entwickler sagten im Podcast, die Beschaffung koste viel Aufwand, für den Spieler wie für die ganze Community. Werte und Klassenbeschränkungen sind nicht bekannt, da Blizzard die meisten Endgame-Items verschlüsselt hat.",
+          "quellen": [
+            {
+              "name": "Warcraft Tavern: Taldramir",
+              "url": "https://www.warcrafttavern.com/forever/news/wow-forevers-first-legendary-taldramir-is-a-healer-staff/"
+            },
+            {
+              "name": "Warcraft Tavern: Podcast Episode 9",
+              "url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/"
+            }
+          ]
+        },
+        {
+          "titel": "Eye for an Eye und Sanctified Judgements: Was sich für Ret-Paladine ändert",
+          "unterzeile": "Zwei Talent-Korrekturen im Detail",
+          "text": "Eye for an Eye trifft nun den Gegner, der den Paladin angreift, und löst nicht mehr durch kritische HoT-Heilungen aus. Sanctified Judgements gibt mit Benediction kein Übermaß an Mana mehr zurück. Blizzard begründet die Linie der jüngsten Anpassungen mit dem Ziel, PvP-Burst zu zähmen, laut Zusammenfassung von Wowhead.",
+          "quellen": [
+            {
+              "name": "Wowhead: Hotfixes 3. Dezember",
+              "url": "https://wowhead.com/forever/news/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd-384091"
+            },
+            {
+              "name": "Blizzard News: Hotfixes 3. Dezember",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026"
+            },
+            {
+              "name": "Warcraft Tavern: Hotfixes 3. Dezember",
+              "url": "https://www.warcrafttavern.com/forever/news/class-fixes-tastyfish-schools-wow-forever-hotfixes-for-december-3/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Dungeons & Raids",
+      "artikel": [
+        {
+          "titel": "Raid-Start am 9. Dezember: Uhrzeit, Reset und Lockouts",
+          "unterzeile": "Alle drei Raids teilen sich einen einwöchigen Lockout",
+          "text": "Die ersten drei Raids Barrow Deeps (10 Spieler, 8 Bosse), Hyjal Summit (20 Spieler, 13 Bosse) und Onyxia's Lair (40 Spieler) öffnen laut Blizzard am 9. Dezember um 15 Uhr PST. In Mitteleuropa ist das 0 Uhr in der Nacht auf den 10. Dezember (23:00 GMT). Alle Raids setzen pro Region zur selben Zeit wöchentlich zurück.\n\nDie Resets: Nordamerika dienstags 7 Uhr PST, Europa mittwochs 5 Uhr CET. Im Podcast bestätigten die Entwickler, dass alle drei Launch-Raids auf demselben Einwochen-Lockout laufen, auch der 10er. Das unterscheidet sich von den 3-Tage-Lockouts kleinerer Classic-Raids.",
+          "quellen": [
+            {
+              "name": "Blizzard News: Raids Go Live December 9",
+              "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+            },
+            {
+              "name": "Warcraft Tavern: 1-Wochen-Lockout",
+              "url": "https://www.warcrafttavern.com/forever/news/all-wow-forever-launch-raids-will-have-a-1-week-lockout/"
+            },
+            {
+              "name": "Raiddex: Raid Guide",
+              "url": "https://raiddex.com/en/wow-forever/guides/raid-guide"
+            }
+          ]
+        },
+        {
+          "titel": "Barrow Deeps: Reputations-Bosse frühestens nach einer Woche",
+          "unterzeile": "Lead Encounter Designer rechnet mit „more than a week“",
+          "text": "Die hinteren Bosse von Barrow Deeps öffnen sich erst ab einer bestimmten Reputation. Laut Warcraft Tavern erwarten die Entwickler, dass dieser Abschnitt in der ersten Woche nicht zugänglich ist. Lead Encounter Designer Michael Nuthals schätzte, es dauere „probably more than a week“. Die Bosse dahinter seien härter, die Wartezeit solle Gruppen Gear aus dem ersten Flügel sichern.",
+          "quellen": [
+            {
+              "name": "Warcraft Tavern: Reputations-Bosse",
+              "url": "https://www.warcrafttavern.com/forever/news/reputation-gated-bosses-wont-be-accessible-week-1-of-wow-forever-raids/"
+            },
+            {
+              "name": "Warcraft Tavern: Podcast Episode 9",
+              "url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/"
+            }
+          ]
+        },
+        {
+          "titel": "Wo die Eingänge liegen",
+          "unterzeile": "Barrow Deeps hat drei Zugänge",
+          "text": "Barrow Deeps ist über Mount Hyjal (Tainted Foothills), Azshara (über das Tor von Blackmaw Hold) und Winterspring erreichbar. Hyjal Summit liegt im Gipfelbereich nahe Nordrassil; Onyxia's Lair in Dustwallow Marsh (Wyrm Bog). Blizzard Watch nennt zur Not die Route über Darkwhisper Gorge in Everspring.",
+          "quellen": [
+            {
+              "name": "Blizzard Watch: Raid-Eingänge",
+              "url": "https://blizzardwatch.com/2026/12/03/the-first-three-world-of-warcraft-forever-raids-launch-on-december-9-heres-where-to-find-the-entrances/"
+            },
+            {
+              "name": "Blizzard News: Raids Go Live December 9",
+              "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+            }
+          ]
+        },
+        {
+          "titel": "Hyjal Summit: Boss-Namen aus dem Client (Datamining)",
+          "unterzeile": "Letzter Boss nur vermutet",
+          "text": "Laut Timesaver (Booster-Seite) nennt der Client 13 Bosse, darunter Bandalar, Council of Thorns und The Wild King. Dass The Wild King der Endboss ist, ist eine Vermutung; Blizzard hat weder Namen noch Reihenfolge bestätigt. Alle Fähigkeiten stammen aus Datamining und können sich ändern. Blizzard nennt neue Tier-Sets und ein Legendary als Beute.",
+          "quellen": [
+            {
+              "name": "Timesaver: Hyjal Summit Raid Guide (Booster-Seite)",
+              "url": "https://timesaver.gg/blog/wow-forever-hyjal-summit-raid-guide"
+            },
+            {
+              "name": "Blizzard News: Raids Go Live December 9",
+              "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Quests, Leveln & Gebiete",
+      "artikel": [
+        {
+          "titel": "Mount Hyjal: Zone für 55 bis 60",
+          "unterzeile": "Guides widersprechen sich bei der Quest-Zahl",
+          "text": "Mount Hyjal wird in der Gruppensuche mit Level 55 bis 60 geführt, der Eingang liegt laut Guides über Darkwhisper Gorge im Süden von Winterspring. Zwei Flugpunkte (Tainted Foothills, Summit of Eternity) stehen beiden Fraktionen offen. Wie viele Quests es gibt, ist unklar: Eine Quelle nennt 101 für Level 56 bis 60, eine andere 158 laut Wowhead. Beim Einstiegslevel raten Guides zu 55 bis 57.\n\nEine Route aus der Wow-Pro-Anleitung: Tainted Foothills, dann Barkskin Burrow und Elderwild, anschließend Cradle of Tranquility und Shrine of Aviana, zum Schluss Dae'gun und Summit of Eternity.",
+          "quellen": [
+            {
+              "name": "WoW-Pro: Mount Hyjal Leveling Guide",
+              "url": "https://www.wow-pro.com/mount-hyjal-leveling-guide-wow-forever/"
+            },
+            {
+              "name": "HardcoreHelper: Leveling 55-60",
+              "url": "https://www.hardcorehelper.com/forever/guides/wow-forever-leveling-guide-55-60"
+            },
+            {
+              "name": "ByteTavern: Mount Hyjal",
+              "url": "https://bytetavern.com/wow-forever-mount-hyjal/"
+            }
+          ]
+        },
+        {
+          "titel": "Onyxia-Attunement: Zeitaufwand und Levelgrenzen",
+          "unterzeile": "Method: 6 bis 10 Stunden Allianz, 8 bis 12 Stunden Horde",
+          "text": "Laut Method beginnt die Allianz-Kette bei Level 48 (Dragonkin Menace), ab Level 50 geht es mit „A Crumpled Up Note“ weiter. Die Horde braucht Level 55 für Warlord's Command. Für die Dragon-Kämpfe wird Level 60 empfohlen. Method schätzt 6 bis 10 Stunden für Allianz und 8 bis 12 für die Horde. Die Zahlen stammen von Method, eine offizielle Angabe gibt es nicht.",
+          "quellen": [
+            {
+              "name": "Method: Onyxia Attunement",
+              "url": "https://www.method.gg/wow-forever/onyxias-lair-attunement-in-wow-forever-how-to-get-the-drakefire-amulet"
+            },
+            {
+              "name": "Blizzard News: Raids Go Live December 9",
+              "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+            }
+          ]
+        },
+        {
+          "titel": "Horde-Kette: Vier Elite-Drachen im Test of Skulls",
+          "unterzeile": "Gruppen-Tipp von Method",
+          "text": "Hordler müssen für den Test of Skulls die Elite-Drachen Scryer, Somnus, Chronalis und Axtroz besiegen. Method empfiehlt, sich einer Gruppe anzuschließen, um alle vier in einem Rutsch zu erledigen. Die Kette endet in Upper Blackrock Spire mit General Drakkisath und führt über Rexxar in Desolace zum Drakefire Amulet.",
+          "quellen": [
+            {
+              "name": "Method: Onyxia Attunement",
+              "url": "https://www.method.gg/wow-forever/onyxias-lair-attunement-in-wow-forever-how-to-get-the-drakefire-amulet"
+            },
+            {
+              "name": "Blizzard News: Raids Go Live December 9",
+              "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+            }
+          ]
+        },
+        {
+          "titel": "Alliance: Jail Break nur mit Gruppe",
+          "unterzeile": "BRD-Eskorte gilt als schwer",
+          "text": "Bei der Allianz-Kette ist die Eskorte „Jail Break“ in Blackrock Depths laut Method schwierig, Crowd Control wird empfohlen. Die Quest lässt sich nicht in einem Durchgang erledigen, ohne die Instanz mindestens einmal zu verlassen. Am Ende steht Haleh in Winterspring, bei der man das Blut von Drakkisath abliefert.",
+          "quellen": [
+            {
+              "name": "Method: Onyxia Attunement",
+              "url": "https://www.method.gg/wow-forever/onyxias-lair-attunement-in-wow-forever-how-to-get-the-drakefire-amulet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Berufe, Gold & Auktionshaus",
+      "artikel": [
+        {
+          "titel": "Gold-Guides im Vergleich: Wo sie sich widersprechen",
+          "unterzeile": "Fast alle stammen von Booster-Seiten",
+          "text": "Mehrere Gold-Guides zu Forever kommen von Booster- oder Gold-Diensten, ihre Zahlen sind unbestätigt. Einigkeit herrscht bei Gathering als Einstieg: Skinning plus Mining oder Herbalism gilt als schneller Start, Enchanting plus Tailoring als bestes Crafting-Duo. Uneinig sind sie bei Farm-Spots und Stundenwerten.\n\nEinzelne Guides nennen Skinning, Cooking und Tailoring als schwächste Gold-Berufe, andere empfehlen Alchemy oder Herbalism. Vor jeder Investition lohnt der Preis-Check im Spiel.",
+          "quellen": [
+            {
+              "name": "LFCarry: Gold Economy (Booster-Seite)",
+              "url": "https://lfcarry.com/guides/wow-forever-gold-economy"
+            },
+            {
+              "name": "Skycoach: Gold Farming (Booster-Seite)",
+              "url": "https://skycoach.gg/blog/wow-forever/articles/how-to-farm-gold"
+            },
+            {
+              "name": "ConquestCapped: Gold Farming",
+              "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/"
+            }
+          ]
+        },
+        {
+          "titel": "Auktionshaus: Craft muss nach Gebühren mehr als 5 Gold bringen",
+          "unterzeile": "Faustregel eines Guides",
+          "text": "Ein Guide rät, nur zu craften, wenn der Gewinn nach Gebühren über 5 Gold liegt und damit über dem Verkauf der Rohstoffe. Zur Einstellgebühr gehen die Angaben auseinander: Ein Guide nennt 1 Silber, ein anderer 1 Kupfer nach dem Reset am 17./18. November. Die Kupfer-Angabe wird von mehreren Quellen genannt, prüft sie aber im Spiel nach.",
+          "quellen": [
+            {
+              "name": "LFCarry: Gold Economy (Booster-Seite)",
+              "url": "https://lfcarry.com/guides/wow-forever-gold-economy"
+            },
+            {
+              "name": "MMOTradingHub: Gold Guide",
+              "url": "https://mmotradinghub.com/guides/wow-forever/gold-making-guide"
+            }
+          ]
+        },
+        {
+          "titel": "Disenchanting: Ohne Salvager kaum Gewinn",
+          "unterzeile": "Grüne Items kaufen und zerlegen",
+          "text": "Laut einem Guide bringt das Zerlegen grüner Items aus dem Auktionshaus allein bestenfalls null, mit dem Arcane Salvager wird daraus Gewinn. Das ist die Einschätzung einer einzelnen Quelle, die Marktlage ändert sich.",
+          "quellen": [
+            {
+              "name": "LFCarry: Gold Economy (Booster-Seite)",
+              "url": "https://lfcarry.com/guides/wow-forever-gold-economy"
+            },
+            {
+              "name": "ConquestCapped: Gold Farming",
+              "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/"
+            }
+          ]
+        },
+        {
+          "titel": "Farm-Spots für Level 60: Drei Guides, drei Listen",
+          "unterzeile": "Dire Maul East, Stratholme Live, Plaguelands",
+          "text": "Je nach Guide lohnen sich Burning Steppes und Eastern Plaguelands, oder Dire Maul East, Stratholme Live und der 100-Gold-Booty-Bay-Weekly, oder ab 55 Felwood, Un'Goro und die Plaguelands. Stundenwerte wie „46 Gold“ ließen sich nicht belegen.",
+          "quellen": [
+            {
+              "name": "ConquestCapped: Gold Farming",
+              "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/"
+            },
+            {
+              "name": "Skycoach: Gold Farming (Booster-Seite)",
+              "url": "https://skycoach.gg/blog/wow-forever/articles/how-to-farm-gold"
+            },
+            {
+              "name": "MMOTradingHub: Gold Guide",
+              "url": "https://mmotradinghub.com/guides/wow-forever/gold-making-guide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Community: Rekorde, Gilden, Streamer, Server",
+      "artikel": [
+        {
+          "titel": "Fraktions-Balance: Census zeigt Annäherung",
+          "unterzeile": "Horde-Sperre auf PvP-Servern laut Berichten weiter aktiv",
+          "text": "Laut dem Drittanbieter-Census aotc.gg lag der Horde-Anteil auf US-PvP am 3. Dezember bei 50,9 Prozent (9. November: 58,6) und auf EU-PvP bei 50,3 Prozent (zuvor 56,3). Die Zahlen zählen Charaktere, nicht aktive Spieler.\n\nSpielerberichten zufolge können auf PvP-Servern weiterhin keine neuen Horde-Charaktere erstellt werden. Eine Blizzard-Meldung, die die Sperre aufhebt, fand Timesaver nicht; ein Enddatum wurde nicht genannt.",
+          "quellen": [
+            {
+              "name": "Timesaver: Faction Imbalance (Dec 3)",
+              "url": "https://timesaver.gg/blog/wow-forever-faction-unavailable-population-imbalance"
+            }
+          ]
+        },
+        {
+          "titel": "Race to World First: Raid-Tracker bereit",
+          "unterzeile": "Noch keine Teilnehmerlisten bestätigt",
+          "text": "PullCount kündigt an, Fortschritt, Pull-Zahlen und Kill-Reihenfolge ab Raid-Start live zu zeigen. Blizzard plant feste Raid-Größen ohne Flex. Namen konkurrierender Gilden nennt die Vorschau nicht.",
+          "quellen": [
+            {
+              "name": "PullCount: Race to World First",
+              "url": "https://www.pullcount.gg/blog/wow-forever-race-to-world-first"
+            },
+            {
+              "name": "Blizzard News: Raids Go Live December 9",
+              "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+            }
+          ]
+        },
+        {
+          "titel": "Progress-Roster und Aeternum: Zwei Gilden-Philosophien",
+          "unterzeile": "Racer gegen Gelassene",
+          "text": "Mobalytics beschreibt ein Progress-Roster als weltweit ausgerichtetes Team mit Veteranen, die mehrere World-First-Siege vorweisen. Die Gilde Aeternum sagt dagegen, sie baue keine World-First-Gilde. Beides sind Selbstbeschreibungen.",
+          "quellen": [
+            {
+              "name": "Mobalytics: Progress Roster",
+              "url": "https://mobalytics.gg/wow-forever/progress-team"
+            },
+            {
+              "name": "Aeternum Guild",
+              "url": "https://foreverguild.com/"
+            }
+          ]
+        },
+        {
+          "titel": "Gerücht: Deutsche Streamer-Gilde mit bis zu 250 Mitgliedern",
+          "unterzeile": "Nur eine Quelle",
+          "text": "WoWGoldShop berichtet, deutsche Streamer bauten eine Gilde mit 200 bis 250 Mitgliedern auf einem PvE-Realm, Horde. Genannt werden Naguura, Leon, Maurice und Chromie. Das stammt aus einer einzigen Quelle und ist unbestätigt.",
+          "quellen": [
+            {
+              "name": "WoWGoldShop: Streamer-Gilde (Einzelquelle)",
+              "url": "https://wowgoldshop.eu/news/wow-forever-streamer-guild-250/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Guides & Tipps",
+      "artikel": [
+        {
+          "titel": "Raid-Vorbereitung: Was bis zum 9. Dezember zu tun ist",
+          "unterzeile": "Attunement zuerst",
+          "text": "Nur Onyxia's Lair verlangt Attunement. Das Drakefire Amulet muss jeder Raider selbst im Inventar haben, getragen werden muss es nicht. Die Kette dauert Stunden, also früh starten. Hyjal Summit und Barrow Deeps brauchen laut Blizzard Watch keine Attunement.",
+          "quellen": [
+            {
+              "name": "Blizzard News: Raids Go Live December 9",
+              "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+            },
+            {
+              "name": "Blizzard Watch: Raid-Eingänge",
+              "url": "https://blizzardwatch.com/2026/12/03/the-first-three-world-of-warcraft-forever-raids-launch-on-december-9-heres-where-to-find-the-entrances/"
+            },
+            {
+              "name": "Method: Onyxia Attunement",
+              "url": "https://www.method.gg/wow-forever/onyxias-lair-attunement-in-wow-forever-how-to-get-the-drakefire-amulet"
+            }
+          ]
+        },
+        {
+          "titel": "Onyxia-Fire-Resistance einplanen",
+          "unterzeile": "Feuerangriffe bestrafen unvorbereitete Raids",
+          "text": "Blizzard weist darauf hin, dass Onyxias Feuerangriffe unvorbereitete Raids bestrafen können, und rät zu Fire Resistance. Der Kampf hat drei Phasen. Wer 40 Leute organisiert, sollte Resist-Gear und Consumables früh klären.",
+          "quellen": [
+            {
+              "name": "Blizzard News: Raids Go Live December 9",
+              "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+            }
+          ]
+        },
+        {
+          "titel": "Hyjal Summit organisieren: Utility prüfen",
+          "unterzeile": "Dispels, Slow, Decurse",
+          "text": "Da laut Entwicklern manche Bosse mit bestimmten Klassen leichter fallen und Fähigkeiten wie Slow, Decurse oder Poison-Cleanse gefragt sein können, lohnt ein Blick aufs Roster. Datamining-Hinweise (unbestätigt) deuten auf Fears und Fire-Schwächen bei einzelnen Bossen hin.",
+          "quellen": [
+            {
+              "name": "Warcraft Tavern: Klassen-Vorteile in Raids",
+              "url": "https://www.warcrafttavern.com/forever/news/some-raid-encounters-will-be-easier-with-certain-classes-in-wow-forever/"
+            },
+            {
+              "name": "Timesaver: Hyjal Summit Raid Guide (Booster-Seite)",
+              "url": "https://timesaver.gg/blog/wow-forever-hyjal-summit-raid-guide"
+            }
+          ]
+        },
+        {
+          "titel": "Darkmoon Faire: Tickets und 14-Slot-Bag",
+          "unterzeile": "Ab 7. Dezember in Mulgore",
+          "text": "Laut ConquestCapped läuft das Faire vom 7. bis 13. Dezember in Mulgore. Die Darkmoon Storage Box kostet 50 Tickets, Tickets bekommt man per Turn-in-Items bei vier NPCs. Sayge-Buffs gelten nicht in Raid-Instanzen. Einige Details nennt der Guide selbst unbestätigt.",
+          "quellen": [
+            {
+              "name": "ConquestCapped: Darkmoon Faire",
+              "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-darkmoon-faire/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+      "artikel": [
+        {
+          "titel": "Podcast Episode 9: Die Entwickler zum Raiding",
+          "unterzeile": "Immunitäten, Lockouts, Legendary",
+          "text": "In Episode 9 des offiziellen Forever-Podcasts sprachen Entwickler über die Raids. Laut Warcraft Tavern kamen unter anderem diese Punkte: keine Boss-Immunitäten, ein Einwochen-Lockout für alle drei Raids, Reputations-Bosse frühestens nach mehr als einer Woche und das Healer-Legendary Taldramir. Die Folge ist auch auf dem Blizzard-Blue-Tracker gelistet.",
+          "quellen": [
+            {
+              "name": "Warcraft Tavern: Podcast Episode 9",
+              "url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/"
+            },
+            {
+              "name": "Blue Tracker: Forever",
+              "url": "https://www.bluetracker.gg/wow/category/187-forever/"
+            }
+          ]
+        },
+        {
+          "titel": "BlizzCon-Interview: Campsites, kleinere Power-Schritte, verschlüsselte Items",
+          "unterzeile": "Greenfield im Gespräch mit MMORPG.com",
+          "text": "Josh Greenfield sagte, Campfire-Buffs seien nur durch das Level begrenzt und man habe Hebel, falls die Camp-Meta ausufert. Das Team wolle „much more incremental increases in power“. Items seien verschleiert, bis sie auf dem Server droppen, und Raid-Bosse sollen bis zum ersten Betreten unbekannt bleiben. Klassenquests seien etwas, das man „absolutely“ machen wolle.",
+          "quellen": [
+            {
+              "name": "MMORPG.com: BlizzCon-Interview",
+              "url": "https://www.mmorpg.com/interviews/blizzcon-2026-interview-chatting-wow-forevers-campsites-horizontal-progression-and-more-with-blizzard-2000138932"
+            }
+          ]
+        },
+        {
+          "titel": "Forever soll das Publikum vergrößern",
+          "unterzeile": "Hazzikostas laut PC Gamer",
+          "text": "Laut Yahoo Tech sagte Ion Hazzikostas, Forever solle Spieler erreichen, die das aktuelle WoW nicht gut bedient, und das Publikum vergrößern statt aufspalten.",
+          "quellen": [
+            {
+              "name": "Yahoo Tech: Forever-Devs wollen das Publikum vergrößern",
+              "url": "https://tech.yahoo.com/gaming/articles/world-warcraft-forever-devs-want-162610424.html"
+            }
+          ]
+        },
+        {
+          "titel": "Greenfield zu den Beförderungen: „High fives all around“",
+          "unterzeile": "Personalie",
+          "text": "Massively OP berichtet am 2. Dezember über Greenfields Reaktion auf die neuen Rollen von Holly Longdale und Ion Hazzikostas. Der Artikel schreibt den Namen als „Greendale“, vermutlich ein Tippfehler.",
+          "quellen": [
+            {
+              "name": "Massively OP: High fives all around",
+              "url": "https://massivelyop.com/2026/12/02/wow-forever-lead-says-hes-excited-about-blizzard-promotions-high-fives-all-around/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Termine & Events",
+      "artikel": [
+        {
+          "titel": "Raids öffnen am 9. Dezember, 15 Uhr PST",
+          "unterzeile": "Bei uns: Mitternacht",
+          "text": "Der Start der drei Raids ist am 9. Dezember um 15 Uhr PST, das sind 23:00 GMT. Der erste EU-Reset danach ist mittwochs um 5 Uhr CET.",
+          "quellen": [
+            {
+              "name": "Blizzard News: Raids Go Live December 9",
+              "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+            }
+          ]
+        },
+        {
+          "titel": "Darkmoon Faire in Mulgore",
+          "unterzeile": "7. bis 13. Dezember (Quellen uneins)",
+          "text": "Das Faire wechselt monatlich zwischen Elwynn Forest und Mulgore. Für Dezember nennen Quellen unterschiedliche Daten: 7. bis 13. Dezember, 6. bis 13. Dezember oder bis 14. Dezember. Der Ingame-Kalender entscheidet.",
+          "quellen": [
+            {
+              "name": "ConquestCapped: Darkmoon Faire",
+              "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-darkmoon-faire/"
+            },
+            {
+              "name": "WoWCalc: Forever Calendar",
+              "url": "https://wowcalc.net/en/forever/wiki/calendar"
+            }
+          ]
+        },
+        {
+          "titel": "Feast of Winter Veil: ab 15. Dezember laut Datenlage",
+          "unterzeile": "Offizielle Bestätigung fehlt",
+          "text": "Die meisten Kalender-Seiten nennen 15. Dezember 2026 bis 1. Januar 2027, Greatfather Winter ist in Ironforge und Orgrimmar zu finden. Eine Quelle vermerkt, dass Blizzard Stand 26. November kein Datum für Forever genannt hatte; die Daten stammen aus Spieldateien.",
+          "quellen": [
+            {
+              "name": "Feast of Winter Veil 2026 Countdown",
+              "url": "https://www.tbc-rep-calculator.com/calendar/winter-veil-2026/"
+            },
+            {
+              "name": "WoWCalc: Forever Calendar",
+              "url": "https://wowcalc.net/en/forever/wiki/calendar"
+            }
+          ]
+        },
+        {
+          "titel": "Twitch Drop bis 29. Dezember",
+          "unterzeile": "Cuddly Seafoam Grrgle",
+          "text": "Wer vier Stunden berechtigte WoW-Inhalte auf Twitch schaut, erhält vom 1. Dezember bis 29. Dezember (10 Uhr PST) das Housing-Dekor Cuddly Seafoam Grrgle. Blizzard nennt die Aktion allgemein für WoW, nicht nur Forever.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW Weekly",
+              "url": "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kalender",
+        "punkte": [
+          "7.–13. Dez: Darkmoon Faire (Mulgore, Daten uneinheitlich)",
+          "9. Dez, 15 Uhr PST: Raids öffnen",
+          "Mi 5 Uhr CET: wöchentlicher EU-Reset der Raids",
+          "15. Dez: Winter Veil (inoffiziell)",
+          "29. Dez: Twitch Drop endet"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard News: Raids Go Live December 9",
+            "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+          },
+          {
+            "name": "ConquestCapped: Darkmoon Faire",
+            "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-darkmoon-faire/"
+          },
+          {
+            "name": "Feast of Winter Veil 2026 Countdown",
+            "url": "https://www.tbc-rep-calculator.com/calendar/winter-veil-2026/"
+          },
+          {
+            "name": "Blizzard News: WoW Weekly",
+            "url": "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+          }
+        ]
+      }
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Amulet-Check",
+    "text": "Prüf noch heute, ob dein Charakter das Drakefire Amulet im Inventar hat (nicht in der Bank). Die Attunement-Kette dauert laut Method viele Stunden. Starte am besten mit Gruppe, wenn die Elite-Quests dran sind."
+  }
+}
