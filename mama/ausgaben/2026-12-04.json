@@ -1,0 +1,551 @@
+{
+  "gruss": "Guten Morgen! Heute ist Freitag, der 4. Dezember. Morgen ist schon Samstag, übermorgen kommt der Nikolaus. Mach es dir mit einer Tasse Tee gemütlich. Hier sind die Neuigkeiten für dich.",
+  "aufmacher": {
+    "rubrik": "Rente",
+    "titel": "Rente: Die Regierung nähert sich einer Einigung",
+    "unterzeile": "Wer früher in Rente gehen will, soll künftig etwas länger warten",
+    "text": "Union und SPD streiten schon lange über die „Rente mit 63“. Nach Berichten haben sie sich nun auf einen Kompromiss geeinigt. Radio Mülheim meldet, die beiden Parteien seien „kurz vor“ einer Einigung. Es kann also noch kleine Änderungen geben.\n\nDer Plan, über den berichtet wird: Wer nach 35 Versicherungsjahren früher in Rente gehen möchte, soll das erst ab 64 Jahren können. Bisher ist es ab 63. Danach soll die Grenze an das allgemeine Rentenalter gekoppelt werden. Dieses Detail ist noch nicht endgültig bestätigt.\n\nAls Nächstes muss die Regierung das Gesetz beschließen. Danach beraten Bundestag und Bundesrat darüber. Für heutige Rentner ändert sich durch diesen Streit nichts. Wir sagen dir Bescheid, sobald es Neues gibt.",
+    "quellen": [
+      {
+        "name": "Vorwärts: Rentenreform-Kompromiss",
+        "url": "https://www.vorwaerts.de/inland/rentenreform-2026-kompromiss-spd-union"
+      },
+      {
+        "name": "Handelsblatt: Kompromiss bei „Rente mit 63“",
+        "url": "https://www.handelsblatt.com/politik/deutschland/rente-union-und-spd-einigen-sich-auf-kompromiss-bei-rente-mit-63/100274052.html"
+      },
+      {
+        "name": "Radio Mülheim: Nachrichten",
+        "url": "https://www.radiomuelheim.de/nachrichten"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Mülheim bekommt Geld gegen alte Schulden",
+          "unterzeile": "Rund 3,65 Millionen Euro vom Bund",
+          "text": "Die Stadt Mülheim bekommt Geld vom Bund, um alte Schulden abzubauen. Es sind rund 3,65 Millionen Euro. Das Land Nordrhein-Westfalen gibt die Summe ohne Abzug weiter. So meldet es Radio Mülheim.\n\nAlte Schulden belasten viele Städte im Ruhrgebiet. Mit dem Geld kann die Stadt wieder ein Stück freier planen.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        },
+        {
+          "titel": "Hans-Böckler-Platz: Abstand halten von den Hochhäusern",
+          "unterzeile": "Betonteile an Balkonen könnten sich lösen",
+          "text": "Rund um die Hochhäuser am Hans-Böckler-Platz hat die Stadt eine Schutzzone angeordnet. Sie ist fünf Meter breit. Der Grund: An den Balkonen könnten sich Betonteile lösen.\n\nAchte deshalb dort auf Hinweise und halte den Abstand ein. So bist du auf der sicheren Seite.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        },
+        {
+          "titel": "Neue Leitung für den City-Wochenmarkt",
+          "unterzeile": "Der Verein Pro Altstadt übernimmt ab Januar",
+          "text": "Der City-Wochenmarkt bekommt ab dem 1. Januar 2027 eine neue Leitung. Dann übernimmt der Verein Pro Altstadt. Die Mitglieder arbeiten ehrenamtlich. Das heißt: Sie machen es ohne Bezahlung, aus Freude an der Sache.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        },
+        {
+          "titel": "Eine Schnitzeljagd für Familien in der Grünen Mitte",
+          "unterzeile": "Das erste Projekt aus dem Ideentopf",
+          "text": "In der Grünen Mitte entsteht eine digitale Schnitzeljagd für Familien. Dabei geht es um Natur und Umwelt. Es ist das erste Projekt aus dem Ideentopf. Dafür stehen bis 2028 insgesamt 50.000 Euro bereit. Vielleicht ein Ausflug für die Enkel.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        },
+        {
+          "titel": "Walkmühlenstraße: Die Arbeiten dauern noch etwas",
+          "unterzeile": "Regen und Frost haben alles verzögert",
+          "text": "Die Fahrbahn der Walkmühlenstraße wird erneuert. Wegen Regen und Frost dauert das länger als geplant. Die Stadt rechnet jetzt mit dem Ende bis zum 5. Dezember. Das ist morgen. Plane dort sicherheitshalber etwas mehr Zeit ein.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Der Altstadt-Adventsmarkt hat noch bis Sonntag, 13. Dezember, geöffnet",
+          "unterzeile": "Kleine Hütten in den Gassen, der Eintritt ist frei",
+          "text": "Der Adventsmarkt in der Mülheimer Altstadt läuft noch bis zum 13. Dezember. Dienstag bis Donnerstag ist von 16 bis 20 Uhr geöffnet. Freitag ist von 16 bis 21 Uhr geöffnet. Samstag von 14 bis 21 Uhr, Sonntag von 14 bis 20 Uhr. Montags bleibt der Markt zu.\n\nAm letzten Tag, dem 13. Dezember, schließt er schon um 19 Uhr. Der Eintritt ist frei. Für Kinder kommt der Nikolaus mit seinem Engel vorbei. Angaben nach Marktportalen, schau im Zweifel noch einmal nach.",
+          "quellen": [
+            {
+              "name": "alle-weihnachtsmaerkte.de: Altstadt-Adventsmarkt",
+              "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/muelheim-an-der-ruhr/muelheimer-altstadt-adventsmarkt-804306.html"
+            },
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            }
+          ]
+        },
+        {
+          "titel": "Die Ehrlich Brothers zaubern in Dortmund",
+          "unterzeile": "Ein Geschenk-Tipp für Zauber-Fans",
+          "text": "Die Magier Ehrlich Brothers sind mit ihrer neuen Show „Wonderworld“ unterwegs. Am 6. und 7. März 2027 treten sie in der Westfalenhalle in Dortmund auf. Das ist nicht weit von Mülheim. Die Show könnte ein schönes Geschenk sein. Karten gibt es bei den Vorverkaufsstellen.",
+          "quellen": [
+            {
+              "name": "Stadt Dortmund: Veranstaltungskalender",
+              "url": "https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_134311.html"
+            },
+            {
+              "name": "regioactive: Ehrlich Brothers Dortmund",
+              "url": "https://www.regioactive.de/show/ehrlich-brothers-wonderworld-aufbruch-ins-unmoegliche-dortmund-westfalenhalle-2027-03-06-tickets-YrCr0yW2hv"
+            }
+          ]
+        },
+        {
+          "titel": "Bilder von jungen Leuten im Rathaus",
+          "unterzeile": "Der Kunstwettbewerb des Jugendstadtrates",
+          "text": "Im Rathaus wurden die Ergebnisse eines Kunstwettbewerbs des Jugendstadtrates gezeigt. Die Gewinner wurden ausgezeichnet. Es lohnt sich, bei einem Besuch im Rathaus einmal nach den Bildern zu schauen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Heute, Fr 4.12., 16–21 Uhr: Altstadt-Adventsmarkt",
+          "Sa 5.12., 14–21 Uhr: Altstadt-Adventsmarkt",
+          "Sa/So 5./6.12.: Broicher Schlossweihnacht am Schloss Broich",
+          "So 6.12.: Nikolaustag",
+          "7. bis 11.12.: Wanderausstellung des Bundestages im Historischen Rathaus",
+          "Täglich bis 23.12., 11–20 Uhr: Weihnachtstreff am FORUM",
+          "So 13.12., Ende des Altstadt-Adventsmarktes um 19 Uhr"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Weihnachtsmärkte",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+          },
+          {
+            "name": "Stadt Mülheim: Aktuelle Meldungen",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Rente: Was bisher bekannt ist",
+          "unterzeile": "Der Kompromiss in einfachen Worten",
+          "text": "Die Regierung will die Rente mit 63 einschränken. Das berichten das Handelsblatt und die Zeitung „Vorwärts“. Wer lange gearbeitet hat, soll nach 35 Jahren erst ab 64 Jahren früher gehen können. Die Kommission, die die Regierung beraten hat, hatte genau das empfohlen.\n\nEs wird noch gerechnet, was das kostet. Das Gesetz soll bis Weihnachten im Kabinett beschlossen werden, so ein Bericht. Dann folgen Bundestag und Bundesrat. Bis dahin gelten die alten Regeln.",
+          "quellen": [
+            {
+              "name": "Vorwärts: Rentenreform-Kompromiss",
+              "url": "https://www.vorwaerts.de/inland/rentenreform-2026-kompromiss-spd-union"
+            },
+            {
+              "name": "Handelsblatt: Kompromiss bei „Rente mit 63“",
+              "url": "https://www.handelsblatt.com/politik/deutschland/rente-union-und-spd-einigen-sich-auf-kompromiss-bei-rente-mit-63/100274052.html"
+            },
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        },
+        {
+          "titel": "Schneller zum Facharzt: Die „Sieben-Tage-Garantie“",
+          "unterzeile": "Zuerst nur als Probelauf",
+          "text": "Wer dringend zum Facharzt muss, soll bald schneller einen Termin bekommen. Das ist der Plan. Die Frist soll sieben Werktage betragen. Sie beginnt, wenn der Hausarzt eine besonders dringende Überweisung ausstellt.\n\nZuerst soll es einen Probelauf geben. Er soll im vierten Quartal 2027 in zwei bis drei Bundesländern starten. Die Garantie gilt nicht in allen Fällen.",
+          "quellen": [
+            {
+              "name": "WZ: „Sieben-Tage-Garantie“ für Facharzttermine",
+              "url": "https://www.wz.de/politik/inland/sieben-tage-garantie-fuer-facharzttermine-geplant_aid-159414447"
+            },
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        },
+        {
+          "titel": "EU: Zu viele Betrüger bei Facebook und Instagram",
+          "unterzeile": "Der Konzern Meta droht eine Strafe",
+          "text": "Die EU-Kommission sagt: Auf Facebook und Instagram sind die Nutzer nicht gut genug vor Betrug geschützt. Das ist ein vorläufiges Ergebnis einer Untersuchung. Dem Konzern Meta droht eine Strafe.\n\nDeshalb ein Tipp: Sei bei Nachrichten von Unbekannten im Netz vorsichtig. Gib nie Geld oder Daten weiter, wenn du dir nicht sicher bist.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            },
+            {
+              "name": "Yahoo Nachrichten: Nachrichten des Tages",
+              "url": "https://de.nachrichten.yahoo.com/nachrichten-tages-3-dezem-2026-110026729.html"
+            }
+          ]
+        },
+        {
+          "titel": "Deutsche Botschaft in Kiew beschädigt",
+          "unterzeile": "Der russische Botschafter wird einbestellt",
+          "text": "Bei einem russischen Angriff auf die Stadt Kiew wurde die deutsche Botschaft beschädigt. Das Auswärtige Amt hat den russischen Botschafter einbestellt. Das heißt: Er wurde zu einem Gespräch gerufen, damit Deutschland seinen Protest sagen kann. Außenminister Wadephul sprach von einer „weiteren Eskalation“.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            },
+            {
+              "name": "Yahoo Nachrichten: Nachrichten des Tages",
+              "url": "https://de.nachrichten.yahoo.com/nachrichten-tages-3-dezem-2026-110026729.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Eislaufen in der alten römischen Arena",
+          "unterzeile": "Die Arena von Pula wird zur Weihnachts-Eisbahn",
+          "text": "In der kroatischen Stadt Pula steht eine alte römische Arena. Dort wird jetzt Schlittschuh gelaufen. Die Arena wird in der Adventszeit zu einer Eisbahn. Das zeigt Euronews in seiner Nachrichtenübersicht. Eine ungewöhnliche Kulisse für ein bisschen Winterspaß.",
+          "quellen": [
+            {
+              "name": "Euronews: Nachrichten des Tages",
+              "url": "https://de.euronews.com/video/2026/12/03/nachrichten-des-tages-3-dezember-2026-mittagsausgabe"
+            }
+          ]
+        },
+        {
+          "titel": "Pfotenweihnacht: Ein Markt für Hunde",
+          "unterzeile": "Premiere in Lorsch am Nikolaustag",
+          "text": "In Lorsch in Hessen gibt es am Nikolaustag, dem 6. Dezember, zum ersten Mal die „Pfotenweihnacht“. Statt Lebkuchen gibt es Leckerli. Statt Christbaumkugeln gibt es Halsbänder. Hundefreunde dürfen sich freuen.",
+          "quellen": [
+            {
+              "name": "Yahoo Nachrichten: Weihnachtsmarkt in Hessen",
+              "url": "https://de.nachrichten.yahoo.com/au%C3%9Fergew%C3%B6hnliche-weihnachtsmarkt-hessen-feiert-nikolaustag-140000749.html"
+            }
+          ]
+        },
+        {
+          "titel": "Weihnachtsschmuck im Weißen Haus",
+          "unterzeile": "Das Motto heißt „America in Bloom“",
+          "text": "Melania Trump hat das Weiße Haus in Washington für Weihnachten geschmückt. Das Motto lautet „America in Bloom“. Das heißt: „Amerika in Blüte“. Die Bilder davon gingen um die Welt.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Panorama",
+              "url": "https://www.zdfheute.de/panorama"
+            },
+            {
+              "name": "Euronews: Nachrichten des Tages vom 1. Dezember",
+              "url": "https://de.euronews.com/video/2026/12/01/nachrichten-des-tages-1-dezember-2026-abendausgabe"
+            }
+          ]
+        },
+        {
+          "titel": "Schlange stehen für Pokémon",
+          "unterzeile": "Hunderte Fans in Bangkok",
+          "text": "In Bangkok warteten am 1. Dezember Hunderte Menschen vor dem größten Pokémon-Laden außerhalb von Japan. Sie wollten unbedingt hinein. Auch das ist eine kleine Meldung zum Schmunzeln.",
+          "quellen": [
+            {
+              "name": "Euronews: Nachrichten des Tages vom 1. Dezember",
+              "url": "https://de.euronews.com/video/2026/12/01/nachrichten-des-tages-1-dezember-2026-abendausgabe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Dortmund führt vor dem 12. Spieltag",
+          "unterzeile": "Bayern und Freiburg folgen dicht dahinter",
+          "text": "Vor dem 12. Spieltag steht Borussia Dortmund ganz oben. Der BVB hat 24 Punkte. Bayern München und der SC Freiburg haben je 23 Punkte. Dahinter folgen RB Leipzig und Bayer Leverkusen mit je 22 Punkten. Werder Bremen ist Sechster mit 19 Punkten.\n\nEs ist also sehr eng an der Spitze. An diesem Wochenende kann sich noch viel ändern.",
+          "quellen": [
+            {
+              "name": "Sportschau: Bundesliga-Tabelle",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+            }
+          ]
+        },
+        {
+          "titel": "Heute Abend: Bayern gegen Paderborn",
+          "unterzeile": "Anstoß um 20.30 Uhr",
+          "text": "Der Spieltag beginnt heute Abend. Der FC Bayern München spielt gegen den SC Paderborn. Anstoß ist um 20.30 Uhr, so steht es im Spielplan. Bayern kann mit einem Sieg zumindest vorübergehend wieder nach oben rücken.",
+          "quellen": [
+            {
+              "name": "Sportschau: Bundesliga-Spielplan",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/spiele-und-ergebnisse"
+            }
+          ]
+        },
+        {
+          "titel": "Das Wochenende: Schalke gegen Dortmund",
+          "unterzeile": "Das Spitzenreiter-Spiel steigt am Sonntag",
+          "text": "Am Samstag spielen unter anderem Freiburg gegen Hoffenheim, Leipzig gegen Mainz und Leverkusen gegen Gladbach. Auch Union Berlin gegen den Hamburger SV steht im Spielplan. Am Sonntag muss Spitzenreiter Dortmund zu Schalke 04. Die Uhrzeiten können sich noch ändern. Schau am besten vorher nach.",
+          "quellen": [
+            {
+              "name": "Sportschau: Bundesliga-Spielplan",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/spiele-und-ergebnisse"
+            }
+          ]
+        },
+        {
+          "titel": "Unten wird es eng",
+          "unterzeile": "Gladbach ist Letzter",
+          "text": "Am Tabellenende stehen Schalke 04 und Union Berlin mit je 7 Punkten. Borussia Mönchengladbach hat nur 5 Punkte und ist Letzter. Wer an diesem Wochenende punktet, bekommt wieder Hoffnung.",
+          "quellen": [
+            {
+              "name": "Sportschau: Bundesliga-Tabelle",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Tabellenspitze vor dem 12. Spieltag",
+        "punkte": [
+          "1. Dortmund: 24 Punkte",
+          "2. Bayern München: 23 Punkte",
+          "3. SC Freiburg: 23 Punkte",
+          "4. RB Leipzig: 22 Punkte",
+          "5. Bayer Leverkusen: 22 Punkte",
+          "6. Werder Bremen: 19 Punkte"
+        ],
+        "quellen": [
+          {
+            "name": "Sportschau: Bundesliga-Tabelle",
+            "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten und Vereine",
+      "artikel": [
+        {
+          "titel": "Biathlon in Hochfilzen: Verfolgung am Samstag",
+          "unterzeile": "Am Sonntag folgen die Staffeln",
+          "text": "Der Biathlon-Weltcup ist in Hochfilzen in Österreich zu Gast. Am Samstag gibt es die Verfolgungsrennen. Die Frauen starten um 12.15 Uhr, die Männer um 14.30 Uhr. Am Sonntag folgen die Staffeln. Wer vorne startet, hängt vom Sprint am Freitag ab.",
+          "quellen": [
+            {
+              "name": "Weltski: Biathlon-Termine",
+              "url": "https://www.weltski.de/de/results/sp44/biathlon/to140/"
+            },
+            {
+              "name": "ZDF: Wintersport am 6. Dezember",
+              "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/live-livestream-wintersport-biathlon-skispringen-6-dezember-2026-100"
+            }
+          ]
+        },
+        {
+          "titel": "Handball: Der 15. Spieltag",
+          "unterzeile": "Kiel, Flensburg und Magdeburg sind im Einsatz",
+          "text": "In der Handball-Bundesliga steht der 15. Spieltag an. Heute um 19 Uhr spielt Bietigheim gegen Gummersbach. Am Samstag spielt der THW Kiel um 18 Uhr gegen Balingen. Um 20 Uhr empfängt Flensburg die Mannschaft aus Melsungen. Am Sonntag um 17 Uhr spielt Göppingen gegen Magdeburg. Auch Lemgo gegen den Bergischen HC steht an. Die Termine stammen aus dem Sportschau-Spielplan.",
+          "quellen": [
+            {
+              "name": "Sportschau: Handball-Bundesliga",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/spiele-und-ergebnisse"
+            }
+          ]
+        },
+        {
+          "titel": "Ski alpin: Super-G der Männer am Sonntag",
+          "unterzeile": "Die Zusammenfassung läuft im ZDF",
+          "text": "Am Sonntag zeigt das ZDF um 11 Uhr eine Zusammenfassung vom Super-G der Männer. Das Rennen findet in Beaver Creek in den USA statt. Zuletzt gewann die Schweizerin Camille Rast den Slalom der Damen. Dahinter wurden Lara Colturi und Mikaela Shiffrin Zweite und Dritte.",
+          "quellen": [
+            {
+              "name": "ZDF: Wintersport am 6. Dezember",
+              "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/live-livestream-wintersport-biathlon-skispringen-6-dezember-2026-100"
+            },
+            {
+              "name": "Sky Sport: Ski-alpin-Weltcup",
+              "url": "https://sport.sky.de/wintersport/artikel/ski-alpin-weltcup-favoriten-zeitplan-und-uebertragung/12982966/35553"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Karl Lauterbach spielt Tischtennis im Fernsehen",
+          "unterzeile": "Die „Promi Tischtennis WM“ am 12. Dezember",
+          "text": "ProSieben und der Deutsche Tischtennis-Bund veranstalten im Dezember die „Promi Tischtennis WM“. Mit dabei ist der frühere Gesundheitsminister Karl Lauterbach. Auch Frank Buschmann und Panagiota Petridou sind unter den ersten Teilnehmern. Der entscheidende Tag ist der 12. Dezember in Düsseldorf.",
+          "quellen": [
+            {
+              "name": "TV Movie: Die Promi Tischtennis WM 2026",
+              "url": "https://www.tvmovie.de/news/die-promi-tischtennis-wm-2026-karl-lauterbach-nimmt-teil-diese-kandidaten-sind-dabei-162370"
+            }
+          ]
+        },
+        {
+          "titel": "Let’s Dance feiert Weihnachten",
+          "unterzeile": "Sechs Promis tanzen am 18. Dezember",
+          "text": "Am 18. Dezember zeigt RTL eine Weihnachtsausgabe von „Let’s Dance“. Sechs Promis tanzen um den Titel „Christmas Dancing Star 2026“. Sängerin Yvonne Catterfeld und Sänger Oli P. stehen zum ersten Mal auf dem Tanzparkett. In der Jury sitzen wieder Jorge González, Motsi Mabuse und Joachim Llambi.",
+          "quellen": [
+            {
+              "name": "prisma: Let’s Dance Weihnachtsausgabe",
+              "url": "https://www.prisma.de/news/tv/Lets-Dance-mit-Weihnachtsausgabe-Diese-Promis-sind-dabei,58534531"
+            }
+          ]
+        },
+        {
+          "titel": "Herbert Grönemeyer geht 2027 auf Tour",
+          "unterzeile": "Start ist am 27. Mai in Kiel",
+          "text": "Herbert Grönemeyer hat eine große Tour für 2027 angekündigt. Sie führt durch Deutschland und Österreich. Der Auftakt ist am 27. Mai 2027 in Kiel. So melden es österreichische Medien.",
+          "quellen": [
+            {
+              "name": "ORF: Grönemeyer kündigt Tour für 2027 an",
+              "url": "https://orf.at/stories/3413812/"
+            }
+          ]
+        },
+        {
+          "titel": "Christine Neubauer trauert um ihren Hund",
+          "unterzeile": "Gismo ist eingeschlafen",
+          "text": "Die Schauspielerin Christine Neubauer trauert um ihren Hund Gismo. Nach den Angaben in einem Video ist er ohne Schmerzen eingeschlafen. Wer ein Tier hat, kann ihre Trauer gut verstehen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Panorama",
+              "url": "https://www.zdfheute.de/panorama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "Wetten, dass..? mit den Kaulitz-Brüdern",
+          "unterzeile": "Die Show kommt morgen live aus Halle",
+          "text": "Morgen Abend, am Samstag, 5. Dezember, kehrt „Wetten, dass..?“ ins ZDF zurück. Die Show kommt aus Halle an der Saale. Zum ersten Mal führen Bill und Tom Kaulitz durch den Abend. Das ZDF hat Dwayne „The Rock“ Johnson und Kevin Hart als Gäste angekündigt. Hazel Brugger moderiert die Außenwette.\n\nDie Show beginnt um 20.15 Uhr. Davor läuft ein Countdown. Die Kaulitz-Brüder haben die Saalwette schon verraten.",
+          "quellen": [
+            {
+              "name": "Ruhr Nachrichten: Wetten, dass..? 2026",
+              "url": "https://www.ruhrnachrichten.de/service/wetten-dass-2026-5-dezember-zdf-bill-tom-kaulitz-countdown-show-aussenwette-gaeste-wetten-w1261478-2002264655/"
+            },
+            {
+              "name": "ZDFheute: Panorama",
+              "url": "https://www.zdfheute.de/panorama"
+            }
+          ]
+        },
+        {
+          "titel": "Elle Fanning ist verlobt",
+          "unterzeile": "Die Schauspielerin zeigt ihren Ring",
+          "text": "Die Schauspielerin Elle Fanning ist verlobt. Auf Instagram zeigt sie stolz ihren Ring. Ihre Schwester Dakota Fanning gratulierte. Auch Paris Hilton und Kirsten Dunst schickten Glückwünsche.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Stars und Promi-News",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Schwarzenegger als Weihnachtsmann",
+          "unterzeile": "Weltpremiere in New York",
+          "text": "Arnold Schwarzenegger spielt in dem Film „The Man with the Bag“ einen Weihnachtsmann. Die Weltpremiere war in New York. Er wurde dabei als „Santa Claus“ gezeigt.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Panorama",
+              "url": "https://www.zdfheute.de/panorama"
+            }
+          ]
+        },
+        {
+          "titel": "Willem Dafoe leitet die Jury der Berlinale 2027",
+          "unterzeile": "Der Hollywoodstar kommt nach Berlin",
+          "text": "Der Schauspieler Willem Dafoe wird Jurypräsident bei den Filmfestspielen Berlinale 2027. Das meldet ZDFheute. Er entscheidet mit seiner Jury, welche Filme Preise bekommen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Panorama",
+              "url": "https://www.zdfheute.de/panorama"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend",
+        "punkte": [
+          "20.15 Uhr, MDR: „Weihnachten mit André Rieu“ (Konzert)",
+          "20.15 Uhr, RTL II: „Killer’s Bodyguard“ (Actionfilm)",
+          "21.45 Uhr, arte: „Billy Idol: Punk, Überlebenskünstler, Ikone“ (Dokumentation)",
+          "22.25 Uhr, 3sat: „Arlington Road“ (Thriller)",
+          "Programm kann sich ändern, bitte auf der Programmzeitschrift prüfen"
+        ],
+        "quellen": [
+          {
+            "name": "kino-zeit: TV-Tipps für Freitag, 4.12.2026",
+            "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-freitag-den-04-12-2026"
+          },
+          {
+            "name": "tvheute.at: TV-Programm 4.12.",
+            "url": "https://tvheute.at/fernsehprogramm/Alle/04-12-2026-im-tv"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Vier einfache Tipps gegen Erkältung",
+          "unterzeile": "Die Techniker Krankenkasse rät",
+          "text": "Erkältungsviren springen über Tröpfchen und Oberflächen von Mensch zu Mensch. Wasche dir deshalb gründlich die Hände mit Seife. Niese und huste in ein Taschentuch oder in die Armbeuge. Halte Abstand zu anderen, wenn viele Menschen erkältet sind.\n\nLüfte mehrmals am Tag kurz und mit weit offenem Fenster. Und gib deinem Körper, was er braucht: gutes Essen, genug Schlaf, Bewegung an der frischen Luft.",
+          "quellen": [
+            {
+              "name": "Techniker Krankenkasse: Erkältung vorbeugen",
+              "url": "https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/behandlungen-und-medizin/infektionen/erkaeltungen-vorbeugen-2016338"
+            }
+          ]
+        },
+        {
+          "titel": "Wenn es dich erwischt hat: Das hilft",
+          "unterzeile": "Tee, Ruhe und Schlaf",
+          "text": "Ruhe und Schlaf helfen beim Gesundwerden. Warme Tees mit Kamille oder Ingwer tun gut. Auch heiße Zitrone mit Honig empfinden viele als wohltuend. Regelmäßig zu trinken hält die Schleimhäute feucht. Bei verstopfter Nase kann ein Meerwasser-Spray helfen.",
+          "quellen": [
+            {
+              "name": "ihreapotheken.de: Erkältung",
+              "url": "https://ihreapotheken.de/themenuebersicht/erkealtung-wie-ensteht-sie"
+            }
+          ]
+        },
+        {
+          "titel": "Wann du zum Arzt gehen solltest",
+          "unterzeile": "Lieber einmal zu früh als zu spät",
+          "text": "Geh zum Arzt, wenn du Fieber über 39 Grad hast, Schüttelfrost oder starke Schmerzen. Auch wenn die Beschwerden länger als zehn Tage anhalten, solltest du dich untersuchen lassen. Menschen über 60 sollten bei Grippe besonders früh zum Arzt gehen.",
+          "quellen": [
+            {
+              "name": "ihreapotheken.de: Erkältung",
+              "url": "https://ihreapotheken.de/themenuebersicht/erkealtung-wie-ensteht-sie"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Der Stiefel vor der Tür",
+    "text": "Am Abend vor dem Nikolaustag putzte Frau Lenz ihre Stiefel. Sie tat es ganz langsam, so wie früher. Dann stellte sie die Stiefel vor die Wohnungstür. Sie wusste selbst nicht genau, warum. Sie war doch schon lange kein Kind mehr. Aber ein kleines Kribbeln im Bauch war da, und das gefiel ihr.\n\nAm Morgen öffnete sie die Tür. Im Stiefel lagen zwei Mandarinen, eine Nuss und ein Zettel. Darauf stand in krakeliger Schrift: „Für die beste Nachbarin der Welt.“ Unten drunter hatte jemand einen Stern gemalt.\n\nSie kannte die Schrift. Es war die vom kleinen Ben aus dem zweiten Stock. Frau Lenz musste lachen und gleichzeitig ein bisschen weinen. Dann nahm sie Papier und Stift. Sie schrieb: „Danke, lieber Nikolaus-Ben.“ Dazu legte sie drei Plätzchen. Die Tüte hängte sie an seine Türklinke.\n\nDen Rest des Tages war es in ihrer Wohnung ein bisschen wärmer. Obwohl die Heizung gar nicht lauter brummte."
+  }
+}
