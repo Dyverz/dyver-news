@@ -1,0 +1,655 @@
+{
+ "gruss": "Guten Morgen! Heute ist Samstag, der 5. Dezember. Morgen ist Nikolaus und der zweite Advent. Hol dir einen Tee und lies in Ruhe. Hier sind die Neuigkeiten für dich.",
+ "aufmacher": {
+  "rubrik": "Deutschland",
+  "titel": "Rente: Union und SPD kommen sich näher",
+  "unterzeile": "Einzelheiten sind noch offen",
+  "text": "Die Regierung streitet seit Wochen über die Rente. Jetzt gibt es erste Zeichen für eine Einigung. Arbeitsminister Alexander Schweitzer hat am 27. November seine Pläne vorgestellt. Die Rente nach 45 Beitragsjahren ohne Abzüge soll bleiben, aber mit Abstrichen. Was genau sich ändert, ist noch nicht klar.\n\nLaut Regierungskreisen nähern sich Union und SPD an. Sie müssen aber noch rechnen. Die SPD hat noch nicht entschieden, ob sie dem Kompromiss zustimmt.\n\nViele Menschen sind skeptisch. In einer Umfrage vom 27. November sagten 61 Prozent, sie glauben nicht an eine schnelle Einigung. 69 Prozent sind dagegen, die abschlagsfreie Rente nach 45 Jahren abzuschaffen. Sobald es Neues gibt, schreiben wir es hier.",
+  "quellen": [
+   {
+    "name": "ZDFheute: Schweitzer stellt Rentenreform vor",
+    "url": "https://www.zdfheute.de/video/heute-nachrichten/schweitzer-rente-reform-video-100.html"
+   },
+   {
+    "name": "ZDFheute: Kompromisslinie",
+    "url": "https://www.zdfheute.de/video/zdfheute-xpress/bundesregierung-rentendebatte-benthin-video-100.html"
+   },
+   {
+    "name": "ZDFheute: Politbarometer",
+    "url": "https://www.zdfheute.de/politik/deutschland/politbarometer-rentenreform-einigung-zweifel-100.html"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Aus Mülheim",
+   "artikel": [
+    {
+     "titel": "Ruhrpreis für eine Forscherin und ein Theater",
+     "unterzeile": "Zwei Auszeichnungen für Mülheim",
+     "text": "Der Ruhrpreis für Kunst und Wissenschaft 2026 ist vergeben. Die Chemikerin Serena DeBeer hat ihn bekommen. Auch das Theaterkollektiv Subbotnik wurde geehrt. Oberbürgermeister Marc Buchholz hat den Preis übergeben.\n\nDer Preis zeigt: In Mülheim wird viel Gutes geforscht und gespielt. Darauf kann die Stadt stolz sein.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Meldungen",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+      },
+      {
+       "name": "Stadt Mülheim: Ruhrpreis 2026",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/verleihung-ruhrpreis-fuer-kunst-und-wissenschaft-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Der Rathausturm leuchtet wie ein Weihnachtsbaum",
+     "unterzeile": "Vier Lichterketten sorgen für Stimmung",
+     "text": "Seit dem 27. November leuchtet der Rathausturm, sobald es dunkel wird. Vier Lichterketten haben die Form von Weihnachtsbäumen. In der Innenstadt hängen außerdem neue Lichterketten an acht Bäumen. Es sind LED-Lichter. Ein Spaziergang am Abend lohnt sich also.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Rathausturm",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/beleuchteter-rathausturm-sorgt-fuer-weihnachtsstimmung"
+      },
+      {
+       "name": "Stadt Mülheim: Meldungen",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+      }
+     ]
+    },
+    {
+     "titel": "Ausstellung über den Bundestag im Rathaus",
+     "unterzeile": "Vom 7. bis 11. Dezember im Historischen Rathaus",
+     "text": "Im Historischen Rathaus gibt es eine Wanderausstellung des Deutschen Bundestages. Sie erklärt, wie das Parlament arbeitet und wer darin sitzt. Sie ist vom 7. bis 11. Dezember in der Wandelhalle zu sehen. Der Zugang ist über den Turmeingang an der Friedrich-Ebert-Straße.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Ausstellung",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/wanderausstellung-des-deutschen-bundestages-im-historischen"
+      }
+     ]
+    },
+    {
+     "titel": "Das neue Mülheimer Jahrbuch ist da",
+     "unterzeile": "Schon die 82. Ausgabe",
+     "text": "Das Jahrbuch 2027 ist erschienen. Es hat 296 Seiten. Menschen aus Mülheim, die das freiwillig machen, haben aufgeschrieben, was im letzten Jahr passiert ist. Dazu gibt es viele Bilder. Es ist ein schönes Geschenk für alle, die ihre Stadt mögen.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Jahrbuch 2027",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/82-ausgabe-das-jahrbuch-2027-ist-da"
+      }
+     ]
+    },
+    {
+     "titel": "Radfahrerin angefahren: Polizei sucht Zeugen",
+     "unterzeile": "Ein Autofahrer ist einfach weitergefahren",
+     "text": "Am Donnerstag ist an der Kleiststraße in Heißen eine Radfahrerin von einem Auto angefahren worden. Der Fahrer ist geflüchtet. Die Polizei bittet alle, die etwas gesehen haben, sich zu melden. Wer helfen kann, sollte bei der Polizei anrufen.",
+     "quellen": [
+      {
+       "name": "Presseportal: Polizei Essen/Mülheim",
+       "url": "https://presseportal.de/blaulicht/pm/11562/6403735"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kurz gemeldet",
+    "punkte": [
+     "Ab 27. November leuchtet die Weihnachtsbeleuchtung am Rathausturm.",
+     "Vom 7. bis 11. Dezember: Bundestags-Ausstellung im Historischen Rathaus."
+    ],
+    "quellen": [
+     {
+      "name": "Stadt Mülheim: Meldungen",
+      "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Mülheim erleben",
+   "artikel": [
+    {
+     "titel": "Der Altstadt-Adventsmarkt: Wann du hingehen kannst",
+     "unterzeile": "Noch bis zum 13. Dezember",
+     "text": "Der Adventsmarkt in der Altstadt hat bis zum 13. Dezember geöffnet. Heute, am Samstag, geht es um 14 Uhr los und bis 21 Uhr. Am Sonntag ist von 14 bis 20 Uhr offen. Am Montag ist der Markt geschlossen. Die Hüttchen stehen rund um den Pastor-Barnstein-Platz. Der Markt wird von Pro Altstadt veranstaltet.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Weihnachtsmärkte",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+      },
+      {
+       "name": "Stadt Mülheim: Veranstaltung 5.12.",
+       "url": "https://www1.muelheim-ruhr.de/veranstaltungen/adventsmarkt_in_der_muelheimer_altstadt_am_05.12.2026/472642"
+      }
+     ]
+    },
+    {
+     "titel": "Ritter und Hofnarren: Die Broicher Schloßweihnacht",
+     "unterzeile": "Ein Markt wie im Mittelalter",
+     "text": "Am Schloss Broich gibt es heute und morgen einen Markt wie im Mittelalter. Samstag ist von 13 bis 22 Uhr geöffnet, Sonntag von 11 bis 20 Uhr. Es gibt Händler, Ritter und Hofnarren. Am Lagerfeuer kannst du Glühwein trinken. Der Eintritt kostet laut Veranstalter 10 Euro für Erwachsene und 6 Euro für Kinder. Kleine Kinder unter einem Meter kommen kostenlos hinein. Die Stadt nennt auch den 12./13. und 19./20. Dezember.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Weihnachtsmärkte",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+      },
+      {
+       "name": "Veranstalter-Kalender: Broicher Schloßweihnacht",
+       "url": "https://vehi-mercatus.de/marktkalender/broicher-schlossweihnacht-2026-2/"
+      }
+     ]
+    },
+    {
+     "titel": "Nikolausfahrten mit der Weißen Flotte",
+     "unterzeile": "Ein Schiffsausflug zum Nikolaustag",
+     "text": "Die Weiße Flotte fährt an diesem Wochenende zum Nikolaus. Heute, am 5. Dezember, geht es von 17 bis 19 Uhr los. Am Sonntag, 6. Dezember, gibt es Fahrten von 10 bis 13 Uhr und von 16 bis 18 Uhr. Das wäre ein Ausflug für die Enkel.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Weihnachtsmärkte",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+      }
+     ]
+    },
+    {
+     "titel": "Der Weihnachtstreff am Forum",
+     "unterzeile": "Jeden Tag geöffnet",
+     "text": "Der Mülheimer Weihnachtstreff steht am Forum. Er ist noch bis zum 23. Dezember jeden Tag von 11 bis 20 Uhr geöffnet. Der Eintritt ist frei. Ein Besuch passt gut zu einem Einkaufsbummel.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Weihnachtsmärkte",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+      },
+      {
+       "name": "Mein Mülheim: Eventkalender",
+       "url": "https://www.mein-muelheim.de/event-kultur/events"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine",
+    "punkte": [
+     "Sa, 5.12., ab 14 Uhr: Adventsmarkt in der Altstadt",
+     "Sa, 5.12., 13 bis 22 Uhr, und So, 6.12., 11 bis 20 Uhr: Broicher Schloßweihnacht",
+     "Sa, 5.12., 11 Uhr: Märchen-Samstag in der Bibliothek Heißen",
+     "Sa und So: Ausstellungen im Kunstmuseum, Synagogenplatz 1 (ab 11 Uhr)",
+     "7. bis 11.12.: Bundestags-Ausstellung im Historischen Rathaus"
+    ],
+    "quellen": [
+     {
+      "name": "Mein Mülheim: Eventkalender",
+      "url": "https://www.mein-muelheim.de/event-kultur/events"
+     },
+     {
+      "name": "Stadt Mülheim: Weihnachtsmärkte",
+      "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Deutschland",
+   "artikel": [
+    {
+     "titel": "Der Bundeshaushalt 2027 ist beschlossen",
+     "unterzeile": "Der Staat gibt mehr Geld aus als je zuvor",
+     "text": "Der Bundestag hat den Haushalt für 2027 beschlossen. Das war am 27. November. Der Staat will rund 556 Milliarden Euro ausgeben. Das ist so viel wie noch nie. Dafür muss er auch viele neue Schulden machen.\n\nFür dich ist wichtig: Ab 2027 soll die Stromsteuer für alle sinken. Auch Wohngeld und andere Hilfen wurden nicht gekürzt. Zuckerhaltige Getränke sollen ab 2028 teurer werden.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Haushalt 2027 beschlossen",
+       "url": "https://www.zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Der Spritpreisdeckel kommt",
+     "unterzeile": "Anfang Januar soll er gelten",
+     "text": "Die Regierung will Benzin und Diesel nicht zu teuer werden lassen. Das Kabinett hat dazu ein Gesetz beschlossen. Ab Anfang Januar 2027 soll es einen Höchstpreis geben. Eine Behörde legt ihn jeden Tag neu fest. Ein Fachmann sagt aber: Eine echte Entlastung ist das nicht. Der Deckel soll vor allem sehr hohe Preise verhindern.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Spritpreisdeckel",
+       "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Bauen soll schneller gehen",
+     "unterzeile": "Wohnungen bekommen Vorrang",
+     "text": "Union und SPD haben sich auf ein neues Baurecht geeinigt. Wohnungsbau soll künftig mehr Gewicht haben als andere Dinge, zum Beispiel der Naturschutz. Abgewogen wird aber weiter. Der Bundestag soll das Gesetz nächste Woche beschließen. Es könnte am 1. Januar in Kraft treten.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Wohnungsbau vor Naturschutz",
+       "url": "https://www.zdfheute.de/politik/deutschland/baurecht-wohnungsbau-beschleunigung-koalition-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegereform: Pflegegrad 1 bleibt vorerst",
+     "unterzeile": "Einige Sparpläne fallen weg",
+     "text": "Die Regierungsparteien wollen Teile der Pflegereform zurücknehmen. Pflegegrad 1 bleibt zunächst bestehen. Es gibt weiter 131 Euro im Monat als Entlastung und 42 Euro für Pflegemittel. Das gilt bis Ende Juni 2028. Das Pflegegeld in den Pflegegraden 2 bis 5 steigt aber etwas weniger. Das Gesetz soll noch vor Weihnachten beschlossen werden.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Pflegereform wird entschärft",
+       "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-aenderungen-koalition-spd-linnemann-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Silvester: Kein Böllerverbot in Sicht",
+     "unterzeile": "Der Innenminister sieht dafür aktuell keine Mehrheit",
+     "text": "Innenminister Alexander Dobrindt hält ein Verbot von Feuerwerk für alle aktuell nicht für zu erwarten. Die Länder sind sich nicht einig. In einer Umfrage waren 69 Prozent für ein Verbot. Private Raketen und Böller sind nur am 31. Dezember und 1. Januar erlaubt, und nur für Erwachsene.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Böllerverbot",
+       "url": "https://www.zdfheute.de/politik/deutschland/innenminister-dobrindt-boellerverbot-feuerwerk-silvester-innenministerkonferenz-100.html"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kurz erklärt: Rente",
+    "punkte": [
+     "Arbeitsminister Alexander Schweitzer hat am 27. November seine Rentenpläne vorgestellt.",
+     "Union und SPD nähern sich an. Einzelheiten sind noch offen."
+    ],
+    "quellen": [
+     {
+      "name": "ZDFheute: Schweitzer stellt Reform vor",
+      "url": "https://www.zdfheute.de/video/heute-nachrichten/schweitzer-rente-reform-video-100.html"
+     },
+     {
+      "name": "ZDFheute: Kompromisslinie",
+      "url": "https://www.zdfheute.de/video/zdfheute-xpress/bundesregierung-rentendebatte-benthin-video-100.html"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Aus aller Welt",
+   "artikel": [
+    {
+     "titel": "650 Weihnachtsbäume in einem Haus",
+     "unterzeile": "Ein Paar aus Niedersachsen stellt einen Weltrekord auf",
+     "text": "Susanne und Thomas Jeromin haben ihr Haus mit 650 geschmückten Weihnachtsbäumen gefüllt. Dazu kommen rund 135.000 Kugeln und rund 60.000 Lichter. Das sind 29 Bäume mehr als im letzten Jahr. Für das Paar ist es schon der achte Rekord. Thomas Jeromin sagt lachend: „Natürlich habe ich ’ne Macke.“",
+     "quellen": [
+      {
+       "name": "ZDFheute: 650 Weihnachtsbäume",
+       "url": "https://www.zdfheute.de/video/panorama-650-weihnachtsbaeume-weltrekord-video-100.html"
+      },
+      {
+       "name": "ZDFheute: Panorama",
+       "url": "https://www.zdfheute.de/panorama"
+      }
+     ]
+    },
+    {
+     "titel": "Chanukka-Leuchter am Brandenburger Tor",
+     "unterzeile": "Zehn Meter hoch",
+     "text": "In Berlin wurde am Freitag ein riesiger Chanukka-Leuchter eingeweiht. Er steht am Brandenburger Tor und ist rund zehn Meter hoch. Rabbiner Yehuda Teichtal hat ihn eröffnet. Das Lichterfest dauert in diesem Jahr vom 4. bis 12. Dezember. In Berlin sollen mehr als 50 Leuchter an öffentlichen Orten stehen.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Chanukka leuchtet in Berlin",
+       "url": "https://www.zdfheute.de/video/chanukka-leuchtet-in-berlin-video-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Eine App für alle, die helfen möchten",
+     "unterzeile": "Ehrenamt leicht gemacht",
+     "text": "Aktion Mensch hat eine App mit dem Namen „Engagier dich“. Damit findest du Angebote in deiner Nähe, bei denen du helfen kannst. Mal geht es um eine Aufgabe für nur einen Tag, mal um eine längere Hilfe. Zu jedem Angebot gibt es einen Ansprechpartner. Die App gibt es im App Store und bei Google Play.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Engagement-App",
+       "url": "https://www.zdfheute.de/panorama/ehrenamt-app-engagement-aktion-mensch-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "„Quaggamuschel“ im Bundestag",
+     "unterzeile": "Ein heimlicher Scherz bei der Haushaltsdebatte",
+     "text": "Im Bundestag gab es bei der Haushaltsdebatte einen kleinen Spaß. Mehrere Abgeordnete haben das Wort „Quaggamuschel“ in ihre Reden eingebaut. Das ist ein Brauch unter den Haushaltspolitikern. Sie sprechen vorher ab, welches Wort fallen soll. Im letzten Jahr war es „Zukunftswerkstatt Schwein“. Warum es diesmal die Muschel wurde, ist unklar.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Codewort Quaggamuschel",
+       "url": "https://www.zdfheute.de/politik/haushalt-codewort-muschel-quaggamuschel-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Sport: Fußball-Bundesliga",
+   "artikel": [
+    {
+     "titel": "Bayern gewinnt mit Mühe gegen Paderborn",
+     "unterzeile": "Der Ersatztorwart rettet den Sieg",
+     "text": "Der FC Bayern hat am Freitag gegen Paderborn 1:0 gewonnen. Michael Olise schoss das Tor schon in der 11. Minute. Danach wurde es eng. Torwart Sven Ulreich, 38 Jahre alt, hielt mehrere gute Chancen der Gäste. Bayern musste auf etwa zehn Spieler verzichten, darunter Manuel Neuer und Harry Kane. Mit dem Sieg ist Bayern zunächst wieder Tabellenerster.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Bayern gegen Paderborn",
+       "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fc-bayern-sc-paderborn-12-spieltag-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Oben ist es sehr eng",
+     "unterzeile": "Fünf Mannschaften liegen nur zwei Punkte auseinander",
+     "text": "Vorn gibt es ein enges Rennen. Bayern hat 26 Punkte aus 12 Spielen. Dortmund hat 24 Punkte, Freiburg 23. Leipzig und Leverkusen haben je 22. Am 11. Spieltag hatte Leverkusen in Dortmund gewonnen. Es war die erste Niederlage von Dortmund in dieser Saison. Leipzig rettete in Freiburg spät einen Punkt.",
+     "quellen": [
+      {
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+      },
+      {
+       "name": "Sportschau: Bundesliga",
+       "url": "https://www.sportschau.de/fussball/bundesliga"
+      }
+     ]
+    },
+    {
+     "titel": "Das Revierderby: Schalke gegen Dortmund",
+     "unterzeile": "Warum Derbys etwas Besonderes sind",
+     "text": "Das ZDF hat einen Beitrag über das Derby Schalke gegen Dortmund gemacht. Es geht darum, warum ein Derby mehr ist als ein normales Spiel. Der Beitrag erinnert an die lange Geschichte der beiden Vereine. In der Tabelle steht Schalke mit 7 Punkten weit unten, Dortmund mit 24 Punkten weit oben.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Warum Derbys mehr sind",
+       "url": "https://www.zdfheute.de/sport/fussball-derby-fc-schalke-borussia-dortmund-bolzplatz-100.html"
+      },
+      {
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+      }
+     ]
+    },
+    {
+     "titel": "Union Berlin hat einen neuen Trainer",
+     "unterzeile": "Jess Thorup übernimmt",
+     "text": "Union Berlin hat einen neuen Trainer. Er heißt Jess Thorup. Union steht mit 7 Punkten ganz unten in der Tabelle, so wie Schalke. Gladbach ist mit 5 Punkten Letzter.",
+     "quellen": [
+      {
+       "name": "Sportschau: Bundesliga",
+       "url": "https://www.sportschau.de/fussball/bundesliga"
+      },
+      {
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Tabelle",
+    "punkte": [
+     "1. Bayern München: 26 Punkte (12 Spiele)",
+     "2. Borussia Dortmund: 24 (11)",
+     "3. SC Freiburg: 23 (11)",
+     "4. RB Leipzig: 22 (11)",
+     "5. Bayer Leverkusen: 22 (11)",
+     "Ende: Schalke 7, Union Berlin 7, Gladbach 5",
+     "Freitag: Bayern – Paderborn 1:0"
+    ],
+    "quellen": [
+     {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Sport: weitere Sportarten",
+   "artikel": [
+    {
+     "titel": "Handball: Deutsche Frauen starten mit Sieg in die EM",
+     "unterzeile": "29:23 gegen Schweden",
+     "text": "Die deutschen Handballerinnen haben bei der Europameisterschaft gut begonnen. Am Freitag gewannen sie in Bratislava 29:23 gegen Schweden. Kapitänin Antje Döll und Jenny Behrend warfen je sechs Tore. Zur Pause stand es 17:12. Torhüterin Katharina Filter war eine sichere Stütze. Das nächste Spiel ist am Sonntag um 18 Uhr gegen Serbien in der ARD.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Sieg gegen Schweden",
+       "url": "https://www.zdfheute.de/sport/handball-em-schweden-deutschland-vorrunde-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Skeleton: Erster Weltcup-Sieg für Corinna Leipold",
+     "unterzeile": "In Innsbruck mit Bahnrekord",
+     "text": "Corinna Leipold, 30, hat in Innsbruck-Igls ihr erstes Weltcup-Rennen im Skeleton gewonnen. Sie fuhr dabei einen Bahnrekord. Zweite wurde Julia Erlacher, Dritte Susanne Kreher. In der Gesamtwertung führt Leipold gleichauf mit Kreher.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Leipold gewinnt",
+       "url": "https://www.zdfheute.de/sport/wintersport/skeleton-leipold-zweiter-weltcupsieg-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Biathlon: Philipp Nawrath wird Zweiter",
+     "unterzeile": "Der Sprint in Hochfilzen",
+     "text": "Beim Sprint der Männer in Hochfilzen wurde Philipp Nawrath Zweiter. Es ist sein erster Podestplatz in diesem Winter. Gewonnen hat Einar Hedegart. Bei den Frauen war Janina Hettich-Walz Fünfte.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Nawrath Zweiter",
+       "url": "https://www.zdfheute.de/sport/wintersport/biathlon-weltcup-hochfilzen-maenner-sprint-philipp-nawrath-zweiter-100.html"
+      },
+      {
+       "name": "Sportschau: Wintersport",
+       "url": "https://www.sportschau.de/wintersport"
+      }
+     ]
+    },
+    {
+     "titel": "Frauenfußball: 10:0 gegen Peru",
+     "unterzeile": "Ein Torfestival in Rio",
+     "text": "Die deutschen Fußballfrauen haben in Rio de Janeiro Peru mit 10:0 geschlagen. Zur Pause stand es schon 6:0. Je zwei Tore schossen Nicole Anyomi, Giulia Gwinn und Camilla Küver. Alara traf sogar dreimal.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Deutschland gegen Peru",
+       "url": "https://www.zdfheute.de/sport/fussball-frauen-dfb-frauen-laenderspiel-peru-deutschland-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Wer führt künftig den deutschen Sport?",
+     "unterzeile": "Wahl am Samstag in Frankfurt",
+     "text": "Heute wählt der Deutsche Olympische Sportbund einen neuen Präsidenten. Zur Wahl stehen Michael Mronz und Martin Engelhardt. Der bisherige Präsident Thomas Weikert tritt nicht noch einmal an. In Frankfurt stimmen Vertreter der Verbände ab.",
+     "quellen": [
+      {
+       "name": "ZDFheute: DOSB-Wahl",
+       "url": "https://www.zdfheute.de/sport/wahl-dosb-praesident-michael-mronz-martin-engelhardt-100.html"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine",
+    "punkte": [
+     "Sa, 5.12.: Wahl des DOSB-Präsidenten in Frankfurt",
+     "So, 6.12., 18 Uhr: Handball-EM, Deutschland – Serbien (ARD)",
+     "Di, 8.12., 18 Uhr: Handball-EM, Deutschland – Slowakei (ARD)"
+    ],
+    "quellen": [
+     {
+      "name": "ZDFheute: Sieg gegen Schweden",
+      "url": "https://www.zdfheute.de/sport/handball-em-schweden-deutschland-vorrunde-100.html"
+     },
+     {
+      "name": "ZDFheute: DOSB-Wahl",
+      "url": "https://www.zdfheute.de/sport/wahl-dosb-praesident-michael-mronz-martin-engelhardt-100.html"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+   "artikel": [
+    {
+     "titel": "Herbert Grönemeyer: Neues Album und neue Tour",
+     "unterzeile": "Heute Abend singt er bei „Wetten, dass..?“",
+     "text": "Herbert Grönemeyer bringt ein neues Album heraus. Es heißt „Herb“ und erscheint am 16. April 2027. Das erste Lied heißt „Familie“. Er singt es heute Abend bei „Wetten, dass..?“ im ZDF. Die Show moderieren Tom und Bill Kaulitz. 2028 plant er außerdem eine Tour mit acht Konzerten. Sie beginnt am 9. Juni in Braunschweig. Die Tour im Mai 2027 war schon bekannt.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Grönemeyer",
+       "url": "https://www.zdfheute.de/panorama/prominente/herbert-groenemeyer-album-tour-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Giovanni Zarrella feiert Weihnachten",
+     "unterzeile": "Eine Show mit Herz",
+     "text": "Giovanni Zarrella hat wieder eine Weihnachtsshow. Dabei sind Stars wie Thomas Anders und David Garrett. Wann sie läuft, steht im Bericht nicht. Es lohnt sich, ins Fernsehprogramm zu schauen.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Zarrellas Weihnachtsshow",
+       "url": "https://www.zdfheute.de/video/hallo-deutschland/weihnachten-show-zarrella-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Hape Kerkelings alter Wett-Vorschlag",
+     "unterzeile": "Frank Elstner fand einen Brief",
+     "text": "Frank Elstner hat beim Aufräumen einen alten Brief gefunden. Darin schlägt der 18-jährige Hape Kerkeling eine Wette für „Wetten, dass..?“ vor. Er wollte einen Franzosen davon überzeugen, dass er selbst Franzose ist. Dabei wollte er kein Französisch sprechen. Das gleiche traute er sich auch auf Niederländisch und Dänisch zu.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Wett-Vorschlag",
+       "url": "https://www.zdfheute.de/video/panorama-wetten-dass-hape-kerkeling-video-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Ralph Siegel ist gestorben",
+     "unterzeile": "Der Komponist wurde 81 Jahre alt",
+     "text": "Der Komponist Ralph Siegel ist tot. Er wurde 81 Jahre alt. Er schrieb mehr als 2.000 Lieder. Dazu gehören „Ein bisschen Frieden“, „Griechischer Wein“ und „Ein bisschen Spaß muss sein“. Mit „Ein bisschen Frieden“ gewann Nicole 1982 den Eurovision Song Contest.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Ralph Siegel",
+       "url": "https://www.zdfheute.de/panorama/prominente/ralph-siegel-tot-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Klatsch & Tratsch: TV, Shows und Stars der Welt",
+   "artikel": [
+    {
+     "titel": "Walk of Fame für Harry-Potter-Regisseur",
+     "unterzeile": "Emma Watson und Macaulay Culkin sind gerührt",
+     "text": "Der Regisseur Chris Columbus hat einen Stern auf dem Walk of Fame in Hollywood bekommen. Zwei seiner berühmtesten Kinderstars waren dabei: Emma Watson und Macaulay Culkin. Beide danken ihm für den Start ihrer Karriere. Columbus hat auch zwei „Harry Potter“-Filme gedreht.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Promi-News",
+       "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Schauspieler Michael Caine ist tot",
+     "unterzeile": "Er wurde 93 Jahre alt",
+     "text": "Der britische Schauspieler Michael Caine ist am 1. Dezember gestorben. Er wurde 93 Jahre alt. Er gewann zwei Oscars, unter anderem für „Hannah und ihre Schwestern“. Viele kennen ihn auch als Butler Alfred in den „Batman“-Filmen. Sein Durchbruch war der Film „Zulu“ im Jahr 1964.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Michael Caine",
+       "url": "https://www.zdfheute.de/panorama/prominente/michael-caine-schauspieler-tot-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Alle James-Bond-Filme im Streaming",
+     "unterzeile": "Zum Winter beim ZDF",
+     "text": "Das ZDF zeigt in seiner Mediathek 24 Bond-Filme. Sie reichen von „James Bond jagt Dr. No“ aus dem Jahr 1962 bis „Spectre“ von 2015. Dazu kommt „Sag niemals nie“. Die Filme laufen seit dem 1. Dezember für 60 Tage. Im Fernsehen kommen außerdem einige Bond-Filme mit Pierce Brosnan an den Feiertagen.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Bond im ZDF-Streaming",
+       "url": "https://www.zdfheute.de/panorama/james-bond-streaming-zdf-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "„Wetten, dass..?“ heute Abend",
+     "unterzeile": "Der Samstagabend im ZDF",
+     "text": "Heute Abend läuft „Wetten, dass..?“ im ZDF. Tom und Bill Kaulitz führen durch die Show. Herbert Grönemeyer singt dort sein neues Lied. Die Uhrzeit steht in den Berichten nicht. Schau am besten ins Programm.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Grönemeyer",
+       "url": "https://www.zdfheute.de/panorama/prominente/herbert-groenemeyer-album-tour-100.html"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "TV-Tipps für heute Abend",
+    "punkte": [
+     "„Wetten, dass..?“ im ZDF mit Tom und Bill Kaulitz (Uhrzeit bitte im Programm prüfen)",
+     "Gast: Herbert Grönemeyer mit dem Lied „Familie“",
+     "In der ZDF-Mediathek: 24 James-Bond-Filme"
+    ],
+    "quellen": [
+     {
+      "name": "ZDFheute: Grönemeyer",
+      "url": "https://www.zdfheute.de/panorama/prominente/herbert-groenemeyer-album-tour-100.html"
+     },
+     {
+      "name": "ZDFheute: Bond im ZDF-Streaming",
+      "url": "https://www.zdfheute.de/panorama/james-bond-streaming-zdf-100.html"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Zum Schluss: Gesundheit und Haushalt",
+   "artikel": [
+    {
+     "titel": "Die Grippeimpfung: Jetzt ist noch Zeit",
+     "unterzeile": "Besonders wichtig ab 60 Jahren",
+     "text": "Die Ständige Impfkommission empfiehlt die Grippeimpfung allen Menschen ab 60 Jahren. Die beste Zeit ist zwischen Oktober und Mitte Dezember. Aber auch später kann sie noch helfen. Der Schutz beginnt nach etwa 10 bis 14 Tagen. Impfen kannst du beim Hausarzt und in vielen Apotheken. Die gesetzliche Krankenkasse bezahlt die Impfung für alle, denen sie empfohlen wird.",
+     "quellen": [
+      {
+       "name": "hessenschau: Grippeimpfung 2026",
+       "url": "https://www.hessenschau.de/gesellschaft/grippeimpfung-2026-das-muessen-zum-schutz-vor-influenza-wissen---was-die-stiko-empfiehlt-v1,faq-start-grippeimpfung-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "So schützt du dich vor Erkältung",
+     "unterzeile": "Kleine Gewohnheiten helfen",
+     "text": "Wasch dir oft gründlich die Hände. Huste in die Armbeuge. Lüfte die Räume regelmäßig. Der Mediziner Leif Erik Sander sagt: Guter Schlaf und Händewaschen helfen mehr als Vitamin C. Auch Bewegung und gutes Essen tun gut.",
+     "quellen": [
+      {
+       "name": "hessenschau: Grippeimpfung 2026",
+       "url": "https://www.hessenschau.de/gesellschaft/grippeimpfung-2026-das-muessen-zum-schutz-vor-influenza-wissen---was-die-stiko-empfiehlt-v1,faq-start-grippeimpfung-100.html"
+      },
+      {
+       "name": "ZDFheute: Wie krank ist Deutschland?",
+       "url": "https://www.zdfheute.de/wissen/erkaeltung-grippe-welle-rki-106.html"
+      }
+     ]
+    },
+    {
+     "titel": "Wenn es dich erwischt hat",
+     "unterzeile": "Ruhe, Tee und der Hausarzt",
+     "text": "Bleib bei Erkältung oder Grippe im Warmen und ruh dich aus. Trink viel. Bei hohem Fieber oder schweren Beschwerden ruf deine Hausärztin oder deinen Hausarzt an. Das gilt auch, wenn es nach einigen Tagen nicht besser wird.",
+     "quellen": [
+      {
+       "name": "hessenschau: Grippeimpfung 2026",
+       "url": "https://www.hessenschau.de/gesellschaft/grippeimpfung-2026-das-muessen-zum-schutz-vor-influenza-wissen---was-die-stiko-empfiehlt-v1,faq-start-grippeimpfung-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Extra-Leistungen beim Arzt: Muss ich zahlen?",
+     "unterzeile": "Jeder Dritte zahlt selbst",
+     "text": "Ein Drittel der Patienten zahlt in Arztpraxen für Zusatzleistungen selbst. Man nennt sie IGeL. Sie sind nicht immer nötig. Frag in der Praxis, was die Leistung bringt und was sie kostet. Du darfst auch Nein sagen.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Wissen",
+       "url": "https://www.zdfheute.de/wissen"
+      },
+      {
+       "name": "ZDFheute: IGeL",
+       "url": "https://www.zdfheute.de/wissen/individuelle-gesundheitsleistungen-igel-arztpraxen-zusatzleistungen-100.html"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Die Zimtsterne",
+  "text": "Am Morgen duftete es in Omas Küche nach Zimt. Die kleine Lena stand auf einem Hocker und rührte den Teig. „Nicht zu schnell“, sagte Oma lächelnd. Draußen fiel der erste leise Schnee. Lena stach mit dem Förmchen Sterne aus. Ein Stern wurde schief, aber Lena fand ihn besonders schön. Oma legte die Sterne auf das Blech und schob es in den Ofen. Dann tranken sie Kakao und warteten. Nach einer Weile roch es noch besser als vorher. Als die Sterne fertig waren, nahm Lena den schiefen als Ersten. „Der ist für den Nikolaus“, sagte sie und stellte ihn ans Fenster. Oma nickte. Am Abend putzten beide die Stiefel und stellten sie vor die Tür. Und ganz weit oben am Himmel blinkte der erste Stern."
+ }
+}
