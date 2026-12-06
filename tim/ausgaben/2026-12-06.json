@@ -1,0 +1,447 @@
+{
+  "gruss": "Guten Morgen, Tim! Sonntag, 6. Dezember, Nikolaustag: Die Energiereformen im Bundestag platzen für kommende Woche, die Pflegereform-Einigung hat jetzt Zahlen, Mülheim plant eine neue Feuerwache – und die Game Awards am Donnerstag werfen ihre Schatten voraus.",
+  "aufmacher": {
+    "rubrik": "Deutschland: Politik",
+    "titel": "Energiereformen: Bundestag beschließt nächste Woche nichts",
+    "unterzeile": "Streit um Wirtschaftsministerin Reiche – und die EU-Genehmigung für das EEG läuft Ende 2026 aus",
+    "text": "Die schwarz-rote Koalition wollte ihre Energiereformen in der Sitzungswoche ab dem 9. Dezember verabschieden. Daraus wird nichts: Die Unionsfraktion hat laut dpa bestätigt, dass das Paket aus einer Reform des Erneuerbare-Energien-Gesetzes (EEG) und einem Netzpaket nächste Woche nicht beschlossen wird.\n\nDie SPD zeigt mit dem Finger auf Wirtschaftsministerin Katherina Reiche (CDU). SPD-Fraktionsvize Armand Zorn nennt es „besonders irritierend“, dass ausgerechnet sie die Verabschiedung verzögere. Grünen-Fraktionschefin Katharina Dröge wirft Reiche vor, den Ausbau der Erneuerbaren zu sabotieren. Aus Regierungs- und Unionskreisen heißt es dagegen, das Kabinett habe bereits einen ausgewogenen Kompromiss vorgelegt; Reiche warne vor Mehrkosten, etwa durch die geplante Ausweitung der Biogasförderung.\n\nDer Zeitdruck ist hoch: Die beihilferechtliche Genehmigung der EU-Kommission für das EEG läuft Ende 2026 aus. Dröge warnt, bei einer Verzögerung könne ein Förderstopp für Solaranlagen drohen. Ein breites Bündnis aus Gewerkschaften, Verbänden und Klimaschutzgruppen fordert schnelle Planungssicherheit.",
+    "quellen": [
+      { "name": "WirtschaftsWoche (dpa)", "url": "https://www.wiwo.de/unternehmen/koalition-verzoegerung-bei-energiereformen-spd-greift-reiche-an/100275266.html" },
+      { "name": "news.de (dpa)", "url": "https://www.news.de/wirtschaft/860245864/verzoegerung-bei-energiereformen-spd-greift-reiche-an-katherina-reiche-news-der-dpa-aktuell-zu-energie-koalition-und-bundestag/1/" }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Neue Feuer- und Rettungswache Süd: Rat entscheidet am 17. Dezember über das Grundstück",
+          "unterzeile": "Rund 6.500 Quadratmeter an der Solinger Straße stehen zum Kauf an",
+          "text": "Mülheim bekommt womöglich eine neue Feuer- und Rettungswache im Süden. Laut Radio Mülheim soll die Wache an der Solinger Straße entstehen, der Rat der Stadt soll am 17. Dezember über den Kauf einer rund 6.500 Quadratmeter großen Fläche entscheiden.\n\nDas ist die Weichenstellung: Ohne Grundstück keine Wache. Über Baukosten oder einen Eröffnungstermin steht in der Meldung nichts, dazu müsstest du die Ratsvorlage abwarten. Merk dir den 17. Dezember also vor – dann wird es konkret.",
+          "quellen": [{ "name": "Radio Mülheim: Lokalnachrichten", "url": "https://www.radiomuelheim.de/nachrichten" }]
+        },
+        {
+          "titel": "3,65 Millionen Euro vom Bund: Zusätzliche Altschuldenhilfe für Mülheim",
+          "unterzeile": "Das Land gibt das Geld ohne Abzüge weiter",
+          "text": "Mülheim erhält zusätzliche Mittel aus der Altschuldenhilfe: 3,65 Millionen Euro vom Bund. Laut Radio Mülheim reicht das Land das Geld ohne Abzüge weiter und zahlt es sogar aus, bevor es selbst beim Land eingegangen ist. Für eine Stadt mit einem Haushaltsdefizit ist das eine willkommene Entlastung, auch wenn sie die Gesamtlage nicht dreht.",
+          "quellen": [{ "name": "Radio Mülheim: Lokalnachrichten", "url": "https://www.radiomuelheim.de/nachrichten" }]
+        },
+        {
+          "titel": "Gestohlener Porsche taucht mit Mülheimer Kennzeichen auf",
+          "unterzeile": "In Moers geklaut, in Dinslaken wiedergefunden – und Bilder im Fall Handtaschenraub",
+          "text": "Ein in Moers gestohlener Porsche ist in Dinslaken wieder aufgetaucht, und zwar mit Mülheimer Kennzeichen. Die Polizei ermittelt, wie Radio Mülheim berichtet. Außerdem fahndet die Polizei im Fall des Handtaschenraubs an einer Seniorin vom 2. Dezember am Hans-Böckler-Platz inzwischen mit Bildern nach dem Tatverdächtigen. Hinweise nimmt die Polizei Essen unter 0201/829-0 oder per Mail an hinweise.essen@polizei.nrw.de entgegen.",
+          "quellen": [
+            { "name": "Radio Mülheim: Lokalnachrichten", "url": "https://www.radiomuelheim.de/nachrichten" },
+            { "name": "Antenne NRW: Handtaschenraub in Mülheim", "url": "https://antenne.nrw/nrw/handtaschenraub-in-muelheim-polizei-sucht-zeugen-nach-angriff-auf-seniorin/" }
+          ]
+        },
+        {
+          "titel": "A40 und A3: Nachtbaustellen in Mülheim",
+          "unterzeile": "Von Mittwoch bis Freitag wurden Fahrstreifen nachts gesperrt",
+          "text": "In den Nächten vom 2. bis 4. Dezember gab es auf der A40 zwischen Speldorf, Heißen, Dümpten und Styrum sowie auf der A3 bei Broich Nachtbaustellen mit gesperrten Fahrstreifen, meist von etwa 19 oder 20 Uhr bis 5 Uhr morgens. Das ergeben die automatischen Verkehrsmeldungen von news.de. Für den Rest der Woche und darüber hinaus liefert die Suche keine gesicherten Angaben – wer nachts oder früh morgens fährt, schaut besser kurz in die aktuellen Verkehrsmeldungen des Landes NRW.",
+          "quellen": [
+            { "name": "news.de: A40 Linksruhr", "url": "https://www.news.de/auto/860225827/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-von-02-12-2026-bis-03-12-2026-einschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-linksruhr-auf-a40/1/" },
+            { "name": "news.de: A3 Linksruhr", "url": "https://www.news.de/auto/860226763/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-von-02-12-2026-bis-03-12-2026-einschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-linksruhr-auf-a3/1/" }
+          ]
+        },
+        {
+          "titel": "Kurz gemeldet: Umweltpreis, Ehrennadel und Vertragsverlängerungen",
+          "unterzeile": "Gute Nachrichten aus der Stadt",
+          "text": "Die Pestalozzi-Schule gewinnt den TUK-Award von RWW für Projekte zu Trinkwasser, Umwelt und Klima, das Preisgeld liegt insgesamt bei 2.750 Euro. Gunter Zimmermeyer, Vorstandsvorsitzender der Verkehrswacht, bekommt die Goldene Ehrennadel der Deutschen Verkehrswacht für sein Engagement für mehr Verkehrssicherheit. Und im RRZ haben Bäckerei Döbbe, Dönerhaus und WonderWaffel ihre Mietverträge um jeweils zehn Jahre verlängert.",
+          "quellen": [{ "name": "Radio Mülheim: Lokalnachrichten", "url": "https://www.radiomuelheim.de/nachrichten" }]
+        }
+      ],
+      "kasten": {
+        "titel": "Zeugenhinweise",
+        "punkte": [
+          "Polizei Essen (zuständig für Mülheim): 0201/829-0",
+          "Mail: hinweise.essen@polizei.nrw.de",
+          "Aktuell gesucht: Zeugen zur Unfallflucht auf der Kleiststraße (3.12.) und zum Handtaschenraub am Hans-Böckler-Platz (2.12.)"
+        ],
+        "quellen": [{ "name": "Presseportal Polizei Essen", "url": "https://www.presseportal.de/blaulicht/pm/11562/6403735" }]
+      }
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Letztes Adventswochenende am Altstadt-Markt: Nikolaus verteilt Kuscheltiere",
+          "unterzeile": "Mülheimer Altstadt-Adventsmarkt läuft noch bis 13. Dezember",
+          "text": "Der Altstadt-Adventsmarkt am Hagdorn läuft noch bis zum 13. Dezember, der Eintritt ist frei, montags ist geschlossen. Samstags hat er von 14 bis 21 Uhr geöffnet, sonntags von 14 bis 20 Uhr, am letzten Tag (So 13.12.) von 14 bis 19 Uhr. Wochentags gilt Di bis Do 16 bis 20 Uhr und Fr 16 bis 21 Uhr.\n\nZum Nikolaustag passt das Programm: Nikolaus und Engel verteilen am Bürgertreff (Ecke Hagdorn/Muhrenkamp) Kuscheltiere an die Kinder, wochentags ab 16:30 Uhr, am Wochenende ab 16 Uhr. Täglich um 19 Uhr gibt es am Stand von Pro Altstadt e.V. eine Friedensaktion mit Wunderkerzen. Je nach Quelle weichen Uhrzeiten und Ort des Nikolausbesuchs leicht ab – am besten kurz vor Ort schauen.",
+          "quellen": [
+            { "name": "alle-weihnachtsmaerkte.de: Altstadt-Adventsmarkt", "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/muelheim-an-der-ruhr/muelheimer-altstadt-adventsmarkt-804306.html" },
+            { "name": "Festivals in Deutschland", "url": "https://www.festivalsindeutschland.de/festival/adventsmarkt-muelheimer-altstadt" }
+          ]
+        },
+        {
+          "titel": "Mittelalter-Weihnacht an Schloss Broich: Noch drei Wochenenden",
+          "unterzeile": "5./6., 12./13. und 19./20. Dezember",
+          "text": "Die Mittelalter-Weihnacht an Schloss Broich öffnet laut Radio Mülheim am 5./6., 12./13. und 19./20. Dezember. Ein Terminportal führt die Broicher Schlossweihnacht mit dem Zeitraum 5. bis 20. Dezember. Daneben läuft der Mülheimer Weihnachts-Treff in der Innenstadt noch bis zum 23. Dezember, täglich 11 bis 20 Uhr bei freiem Eintritt.",
+          "quellen": [
+            { "name": "Radio Mülheim: Lokalnachrichten", "url": "https://www.radiomuelheim.de/nachrichten" },
+            { "name": "Deutsche Weihnachtsmärkte: Mülheimer Weihnachts-Treff", "url": "https://www.deutsche-weihnachtsmaerkte.de/weihnachtsmarkt/muelheimer-weihnachts-treff-muelheim-an-der-ruhr-1398" }
+          ]
+        },
+        {
+          "titel": "Essen-Altenessen: Garagenhof brennt, Anwohner sollen Fenster schließen",
+          "unterzeile": "Rund 50 Einsatzkräfte, ein Leichtverletzter, Asbest-Verdacht",
+          "text": "Am Samstagnachmittag (5. Dezember) wurde die Feuerwehr Essen um 14:06 Uhr zu einem Garagenhof an der Bäuminghausstraße in Altenessen-Süd gerufen. Dort standen ein Auto in Vollbrand und mehrere Garagen. Die Einsatzkräfte verhinderten, dass das Feuer auf weitere Garagen und eine angrenzende Kleingartenanlage übergriff. Ein Mann erlitt leichte Rauchgasverletzungen. Anwohner wurden per Lautsprecher aufgefordert, Fenster und Türen geschlossen zu halten. Wegen eines Asbest-Verdachts wurden Schutzmaßnahmen getroffen; das Ergebnis der Beprobung steht noch aus. Die Polizei ermittelt zur Ursache.",
+          "quellen": [{ "name": "Presseportal: Feuerwehr Essen", "url": "https://www.presseportal.de/blaulicht/pm/56893/6404405" }]
+        },
+        {
+          "titel": "Bochum: Lagerhallenbrand, NINA-Warnung wegen Rauch",
+          "unterzeile": "Niemand verletzt",
+          "text": "In Bochum brannte am Samstagabend gegen 21:30 Uhr eine Lagerhalle an der Hanielstraße. Laut Meldung wurde niemand verletzt. Wegen starker Rauchentwicklung gab die Feuerwehr eine Warnung über die NINA-App heraus, rund 60 Einsatzkräfte waren vor Ort. Die Polizei untersucht die Brandursache.",
+          "quellen": [{ "name": "news.de: Polizei-News Bochum 05.12.26", "url": "https://www.news.de/lokales/860247208/blaulicht-news-polizei-einsatz-bochum-05-12-26-bevoelkerungswarnung-heute/1/" }]
+        },
+        {
+          "titel": "Kultur im Revier: Frühschoppen auf Zollverein, Fackelwanderung, „Dracula“",
+          "unterzeile": "Ein paar Tipps für den Rest der Woche",
+          "text": "Heute (So 6.12.) um 11:30 Uhr läuft auf Zeche Zollverein „#halbzwölf – Der Ruhrgebiets-Frühschoppen“. Am Freitag (11.12.) bietet der RVR um 15:30 Uhr eine Fackelwanderung auf der Halde Hoheward in Herten an, am Samstag (12.12.) steht um 19:30 Uhr „Dracula“ in der Szene 10 in Bochum auf dem Programm. Das Musical „Last Christmas Miracle“ am 11. Dezember im RuhrCongress Bochum ist als verschoben markiert. Die Angaben stammen aus Terminportalen – vor dem Besuch beim Veranstalter prüfen.",
+          "quellen": [
+            { "name": "Ruhrgebiet Kultur: Programm", "url": "https://www.ruhrgebiet-kultur.de/" },
+            { "name": "RVR: Veranstaltungen", "url": "https://www.rvr.ruhr/service/veranstaltungen-des-rvr/" },
+            { "name": "RuhrCongress Bochum: Veranstaltungen", "url": "https://www.ruhrcongress-bochum.de/besuchen/veranstaltungen" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "So 6.12., 11:30: #halbzwölf – Ruhrgebiets-Frühschoppen, Zeche Zollverein",
+          "Bis So 13.12.: Altstadt-Adventsmarkt Mülheim (Mo zu)",
+          "Sa/So 12./13.12.: Mittelalter-Weihnacht Schloss Broich",
+          "Fr 11.12., 15:30: Fackelwanderung Halde Hoheward",
+          "Sa 12.12., 19:30: „Dracula“, Szene 10 Bochum",
+          "Do 17.12.: Rat entscheidet über Grundstück für Feuerwache Süd",
+          "Bis 23.12., täglich 11–20 Uhr: Mülheimer Weihnachts-Treff"
+        ],
+        "quellen": [
+          { "name": "alle-weihnachtsmaerkte.de", "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/muelheim-an-der-ruhr/muelheimer-altstadt-adventsmarkt-804306.html" },
+          { "name": "Radio Mülheim", "url": "https://www.radiomuelheim.de/nachrichten" },
+          { "name": "RVR", "url": "https://www.rvr.ruhr/service/veranstaltungen-des-rvr/" }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "Energiereformen vertagt: Wer bremst, wer drängt",
+          "unterzeile": "EEG-Reform und Netzpaket kommen nicht wie geplant im Bundestag durch",
+          "text": "Das Paket aus EEG-Reform und Netzpaket sollte nach dem Plan von SPD und Union in der kommenden Sitzungswoche verabschiedet werden. Zorn (SPD) und Sepp Müller (CDU) hatten die Einigung laut dpa am Montag in einem Brief mitgeteilt. Jetzt bremst nach Darstellung der SPD das Wirtschaftsministerium von Katherina Reiche.\n\nInhaltlich geht es unter anderem um die Förderung von Biogas, die Reiche wegen möglicher Mehrkosten kritisch sieht, und um die Förderung kleiner Solaranlagen, die vorerst weiterlaufen soll. Für dich als Stromkunde ist vor allem der Zeitplan wichtig: Ohne Neuregelung läuft die EU-Genehmigung für das EEG Ende 2026 aus.",
+          "quellen": [{ "name": "WirtschaftsWoche (dpa)", "url": "https://www.wiwo.de/unternehmen/koalition-verzoegerung-bei-energiereformen-spd-greift-reiche-an/100275266.html" }]
+        },
+        {
+          "titel": "Einkommensteuerreform: Klingbeil mahnt die Union, die Koalition streitet über die Verknüpfung mit Arbeitsmarktreform",
+          "unterzeile": "Strittig bleibt die höhere „Reichensteuer“ als Gegenfinanzierung",
+          "text": "Laut einem Bericht der Suchergebnisse warnt Finanzminister Lars Klingbeil (SPD) die Union davor, die vereinbarte Einkommensteuerreform zu blockieren. Die Union mache ihre Zustimmung davon abhängig, dass die Koalition zeitgleich die ebenfalls vereinbarte Arbeitsmarktreform beschließt. Strittig ist die geplante Anhebung der sogenannten Reichensteuer. Das Datum der Quelle ist nicht eindeutig, die Einordnung ist daher mit Vorsicht zu lesen.\n\nZum Hintergrund: Das Reformpaket wurde laut ZDF am 2. Juli 2026 vorgestellt. Die Einkommensteuerreform soll am 1. Januar 2027 in Kraft treten und rund zehn Milliarden Euro Entlastung bringen, mit voller Wirkung ab 2028. Gegenfinanziert werden soll sie unter anderem mit 45 Prozent Steuersatz ab 250.000 Euro und 47 Prozent ab 280.000 Euro zu versteuerndem Einkommen.",
+          "quellen": [
+            { "name": "ZDFheute: Das steckt im Reformpaket", "url": "https://www.zdfheute.de/politik/deutschland/merz-koalition-treffen-reformen-100.html" },
+            { "name": "Dosya Haber: Klingbeil warnt Union", "url": "https://dosyahaber.com/post/klingbeil-warnt-union-vor-blockade-der-einkommensteuerreform-17537384594087" }
+          ]
+        },
+        {
+          "titel": "Sitzungswoche: Merz in der Regierungsbefragung, Städtebaurecht am Donnerstag",
+          "unterzeile": "Was der Bundestag vom 9. bis 11. Dezember vorhat",
+          "text": "Laut Ablaufplan des Bundestags (Stand 27. November) beginnt die Sitzungswoche am Mittwoch, 9. Dezember, um 14 Uhr mit einer Regierungsbefragung, in der Kanzler Friedrich Merz Fragen beantwortet. Danach stehen ein Antrag der Grünen zu Kunst und Kultur und ein AfD-Antrag zur Krisenvorsorge auf dem Programm. Am Donnerstag (10.12.) ab 9 Uhr wird unter anderem die Modernisierung des Städtebau- und Raumordnungsrechts in 2. und 3. Lesung beraten, am Freitag (11.12.) geht es ebenfalls um 9 Uhr weiter. Der Plan kann sich noch ändern – etwa weil die Energiereformen nun wegfallen.",
+          "quellen": [
+            { "name": "Bundestag: Tagesordnung Sitzungen 114–116", "url": "https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf" },
+            { "name": "Bundestag: Ablaufplan kommende Woche", "url": "https://www.bundestag.de/resource/blob/473454/Ablaufplan-kommende-Woche.pdf" }
+          ]
+        },
+        {
+          "titel": "Umfragen: AfD bei 27,2 Prozent, Union bei 20,4",
+          "unterzeile": "Mittelwert aller acht Institute, Stand 5. Dezember",
+          "text": "Im Mittelwert der Umfrageinstitute liegt die AfD laut dawum.de aktuell bei 27,2 Prozent, die CDU/CSU bei 20,4 Prozent (Stand 5. Dezember). Eine andere Übersicht nennt für die Union 20,5 Prozent (Stand 3. Dezember), die Zahlen weichen also leicht voneinander ab. Im Bundestag stellt die Union 208 Sitze, die SPD 120, zusammen bilden sie die Koalition.",
+          "quellen": [
+            { "name": "DAWUM: Neueste Wahlumfragen", "url": "https://dawum.de/Bundestag/" },
+            { "name": "bundestagwahlumfrage.de: Sonntagsfrage", "url": "https://bundestagwahlumfrage.de/bundestag/sonntagsfrage/" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Die Woche im Bundestag",
+        "punkte": [
+          "Mi 9.12., 14 Uhr: Regierungsbefragung mit Kanzler Merz",
+          "Do 10.12., 9 Uhr: u. a. Städtebau- und Raumordnungsrecht (2./3. Lesung)",
+          "Fr 11.12., 9 Uhr: Plenum"
+        ],
+        "quellen": [{ "name": "Bundestag: Tagesordnung", "url": "https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf" }]
+      }
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Arbeitsmarkt November: Knapp 2,94 Millionen Arbeitslose, ifo-Klima steigt",
+          "unterzeile": "Die Stimmung ist besser, am Jobmarkt wird es aber nicht spürbar leichter",
+          "text": "Die Zahl der Arbeitslosen sank im November laut Bundesagentur für Arbeit um 19.000 auf 2.936.000 (rund 1 Prozent weniger, unbereinigt). Saisonbereinigt stieg die Arbeitslosigkeit dagegen, die Unterbeschäftigung ging leicht zurück. Langzeitarbeitslos waren 1.055.000 Menschen.\n\nDer ifo-Geschäftsklimaindex stieg im November auf 90,6 Punkte nach 90,1 im Oktober, der höchste Stand seit dreieinhalb Jahren. Das ifo-Beschäftigungsbarometer sank dagegen auf 94,7 Punkte nach 95,5 – nach drei Anstiegen in Folge. Unternehmen planen also weiterhin zurückhaltend mit Personal.",
+          "quellen": [
+            { "name": "Bundesagentur für Arbeit: Monatsbericht November 2026", "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202611/arbeitsmarktberichte/monatsbericht-monatsbericht/monatsbericht-d-0-202611-pdf.pdf?__blob=publicationFile&v=2" },
+            { "name": "aktiencheck.de: ifo auf höchstem Stand seit dreieinhalb Jahren", "url": "https://aktiencheck.de/artikel/konjunktur-deutschland-ifo-auf-hoechstem-stand-seit-dreieinhalb-jahren-aber-fast" }
+          ]
+        },
+        {
+          "titel": "Destatis-Woche: Endgültige Inflationszahl am 10. Dezember",
+          "unterzeile": "Außerdem: Aufträge und Produktion im Oktober, Niedriglohn-Daten",
+          "text": "Das Statistische Bundesamt hat seinen Terminplan für die Woche vom 7. bis 11. Dezember veröffentlicht: Am 10. Dezember kommt der endgültige Verbraucherpreisindex für November, am selben Tag der Bericht zu den Bildungsausgaben. Zudem stehen Auftragseingang und Produktion für Oktober an. Ein Nachrichtenportal kündigt außerdem neue Zahlen zum Niedriglohn für den 7. Dezember an – das ist nicht über Destatis selbst bestätigt.",
+          "quellen": [
+            { "name": "Presseportal: Destatis Veröffentlichungstermine 07.–11.12.", "url": "https://www.presseportal.de/pm/32102/6403715" },
+            { "name": "netz-trends.de: Niedriglohn", "url": "https://www.netz-trends.de/niedriglohn-deutschland-zahlen-dezember-2026/" }
+          ]
+        },
+        {
+          "titel": "Verivox: Auch Bankverbindungen bei Cyberangriff abgeflossen",
+          "unterzeile": "Was Betroffene jetzt tun können",
+          "text": "Beim Vergleichsportal Verivox sind laut heise bei einem Cyberangriff Namen, Anschriften, E-Mail-Adressen, Telefonnummern und in einigen Fällen auch die IBAN erbeutet worden. Der Angriff lief laut Unternehmen vom Abend des 29. Oktober bis zum frühen Morgen des 31. Oktober. Zugangsdaten zu Kundenkonten sind nach Angaben von Verivox nicht betroffen. Wie viele Kunden betroffen sind, ist offen. Verivox hat die Datenschutzbehörde informiert und Strafanzeige erstattet. Wenn du Kunde warst: Kontoauszüge im Blick behalten und bei unerwarteten Abbuchungen die Bank informieren.",
+          "quellen": [
+            { "name": "heise: Datenabfluss bei Verivox", "url": "https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html" },
+            { "name": "heise security Newsticker", "url": "https://www.heise.de/security/Newsticker" }
+          ]
+        },
+        {
+          "titel": "Rückruf: Metallfremdkörper in geriebenem Cheddar",
+          "unterzeile": "Betroffen ist „Jeden Tag“ geriebener Irischer Cheddar",
+          "text": "Laut dem Portal produktwarnung.eu gibt es seit dem 4. Dezember einen Rückruf für „Jeden Tag“ geriebenen Irischen Cheddar, weil Fremdkörper aus Metall enthalten sein können. Genaue Chargen und Mindesthaltbarkeitsdaten stehen in der offiziellen Rückrufmeldung – schau vor dem Verzehr dort nach.",
+          "quellen": [{ "name": "produktwarnung.eu", "url": "https://www.produktwarnung.eu/" }]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Pflegereform: Die Einigung in Zahlen – was Verhinderungspflege und Pflegegeld jetzt heißen",
+          "unterzeile": "Bundestag und Bundesrat müssen noch zustimmen",
+          "text": "Das Bundesgesundheitsministerium hat die Einigung auf Änderungen am Pflegeneuordnungsgesetz (PNOG) am 3. Dezember veröffentlicht, die Koalitionsfraktionen bestätigten sie am 4. Dezember. Der Bundestag muss noch abstimmen, danach der Bundesrat. Nach der Zusammenfassung eines Pflegedienstleisters kommt die Verhinderungspflege als eigener Anspruch zurück. Selbst organisierte Ersatzpflege (zum Beispiel durch Nachbarn) soll pro Jahr bis zu 1.100 Euro (Pflegegrad 2), 1.650 Euro (3), 2.375 Euro (4) und 3.000 Euro (5) abgedeckt werden. Das Budget für Kurzzeit- und Verhinderungspflege liegt bei 3.539 Euro im Jahr (im Entwurf waren es 2.285 Euro).\n\nDie geplante Erhöhung des Pflegegelds entfällt vorerst. Es bleibt bei den Beträgen von 2026: 347 Euro (Pflegegrad 2), 599 Euro (3), 800 Euro (4) und 990 Euro (5) pro Monat. Die Quelle ist ein kommerzieller Anbieter, die Zahlen solltest du anhand der offiziellen Bundestagsunterlagen prüfen.",
+          "quellen": [
+            { "name": "Pflegewächter: Pflegereform-Einigung", "url": "https://pflegewaechter.de/blog/pflegeleistungen/pflegereform-einigung-verhinderungspflege-entlastungsbetrag/" },
+            { "name": "Yahoo Nachrichten: Union und SPD einigen sich auf Änderungen bei Pflegereform", "url": "https://de.nachrichten.yahoo.com/union-spd-einigen-%C3%A4nderungen-pflegereform-140013587.html" }
+          ]
+        },
+        {
+          "titel": "Entlastungsbetrag wird zum „Sozialraumbudget“ – und Pflegegrad-Prüfung wird strenger",
+          "unterzeile": "131 Euro im Monat, aber quartalsweise abrufbar",
+          "text": "Der Entlastungsbetrag bleibt bei 131 Euro im Monat, soll aber als „Sozialraumbudget“ pro Quartal (bis zu 393 Euro) abrufbar sein. Die Pflegekassen sollen einzelne Helfer nach einheitlichen Bundesregeln anerkennen. Die im Entwurf vorgesehene Erhöhung auf 175 Euro (300 Euro unter 25) entfällt. Wer 2026 Anspruch auf den Entlastungsbetrag mit Pflegegrad 1 hat, behält ihn bis zum 30. Juni 2028.\n\nUnverändert bleibt laut dieser Zusammenfassung die strengere Begutachtung für neue Pflegegrade ab 1. Januar 2027. Anträge, die bis 31. Dezember 2026 eingehen, werden noch nach dem alten Recht geprüft – wer ohnehin überlegt, einen Antrag zu stellen, sollte also nicht bis ins neue Jahr warten.",
+          "quellen": [{ "name": "Pflegewächter: Pflegereform-Einigung", "url": "https://pflegewaechter.de/blog/pflegeleistungen/pflegereform-einigung-verhinderungspflege-entlastungsbetrag/" }]
+        },
+        {
+          "titel": "Rückblick auf den Entwurf: Kinderlosenzuschlag, Minijobs, Ehepartner-Mitversicherung",
+          "unterzeile": "Was im Entwurf stand, den der Bundestag am 5. November erstmals beriet",
+          "text": "Der Entwurf von Gesundheitsminister Carsten Linnemann (CDU) sah laut dpa vor, den Zuschlag für Kinderlose zum 1. Januar 2027 von 0,6 auf 0,9 Punkte anzuheben (Gesamtbeitrag dann 4,5 Prozent). Ab 2028 sollten Arbeitgeber auch für Minijobber Pflegebeiträge zahlen, die Beitragsbemessungsgrenze steigt 2027 um 300 Euro, und die kostenlose Mitversicherung von Ehepartnern sollte eingeschränkt werden. Die Maßnahmen sollten 2027 6,25 Milliarden Euro bringen bei einem erwarteten Defizit von 7,6 Milliarden Euro.\n\nKritik kam vom DGB und von der Pflegebevollmächtigten Katrin Staffler (CSU), die den Wegfall der flexiblen Verhinderungspflege als besonders hart für pflegende Angehörige bezeichnete. Genau dieser Punkt wurde in der Einigung wieder rückgängig gemacht. Ob die Beitragsteile unverändert bleiben, geht aus den vorliegenden Quellen nicht hervor.",
+          "quellen": [{ "name": "journalmed.de (dpa): Pflegereform im Bundestag", "url": "https://www.journalmed.de/news/gesundheitspolitik/pflegereform-im-bundestag-was-soll-kommen" }]
+        },
+        {
+          "titel": "Pflegefachassistenz: Bundeseinheitliche Ausbildung startet am 1. Januar 2027",
+          "unterzeile": "18 Monate Vollzeit, Hauptschulabschluss genügt",
+          "text": "Der Bundesrat hat das Pflegefachassistenzgesetz am 17. Oktober 2025 endgültig gebilligt. Zum 1. Januar 2027 löst die bundeseinheitliche Ausbildung die unterschiedlichen Regelungen der Länder ab. Sie dauert 18 Monate in Vollzeit (bis zu 36 Monate in Teilzeit), in der Regel reicht ein Hauptschulabschluss. Wer bis Ende 2026 nach altem Landesrecht beginnt, darf zu Ende lernen. Sachsen will die einheitliche Ausbildung zum 1. März 2027 einführen. Der Berufsverband DBfK sieht den Beruf grundsätzlich positiv, warnt aber vor einer „Deprofessionalisierung“ der Pflege.",
+          "quellen": [
+            { "name": "ihrteam24: Pflegefachassistenz ab 2027", "url": "https://ihrteam24.de/pflegefachassistenz-ausbildung-ab-2027/" },
+            { "name": "Bundesregierung: Pflegefachassistenzgesetz", "url": "https://www.bundesregierung.de/breg-de/aktuelles/pflegefachassistenzgesetz-2374930" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Zeitplan Pflegereform",
+        "punkte": [
+          "30.9.: Kabinett beschließt den Entwurf",
+          "3./4.12.: Einigung veröffentlicht und von den Fraktionen bestätigt",
+          "Danach: Abstimmung im Bundestag, dann Bundesrat (Termin laut Quellen nicht gesichert)",
+          "1.1.2027: geplantes Inkrafttreten, strengere Begutachtung",
+          "30.6.2028: Übergangsfrist Entlastungsbetrag Pflegegrad 1 endet"
+        ],
+        "quellen": [{ "name": "Pflegewächter", "url": "https://pflegewaechter.de/blog/pflegeleistungen/pflegereform-einigung-verhinderungspflege-entlastungsbetrag/" }]
+      }
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "NRW-Umfrage: Pflegefachpersonen vereinbaren Beruf und Privatleben besser – belastet sind trotzdem zwei Drittel",
+          "unterzeile": "Allensbach-Befragung von rund 2.880 Pflegefachpersonen",
+          "text": "Laut einer Umfrage des Instituts für Demoskopie Allensbach unter rund 2.880 Pflegefachpersonen in Nordrhein-Westfalen, über die die Pflegekammer NRW berichtet, bewerten 57 Prozent die Vereinbarkeit von Beruf und Privatleben als gut oder sehr gut. 2023 waren es 46 Prozent. Die durchschnittlichen Überstunden sanken von 62 auf 51, und nur noch 11 Prozent müssen häufig kurzfristig einspringen.\n\nDie Gesamtbelastung bleibt trotzdem hoch: Zwei Drittel fühlen sich stark oder sehr stark belastet. Genannt werden Wochenend-, Feiertags- und Nachtdienste, kurzfristige Dienstplanänderungen, Zeitdruck und Verwaltungsaufwand.",
+          "quellen": [
+            { "name": "Altenpflege: Beruf und Privatleben", "url": "https://www.altenpflege-online.net/beruf-und-privatleben-pflegefachpersonen-sind-zufriedener/" },
+            { "name": "Pflegekammer NRW: Pressemitteilung", "url": "https://www.pflegekammer-nrw.de/wp-content/uploads/2026/09/2026-09-21_PresseNews_Mehr-Vereinbarkeit-weniger-Ueberstunden-Warum-der-Pflegealltag-trotzdem-belastend-bleibt.pdf" }
+          ]
+        },
+        {
+          "titel": "Schichtdienst als Knackpunkt: 44 gegen 77 Prozent",
+          "unterzeile": "Wer im Schichtdienst arbeitet, bewertet die Vereinbarkeit deutlich schlechter",
+          "text": "Der Unterschied in der NRW-Umfrage ist groß: Von den Pflegefachpersonen im Schichtdienst bewerten nur 44 Prozent die Vereinbarkeit positiv, ohne Schichtdienst sind es 77 Prozent. Eine frühere NRW-Befragung fand, dass in der stationären Altenpflege 64 Prozent oft oder sehr oft ungeplant einspringen müssen – diese Erhebung ist allerdings älter als die aktuelle. Für Heimleitungen heißt das: verlässliche Dienstpläne sind einer der wirksamsten Hebel.",
+          "quellen": [
+            { "name": "Altenpflege: Beruf und Privatleben", "url": "https://www.altenpflege-online.net/beruf-und-privatleben-pflegefachpersonen-sind-zufriedener/" },
+            { "name": "Pflegekammer NRW: Pressemitteilung", "url": "https://www.pflegekammer-nrw.de/wp-content/uploads/2026/09/2026-09-21_PresseNews_Mehr-Vereinbarkeit-weniger-Ueberstunden-Warum-der-Pflegealltag-trotzdem-belastend-bleibt.pdf" }
+          ]
+        },
+        {
+          "titel": "WIdO-Studie: Pflegebudget lockt Fachkräfte aus Heimen in Kliniken",
+          "unterzeile": "Hintergrund zur Personalfrage in der Altenpflege (Studie vom Februar)",
+          "text": "Das Wissenschaftliche Institut der AOK (WIdO) kam im Februar zu dem Ergebnis, dass das 2020 eingeführte Pflegebudget in Kliniken zu deutlich mehr Pflegepersonal geführt hat: plus über 50.000 Vollkräfte von 2019 bis 2024 auf rund 350.600. In der Altenpflege wuchs das Personal seitdem nur noch um 0,8 Prozent pro Jahr, zuvor waren es 2,6 Prozent in Heimen und 5,4 Prozent bei ambulanten Diensten. Das Pflegebudget stieg von 19,4 Milliarden Euro (2020) auf 26,1 Milliarden (2024). AOK-Chefin Carola Reimann nannte die Bilanz „desaströs“ und forderte eine Ausgabenobergrenze. Es handelt sich um die Einschätzung einer Kassenstudie.",
+          "quellen": [{ "name": "journalmed.de: Studie zum Pflegebudget", "url": "https://www.journalmed.de/news/gesundheitspolitik/studie-zum-pflegebudget-krankenhaeuser-profitieren-altenheime-verlieren-pflegekraefte" }]
+        },
+        {
+          "titel": "ifo-Studie: Tarifbindung hob Löhne um über 15 Prozent – mehr Personal brachte das kurzfristig nicht",
+          "unterzeile": "Zahl der Altenpflegenden steigt trotz höherer Löhne nicht",
+          "text": "Laut einer Studie, über die Altenpflege online berichtet, führte die Tarifbindung in der Altenpflege zu einem Lohnanstieg von mehr als 15 Prozent. Kurzfristig konnten dadurch aber keine zusätzlichen Fachkräfte für die Altenpflege gewonnen werden. Die Aussage passt zu der Debatte, dass bessere Bezahlung allein den Personalmangel nicht löst – Arbeitsbedingungen spielen eine ebenso große Rolle.",
+          "quellen": [{ "name": "Altenpflege: Zahl der Altenpflegenden steigt trotz höherer Löhne nicht", "url": "https://www.altenpflege-online.net/studie-zahl-der-altenpflegenden-steigt-trotz-hoeherer-loehne-nicht/" }]
+        }
+      ],
+      "kasten": {
+        "titel": "Zahlen zur NRW-Umfrage",
+        "punkte": [
+          "57 % bewerten die Vereinbarkeit gut/sehr gut (2023: 46 %)",
+          "Überstunden im Schnitt: 51 (vorher 62)",
+          "11 % müssen häufig kurzfristig einspringen",
+          "Zwei Drittel fühlen sich stark/sehr stark belastet"
+        ],
+        "quellen": [{ "name": "Altenpflege online", "url": "https://www.altenpflege-online.net/beruf-und-privatleben-pflegefachpersonen-sind-zufriedener/" }]
+      }
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "Nach dem Next-Fest-Aus: itch.io plant eigenes Festival Ende Februar",
+          "unterzeile": "Valve verschiebt auf Juni, Indie-Entwickler suchen Alternativen",
+          "text": "Valve hat das Steam Next Fest im Februar 2027 abgesagt und nennt eine „substantial increase“ bei den eingereichten Spielen als Grund. Andere Berichte verweisen auf eine Flut KI-generierter Spiele. Das nächste Next Fest ist für den 14. bis 21. Juni 2027 geplant.\n\nitch.io reagiert mit einem eigenen „New games, demos and more festival“ Ende Februar 2027, die Einreichungen schließen am 15. Februar. Zugelassen sind laut Berichten nur komplett neue Spiele oder größere Updates wie 1.0-Releases; auf anderen Plattformen bereits erschienene Spiele laufen in einer eigenen Kategorie. Auf allen Seiten wird eine KI-Kennzeichnung verlangt, „bulk generated AI slop“ ist verboten. Auch Six One Indie und crowbar planen Demo-Events.\n\nDie Reichweite von itch.io ist deutlich kleiner als die von Steam, die Veranstalter nennen das Festival selbst ein Work in Progress.",
+          "quellen": [
+            { "name": "PC Gamer: itch.io steps up", "url": "https://pcgamer.com/software/platforms/itch-io-steps-up-after-steam-steps-back-announces-a-games-festival-of-its-own-coming-in-february" },
+            { "name": "Mezha: itch.io plans festival", "url": "https://mezha.net/eng/news/mezha-ec8e52c986ced871ccd8c3ab_itch-io_plans_late-february/" },
+            { "name": "GeekWire: AI slop is swamping Steam", "url": "https://www.geekwire.com/2026/ai-slop-is-swamping-steam-and-valve-canceling-its-upcoming-next-fest-is-just-the-latest-sign/" }
+          ]
+        },
+        {
+          "titel": "The Game Awards am 10. Dezember: GTA VI führt mit acht Nominierungen",
+          "unterzeile": "Sechs Spiele kämpfen um „Game of the Year“",
+          "text": "Die Game Awards 2026 finden am 10. Dezember statt (in Deutschland in der Nacht auf Freitag). Für „Game of the Year“ nominiert sind 007 First Light, Control Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil Requiem und The Legend of Zelda: Ocarina of Time. GTA VI führt mit acht Nominierungen. In der Kategorie „Most Anticipated Game“ stehen laut PC Guide Fable, Final Fantasy VII Revelation, God of War Laufey, Resident Evil Veronica und The Witcher IV zur Wahl. Eine Wikipedia-Fassung nannte noch den 7. Dezember für die Nominierungen, das ist überholt.",
+          "quellen": [
+            { "name": "Variety: Game Awards Nominations 2026", "url": "https://variety.com/2026/awards/news/game-awards-nominations-2026-list-1236949480/" },
+            { "name": "Gematsu: Nominees announced", "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced" },
+            { "name": "PC Guide: Nominees für jede Kategorie", "url": "https://www.pcguide.com/news/the-game-awards-2026-nominees-for-every-category-including-game-of-the-year/" }
+          ]
+        },
+        {
+          "titel": "Steam baut um: Marktplatz zum zweiten Mal überarbeitet, Freigabe hängt hinterher",
+          "unterzeile": "Valve gibt Rückstand bei der Spielefreigabe zu",
+          "text": "Laut PC Gamer hat Valve den Steam-Marktplatz in diesem Jahr zum zweiten Mal überarbeitet (24. November) – vor allem für Item-Händler relevant. Am 3. November räumte Valve ein, bei der Freigabe neuer Spiele „im Rückstand“ zu sein, weil Einreichungen mehrfach neu geprüft werden müssen; eine Checkliste soll Entwicklern helfen, ihr Spiel gleich richtig einzureichen. Dazu passt der Befund, dass im Oktober laut SteamDB 3.765 Spiele erschienen. Außerdem soll der Bereich „Discount & Events“ dynamischer und persönlicher werden (GamesIndustry.biz, laut Suchzusammenfassung).",
+          "quellen": [
+            { "name": "PC Gamer: Steam", "url": "https://www.pcgamer.com/steam/" },
+            { "name": "TechRadar: Valve cancels Next Fest", "url": "https://www.techradar.com/gaming/pc-gaming/valve-cancels-next-fest-following-a-substantial-increase-in-games-flooding-onto-steam-as-pc-gamers-wonder-how-itll-fight-the-rising-tide-of-ai-slop" }
+          ]
+        },
+        {
+          "titel": "Steam Deck Verified gilt auch für Steam Machine und Steam Frame",
+          "unterzeile": "Tabletop Simulator 2.0 startet Beta mit Support für alle drei Geräte",
+          "text": "Valve hat das Steam-Deck-Verified-Programm im Juni auf Steam Machine und Steam Frame ausgeweitet. Die Anforderungen an die Machine sind fast identisch mit denen des Decks, Deck-verifizierte Spiele sollen auch auf der Machine gut laufen (Ziel: 30 FPS bei 1920×1080 auf der Machine, 1280×800 auf dem Deck). Steam Deck HQ berichtet, dass Tabletop Simulator 2.0 in die öffentliche Beta gegangen ist, mit Support für Steam Deck, Steam Frame und Steam Machine. Preise und Verfügbarkeit der neuen Hardware sind in den Quellen nicht eindeutig belegt.",
+          "quellen": [
+            { "name": "Steam Deck HQ: Verified Systems", "url": "https://steamdeckhq.com/news/steam-machine-steam-frame-verified-is-here/" },
+            { "name": "Steam Deck HQ: Tabletop Simulator 2.0", "url": "https://steamdeckhq.com/news/tabletop-simulator-2-0-public-beta-steam-deck-support/" },
+            { "name": "Tom's Hardware: Steam Machine und Frame", "url": "https://www.tomshardware.com/video-games/pc-gaming/valve-says-steam-machine-and-steam-frame-shipping-this-summer-company-confirms-release-window-as-it-expands-verified-program" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Do 10.12.: The Game Awards",
+          "Fr 11.12.: Path of Exile 2 verlässt den Early Access",
+          "Di 15.12.: Palworld 1.1",
+          "Do 17.12.: Steam Winter Sale startet",
+          "14.–21.6.2027: nächstes Steam Next Fest"
+        ],
+        "quellen": [
+          { "name": "Wise Monkey Business", "url": "https://www.wise-monkey-business.de/gaming-news-dezember-2026/" },
+          { "name": "Gematsu", "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced" }
+        ]
+      }
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Dezember bei Nintendo: Xenoblade 3 in der Switch-2-Version, Dragon Quest Monsters, Rayman",
+          "unterzeile": "Das offizielle Nintendo-Line-up für den Monat",
+          "text": "Nintendo listet für den Dezember: Hela: of Mice & Magic (1.12.), Xenoblade Chronicles 3 – Nintendo Switch 2 Edition, Rayman Legends Retold, Eriksholm: The Stolen Dream und The Ascent Ultimate Edition (alle 3.12.) sowie Dragon Quest Monsters: The Withered World für Switch 2 und Switch (3.12.). Monster Hunter Wilds folgt am 4. Dezember. Riders Republic Premium Edition (Switch 2) und Professor Layton and the New World of Steam (Switch 2 und Switch) erscheinen laut Nintendo am 9. Dezember, andere Quellen nennen für Layton den 10. Dezember. Nintendo weist darauf hin, dass im Dezember weitere Spiele erscheinen, die nicht in der Liste stehen.",
+          "quellen": [
+            { "name": "Nintendo: Upcoming Games December 2026", "url": "https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html" },
+            { "name": "Notebookcheck: Switch 2 im Dezember", "url": "https://notebookcheck.net/Every-Nintendo-Switch-2-game-arriving-in-December-2026.1464175.0.html" }
+          ]
+        },
+        {
+          "titel": "Ausblick auf 2027: Metroid Ravenous, Hyrule Warriors, Final Fantasy VII Revelation",
+          "unterzeile": "Die Termine aus der September-Direct",
+          "text": "Aus der Nintendo Direct vom September stehen laut tbreak diese Switch-2-Termine fest: Danganronpa 2×2 (14.1.), Metroid Ravenous (28.1., Switch-2-exklusiv), Tomb Raider: Legacy of Atlantis (12.2.), Hyrule Warriors: Age of Calamity Definitive Edition (25.2.), Final Fantasy VII Revelation (8.4.) und Persona 4 Revival (20.5.). Kirby and the World Beyond und Mega Man: Dual Override sind für das Frühjahr 2027 angekündigt, Persona 6 ist für die Switch 2 bestätigt, aber ohne Datum.",
+          "quellen": [{ "name": "tbreak: Nintendo Direct September 2026", "url": "https://tbreak.com/nintendo-direct-september-2026-switch-2-announcements/" }]
+        },
+        {
+          "titel": "PS Plus im Dezember: Tony Hawk 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
+          "unterzeile": "Abholen bis zum 4. Januar",
+          "text": "Die drei Monatsspiele von PlayStation Plus Essential sind seit dem 1. Dezember abrufbar und bis zum 4. Januar einlösbar: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2 und Amnesia: The Bunker. Für Amnesia listet Sony nur eine PS4-Version, auf der PS5 läuft es über die Rückwärtskompatibilität. Der Game Catalog für Extra und Premium war zum Zeitpunkt der Meldung noch nicht bekannt gegeben.",
+          "quellen": [
+            { "name": "PlayStation Blog: PS Plus Dezember", "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/" },
+            { "name": "gg.deals: PS Plus Dezember 2026", "url": "https://gg.deals/subscription-news/playstation-plus-december-2026-essential-games-are-ready-for-download/" }
+          ]
+        },
+        {
+          "titel": "Game Awards: Ocarina of Time als Switch-2-Remake im GOTY-Rennen",
+          "unterzeile": "Das Zelda-Remake erschien laut tbreak am 5. November",
+          "text": "Unter den sechs Nominierten für „Game of the Year“ der Game Awards ist mit The Legend of Zelda: Ocarina of Time auch ein Nintendo-Titel. Laut tbreak erschien das Remake am 5. November, vorgestellt in einer eigenen Zelda-Direct. Ob es für den Hauptpreis reicht, entscheidet sich in der Nacht zum 11. Dezember.",
+          "quellen": [
+            { "name": "Gematsu: Game Awards 2026 nominees", "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced" },
+            { "name": "tbreak: Nintendo Direct September 2026", "url": "https://tbreak.com/nintendo-direct-september-2026-switch-2-announcements/" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Neue Spiele der Woche",
+        "punkte": [
+          "Mo 7.12.: Mouse Work (Nitrome/PM Studios)",
+          "Mi 9.12.: Riders Republic Premium Edition (Switch 2)",
+          "Mi 9.12. / Do 10.12.: Professor Layton and the New World of Steam (Quellen uneinig)"
+        ],
+        "quellen": [
+          { "name": "Nintendo", "url": "https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html" },
+          { "name": "Wikipedia: Mouse Work", "url": "https://en.wikipedia.org/wiki/Mouse_Work" }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "iOS-Spyware „UltraMob“ war monatelang im App Store",
+          "unterzeile": "Getarnt als Diagnose-App „MySupport“",
+          "text": "Laut heise stand die Spyware UltraMob, getarnt als iPhone-Diagnose-App „MySupport“, mehrere Monate im App Store. Nach Berichten von 404 Media war sie zwischen April und September verfügbar, Apples Prüfteam bemerkte den Schadcode nicht. Die Downloadzahlen werden unterschiedlich angegeben: heise nennt rund 5.000, Sensor Tower schätzt weniger als 5.000. Entfernt wurde die App laut t3n Anfang Oktober nach einem Hinweis der italienischen Organisation Osservatorio Nessuno. Warum Apple sie nicht früher erkannte, ist unklar.",
+          "quellen": [
+            { "name": "heise: iOS-Malware für mehrere Monate im App Store", "url": "https://www.heise.de/news/iOS-Malware-fuer-mehrere-Monate-im-App-Store-11545987.html" },
+            { "name": "t3n: Apple löscht Spionage-App", "url": "https://t3n.de/news/apple-entfernt-malware-app-store-1776216/" }
+          ]
+        },
+        {
+          "titel": "Angriffe: Nvidia-Erpresser, Kommunen im Visier, Supermärkte",
+          "unterzeile": "Was heise in dieser Woche meldet",
+          "text": "Laut heise-Schlagzeile behauptet eine Ransomware-Gruppe, Geschäftsgeheimnisse von Nvidia erbeutet zu haben – das ist die Behauptung der Täter, bestätigt ist sie in den vorliegenden Quellen nicht. Außerdem berichtet heise, dass Kommunen verstärkt ins Visier von Cyberangriffen geraten, und dass Bundesinnenminister Dobrindt staatliche Akteure hinter Angriffen auf Supermärkte für möglich hält. Bei einem Dienstleister der Drogeriekette dm wurden zudem Kundendaten preisgegeben (1. Dezember). Zu allen Punkten liegen nur Schlagzeilen vor.",
+          "quellen": [{ "name": "heise security Newsticker", "url": "https://www.heise.de/security/Newsticker" }]
+        },
+        {
+          "titel": "Android 17 QPR2 im AOSP, Google baut Pixel-Schutz aus",
+          "unterzeile": "Neues für Custom-ROM-Fans und Pixel-Nutzer",
+          "text": "Android 17 QPR2 ist laut heise im AOSP für Custom ROMs erschienen. Am Tag davor meldete heise, Google baue Sicherheitsfunktionen für Pixel und weitere Android-Geräte aus. Konkrete Funktionen nennen die Schlagzeilen nicht. Wenn du ein Pixel oder ein Custom-ROM nutzt, lohnt ein Blick in die Update-Hinweise deines Geräts.",
+          "quellen": [{ "name": "heise security Newsticker", "url": "https://www.heise.de/security/Newsticker" }]
+        },
+        {
+          "titel": "KI findet 5.000 Auffälligkeiten in FritzOS – und Bankenverband warnt vor KI-Betrug",
+          "unterzeile": "KI wird für Angreifer und Verteidiger zum Werkzeug",
+          "text": "Eine KI-gestützte Analyse von FritzOS hat laut heise 5.000 Funde geliefert. Wie viele davon echte Sicherheitslücken sind, geht aus der Schlagzeile nicht hervor. Der Bankenverband warnt zugleich, dass KI Betrügern die Arbeit erleichtert. Für dich heißt das: Nachrichten, die plötzlich sehr überzeugend klingen, trotzdem über einen zweiten Kanal gegenprüfen.",
+          "quellen": [{ "name": "heise security Newsticker", "url": "https://www.heise.de/security/Newsticker" }]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Datenleck-Check",
+    "text": "Nach Meldungen wie bei Verivox lohnt sich ein kurzer Blick auf haveibeenpwned.com: Mit deiner E-Mail-Adresse siehst du, ob sie in bekannten Datenlecks aufgetaucht ist. Wenn ja, Passwort ändern und, wo es geht, Zwei-Faktor-Anmeldung einschalten."
+  }
+}
