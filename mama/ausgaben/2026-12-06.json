@@ -1,0 +1,601 @@
+{
+  "gruss": "Guten Morgen, liebe Mama! Heute ist Nikolaustag und zugleich der zweite Advent. Hast du schon einen Tee? Dann lehn dich zurück. Hier kommen die Neuigkeiten des Tages, in Ruhe zum Lesen.",
+  "aufmacher": {
+    "rubrik": "Aus Mülheim",
+    "titel": "Nikolaustag mit Markt und Schloss",
+    "unterzeile": "Heute ist in Mülheim viel los: Schlossweihnacht, Adventsmarkt und Glühwein",
+    "text": "Heute ist der 6. Dezember, der Nikolaustag. In Mülheim gibt es viele Orte zum Bummeln. In Broich ist die Schlossweihnacht von 11 bis 20 Uhr geöffnet. Es gibt ein altes Karussell und ein Krippenspiel.\n\nIn der Altstadt hat der Adventsmarkt von 14 bis 20 Uhr geöffnet. Der Eintritt ist frei. Er läuft noch bis zum 13. Dezember. Und in der Schloßstraße gibt es am Weihnachtstreff jeden Tag ab 11 Uhr Glühwein, Punsch und heiße Schokolade.\n\nAuf den nächsten Seiten findest du auch Nachrichten aus Deutschland, den Sport und einen Abend-Tipp fürs Fernsehen.",
+    "quellen": [
+      {
+        "name": "Stadt Mülheim: Schlossweihnacht",
+        "url": "https://www1.muelheim-ruhr.de/veranstaltungen/broicher_schlossweihnacht_am_05.12.2026/405781"
+      },
+      {
+        "name": "Stadt Mülheim: Adventsmarkt",
+        "url": "https://www1.muelheim-ruhr.de/veranstaltungen/adventsmarkt_in_der_muelheimer_altstadt/472634"
+      },
+      {
+        "name": "Stadt Mülheim: Weihnachtstreff",
+        "url": "https://www1.muelheim-ruhr.de/veranstaltungen/muelheimer_weihnachtstreff/472650"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Polizei und Stadt arbeiten enger zusammen",
+          "unterzeile": "Essen und Mülheim wollen gemeinsam für mehr Sicherheit sorgen",
+          "text": "Am Donnerstag haben sich viele Helfer für die Sicherheit getroffen. Es war schon die 17. Sicherheitskonferenz der Polizei Essen. Auch Mülheim war dabei. Der Stadtdirektor David Lüngen nahm für die Stadt teil.\n\nDabei waren auch die Feuerwehren aus Essen und Mülheim, die Staatsanwaltschaften, die Bundespolizei, der Zoll und die Ruhrbahn. Sie wollen sich besser abstimmen und gemeinsam Lösungen finden.\n\nEin Ergebnis ist die Aktion „Immer da!“. Sie stellt Menschen in den Mittelpunkt, die sich jeden Tag für Sicherheit und ein gutes Miteinander einsetzen. Das Motto lautet: „Für Sicherheit und Ordnung. Für die Menschen in Essen und Mülheim. Jeden Tag.“",
+          "quellen": [
+            {
+              "name": "Polizei Essen (Presseportal)",
+              "url": "https://www.presseportal.de/blaulicht/pm/11562/6403911"
+            }
+          ]
+        },
+        {
+          "titel": "Handtasche entrissen: Polizei sucht Zeugen",
+          "unterzeile": "Eine Seniorin wurde am Hans-Böckler-Platz leicht verletzt",
+          "text": "Am Mittwoch gegen 16 Uhr wurde einer 72-jährigen Frau am Hans-Böckler-Platz die Handtasche entrissen. Der Mann stieß sie und lief durch das Einkaufszentrum in Richtung Hauptbahnhof. Die Frau wurde leicht verletzt. Die Polizei beschreibt den Mann als etwa 28 Jahre alt und kräftig. Er trug hellblaue Jeans, graue Turnschuhe, einen grauen Pullover und eine schwarze Weste. Wer etwas gesehen hat, kann die Polizei Essen anrufen: 0201 / 829-0. Unser Tipp: Trag deine Tasche in Menschenmengen fest vor dem Körper.",
+          "quellen": [
+            {
+              "name": "Polizei Essen (Presseportal)",
+              "url": "https://www.presseportal.de/blaulicht/pm/11562/6403269"
+            }
+          ]
+        },
+        {
+          "titel": "Nachts Bauarbeiten auf der A52",
+          "unterzeile": "Wer heute Abend fährt, braucht etwas Geduld",
+          "text": "Auf der A52 bei Mülheim wird heute Nacht gearbeitet. Es geht um die Strecke zwischen der Ruhrtalbrücke und Essen-Kettwig in Richtung Essen. Die Arbeiten dauern von Sonntag, 22 Uhr, bis Montag, 5 Uhr. Dabei kann es zu Stockungen kommen. Wer spät unterwegs ist, plant lieber etwas mehr Zeit ein.",
+          "quellen": [
+            {
+              "name": "news.de Verkehrsmeldung",
+              "url": "https://www.news.de/auto/860242615/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-von-06-12-2026-bis-07-12-2026-einschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-rechtsruhr-sued-auf-a52/1/"
+            }
+          ]
+        },
+        {
+          "titel": "Kellerbrand in Oberhausen: Hilfe aus Mülheim",
+          "unterzeile": "Die Berufsfeuerwehr brachte zusätzlichen Löschschaum",
+          "text": "Am Donnerstag brannte in Oberhausen ein Keller. Die Hitze war so stark, dass die Feuerwehr den Einsatz im Haus abbrechen musste. Die Berufsfeuerwehr aus Mülheim half mit zusätzlichem Schaummittel aus. Die Polizei klärt jetzt, wie das Feuer entstanden ist.",
+          "quellen": [
+            {
+              "name": "polizei.news",
+              "url": "https://polizei.news/2026/12/03/kellerbrand-mit-enormer-hitze-feuerwehr-bricht-innenangriff-ab/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Gut zu wissen",
+        "punkte": [
+          "Hinweise zum Handtaschen-Raub: Polizei Essen, Telefon 0201 / 829-0",
+          "A52 Richtung Essen: Heute Nacht 22 bis 5 Uhr Arbeiten"
+        ],
+        "quellen": [
+          {
+            "name": "Polizei Essen (Presseportal)",
+            "url": "https://www.presseportal.de/blaulicht/pm/11562/6403269"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Heute ist Schlossweihnacht in Broich",
+          "unterzeile": "Der Markt im Schloss hat sonntags von 11 bis 20 Uhr geöffnet",
+          "text": "Die Broicher Schlossweihnacht gibt es an drei Adventswochenenden. Heute ist der erste Sonntag. Weitere Termine sind der 12. und 13. sowie der 19. und 20. Dezember. Samstags ist von 13 bis 22 Uhr geöffnet, sonntags von 11 bis 20 Uhr.\n\nEs gibt ein altes Karussell und ein Krippenspiel. Der Eintritt kostet nach den Angaben ab 6 Euro. Die Preise unterscheiden sich je nach Seite. Schau vor dem Besuch noch einmal auf die Seite der Stadt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Schlossweihnacht",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/broicher_schlossweihnacht_am_05.12.2026/405781"
+            },
+            {
+              "name": "NRW Tourismus",
+              "url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-broicher-schlossweihnacht-muelheim"
+            }
+          ]
+        },
+        {
+          "titel": "Der Adventsmarkt in der Altstadt",
+          "unterzeile": "Sonntags von 14 bis 20 Uhr, der Eintritt ist frei",
+          "text": "Der Altstadt-Adventsmarkt am Pastor-Barnstein-Platz läuft noch bis zum 13. Dezember. Heute ist er von 14 bis 20 Uhr geöffnet. Am letzten Tag, dem 13. Dezember, schließt er schon um 19 Uhr. Montags ist geschlossen. Der Eintritt ist frei. Die Quellen nennen manche Zeiten etwas unterschiedlich. Frag im Zweifel kurz nach.",
+          "quellen": [
+            {
+              "name": "Adventsmarkt Altstadt (Festivals in Deutschland)",
+              "url": "https://www.festivalsindeutschland.de/festival/adventsmarkt-muelheimer-altstadt"
+            },
+            {
+              "name": "Stadt Mülheim: Adventsmarkt",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/adventsmarkt_in_der_muelheimer_altstadt/472634"
+            }
+          ]
+        },
+        {
+          "titel": "Glühwein am Weihnachtstreff",
+          "unterzeile": "Jeden Tag ab 11 Uhr in der Schloßstraße",
+          "text": "Der Mülheimer Weihnachtstreff ist eine kleine Auszeit mitten in der Stadt. Es gibt Glühwein, Punsch und heiße Schokolade. Er ist jeden Tag ab 11 Uhr geöffnet, noch bis zum 23. Dezember. Veranstalter ist das Stadtmarketing.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtstreff",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/muelheimer_weihnachtstreff/472650"
+            }
+          ]
+        },
+        {
+          "titel": "Musik, Lesen und Weihnachten im Ringlokschuppen",
+          "unterzeile": "Das Programm der kommenden Woche",
+          "text": "Im Ringlokschuppen ist in der neuen Woche einiges los. Am Montag um 18:30 Uhr trifft sich der Buchclub „SelberLesen“. Der Eintritt ist frei. Am Samstag, 12. Dezember, gibt es um 20 Uhr ein Weihnachtsprogramm von René Steinberg. Am selben Abend läuft das Singspiel „Fuchsteufelswild“. Die Angaben stammen von Karten-Portalen. Prüf die Zeiten vor dem Besuch.",
+          "quellen": [
+            {
+              "name": "oazis: SelberLesen",
+              "url": "https://oazis.app/de/event/selberlesen-mulheim-an-der-ruhr"
+            },
+            {
+              "name": "oazis: Fuchsteufelswild",
+              "url": "https://oazis.app/en/event/fuchsteufelswild-ein-singspiel-mulheim-an-der-ruhr-2026-12-12"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Heute: Schlossweihnacht Broich, 11–20 Uhr",
+          "Heute: Altstadt-Adventsmarkt, 14–20 Uhr",
+          "Täglich ab 11 Uhr: Weihnachtstreff, Schloßstraße",
+          "Mo 7.12., 18:30 Uhr: Buchclub im Ringlokschuppen",
+          "Sa 12.12., 20 Uhr: Weihnachtsprogramm im Ringlokschuppen"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Veranstaltungen",
+            "url": "https://www1.muelheim-ruhr.de/veranstaltungen/muelheimer_weihnachtstreff/472650"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Die Grünen haben ihre Spitze bestätigt",
+          "unterzeile": "Auf dem Parteitag in Berlin wurde gewählt",
+          "text": "Die Grünen haben am Wochenende in Berlin ihren Bundesparteitag gefeiert. Er dauerte von Freitag bis Sonntag. Am Samstag wurde die Parteispitze gewählt.\n\nFranziska Brantner und Felix Banaszak bleiben Vorsitzende. Brantner bekam rund 80 Prozent der Stimmen, Banaszak rund 82 Prozent. Neu ist ein Generalsekretär. Das Amt übernimmt Sven Giegold. Er bekam etwa 87 Prozent.",
+          "quellen": [
+            {
+              "name": "Saarnews",
+              "url": "https://www.saarnews.com/politik/franziska-brantner-und-felix-banaszak-gruene-bestaetigen-brantner-und/"
+            },
+            {
+              "name": "Berlin Story News",
+              "url": "https://www.berlinstory.de/news/gruene-setzen-parteitag-mit-vorstandswahlen-fort"
+            }
+          ]
+        },
+        {
+          "titel": "Strom soll ab Januar billiger werden",
+          "unterzeile": "Die Stromsteuer wird gesenkt, zunächst für ein Jahr",
+          "text": "Union und SPD haben sich auf weniger Stromsteuer für alle geeinigt. Sie soll ab dem 1. Januar 2027 gelten, zunächst nur für das kommende Jahr. Das kostet den Staat etwa fünf Milliarden Euro im Jahr. Wie es ab 2028 weitergeht, ist noch offen. Quellen nennen unterschiedliche Daten für den Beschluss im Kabinett. Fest steht: Das Gesetz ist noch nicht ganz fertig.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/politik/stromsteuer-senkung-beschlossen-100.html"
+            },
+            {
+              "name": "finanznachrichten.net",
+              "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70161534-koalition-einigt-sich-auf-stromsteuersenkung-zunaechst-befristet-003.htm"
+            }
+          ]
+        },
+        {
+          "titel": "Das ändert sich 2027 für dich",
+          "unterzeile": "Mindestlohn, Kindergeld und Mütterrente",
+          "text": "Zum neuen Jahr ändert sich einiges. Der Mindestlohn steigt auf 14,60 Euro pro Stunde. Das Kindergeld steigt auf 267 Euro im Monat. Bei der Mütterrente werden für vor 1992 geborene Kinder 36 statt 30 Monate angerechnet. Im Krankenhaus steigt die tägliche Zuzahlung von 10 auf 15 Euro. Einige Punkte sind noch nicht endgültig beschlossen. Die Verbraucherzentrale hat alles gesammelt.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            },
+            {
+              "name": "Verbraucherzentrale",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+            }
+          ]
+        },
+        {
+          "titel": "Rentenbeitrag bleibt 2027 gleich",
+          "unterzeile": "Für 2028 wird ein Anstieg erwartet",
+          "text": "Der Beitrag zur Rentenversicherung bleibt im nächsten Jahr bei 18,6 Prozent. Für 2028 wird mit 19,8 Prozent gerechnet. Das ist aber nur eine Schätzung. Festgelegt wird der Satz erst im Herbst 2027.",
+          "quellen": [
+            {
+              "name": "finanz.de",
+              "url": "https://www.finanz.de/news/zuschuss-kuerzung-rentenbeitrag-10968/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Der betrunkene Nikolaus war ein Streich",
+          "unterzeile": "Ein Video aus Wien ging viral",
+          "text": "In einem Wiener Einkaufszentrum stolperte ein angeblich betrunkener Nikolaus durch die Menge. Das Video sah sich fast jeder an. Viele waren empört. Jetzt ist klar: Es war ein Scherz. Ein Internet-Spaßvogel namens „Rolfs Vater“ hatte die Szene gestellt. Echte Nikoläuse sind natürlich brav und nüchtern.",
+          "quellen": [
+            {
+              "name": "Berliner Kurier",
+              "url": "https://www.berliner-kurier.de/article/besoffener-nikolaus-im-einkaufszentrum-das-steckt-hinter-dem-video-10669446"
+            },
+            {
+              "name": "5min.at",
+              "url": "https://www.5min.at/wien/5202612052110/ho-ho-hochprozentig-rauschiger-wiener-nikolaus-sorgt-fuer-wirbel/"
+            }
+          ]
+        },
+        {
+          "titel": "Vorsicht vor falschen Paket-Nachrichten",
+          "unterzeile": "Betrüger wollen angeblich 3,99 Euro Gebühr",
+          "text": "Gerade vor Weihnachten kommen viele Pakete. Betrüger nutzen das aus. Sie schicken Nachrichten über angebliche Gebühren von 3,99 Euro. So wollen sie an Kreditkarten-Daten kommen. Die Verbraucherzentralen raten: Klick nicht auf Links in solchen SMS. Gib keine Daten ein. Bist du unsicher, frag deine Familie.",
+          "quellen": [
+            {
+              "name": "Verbraucherschutzforum Berlin",
+              "url": "https://verbraucherschutzforum.berlin/2026-12-05/weihnachtsgeschenke-unterwegs-betrueger-wollen-mit-angeblichen-paketgebuehren-von-399-euro-kreditkartendaten-erbeuten-452197/"
+            },
+            {
+              "name": "BSI-Warnung (w-edv.com)",
+              "url": "https://www.w-edv.com/online-shopping-vor-weihnachten-bsi-warnt-vor-phishing-und-gefaelschten-lieferbenachrichtigungen/"
+            }
+          ]
+        },
+        {
+          "titel": "Spenden: Nur an bekannte Organisationen",
+          "unterzeile": "Polizei und Verbraucherzentrale warnen",
+          "text": "In der Weihnachtszeit wird gern gespendet. Das nutzen auch Betrüger. Die Verbraucherzentralen warnen vor Briefen, die nur auf Mitleid setzen. Auch ein Zahlungs-Link ist kein Beweis, dass ein Aufruf echt ist. Spende lieber an Vereine, die du kennst.",
+          "quellen": [
+            {
+              "name": "polizei.news",
+              "url": "https://polizei.news/2026/12/02/spendenbetrug-zur-weihnachtszeit-polizei-und-verbraucherzentrale-warnen/"
+            },
+            {
+              "name": "dasblatt.de",
+              "url": "https://dasblatt.de/spenden-in-der-weihnachtszeit-so-kommt-die-hilfe-wirklich-an/"
+            }
+          ]
+        },
+        {
+          "titel": "Kein Schnee, kein Weltcup in Arosa",
+          "unterzeile": "In der Schweiz fehlt der Schnee",
+          "text": "In der Schweiz wurde ein Wintersport-Weltcup in Arosa abgesagt. Der Grund war Schneemangel. Das berichtet ein Fernseh-Rückblick auf die Nachrichten vom Samstag. Der Winter lässt sich also noch Zeit.",
+          "quellen": [
+            {
+              "name": "EtwasVerpasst (Tagesschau-Übersicht)",
+              "url": "https://www.etwasverpasst.de/tagesschau/tagesschau-vom-05-12-2026-hauptausgabe-2321353"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Schick dreht das Spiel für Leverkusen",
+          "unterzeile": "Drei späte Tore gegen Gladbach",
+          "text": "Bayer Leverkusen hat am Samstag gegen Borussia Mönchengladbach 3:1 gewonnen. Gladbach ging früh in Führung. Lange sah es nach einem Sieg für die Gäste aus.\n\nDann wechselte Leverkusen Patrik Schick ein. Er schoss in den letzten Minuten alle drei Tore. Leverkusen ist jetzt Zweiter.",
+          "quellen": [
+            {
+              "name": "t-online",
+              "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101563276/bundesliga-leverkusen-schlaegt-gladbach-spaet-leipzig-verliert.html"
+            },
+            {
+              "name": "sportnews.bz",
+              "url": "https://www.sportnews.bz/artikel/fussball/internationale-ligen/deutschland/schick-wahnsinn-leverkusen-verschaerft-gladbacher-krise"
+            }
+          ]
+        },
+        {
+          "titel": "Gladbach bleibt Tabellenletzter",
+          "unterzeile": "Nur fünf Punkte aus zwölf Spielen",
+          "text": "Für Borussia Mönchengladbach wird die Lage schwer. Nach der Niederlage in Leverkusen hat das Team nur fünf Punkte aus zwölf Spielen. Es ist Letzter in der Tabelle.",
+          "quellen": [
+            {
+              "name": "sportnews.bz",
+              "url": "https://www.sportnews.bz/artikel/fussball/internationale-ligen/deutschland/schick-wahnsinn-leverkusen-verschaerft-gladbacher-krise"
+            }
+          ]
+        },
+        {
+          "titel": "Mainz gewinnt in Leipzig",
+          "unterzeile": "1:3 für die Gäste",
+          "text": "RB Leipzig hat zu Hause 1:3 gegen Mainz 05 verloren. Mainz ging früh in Führung. Leipzig glich aus. Am Ende trafen Jae-Sung Lee und ein Eigentor von Max Finkgräfe für Mainz.",
+          "quellen": [
+            {
+              "name": "ad-hoc-news.de",
+              "url": "https://ad-hoc-news.de/politik/bundesliga-leipzig-verliert-1-3-leverkusen-steigt-auf-rang-zwei/70650222"
+            },
+            {
+              "name": "t-online",
+              "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101563276/bundesliga-leverkusen-schlaegt-gladbach-spaet-leipzig-verliert.html"
+            }
+          ]
+        },
+        {
+          "titel": "Heute Nachmittag: Das Revierderby",
+          "unterzeile": "Schalke gegen Dortmund um 15:30 Uhr",
+          "text": "Heute spielen Schalke 04 und Borussia Dortmund gegeneinander. Anpfiff ist um 15:30 Uhr. Wie es ausgeht, wissen wir beim Druck dieser Ausgabe noch nicht.",
+          "quellen": [
+            {
+              "name": "ran Spielplan",
+              "url": "https://ran.joyn.de/sports/fussball/bundesliga/spielplan"
+            },
+            {
+              "name": "hessenschau",
+              "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Ergebnisse vom Samstag",
+        "punkte": [
+          "Leverkusen – Gladbach 3:1",
+          "Leipzig – Mainz 1:3",
+          "Frankfurt – Bremen 2:1",
+          "Heute 15:30 Uhr: Schalke – Dortmund"
+        ],
+        "quellen": [
+          {
+            "name": "t-online",
+            "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101563276/bundesliga-leverkusen-schlaegt-gladbach-spaet-leipzig-verliert.html"
+          },
+          {
+            "name": "ad-hoc-news.de",
+            "url": "https://ad-hoc-news.de/politik/bundesliga-leipzig-verliert-1-3-leverkusen-steigt-auf-rang-zwei/70650222"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten",
+      "artikel": [
+        {
+          "titel": "Skispringen: Schwere Tage in Wisła",
+          "unterzeile": "Wellinger bester Deutscher, Raimund scheitert früh",
+          "text": "Die deutschen Skispringer hatten in Wisła in Polen keinen guten Tag. Andreas Wellinger wurde als Bester Deutscher 21. Philipp Raimund schied als 49. von 50 schon im ersten Durchgang aus. Es gewann Anže Lanišek aus Slowenien.\n\nDie deutschen Frauen schlugen sich besser. Agnes Reisch war an beiden Tagen unter den besten Zehn. Siegerin wurde Ingvild Midtskogen aus Norwegen.",
+          "quellen": [
+            {
+              "name": "Sport1",
+              "url": "https://www.sport1.de/news/wintersport/skispringen/2026/12/raimund-auf-platz-49-skispringer-enttaeuschen-erneut"
+            },
+            {
+              "name": "news.de",
+              "url": "https://www.news.de/sport/860246773/keine-podestchance-reisch-wieder-beste-deutsche-springerin-skispringen-2026-news-der-dpa-aktuell-zu-ski-nordisch-wintersport-und-weltcup/1/"
+            }
+          ]
+        },
+        {
+          "titel": "Handball-EM: Heute gegen Serbien",
+          "unterzeile": "Die deutschen Frauen wollen den zweiten Sieg",
+          "text": "Die deutschen Handballerinnen starten heute Abend um 18 Uhr in das zweite EM-Spiel. Der Gegner ist Serbien. Am Freitag hatten sie Schweden 29:23 geschlagen. Am Dienstag geht es gegen die Slowakei. Ziel ist die erste EM-Medaille seit 1994.",
+          "quellen": [
+            {
+              "name": "Sport1",
+              "url": "https://www.sport1.de/news/handball/frauen-em/2026/12/handball-em-deutschland-schweden-heute-live-im-free-tv-und-livestream-dhb-frauen-legen-los"
+            },
+            {
+              "name": "sport.de Spielplan",
+              "url": "https://www.sport.de/handball/ehf-em-frauen/spielplan/"
+            }
+          ]
+        },
+        {
+          "titel": "Eishockey: München führt die Liga an",
+          "unterzeile": "Der Stand nach dem 22. Spieltag",
+          "text": "In der Deutschen Eishockey Liga führt der EHC München mit 48 Punkten. Die Eisbären Berlin haben 47 Punkte, die Nürnberg Ice Tigers 44. Mannheim gewann zuletzt 3:2 gegen Wolfsburg.",
+          "quellen": [
+            {
+              "name": "sportschau.de",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/tabelle"
+            },
+            {
+              "name": "hessenschau",
+              "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-102.html"
+            }
+          ]
+        },
+        {
+          "titel": "Zverevs großes Jahr",
+          "unterzeile": "Zwei Grand-Slam-Titel in einer Saison",
+          "text": "Der Tennisspieler Alexander Zverev hat 2026 sein bestes Jahr gespielt. Er gewann die French Open und die US Open. Das waren seine ersten beiden großen Turniersiege. Zahlen zu seinen Spielen unterscheiden sich in den Berichten. Darum nennen wir sie hier nicht.",
+          "quellen": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alexander_Zverev"
+            },
+            {
+              "name": "tennisworld.de",
+              "url": "https://www.tennisworldde.com/tennis/news/Atp/33757/alexander-zverev-beendet-eine-beispiellose-saison-zwei-majors-sonst-nichts/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Zverev und Thomalla im Urlaub",
+          "unterzeile": "Zwei Wochen Sonne auf den Malediven",
+          "text": "Nach seinem starken Jahr macht Tennisstar Alexander Zverev Urlaub. Mit seiner Freundin Sophia Thomalla ist er auf den Malediven. Sie zeigt auf Instagram Bilder von den beiden. Das Paar ist seit 2021 zusammen. Die Fotos zeigen die zwei am Pool eines Hotels.",
+          "quellen": [
+            {
+              "name": "news.de",
+              "url": "https://www.news.de/promis/860243173/sophia-thomalla-im-bikini-neue-fotos-bei-instagram-schoenste-frau-der-malediven-liebesurlaub-mit-ihrem-zverev/1/"
+            },
+            {
+              "name": "Yahoo Nachrichten",
+              "url": "https://de.nachrichten.yahoo.com/zverev-freundin-thomalla-genie%C3%9Fen-liebesurlaub-104736992.html"
+            }
+          ]
+        },
+        {
+          "titel": "Christine Neubauer trauert um ihren Hund",
+          "unterzeile": "Gismo ist gestorben",
+          "text": "Die Schauspielerin Christine Neubauer hat ihren Hund Gismo verloren. Auf Instagram nahm sie Abschied. Sie nannte ihn einen kleinen Engel. Gismo stammte aus einem Tierheim auf Mallorca. Bei ihrer Hochzeit mit José Campos trug er die Eheringe.",
+          "quellen": [
+            {
+              "name": "Brisant",
+              "url": "https://www.brisant.de/stars/trauert-um-hund-gismo,christine-neubauer-170.html"
+            },
+            {
+              "name": "news.de",
+              "url": "https://www.news.de/promis/860233123/christine-neubauer-trauert-um-toten-hund-gismo-schicksalsschlag-fuer-schauspielerin-abschied-auf-instagram/1/"
+            }
+          ]
+        },
+        {
+          "titel": "Ralph Siegel: Sendungen zum Erinnern",
+          "unterzeile": "Zum Tod des Komponisten gibt es Rückblicke",
+          "text": "Der Komponist Ralph Siegel ist mit 81 Jahren in München gestorben. Seine Frau Laura bestätigte das der Abendzeitung. Der Bayerische Rundfunk zeigte einen Nachruf. Der NDR hat alte Talkshow-Ausschnitte zusammengestellt. Zum Eurovision Song Contest gibt es ebenfalls eine Doku, in der er vorkommt. Über das genaue Datum seines Todes berichten die Quellen unterschiedlich.",
+          "quellen": [
+            {
+              "name": "Abendzeitung München",
+              "url": "https://www.abendzeitung-muenchen.de/promis/ralph-siegel-ist-tot-der-taktgeber-der-nation-starb-mit-81-jahren-art-1177695"
+            },
+            {
+              "name": "Dokus und Nachrufe (sucypretsch.de)",
+              "url": "https://sucypretsch.de/2026/12/05/ralph-siegel-tot-dokus-nachrufe-mediathek/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "Kate lädt zum Weihnachtskonzert",
+          "unterzeile": "Am 11. Dezember in der Westminster Abbey",
+          "text": "Prinzessin Kate richtet auch dieses Jahr ihr Weihnachtskonzert aus. Es heißt „Together at Christmas“. Es findet am 11. Dezember in der Westminster Abbey in London statt. Der Palast hat den Termin bestätigt. Es sollen mehr als 1.600 Gäste kommen.\n\nBeim Fest in Sandringham gibt es noch keine offizielle Gästeliste. Dass William, Kate und die Kinder dabei sind, ist bisher nur eine Vermutung.",
+          "quellen": [
+            {
+              "name": "echo24",
+              "url": "https://www.echo24.de/people/prinzessin-kate-palast-dezember-verkuendung-konzert-weihnachten-datum-zr-94589050.html"
+            },
+            {
+              "name": "Brisant",
+              "url": "https://www.brisant.de/royals/britisches-koenigshaus/2026-koenig-charles-kate-william-harry-weihnachten-familie,royal-family-weihnachten-programm-124.html"
+            }
+          ]
+        },
+        {
+          "titel": "Neue Weihnachtsfilme im Kino",
+          "unterzeile": "Von „Violent Night 2“ bis „Der Kater mit Hut“",
+          "text": "Im Dezember starten neue Filme im Kino. „Violent Night 2“ lief am 3. Dezember an. Das ist aber ein Film für Erwachsene. Für Kinder passt eher „Der Kater mit Hut“. Er startet am 10. Dezember. „The Miracle Club“ folgt am 17. Dezember. Die Starttermine unterscheiden sich in den Quellen manchmal.",
+          "quellen": [
+            {
+              "name": "Kino.de",
+              "url": "https://www.kino.de/filme/jahre/2026/dezember/"
+            },
+            {
+              "name": "Promiflash",
+              "url": "https://www.promiflash.de/news/2026/11/20/kino-und-streaming-diese-filme-laeuten-vorweihnachtszeit-ein.html"
+            }
+          ]
+        },
+        {
+          "titel": "Weihnachtsfilme zu Hause",
+          "unterzeile": "Arnold Schwarzenegger spielt in „Geklaute Weihnachten“",
+          "text": "Auch zu Hause gibt es Neues. Bei Prime Video läuft „Geklaute Weihnachten“ mit Arnold Schwarzenegger. Das Streaming-Angebot von Netflix hat ebenfalls einen neuen Film nach einem Bestseller. Der genaue Starttag wird in den Quellen unterschiedlich genannt.",
+          "quellen": [
+            {
+              "name": "Kino.de",
+              "url": "https://www.kino.de/film/neue-weihnachtsfilme-2026-diese-kinohighlights-und-streamingstarts-laeuten-ab-november-die-vorweihnachtszeit-ein--01M6NXPAGEG6TX20CMR8BV5P6E"
+            },
+            {
+              "name": "Promiflash",
+              "url": "https://www.promiflash.de/news/2026/11/20/kino-und-streaming-diese-filme-laeuten-vorweihnachtszeit-ein.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend",
+        "punkte": [
+          "19:30 Uhr, ZDF: „Das Leben der Eisberge“ (Doku)",
+          "20:15 Uhr, Das Erste: Tatort „Lucys Geburtstag“",
+          "20:15 Uhr, MDR: „Zauberhafte Adventszeit – Thüringen leuchtet“",
+          "20:15 Uhr, Arte: „Inception“ (Film)",
+          "20:15 Uhr, Sat.1: „Fack ju Göhte“ (Film)"
+        ],
+        "quellen": [
+          {
+            "name": "spielfilm.de TV-Tipps",
+            "url": "https://www.spielfilm.de/news/103988/tv-doku-tipps"
+          },
+          {
+            "name": "Kino-Zeit TV-Tipps",
+            "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-sonntag-den-06-12-2026"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Mehr Husten und Schnupfen im Land",
+          "unterzeile": "Das Robert Koch-Institut zählt viele Atemwegs-Infekte",
+          "text": "Im Moment sind viele Menschen erkältet. Das Robert Koch-Institut schätzt rund 6,5 Millionen neue Atemwegs-Infekte in einer Woche Ende November. Eine richtige Grippewelle wurde nach dem Stand von Anfang Dezember noch nicht gemeldet. Bleib bei Husten und Fieber lieber zu Hause. Trink viel und ruh dich aus.",
+          "quellen": [
+            {
+              "name": "netz-trends.de",
+              "url": "https://www.netz-trends.de/atemwegsinfekte-rki-wochenbericht-dezember-2026/"
+            },
+            {
+              "name": "iaai.de",
+              "url": "https://www.iaai.de/blog/grippeimpfung-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Grippe-Impfung: Jetzt ist ein guter Zeitpunkt",
+          "unterzeile": "Von Oktober bis Mitte Dezember",
+          "text": "Nach Angaben des Robert Koch-Instituts ist die Zeit von Oktober bis Mitte Dezember am besten für die Grippe-Impfung. Wer noch nicht geimpft ist, kann also jetzt zum Hausarzt gehen. Frag dort auch, ob die Kasse die Impfung bezahlt.",
+          "quellen": [
+            {
+              "name": "iaai.de",
+              "url": "https://www.iaai.de/blog/grippeimpfung-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Online einkaufen: Drei Checks",
+          "unterzeile": "So erkennst du falsche Shops",
+          "text": "Vor Weihnachten bestellen viele Geschenke im Internet. Die Verbraucherzentralen bieten einen kostenlosen Fakeshop-Finder an. Dort kannst du die Adresse eines Shops prüfen. Bei reiner Vorkasse raten sie vom Kauf ab. Auch ein gutes Ergebnis ist kein Freibrief. Bezahle lieber auf Rechnung oder mit einer sicheren Methode.",
+          "quellen": [
+            {
+              "name": "netz-trends.de",
+              "url": "https://www.netz-trends.de/fakeshops-advent-online-kauf-2026/"
+            },
+            {
+              "name": "ap-verlag.de",
+              "url": "https://ap-verlag.de/weihnachtsshopping-wenn-das-schnaeppchen-zur-betrugsfalle-wird/109470/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Der Stiefel vor der Tür",
+    "text": "Als Lena klein war, putzte sie am Abend vor dem Nikolaustag ihre Stiefel. Sie stellte sie ganz vorsichtig vor die Tür. Der linke Stiefel glänzte, der rechte hatte noch einen Fleck. Das machte nichts. Dann ging sie ins Bett und konnte lange nicht einschlafen. Am Morgen war es draußen noch dunkel. Sie schlich leise zur Tür und machte sie einen Spalt auf. Im Stiefel lagen eine Mandarine, ein paar Nüsse und ein kleiner Schokoladen-Nikolaus. Ein Zettel steckte auch dabei. Darauf stand nur: „Weil du so fleißig geputzt hast.“ Lena lachte. Sie erkannte die Schrift ihrer Oma. Heute ist Lena selbst Oma. Am Vorabend putzt sie noch immer einen Stiefel, und zwar den ihrer Enkelin. Und jedes Mal lächelt sie dabei ein kleines bisschen."
+  }
+}
