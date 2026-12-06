@@ -1,0 +1,617 @@
+{
+ "gruss": "Guten Morgen, Azeroth! Noch drei Tage bis zum Raid-Start – und heute Nacht rüsten die Entwickler noch einmal Klassen nach. Hier ist dein Forever-Bote für Sonntag, den 6. Dezember.",
+ "aufmacher": {
+  "rubrik": "Raid-Countdown",
+  "titel": "Noch drei Tage bis zum Raid-Start: Montag bringt die zweite Tuning-Welle",
+  "unterzeile": "Paladin, Druid, Rogue, Priest und Shaman im Fokus – Hunter und Warrior bleiben Diskussionsthema",
+  "text": "Am Mittwoch, 9. Dezember, um 15 Uhr PST öffnen Barrow Deeps, Hyjal Summit und Onyxia's Lair. In Deutschland ist das Donnerstagfrüh, 0 Uhr. Zuvor kommt am Montag, 7. Dezember, die zweite Welle des Class Tunings. Betroffen sind laut Ankündigung Druid, Hunter, Paladin, Shadow Priest, Rogue und Shaman; der Warrior fehlt.\n\nDie Zahlen: Der Paladin bekommt mehr Threat über Righteous Fury (80 statt 33 Prozent) bei weniger Schaden, Feral Druids mehr Dodge und Armor bei geringerem Threat. Welche Änderung in welcher Welle live geht, ist bei den Quellen nicht einheitlich; die Hunter-Kürzungen stehen schon in Blizzards offizieller Hotfix-Liste.\n\nZwischendurch zieht die Darkmoon Faire nach Mulgore (7. bis 13. Dezember). Und für den Raid gilt: ein Wochen-Lockout für alle drei, 10, 20 und 40 Spieler.",
+  "quellen": [
+   {
+    "name": "Blizzard-Forum: Class Tuning Incoming",
+    "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971"
+   },
+   {
+    "name": "Warcraft Tavern: Class Tuning Dec 4 & 7",
+    "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+   },
+   {
+    "name": "Blizzard: Raids go live December 9",
+    "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+   },
+   {
+    "name": "Warcraft Tavern: 1-Week Lockout",
+    "url": "https://www.warcrafttavern.com/forever/news/all-wow-forever-launch-raids-will-have-a-1-week-lockout/"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Class Tuning, zweite Welle: Montag ist Hotfix-Tag",
+     "unterzeile": "Welche Klassen dran sind – und warum die Quellen bei der Zuordnung auseinanderliegen",
+     "text": "Blizzard hat das Class Tuning vor dem Raid-Start in zwei Wellen angekündigt: eine am 4. Dezember, die zweite am Montag, 7. Dezember. Laut Blizzard-Forum geht es darum, unter- und überperformende Klassen näher zusammenzubringen.\n\nBetroffen sind Druid, Hunter, Paladin, Shadow Priest, Rogue und Shaman, der Warrior fehlt. Welche Änderung genau in welcher Welle landet, steht in der Ankündigung nicht. Warcraft Tavern schreibt nur, manches gehe sofort live, anderes komme Montag. Timesaver ordnet Rogue, Druid, Paladin, Priest und Shaman dem 7. Dezember zu, während andere Seiten nicht zwischen den Wellen trennen. Die Hunter-Kürzungen stehen dagegen schon in der offiziellen Hotfix-Liste vom 4. Dezember. Für die endgültigen Zahlen zählt die Blizzard-Hotfix-Liste.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: Class Tuning Incoming",
+       "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971"
+      },
+      {
+       "name": "Warcraft Tavern: Class Tuning Dec 4 & 7",
+       "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+      },
+      {
+       "name": "Timesaver: Class Tuning Dec 7",
+       "url": "https://timesaver.gg/blog/wow-forever-class-tuning"
+      }
+     ]
+    },
+    {
+     "titel": "Offizielle Hotfix-Liste: Bisher steht nur der Hunter drin",
+     "unterzeile": "Blizzards Seite für den 4. Dezember nennt Arcane Shot, Hunter's Mark und Volley",
+     "text": "In Blizzards offizieller WoW-Forever-Hotfix-Liste steht für den 4. Dezember ausschließlich das Hunter-Paket: Der Schaden sinkt über alle Specs, Arcane Shot um etwa 30 Prozent, Summon Hawk um etwa 25 Prozent. Hunter's Mark und Trueshot Aura geben weniger Ranged Attack Power, Lone Wolf sinkt von 20 auf 15 Prozent. Volley bekommt 30 Sekunden Cooldown, und Strider Kick teilt sich den Cooldown mit Aimed Shot und Multi-Shot. Die übrigen Klassen-Änderungen aus dem Tuning-Post erscheinen dort zum Redaktionsschluss nicht.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Neuer Client-Build 1.60.1.71309 – ohne Patch Notes",
+     "unterzeile": "Fan-Seite meldet: Build schreibt Server-Hotfixes in den Client",
+     "text": "Die Fan-Seite ForeverChanges nennt als neuesten Client-Build 1.60.1.71309 vom 5. Dezember. Blizzard habe dazu keine Notes veröffentlicht. Laut der Seite schreibt der Build einen Teil der bisherigen Server-Hotfixes fest in den Client. Das ist eine Angabe einer Fan-Seite, keine offizielle Blizzard-Aussage – wer es genau wissen will, schaut in die offizielle Hotfix-Liste.",
+     "quellen": [
+      {
+       "name": "ForeverChanges (Fan-Seite)",
+       "url": "https://foreverchanges.pro/"
+      },
+      {
+       "name": "Blizzard: WoW Forever Hotfixes",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Rückblick: Fünf Wochen Hotfixes auf einen Blick",
+     "unterzeile": "Von der Enhancement-Überarbeitung bis zur Health-Welle",
+     "text": "Blizzards Hotfix-Sammlung seit dem 5. November zeigt, wie viel sich bewegt hat. Am 10. November wurde Enhancement Shaman überarbeitet, außerdem Wrack (Warlock) neu ausgerichtet und im Schaden um 30 Prozent gesenkt. Am 20. November sanken die Dungeon-Resets pro Stunde von 10 auf 5. Am 25. November folgten Druid-Balance-Talente, Alterac-Valley-Belohnungen mit Fokus auf Ziele und eine Oath-of-Light-Dauer von 60 Minuten. Am 1. Dezember stieg die Gesundheit pro Stamina-Punkt; Heilung aus Bandagen, Essen und Heiltränken legte um 25 Prozent zu, und Gegner machen in Hochstufen-Dungeons 10 und draußen 20 Prozent mehr Schaden.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Stand der Dinge",
+    "punkte": [
+     "Client-Build (Fan-Seite ForeverChanges): 1.60.1.71309 vom 5. Dezember, keine offiziellen Notes",
+     "Hunter-Hotfix vom 4. Dezember: Arcane Shot ca. -30 %, Summon Hawk ca. -25 %, Volley 30 Sek. Cooldown",
+     "Welle zwei des Class Tunings: Montag, 7. Dezember",
+     "Warrior in dieser Runde nicht betroffen"
+    ],
+    "quellen": [
+     {
+      "name": "ForeverChanges (Fan-Seite)",
+      "url": "https://foreverchanges.pro/"
+     },
+     {
+      "name": "Blizzard: WoW Forever Hotfixes",
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
+     },
+     {
+      "name": "Blizzard-Forum: Class Tuning Incoming",
+      "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Paladin: Mehr Threat für Righteous Fury, weniger Schaden bei den Seals",
+     "unterzeile": "Protection bekommt Threat und Überleben, Holy mehr Heilung",
+     "text": "Laut Warcraft Tavern steigt der Righteous-Fury-Threat-Bonus von 33 auf 80 Prozent. Der Schaden von Seal of Fury, Judgement of Fury und Holy Shield sinkt um etwa 18 Prozent. Seal of Fury wandelt künftig 100 statt 50 Prozent seines Schadens in einen Absorb um. Improved Righteous Fury senkt den erlittenen Schaden auf 4/8/12 Prozent (vorher 3/6/9).\n\nFür Holy nennt die Seite +20 Prozent Basisheilung bei Holy Shock und etwa +50 Prozent Nutzen aus Oath of Light. Icy Veins bestätigt die Threat- und Schadenszahlen für Righteous Fury und die Fury-Fähigkeiten.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Class Tuning Dec 4 & 7",
+       "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+      },
+      {
+       "name": "Icy Veins: Pre-Raid Class Tuning",
+       "url": "https://www.icy-veins.com/wow-forever/news/big-pre-raid-class-tuning-pass-in-wow-forever-december-4th-and-7th/"
+      }
+     ]
+    },
+    {
+     "titel": "Feral Druid: Mehr Dodge und Armor, weniger Threat pro Ability",
+     "unterzeile": "Lacerate wird stärker, Maul und Primal Bite kühler",
+     "text": "Natural Reaction gibt künftig 2/4/6/8/10 Prozent Dodge (vorher 1/2/3/4/5). Thick Hide bringt 1/2/3 Armor pro Level statt 0,66/1,33/2, und Lacerate macht 20 statt 10 Prozent Schaden pro Stack. Auf der Threat-Seite sinken Multiplikatoren: Maul von 1,75 auf 1,2, Lacerate-Waffenschaden von 3,33 auf 1,5, der Lacerate-DoT von 3,33 auf 2,3 und Primal Bite von 3 auf 2,1. Die Zahlen stammen aus der Auflistung von Warcraft Tavern.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Class Tuning Dec 4 & 7",
+       "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+      }
+     ]
+    },
+    {
+     "titel": "Shadow Priest und Elemental Shaman bekommen neue Hebel",
+     "unterzeile": "Mind Flay, Shadow Weaving, Call of Thunder und Maelstrom Weapon",
+     "text": "Shadow Weaving gibt 3 statt 2 Prozent Shadow-Schaden pro Stack, Improved Mind Flay erhöht den Schaden pro folgendem Tick um 18/25 Prozent (vorher 10/20). Beim Shaman bringt das neue Talent Call of Thunder 50 Prozent weniger Manakosten für Lightning Bolt und Chain Lightning, Lightning Mastery kommt alle 2 statt 3 Minuten. Enhancement erhält über Maelstrom Weapon 1/3/5/7/9 Prozent Spell Hit und mehr Lightning-Bolt-Schaden pro Stack. Quelle ist die Auflistung von Warcraft Tavern; die Zuordnung zum 4. oder 7. Dezember ist dort offen.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Class Tuning Dec 4 & 7",
+       "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+      }
+     ]
+    },
+    {
+     "titel": "Rogue: Assassination und Combat bekommen mehr Gift und Punch",
+     "unterzeile": "Mutilate, Eviscerate, Aggression – die Zahlen",
+     "text": "Eviscerate macht 11 Prozent mehr Schaden, Deadly Poison 35, Instant Poison 20 und Rupture 18 Prozent mehr. Assassination: Mutilate trifft mit 100 statt 90 Prozent Waffenschaden und macht 50 statt 20 Prozent Bonus gegen vergiftete Ziele. Combat: Aggression steigert Eviscerate und Sinister Strike um 10/20/30 Prozent (vorher 5/10/15). Bei Subtlety wird Hemorrhage auf 145 Prozent Waffenschaden angehoben (210 Prozent mit Dolch).",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Class Tuning Dec 4 & 7",
+       "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Hunter im Überblick",
+    "punkte": [
+     "Arcane Shot alle Ränge ca. -30 %",
+     "Hunter's Mark: 90 RAP (vorher 143)",
+     "Trueshot Aura: 90 RAP (vorher 100)",
+     "Lone Wolf: 15 % (vorher 20 %)",
+     "Volley: 30 Sek. Cooldown"
+    ],
+    "quellen": [
+     {
+      "name": "Warcraft Tavern: Class Tuning Dec 4 & 7",
+      "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+     },
+     {
+      "name": "Blizzard: WoW Forever Hotfixes",
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Drei Raids, drei Größen, eine Wochen-Sperre",
+     "unterzeile": "10, 20 und 40 Spieler – alles mit einem Wochen-Lockout",
+     "text": "Zum Start am 9. Dezember öffnen Barrow Deeps, Hyjal Summit und Onyxia's Lair. Nach den vorliegenden Guides ist Barrow Deeps ein 10-Spieler-Raid, Hyjal Summit hat 20 Plätze und Onyxia's Lair 40; eine einzelne Seite nennt Barrow Deeps mit 20, das gilt als Fehler. Blizzard-Entwickler haben im Podcast bestätigt, dass alle drei Raids auf demselben Wochen-Lockout laufen. Das gilt auch für den kleinen Raid – kleine Raids hatten in Classic noch 3 Tage.",
+     "quellen": [
+      {
+       "name": "Blizzard: Raids go live December 9",
+       "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+      },
+      {
+       "name": "Warcraft Tavern: 1-Week Lockout",
+       "url": "https://www.warcrafttavern.com/forever/news/all-wow-forever-launch-raids-will-have-a-1-week-lockout/"
+      },
+      {
+       "name": "Warcraft Tavern: Podcast Episode 9",
+       "url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/"
+      }
+     ]
+    },
+    {
+     "titel": "Brooch of the Wardens: Fragmente aus den ersten fünf Barrow-Deeps-Bossen",
+     "unterzeile": "Für die letzten Begegnungen braucht es Reputation",
+     "text": "Barrow Deeps und Hyjal Summit haben laut Guides keine Zugangs-Attunement. Für die letzten Barrow-Deeps-Begegnungen wird aber die Brooch of the Wardens gebraucht, die aus Fragmenten der ersten fünf Bosse entsteht. Das Zusammensetzen verlangt ausreichend Reputation. Das passt zur Aussage, dass reputationsgebundene Bosse in Woche 1 nicht erreichbar sind.",
+     "quellen": [
+      {
+       "name": "Icy Veins: Pre-Raid-Checkliste",
+       "url": "https://www.icy-veins.com/wow-forever/news/gear-gold-and-consumables-your-ultimate-wow-forever-pre-raid-checklist/"
+      },
+      {
+       "name": "Warcraft Tavern: 1-Week Lockout",
+       "url": "https://www.warcrafttavern.com/forever/news/all-wow-forever-launch-raids-will-have-a-1-week-lockout/"
+      }
+     ]
+    },
+    {
+     "titel": "Onyxia: Amulett in die Taschen, 40 Leute einplanen",
+     "unterzeile": "Drakefire Amulet nicht in der Bank lassen",
+     "text": "Wer Onyxia's Lair betreten will, braucht das Drakefire Amulet in den Taschen, die Bank zählt nicht. Der Raid ist für 40 Spieler ausgelegt. Im Podcast sagte Jay Hartman laut Wowhead, am Anfang sei ein volles 40er-Raid ratsam, und Rowan Ryder stellte klar, dass der Kampf nicht 1:1 dem Original von 2004 entspricht.",
+     "quellen": [
+      {
+       "name": "Wowhead: Onyxia's Lair Attunement",
+       "url": "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      },
+      {
+       "name": "Wowhead: Onyxia im Podcast",
+       "url": "https://www.wowhead.com/forever/news/blizzard-clarifies-onyixia-encounter-in-latest-wow-forever-podcast-384076"
+      }
+     ]
+    },
+    {
+     "titel": "Molten Core fehlt zum Start",
+     "unterzeile": "Fan-Guides existieren schon – Blizzard nennt nur drei Raids",
+     "text": "Molten Core gehört nicht zu den drei Raids, die Blizzard für den 9. Dezember nennt. Ein Fan-Guide beschreibt die Einstiegsquest „Attunement to the Core“ bei Lothos Riftwaker im Blackrock Mountain, einen Termin nennt er nicht. Zu Blackwing Lair gibt es laut Recherche keinen bestätigten Starttermin; Guides dazu sind als unbestätigt zu behandeln.",
+     "quellen": [
+      {
+       "name": "Blizzard: Raids go live December 9",
+       "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+      },
+      {
+       "name": "Bald.gg: Attunement to the Core (Fan-Guide)",
+       "url": "https://bald.gg/wow-forever/blog/wow-forever-attunement-to-the-core"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Darkmoon Faire zieht nach Mulgore: 7. bis 13. Dezember",
+     "unterzeile": "Der Jahrmarkt ist zwei Tage vor dem Raid-Start da",
+     "text": "Nach Elwynn Forest im November zieht die Darkmoon Faire laut Warcraft Tavern und PlayNews am 7. Dezember nach Mulgore und bleibt bis zum 13. Dezember. Prize Tickets gibt es für Turn-in-Quests auf dem Gelände. Das beste frühe Ziel ist die Darkmoon Storage Box, ein Beutel mit 14 Plätzen für 50 Tickets. Zur Frage, wer die Faire besuchen kann, widersprechen sich die Quellen: Eine nennt den Termin als erste Chance für Horde, eine andere sagt, beide Fraktionen könnten jedes Lager besuchen.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Darkmoon Faire is Now Open",
+       "url": "https://www.warcrafttavern.com/forever/news/the-darkmoon-faire-is-now-open-in-wow-forever/"
+      },
+      {
+       "name": "PlayNews: Darkmoon Faire und Mulgore",
+       "url": "https://www.playnews.gg/en/updates/wow-forever-where-is-the-darkmoon-faire-and-when-does-it-move-to-mulgore"
+      },
+      {
+       "name": "ConquestCapped: Darkmoon Faire",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-darkmoon-faire/"
+      }
+     ]
+    },
+    {
+     "titel": "Sayge-Buffs: Welcher Dialog bringt was",
+     "unterzeile": "Zwei Stunden Buff, nicht im Raid nutzbar",
+     "text": "Beim Gnoll Sayge hängt der Buff von deinen Antworten ab: 1/1 Damage, 1/2 oder 2/3 Resistance, 1/3 oder 4/3 Armor, 2/1 oder 4/2 Spirit, 2/2 oder 4/1 Intelligence, 3/1 Stamina, 3/2 Strength, 3/3 Agility. Die Buffs halten zwei Stunden. Warcraft Tavern weist darauf hin, dass World Buffs in Raids nicht funktionieren.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Darkmoon Faire is Now Open",
+       "url": "https://www.warcrafttavern.com/forever/news/the-darkmoon-faire-is-now-open-in-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Winter Veil: Quests und Geschenke ab 15. Dezember",
+     "unterzeile": "Guide nennt Rezepte für sieben Berufe",
+     "text": "Laut ConquestCapped läuft das Feast of Winter Veil vom 15. Dezember bis 2. Januar. Der Guide beschreibt Quests, Geschenke und Winter-Veil-Rezepte, die sieben Berufe betreffen. Ältere Quellen hatten das Event nur als „sehr wahrscheinlich“ bezeichnet; der Termin stammt von einer Fan-Seite, nicht von Blizzard.",
+     "quellen": [
+      {
+       "name": "ConquestCapped: Feast of Winter Veil",
+       "url": "https://conquestcapped.com/guides/wow-forever/feast-of-winter-veil/"
+      }
+     ]
+    },
+    {
+     "titel": "Weniger Dungeon-Resets: Das ändert sich beim Leveln",
+     "unterzeile": "Seit dem 20. November: 5 statt 10 Instanzen pro Stunde",
+     "text": "Blizzard hat am 20. November die Dungeon-Resets pro Stunde von 10 auf 5 halbiert. Für Leveling-Gruppen heißt das: Instanz-Sprünge lassen sich weniger spammen, und wer Dungeons läuft, sollte die Reihenfolge planen. Die Mount-Hyjal-Route für 55 bis 60 findest du im Leveling-Guide von Wow-Pro.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
+      },
+      {
+       "name": "Wow-Pro: Mount Hyjal Leveling Guide",
+       "url": "https://www.wow-pro.com/mount-hyjal-leveling-guide-wow-forever/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "Darkmoon-Faire-Woche: Turn-ins kaufen statt farmen?",
+     "unterzeile": "Preise ziehen an, wenn alle dasselbe Material suchen",
+     "text": "Die Turn-in-Items der Darkmoon Faire lassen sich laut ConquestCapped über das Auktionshaus kaufen oder auf einem Zweitcharakter herstellen; den passenden Beruf brauchst du dafür nicht. Weil viele Spieler in der Faire-Woche dieselben Materialien kaufen, können die Preise steigen – vor dem Kauf lohnt der Preisvergleich. Die günstigsten Angebote unterscheiden sich je nach Realm.",
+     "quellen": [
+      {
+       "name": "ConquestCapped: Darkmoon Faire",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-darkmoon-faire/"
+      }
+     ]
+    },
+    {
+     "titel": "Darkmoon-Decks: Blizzard sagt „noch nicht vorgesehen“",
+     "unterzeile": "Karten droppen, Trinkets gibt es vorerst nicht",
+     "text": "In einem Forenbeitrag hat Blizzard laut Warcraft Tavern erklärt, Darkmoon-Faire-Decks sollten so früh im Spiel noch nicht verfügbar sein. Die Decks werden aus Karten gebaut, die bei Monstern droppen, und lassen sich gegen epische Stufe-60-Trinkets eintauschen. Warcraft Tavern vermutet, dass Blizzard noch an den Trinket-Effekten arbeitet – das ist eine Vermutung der Redaktion der Seite, keine Aussage von Blizzard.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Darkmoon-Decks noch nicht verfügbar",
+       "url": "https://www.warcrafttavern.com/forever/news/darkmoon-card-decks-are-not-yet-available-in-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Winter-Veil-Vorbereitung: Kleine Eier einlagern",
+     "unterzeile": "Rezepte sind auf sieben Berufe verteilt",
+     "text": "Ein Guide empfiehlt, vor Winter Veil Small Eggs einzulagern, weil viele Spieler sie in der Event-Woche kaufen. Der Event startet laut Fan-Guide am 15. Dezember. Die Rezepte verteilen sich über sieben Berufe.",
+     "quellen": [
+      {
+       "name": "ConquestCapped: Feast of Winter Veil",
+       "url": "https://conquestcapped.com/guides/wow-forever/feast-of-winter-veil/"
+      }
+     ]
+    },
+    {
+     "titel": "Gold-Guides: Alchemy, Leatherworking, Blacksmithing",
+     "unterzeile": "Achtung: Viele Quellen sind Gold-Anbieter",
+     "text": "Guides nennen Alchemy, Leatherworking und Blacksmithing als verkaufbare Crafting-Berufe, außerdem die Transmutation Iron to Gold. Blacksmithing sei teuer zu leveln und zahle sich spät aus. Mehrere der Quellen sind Anbieter-Seiten, die selbst Gold verkaufen; die Aussagen sind deshalb nicht belegt und sollten mit den Preisen auf deinem Realm geprüft werden.",
+     "quellen": [
+      {
+       "name": "IGGM: Gold-Making-Guide (Anbieterseite)",
+       "url": "https://www.iggm.com/news/wow-forever-gold-making-guide-best-professions-to-start-on-fresh-server"
+      },
+      {
+       "name": "RankedBoost: Crafting and Trading",
+       "url": "https://rankedboost.com/world-of-warcraft/forever/gold-farming/crafting-and-trading/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Twitch-Rekord knapp verfehlt: 1,12 Millionen am Launch-Tag",
+     "unterzeile": "Streams Charts: Spitze am 4. November",
+     "text": "Laut Streams Charts, zitiert von Kami Labs, lag der Twitch-Spitzenwert von WoW Forever am Launch-Tag, dem 4. November, bei 1.119.734 gleichzeitigen Zuschauern. IGGM gibt an, das seien 13.223 Zuschauer oder etwa 1,17 Prozent weniger als der Classic-Rekord von 1.132.957 aus dem August 2019. Gezählt werden Zuschauer der WoW-Kategorie, nicht Spieler.",
+     "quellen": [
+      {
+       "name": "Icy Veins: Nearly 1.12 Million Viewers",
+       "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-brings-nearly-1-12-million-viewers-to-twitch/"
+      },
+      {
+       "name": "Kami Labs: Record, no player count",
+       "url": "https://kami-labs.fr/en/wow-forever/record-lancement-wow-forever/"
+      },
+      {
+       "name": "IGGM: Twitch Viewers Classic Record",
+       "url": "https://www.iggm.com/news/wow-forever-twitch-viewers-classic-record"
+      }
+     ]
+    },
+    {
+     "titel": "Auch die Vorstufen zogen: Reveal und Beta",
+     "unterzeile": "807.223 beim BlizzCon-Reveal, 599.618 beim Beta-Start",
+     "text": "Streams Charts meldet für den Forever-Reveal auf der BlizzCon 2026 am 12. September eine Spitze von 807.223 Zuschauern. Der Beta-Start am 17. September erreichte 599.618. Auch diese Zahlen beschreiben Twitch-Zuschauer und sagen nichts über die Spielerzahl.",
+     "quellen": [
+      {
+       "name": "Kami Labs: Record, no player count",
+       "url": "https://kami-labs.fr/en/wow-forever/record-lancement-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Blizzard: größter WoW-Launch nach Peak-Spielern – ohne Zahl",
+     "unterzeile": "Windows Central berichtet, Blizzard nennt keine Zahl",
+     "text": "Laut Windows Central hat Blizzard bestätigt, dass Forever der größte Launch der WoW-Geschichte ist. Eine konkrete Zahl wurde nach den Recherche-Ergebnissen nicht veröffentlicht; ein Medium merkt an, Blizzard nenne seit 2015 keine Abonnentenzahlen. Wer den Vergleich zum Wrath-Launch sucht, bekommt also bisher nur die Aussage, keine Daten.",
+     "quellen": [
+      {
+       "name": "Windows Central: Biggest launch in WoW history",
+       "url": "https://www.windowscentral.com/gaming/blizzard/blizzard-confirms-world-of-warcraft-forever-is-the-biggest-launch-in-wow-history-beating-wrath-of-the-lich-king-is-wow-retail-cooked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Pre-Raid-Checkliste: Nicht zu früh Resistance-Zeug kaufen",
+     "unterzeile": "Icy Veins rät zur Zurückhaltung vor dem Start",
+     "text": "Ein Guide rät, vor dem Raid-Start keine Elementar-Resistance-Consumables zu horten, weil unklar ist, welcher Schadenstyp in Hyjal Summit besonders gefährlich wird und ob jeder Boss Resistance verlangt. Empfohlen werden Heil- und Manatränke, klassenspezifische Consumables, Waffenverstärkungen und Food-Buffs. Hyjal-Flasks geben Stamina plus einen Zusatzeffekt in Mount Hyjal, Hyjal Summit und Barrow Deeps. Und: Nicht die gesamte Währung ausgeben, bevor der Raid beginnt.",
+     "quellen": [
+      {
+       "name": "Icy Veins: Pre-Raid-Checkliste",
+       "url": "https://www.icy-veins.com/wow-forever/news/gear-gold-and-consumables-your-ultimate-wow-forever-pre-raid-checklist/"
+      }
+     ]
+    },
+    {
+     "titel": "Gruppenplanung: Wer geht wohin am Mittwoch?",
+     "unterzeile": "10er, 20er, 40er – Roster schon jetzt festziehen",
+     "text": "Weil alle drei Raids denselben Wochen-Lockout haben, entscheidet die Roster-Planung. Barrow Deeps braucht 10, Hyjal Summit 20 und Onyxia 40 Spieler. Wer an mehreren Raids teilnehmen will, sollte absprechen, welche Chars wo gebunden werden.",
+     "quellen": [
+      {
+       "name": "Blizzard: Raids go live December 9",
+       "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+      },
+      {
+       "name": "Warcraft Tavern: 1-Week Lockout",
+       "url": "https://www.warcrafttavern.com/forever/news/all-wow-forever-launch-raids-will-have-a-1-week-lockout/"
+      }
+     ]
+    },
+    {
+     "titel": "Sayge richtig nutzen: Vor dem Raid, nicht im Raid",
+     "unterzeile": "Buff nur außerhalb – und nur zwei Stunden",
+     "text": "Sayge-Buffs halten zwei Stunden und lassen sich nicht in Raids verwenden. Wer den Damage-Buff (1/1) will, holt ihn vor dem Betreten. Die Faire ist nur bis 13. Dezember in Mulgore, danach zieht sie weiter.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Darkmoon Faire is Now Open",
+       "url": "https://www.warcrafttavern.com/forever/news/the-darkmoon-faire-is-now-open-in-wow-forever/"
+      },
+      {
+       "name": "PlayNews: Darkmoon Faire und Mulgore",
+       "url": "https://www.playnews.gg/en/updates/wow-forever-where-is-the-darkmoon-faire-and-when-does-it-move-to-mulgore"
+      }
+     ]
+    },
+    {
+     "titel": "Onyxia: Amulett prüfen, bevor der Raid-Leader ruft",
+     "unterzeile": "Kurzer Check spart Zeit",
+     "text": "Das Drakefire Amulet muss in den Taschen liegen, nicht in der Bank. Prüf das am Dienstagabend, nicht erst im Raid. Details zur Attunement findest du im Wowhead-Guide.",
+     "quellen": [
+      {
+       "name": "Wowhead: Onyxia's Lair Attunement",
+       "url": "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Podcast Episode 9: Wer über das Raiding spricht",
+     "unterzeile": "Nuthals, Hartman, Ryder und Gast Joardee",
+     "text": "In der Episode „Get Ready for Raiding“ vom 3. Dezember sprechen Lead Encounter Designer Michael Nuthals, die Senior Game Designer Jay Hartman und Rowan Ryder mit Joardee als Gast über die Forever-Raids. Daraus stammen die Aussagen zu Wochen-Lockout, fehlenden Immunitäten und dem Onyxia-Kampf.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Podcast Episode 9",
+       "url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/"
+      },
+      {
+       "name": "Half Baked Warcraft: Dev Interview Hub",
+       "url": "https://halfbakedwarcraft.com/wow-forever-developer-interviews/"
+      }
+     ]
+    },
+    {
+     "titel": "Weitere Folgen: Klassen und Lore",
+     "unterzeile": "Zierhut und Moon zu Klassen, eine eigene Lore-Episode",
+     "text": "Blizzard hat neben der Raid-Folge auch eine Episode zu Klassen („Catching up on Classes“ mit Aidan Moon und Kris Zierhut) und eine Lore-Folge veröffentlicht. Das Datum der Klassen-Folge ist uneinheitlich: Der Interview-Hub nennt den 19. November.",
+     "quellen": [
+      {
+       "name": "Half Baked Warcraft: Dev Interview Hub",
+       "url": "https://halfbakedwarcraft.com/wow-forever-developer-interviews/"
+      },
+      {
+       "name": "Blizzard: Podcast Lore-Episode",
+       "url": "https://news.blizzard.com/en-us/article/24316981/watch-the-wow-forever-podcast-the-lore-episode"
+      }
+     ]
+    },
+    {
+     "titel": "Blizzard antwortet zu Darkmoon-Decks",
+     "unterzeile": "Entwickler: Decks sind noch nicht vorgesehen",
+     "text": "Im Forum hat Blizzard laut Warcraft Tavern klargestellt, dass das Fehlen der Deck-Quests Absicht ist. Zu einem späteren Termin gibt es laut Quelle keine Aussage.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Darkmoon-Decks noch nicht verfügbar",
+       "url": "https://www.warcrafttavern.com/forever/news/darkmoon-card-decks-are-not-yet-available-in-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Führungswechsel: Hazzikostas übernimmt WoW",
+     "unterzeile": "Blizzard-Notiz vom 30. November nennt kein Forever-Team",
+     "text": "Am 30. November veröffentlichten Holly Longdale und Ion Hazzikostas eine gemeinsame Notiz: Longdale wechselt in eine neue Rolle, Hazzikostas wird Executive Producer von World of Warcraft. Laut einer Analyse nennt die Notiz kein eigenes Forever-Team; einen Starttermin nennt sie nicht.",
+     "quellen": [
+      {
+       "name": "Blizzard: A Note from Holly Longdale and Ion Hazzikostas",
+       "url": "https://worldofwarcraft.blizzard.com/news/24315284"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Mo, 7. Dezember: Class-Tuning-Welle zwei",
+     "unterzeile": "Hotfix ohne feste Uhrzeit",
+     "text": "Die zweite Welle des Class Tunings ist für Montag, 7. Dezember, angekündigt. Eine Uhrzeit hat Blizzard laut Quellen nicht genannt.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: Class Tuning Incoming",
+       "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971"
+      },
+      {
+       "name": "Timesaver: Class Tuning Dec 7",
+       "url": "https://timesaver.gg/blog/wow-forever-class-tuning"
+      }
+     ]
+    },
+    {
+     "titel": "7. bis 13. Dezember: Darkmoon Faire in Mulgore",
+     "unterzeile": "Eine Woche Jahrmarkt vor dem Raid-Start",
+     "text": "Die Darkmoon Faire steht vom 7. bis 13. Dezember in Mulgore, in der Nähe des Thunder-Bluff-Aufzugs. Bleib vor dem Raid-Start bei den Buffs: Sayge-Effekte funktionieren nicht im Raid.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Darkmoon Faire is Now Open",
+       "url": "https://www.warcrafttavern.com/forever/news/the-darkmoon-faire-is-now-open-in-wow-forever/"
+      },
+      {
+       "name": "PlayNews: Darkmoon Faire und Mulgore",
+       "url": "https://www.playnews.gg/en/updates/wow-forever-where-is-the-darkmoon-faire-and-when-does-it-move-to-mulgore"
+      }
+     ]
+    },
+    {
+     "titel": "Raid-Start: 9. Dezember, 15 Uhr PST",
+     "unterzeile": "In Deutschland ist es Donnerstag, 0 Uhr",
+     "text": "Barrow Deeps, Hyjal Summit und Onyxia's Lair öffnen am 9. Dezember um 15 Uhr PST, das sind 23 Uhr GMT beziehungsweise Donnerstag, 10. Dezember, 0 Uhr MEZ. Die Eröffnung gilt in allen Regionen zur gleichen Zeit.",
+     "quellen": [
+      {
+       "name": "Blizzard: Raids go live December 9",
+       "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+      }
+     ]
+    },
+    {
+     "titel": "15. Dezember: Feast of Winter Veil, Twitch Drop bis 29. Dezember",
+     "unterzeile": "Zwei Termine für den Kalender",
+     "text": "Das Feast of Winter Veil beginnt laut Fan-Guide am 15. Dezember und endet am 2. Januar. Außerdem läuft laut Blizzards WoW Weekly ein Twitch Drop bis zum 29. Dezember.",
+     "quellen": [
+      {
+       "name": "ConquestCapped: Feast of Winter Veil",
+       "url": "https://conquestcapped.com/guides/wow-forever/feast-of-winter-veil/"
+      },
+      {
+       "name": "Blizzard: WoW Weekly (Twitch Drop)",
+       "url": "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine der Woche",
+    "punkte": [
+     "Mo 7. Dez: Class-Tuning-Welle zwei",
+     "7.–13. Dez: Darkmoon Faire in Mulgore",
+     "Mi 9. Dez, 15 Uhr PST (Do 0 Uhr MEZ): Raid-Start",
+     "15. Dez – 2. Jan: Feast of Winter Veil (Fan-Guide)"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard: Raids go live December 9",
+      "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+     },
+     {
+      "name": "Warcraft Tavern: Darkmoon Faire is Now Open",
+      "url": "https://www.warcrafttavern.com/forever/news/the-darkmoon-faire-is-now-open-in-wow-forever/"
+     },
+     {
+      "name": "ConquestCapped: Feast of Winter Veil",
+      "url": "https://conquestcapped.com/guides/wow-forever/feast-of-winter-veil/"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Check vor dem Raid",
+  "text": "Leg dir bis Mittwoch eine kleine Liste an: Drakefire Amulet in den Taschen (nicht in der Bank), Consumables für deine Klasse, ein Plan, wer an welchen Raid gebunden wird – und kauf keine Resistance-Items auf Verdacht. Und denk dran: Sayge-Buffs gelten nicht im Raid."
+ }
+}
