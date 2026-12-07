@@ -1,0 +1,733 @@
+{
+  "gruss": "Guten Morgen, Tim! Montag, 7. Dezember: Die Woche hat es in sich. Mittwoch stimmt der Bundestag über die Organspende ab, am Freitag soll die Pflegereform folgen – und nebenbei geht es um Abrisspläne in Dümpten, den Revierderby-Sieg des BVB und den Steam-Machine-Start in Japan. Kaffee holen, los geht's.",
+  "aufmacher": {
+    "rubrik": "Deutschland & Pflege",
+    "titel": "Woche der Entscheidungen: Organspende am Mittwoch, Pflegereform am Freitag – wenn alles hält",
+    "unterzeile": "Der Bundestag stimmt über die Widerspruchslösung ab, die Pflegereform steht für den 11. Dezember im Plan – Quellen nennen aber teils andere Termine",
+    "text": "Die Sitzungswoche im Bundestag beginnt am Mittwoch, 9. Dezember, um 14 Uhr mit der Regierungsbefragung: Kanzler Friedrich Merz stellt sich den Fragen der Abgeordneten. Im Anschluss wird nach 90 Minuten Debatte über die Widerspruchslösung bei der Organspende abgestimmt. Der fraktionsübergreifende Entwurf (Drucksache 21/7570) hat 254 Unterstützer aus CDU/CSU, SPD, Grünen und Linken. Wer nicht widerspricht, würde nach dem Tod als Spender gelten. Konkurrierend gibt es einen Antrag von 58 Abgeordneten, der beim bisherigen Zustimmungsmodell bleiben und stattdessen alle Bürger nach dem 18. Geburtstag nach ihrer Entscheidung fragen will.\n\nBei der Pflegereform (Pflegeneuordnungsgesetz) ist der Fahrplan weniger eindeutig. Mehrere Quellen nennen den 11. Dezember für die Abstimmung im Bundestag und den 18. Dezember für den Bundesrat, andere sprechen vom 16. Dezember. Die Koalition hat sich nach Berichten auf Nachbesserungen geeinigt: Laut Ärzteblatt soll der Pflegegrad 1 samt Entlastungsbetrag für Bestandsfälle bis Ende Juni 2028 erhalten bleiben. Das ist aber ein Verhandlungsstand und noch kein beschlossener Gesetzestext.\n\nWas das für dich heißt: Wenn du dich beruflich oder privat mit Pflege beschäftigst, lohnt es sich, die Änderungsanträge im Gesundheitsausschuss abzuwarten, bevor du Details weitergibst. Bis ein Gesetz wirksam ist, gelten die bisherigen Ansprüche weiter.",
+    "quellen": [
+      {
+        "name": "Deutscher Bundestag: Abstimmung über Widerspruchslösung",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512"
+      },
+      {
+        "name": "Deutscher Bundestag: Tagesordnung KW 50",
+        "url": "https://www.bundestag.de/parlament/plenum/tagesordnungen?week=50&year=2026"
+      },
+      {
+        "name": "Deutsches Ärzteblatt: Koalition einigt sich auf Nachbesserungen im Pflegegesetz",
+        "url": "https://www.aerzteblatt.de/news/koalition-einigt-sich-auf-nachbesserungen-im-pflegegesetz-1ed7f972-acea-444b-ac99-4a3e34619fdc"
+      },
+      {
+        "name": "altenpflege.de: Pflegereform – Bundestag soll am 11. Dezember abstimmen",
+        "url": "https://www.altenpflege.de/magazin/pflegepolitik-recht/pflegereform-bundestag-11-dezember-abstimmen-717"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Dümpten: Initiative kämpft gegen Abriss an der Lerchen- und Boverstraße",
+          "unterzeile": "Der Streit um 73 Wohnungen geht in die nächste Runde",
+          "text": "In Mülheim-Dümpten wächst der Widerstand gegen die Abrisspläne der SWB. Auf dem Areal an der Lerchen- und Boverstraße sollen laut Unternehmen 73 Wohnungen durch 105 neue ersetzt werden. Eine Bürgerinitiative fordert, vor dem Abriss ernsthaft zu prüfen, ob eine Sanierung möglich ist. Radio Mülheim berichtet (6. Dezember), bisher sei unklar, ob eine Sanierung wirklich teurer wäre als ein Neubau – obwohl in den Bestandsgebäuden viel Energie und Material steckt.\n\nDie Pläne sehen außerdem drei Tiefgaragen mit 105 Stellplätzen vor, wofür große Teile des alten Baumbestands weichen müssten. Die Häuser an der Boverstraße, die deutlich größer und jünger sind, spielten in der Debatte bisher kaum eine Rolle. Die Initiative verlangt einen offenen Planungsprozess, in dem Varianten von der Sanierung bis zum Neubau transparent verglichen werden.\n\nDie SWB hat laut WAZ-Bericht bereits allen Mietern im Quartier gekündigt und argumentiert mit einer Kostenrechnung, nach der eine Modernisierung unwirtschaftlich wäre. Unter den Mietern gibt es unterschiedliche Haltungen; einige wollen nicht still ausziehen. Eine Online-Petition („Stoppt die Abrissbirne“) läuft, zuletzt fehlten ihr noch Unterschriften bis zum Quorum.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Initiative kritisiert Abrisspläne an Lerchenstraße",
+              "url": "https://www.radiomuelheim.de/artikel/muelheim-initiative-kritisiert-abrissplaene-an-lerchenstrasse-2824131"
+            },
+            {
+              "name": "ad-hoc-news: SWB kündigt Mietern für Abriss von 73 Wohnungen",
+              "url": "https://www.ad-hoc-news.de/wirtschaft/muelheim-duempten-swb-kuendigt-mietern-fuer-abriss-von-73-wohnungen/70442351"
+            },
+            {
+              "name": "openPetition: Stoppt die Abrissbirne",
+              "url": "https://www.openpetition.de/petition/online/stoppt-die-abrissbirne-fuer-den-erhalt-der-siedlung-lerchenstrasse-boverstrasse"
+            }
+          ]
+        },
+        {
+          "titel": "Pestalozzi-Schule gewinnt den TUK-Award der RWW",
+          "unterzeile": "Garten, Außenklassenzimmer und Wasserschule zahlen sich aus",
+          "text": "Die Pestalozzi-Schule hat den diesjährigen TUK-Award des Wasserversorgers RWW gewonnen. Ausgezeichnet wurde das Projekt „Kopf, Herz und Hand für Nachhaltigkeit“ mit Schulgarten, Außenklassenzimmer, Wildbienen-Projekten und Wasserschule. Insgesamt 2.750 Euro wurden an vier Projekte verteilt. Dritte Plätze gingen an DJK Tura 05 Dümpten (Bewässerungsprojekt) und die Willy-Brandt-Schule, die eigene Schulverpflegung plant. TUK steht für Trinkwasser, Umwelt und Klima.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Pestalozzi-Schule gewinnt RWW-Umweltpreis",
+              "url": "https://www.radiomuelheim.de/artikel/pestalozzi-schule-gewinnt-rww-umweltpreis-2824116"
+            },
+            {
+              "name": "LokalKlick: Pestalozzi-Schule gewinnt TUK-Award",
+              "url": "https://lokalklick.eu/2026/12/06/muelheim-pestalozzi-schule-gewinnt-tuk-award-der-rww"
+            },
+            {
+              "name": "RWW: TUK-Award",
+              "url": "https://www.rww.de/news/tuk-award"
+            }
+          ]
+        },
+        {
+          "titel": "Bundestag zum Anfassen: Wanderausstellung im Historischen Rathaus",
+          "unterzeile": "Vom 7. bis 11. Dezember in der Wandelhalle",
+          "text": "Seit heute macht die Wanderausstellung des Deutschen Bundestages Station in Mülheim. Bis zum 11. Dezember ist sie in der Wandelhalle des Historischen Rathauses zu sehen, der Zugang läuft über den Turmeingang an der Friedrich-Ebert-Straße. Die Ausstellung hat 16 große Schautafeln, acht Monitore, einen Touch-Tisch, einen Multimedia-Guide, Quizspiele, eine Selfie-Wand und Augmented-Reality-Anwendungen mit einem Besuch im Plenarsaal. Montag ist von 12 bis 18 Uhr geöffnet; die Zeiten der anderen Tage solltest du auf der Seite der Stadt prüfen. Passt zeitlich ganz gut: Mittwoch tagt der echte Bundestag.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Wanderausstellung des Deutschen Bundestags",
+              "url": "https://www.muelheim-ruhr.de/cms/wanderausstellung_des_deutschen_bundestags_im_historischen_rathaus.html"
+            },
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz gemeldet: Lichterketten, Jahrbuch und ein Ehrenzeichen",
+          "unterzeile": "Was die Stadt und Radio Mülheim sonst melden",
+          "text": "An acht Bäumen in der Innenstadt hängen neue LED-Lichterketten – laut Stadt der erste Schritt einer Erneuerung der Winter- und Weihnachtsbeleuchtung. Die Verkehrswacht Mülheim hat Gunter Zimmermeyer mit ihrer goldenen Ehrennadel ausgezeichnet. Und der Aktionsmonat gegen Gewalt an Frauen lief auch in Mülheim, mit der UN-Kampagne „Orange your City“ am 25. November und einem Fachtag des Runden Tisches gegen häusliche Gewalt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            },
+            {
+              "name": "Radio Mülheim: Lokalnachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz notiert",
+        "punkte": [
+          "Bis 11.12.: Bundestags-Wanderausstellung im Historischen Rathaus (Mo 12–18 Uhr)",
+          "17.12.: Der Rat entscheidet über das Grundstück für die neue Feuerwache Süd (Meldung vom Vortag)",
+          "Schloss Broich: Mittelalter-Weihnacht an drei Dezember-Wochenenden"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Wanderausstellung",
+            "url": "https://www.muelheim-ruhr.de/cms/wanderausstellung_des_deutschen_bundestags_im_historischen_rathaus.html"
+          },
+          {
+            "name": "Radio Mülheim: Lokalnachrichten",
+            "url": "https://www.radiomuelheim.de/nachrichten"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Revierderby: BVB gewinnt auf Schalke 1:0 und steht oben",
+          "unterzeile": "Guirassy trifft in der 19. Minute, Kobel hält den Sieg fest",
+          "text": "Borussia Dortmund hat das 101. Bundesliga-Revierderby bei Schalke 04 mit 1:0 gewonnen. Das Tor des Tages erzielte Serhou Guirassy in der 19. Minute. Schalke kam nach der Pause zu Chancen, scheiterte aber mehrfach an BVB-Keeper Gregor Kobel – unter anderem der eingewechselte Hee-Chan Hwang an Kobel und am Pfosten (82.). Die Königsblauen blieben damit im sechsten Heimspiel ohne eigenes Tor. Dortmund steht nach dem Sieg wieder an der Tabellenspitze, wie unter anderem Sport1 und Radio Mülheim melden.",
+          "quellen": [
+            {
+              "name": "ZDFheute: BVB gewinnt Revierderby 1:0",
+              "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fussball-schalke-dortmund-derby-100.html"
+            },
+            {
+              "name": "Sport1: Guirassy schießt Dortmund wieder an die Spitze",
+              "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/bvb-gewinnt-revierderby-gegen-schalke"
+            }
+          ]
+        },
+        {
+          "titel": "Adventsmärkte im Revier: Was diese Woche läuft",
+          "unterzeile": "Von Centro bis Ruhrort",
+          "text": "Die großen Märkte laufen weiter: Der Duisburger Weihnachtsmarkt ist bis 30. Dezember geöffnet, der Internationale Weihnachtsmarkt in Essen und der Markt am Centro Oberhausen bis 23. Dezember, die Weihnachtsstadt Dortmund bis 30. Dezember. Neu dazu kommen kleinere Märkte: Der Huckinger Weihnachtsmarkt im Steinhof am 12. und 13. Dezember, „Ruhrort im Lichterglanz“ am 13. Dezember und der Holtener Markt in Oberhausen am 13. Dezember. Die Quellen widersprechen sich teils bei einzelnen Terminen – etwa bei der Oberhausener Printenbuhrg –, schau also vor dem Besuch noch mal bei den Veranstaltern nach.",
+          "quellen": [
+            {
+              "name": "Ruhr Nachrichten: Weihnachtsmärkte 2026 in NRW",
+              "url": "https://www.ruhrnachrichten.de/regionales/weihnachtsmaerkte-nrw-2026-termine-bochum-dortmund-herne-koeln-dom-schloss-solingen-wochenende-w1098331-2001872191"
+            },
+            {
+              "name": "Stadt Oberhausen: Advent in Oberhausen",
+              "url": "https://www.oberhausen.de/de/index/leben-in-oberhausen/advent-in-oberhausen.php"
+            },
+            {
+              "name": "Makerbude: Weihnachtsmärkte im Ruhrgebiet 2026",
+              "url": "https://makerbude.com/weihnachtsmarkt/ruhrgebiet"
+            }
+          ]
+        },
+        {
+          "titel": "NRW-Kommunen in der Finanzklemme: Wie es dazu kam",
+          "unterzeile": "Ein Blick auf die Landesangaben zu den Altschulden",
+          "text": "Radio Mülheim meldet aus Düsseldorf, dass den NRW-Kommunen eine ernste Finanzkrise droht. Hintergrund: Ministerpräsident Hendrik Wüst hatte die Lage der Kommunalfinanzen bei einem früheren Auftritt als „schwierig bis dramatisch“ bezeichnet und gesagt, 85 Prozent der Städte und Gemeinden hätten im Vorjahr ein Defizit erwirtschaftet. Das Land übernimmt nach eigenen Angaben rund 8,9 Milliarden Euro kommunaler Altschulden, 167 Kommunen nehmen teil. Wüst fordert, dass sich der Bund stärker beteiligt. Für Mülheim passt das ins Bild: Die Stadt bekommt zusätzlich 3,65 Millionen Euro aus der Altschuldenhilfe.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Lokalnachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            },
+            {
+              "name": "WZ: Wüst verspricht Kommunen Unterstützung bei Finanznot",
+              "url": "https://www.wz.de/nrw/wuest-verspricht-kommunen-unterstuetzung-bei-finanznot_aid-149651011"
+            },
+            {
+              "name": "Finanzverwaltung NRW: Altschuldenübernahme",
+              "url": "https://www.finanzverwaltung.nrw.de/uebersicht-rubrik-aktuelles-und-presse/pressemitteilungen/die-landesregierung-haelt-wort"
+            }
+          ]
+        },
+        {
+          "titel": "Landtag Düsseldorf kurz gemeldet",
+          "unterzeile": "DGB, Kinderschutz, Schwarzbuch und Solingen",
+          "text": "Der DGB fordert einen Ausbildungsfonds für NRW-Unternehmen. Die Kinder- und Jugendbeauftragte des Landes hat einen Acht-Punkte-Plan zum Kinderschutz vorgestellt. Der Bund der Steuerzahler kritisiert in seinem Schwarzbuch Förderprogramme. Und der Untersuchungsausschuss zum Anschlag in Solingen wartet weiter auf fehlende Akten. Mehr als diese Schlagzeilen liefert die Quelle nicht, Details musst du in den Originalberichten nachlesen.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Lokalnachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "Mo–Fr 7.–11.12.: Bundestags-Ausstellung, Historisches Rathaus Mülheim",
+          "Mi 9.12.: Bundestag stimmt über die Organspende ab",
+          "Do 10.12.: Rüttenscheider Wintermarkt in Essen soll starten (bis 20.12., laut einer Quelle)",
+          "Sa/So 12./13.12.: Huckinger Weihnachtsmarkt im Steinhof, Duisburg",
+          "So 13.12.: Ruhrort im Lichterglanz (Duisburg), Holtener Weihnachtsmarkt (Oberhausen)",
+          "Do 17.12.: Rat der Stadt Mülheim tagt",
+          "Wochenenden im Dezember: Mittelalter-Weihnacht an Schloss Broich"
+        ],
+        "quellen": [
+          {
+            "name": "Ruhr Nachrichten: Weihnachtsmärkte NRW",
+            "url": "https://www.ruhrnachrichten.de/regionales/weihnachtsmaerkte-nrw-2026-termine-bochum-dortmund-herne-koeln-dom-schloss-solingen-wochenende-w1098331-2001872191"
+          },
+          {
+            "name": "Makerbude: Weihnachtsmärkte Ruhrgebiet",
+            "url": "https://makerbude.com/weihnachtsmarkt/ruhrgebiet"
+          },
+          {
+            "name": "Radio Mülheim: Lokalnachrichten",
+            "url": "https://www.radiomuelheim.de/nachrichten"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "Organspende: Mittwoch fällt die Entscheidung über die Widerspruchslösung",
+          "unterzeile": "254 Abgeordnete stehen hinter dem Entwurf – es gibt einen Gegenvorschlag",
+          "text": "Der Bundestag stimmt am Mittwoch, 9. Dezember, nach 90 Minuten Debatte über die Widerspruchslösung bei der Organspende ab. Der Gesetzentwurf (Drucksache 21/7570) wird von 254 Abgeordneten aus CDU/CSU, SPD, Grünen und Linken getragen. Danach würden Verstorbene als Spender gelten, wenn sie zu Lebzeiten nicht widersprochen haben; Angehörige hätten kein eigenes Entscheidungsrecht, außer bei Minderjährigen ohne eigene Erklärung. Ein Bericht nennt als Starttermin den 1. Januar 2030.\n\nDagegen steht ein Antrag von 58 Abgeordneten, der beim Zustimmungsmodell bleiben will: Alle Bürger sollen nach ihrem 18. Geburtstag nach ihrer Entscheidung gefragt werden, mit der Option „unentschieden“, dazu ein einfacheres digitales Spenderregister. Ein AfD-Antrag, der unter anderem das Hirntod-Kriterium infrage stellt, soll laut Ausschuss abgelehnt werden. Der Ausschuss gibt zu den beiden Hauptvorlagen keine Abstimmungsempfehlung ab; ein erster Anlauf für die Widerspruchsregelung war Anfang 2020 gescheitert.",
+          "quellen": [
+            {
+              "name": "Deutscher Bundestag: Abstimmung über Widerspruchslösung",
+              "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512"
+            },
+            {
+              "name": "netz-trends: Organspende – Widerspruchsregelung ab 2030?",
+              "url": "https://www.netz-trends.de/organspende-widerspruchsregelung-abstimmung-bundestag/"
+            }
+          ]
+        },
+        {
+          "titel": "Sachsen-Anhalt: Dienstag wird der Ministerpräsident gewählt – CDU will Zieschang ins Rennen schicken",
+          "unterzeile": "Die AfD hat 39 von 83 Sitzen",
+          "text": "In Sachsen-Anhalt steht am Dienstag, 8. Dezember, die Wahl des Ministerpräsidenten an. Die CDU will laut Berichten Innenministerin Tamara Zieschang als eigene Kandidatin gegen AfD-Kandidat Ulrich Siegmund aufstellen; eine förmliche Entscheidung stand nach dem Stand vom 6. Dezember noch aus, die CDU wollte vorher bei SPD und Grünen vorfühlen. Weitere Bewerber sind Eva von Angern (Linke) und Petra Grimm-Benne (SPD/Grüne), die zurückziehen will, falls ein überparteilicher Kandidat Erfolg hat.\n\nDie Mathematik ist knapp: Die AfD hat 39 der 83 Sitze, CDU (15), SPD (8), Grüne (8) und Linke (8) zusammen ebenfalls 39, dazu fünf BSW-Sitze. Das BSW hat ausgeschlossen, einen nicht mit der AfD abgestimmten überparteilichen Kandidaten zu stützen. Warum die CDU umschwenkt: Sie hatte zuvor erwogen, die ersten Wahlgänge zu verlassen, was intern umstritten war.",
+          "quellen": [
+            {
+              "name": "t-online: CDU schickt Zieschang ins Rennen",
+              "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101564208/cdu-schickt-zieschang-ins-rennen-kandidatin-gegen-afd-mann-siegmund.html"
+            },
+            {
+              "name": "ZDFheute: Ministerpräsidentenwahl in Sachsen-Anhalt",
+              "url": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-kandidat-wahl-ministerpraesident-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Sitzungswoche: Merz in der Regierungsbefragung, Fragestunde danach",
+          "unterzeile": "Auftakt am Mittwoch um 14 Uhr",
+          "text": "Die 114. Sitzung des Bundestages beginnt am Mittwoch, 9. Dezember, um 14 Uhr mit der einstündigen Regierungsbefragung, in der Kanzler Friedrich Merz Fragen beantwortet. Danach folgt eine Fragestunde, laut Ablaufplan ab 15:10 Uhr. Am Abend sind mehrere namentliche Abstimmungen zur Organspende vorgesehen. Außerdem steht ein Grünen-Antrag zur Kunst- und Kulturfreiheit auf der Tagesordnung, der anschließend an die Ausschüsse überwiesen werden soll. Die Pflegereform taucht in den Plenarunterlagen für Mittwoch nicht auf; der Gesundheitsausschuss befasst sich laut einer Quelle am 9. Dezember erneut mit dem Gesetz.",
+          "quellen": [
+            {
+              "name": "Deutscher Bundestag: Tagesordnung KW 50",
+              "url": "https://www.bundestag.de/parlament/plenum/tagesordnungen?week=50&year=2026"
+            },
+            {
+              "name": "Deutscher Bundestag: Ablaufplan kommende Woche (PDF)",
+              "url": "https://www.bundestag.de/resource/blob/473454/Ablaufplan-kommende-Woche.pdf"
+            },
+            {
+              "name": "Pflegeneuordnungsgesetz-Radar (dco-care)",
+              "url": "https://dco-care.de/wissen/pnog-radar/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Die Woche in Berlin",
+        "punkte": [
+          "Di 8.12.: Ministerpräsidentenwahl in Sachsen-Anhalt",
+          "Mi 9.12., 14 Uhr: Regierungsbefragung mit Merz, danach Organspende-Debatte",
+          "Fr 11.12.: Pflegereform – geplanter Bundestagstermin (Quellen uneinig, teils 16.12.)",
+          "Fr 18.12.: Bundesrat"
+        ],
+        "quellen": [
+          {
+            "name": "Deutscher Bundestag: Tagesordnung",
+            "url": "https://www.bundestag.de/parlament/plenum/tagesordnungen?week=50&year=2026"
+          },
+          {
+            "name": "altenpflege.de: Pflegereform",
+            "url": "https://www.altenpflege.de/magazin/pflegepolitik-recht/pflegereform-bundestag-11-dezember-abstimmen-717"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Mercedes: Einigung mit den Beschäftigten – 37,5 statt 35 Stunden, Werke bleiben",
+          "unterzeile": "Sparpaket gilt längstens bis Ende 2031, die Gremien müssen noch zustimmen",
+          "text": "Mercedes-Benz und die Arbeitnehmerseite haben sich nach monatelangen Verhandlungen auf ein Sparpaket geeinigt, meldet die dpa. Die angedrohten Werksschließungen sind vom Tisch, die deutschen Standorte sollen erhalten bleiben. Dafür arbeiten die Beschäftigten künftig 37,5 statt 35 Stunden pro Woche ohne zusätzlichen Lohn; das tarifliche Zusatzgeld sinkt ab 2027 anteilig, der tarifliche Zusatzbetrag entfällt. Die Regelung gilt längstens bis Ende 2031, und die Einigung steht noch unter dem Vorbehalt der Zustimmung der zuständigen Gremien.\n\nMöglich macht das der neue Tarifvertrag „Investition und Beschäftigung“ (TV Invest) der Metall- und Elektroindustrie, der Abweichungen bis acht Prozent der tariflichen Entgelte erlaubt. Mercedes sagt im Gegenzug mehr als sieben Milliarden Euro Investitionen in die deutschen Werke zu. Die Lage bleibt schwierig: Im dritten Quartal sank der Pkw-Absatz auf 407.200 Fahrzeuge (minus 8 Prozent), in China sogar um 31 Prozent.",
+          "quellen": [
+            {
+              "name": "Handelsblatt/dpa: Frieden auf Zeit – Mercedes-Werke gesichert",
+              "url": "https://www.handelsblatt.com/politik/deutschland/frieden-auf-zeit-mercedes-werke-gesichert-was-das-fuer-beschaeftigte-bedeutet/100275421.html"
+            }
+          ]
+        },
+        {
+          "titel": "Strom und Gas: EnBW erhöht zum 1. Januar",
+          "unterzeile": "Strom +3,3 Prozent, Gas +8,4 Prozent in der Grundversorgung",
+          "text": "EnBW hebt zum 1. Januar 2027 die Preise in der Grund- und Ersatzversorgung an. Haushaltsstrom wird 3,3 Prozent teurer: Für einen Musterhaushalt mit 2.900 kWh sind das 3,40 Euro mehr im Monat, der Arbeitspreis liegt bei 36,70 Cent je kWh. Gas steigt um 8,4 Prozent, im Musterhaushalt (20.000 kWh) sind das 17,93 Euro mehr pro Monat. EnBW nennt höhere Abgaben, Umlagen, Steuern und Netzentgelte als Gründe, beim Gas auch höhere Beschaffungskosten. Auch andere Versorger passen an – etwa RheinEnergie beim Gas. Wenn dein Anbieter erhöht, muss er dich spätestens einen Monat vorher informieren, und du kannst zum Stichtag kündigen.",
+          "quellen": [
+            {
+              "name": "EnBW: Strompreis und Gaspreis steigen zum 1. Januar 2027",
+              "url": "https://www.enbw.com/presse/enbw-strompreis-gaspreis-anpassung-2027.html"
+            },
+            {
+              "name": "t-online: Versorger erhöhen Gaspreise",
+              "url": "https://www.t-online.de/heim-garten/aktuelles/id_101525536/gaspreise-versorger-erhoehen-kosten-ab-januar-2027.html"
+            }
+          ]
+        },
+        {
+          "titel": "BSI warnt vor Fake-Paketmails und Betrug im Weihnachtsgeschäft",
+          "unterzeile": "Angebliche Versandgebühren sind die Masche",
+          "text": "Das BSI warnt in der Vorweihnachtszeit vor Phishing-Nachrichten, die angeblich von Paketdiensten, Händlern oder Zahlungsanbietern kommen. Sie verlangen etwa Versandgebühren, eine Adressbestätigung oder neue Zahlungsdaten und führen auf täuschend echte Webseiten. Aktuell kursiert laut Verbraucherschutzforum eine Masche, bei der angeblich 3,99 Euro für eine erneute Zustellung fällig sind, um Kreditkartendaten abzugreifen. Dein Check: Sendungsstatus nie über Links in Mails oder SMS prüfen, sondern direkt in der App oder auf der Seite des Paketdienstes.",
+          "quellen": [
+            {
+              "name": "BSI: Bescherung für Cyberkriminelle?",
+              "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261202_Online-Betrug-Weihnachtsgeschaeft.html"
+            },
+            {
+              "name": "Verbraucherschutzforum: Paketgebühren von 3,99 Euro",
+              "url": "https://verbraucherschutzforum.berlin/2026-12-05/weihnachtsgeschenke-unterwegs-betrueger-wollen-mit-angeblichen-paketgebuehren-von-399-euro-kreditkartendaten-erbeuten-452197/"
+            }
+          ]
+        },
+        {
+          "titel": "„Wetten, dass..?“: 9,77 Millionen schauten das Kaulitz-Comeback",
+          "unterzeile": "ZDF lässt die Zukunft offen",
+          "text": "Das Comeback von „Wetten, dass..?“ mit Bill und Tom Kaulitz hat laut ZDF im Schnitt 9,771 Millionen Zuschauer ab drei Jahren erreicht, das entspricht 42,3 Prozent Marktanteil. In der Gruppe der 14- bis 49-Jährigen waren es 63,9 Prozent. Zum Vergleich: Die letzte Ausgabe mit Thomas Gottschalk im November 2023 hatte rund 12,13 Millionen Zuschauer. Ob und wie es weitergeht, will das ZDF „zu gegebener Zeit“ mitteilen. Bill Kaulitz sagte laut dpa, es sei ihr einziges Mal gewesen; das hat das ZDF nicht bestätigt.",
+          "quellen": [
+            {
+              "name": "netz-trends: Wetten, dass..? Quote und Zukunft",
+              "url": "https://www.netz-trends.de/wetten-dass-quote-zukunft-dezember-2026/"
+            },
+            {
+              "name": "WZ: ZDF lässt Zukunft von „Wetten, dass..?“ offen",
+              "url": "https://www.wz.de/panorama/zdf-laesst-sich-zukunft-von-wetten-dass-offen_aid-159547619"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Pflegereform: Der Fahrplan bis zum Bundesrat und was noch offen ist",
+          "unterzeile": "Abstimmung geplant, Details der Nachbesserung nicht in Gesetzestext gegossen",
+          "text": "Das Pflegeneuordnungsgesetz ist noch nicht beschlossen. Mehrere Quellen nennen den 11. Dezember für die Abstimmung im Bundestag und den 18. Dezember für den Bundesrat; andere sprechen vom 16. Dezember. Der Gesundheitsausschuss hatte am 25. November Sachverständige gehört und nach einer Quelle am 9. Dezember das Gesetz erneut auf der Tagesordnung.\n\nBeim Pflegegrad 1 ist die Lage widersprüchlich: Die Bundesregierung hatte einen Bundesrats-Vorschlag zum Erhalt bisheriger Leistungen abgelehnt, das Ärzteblatt berichtet dagegen von einer Koalitionseinigung, wonach Pflegegrad 1 samt Entlastungsbetrag für Bestandsfälle bis Ende Juni 2028 bleibt. Das ist laut Quellen ein Verhandlungsstand, kein beschlossener Text. Bestehende Pflegegrade sollen bis zur nächsten Begutachtung ohnehin erhalten bleiben. Mecklenburg-Vorpommern kündigt laut einer Quelle Widerstand im Bundesrat an. Bis zu einer wirksamen Änderung gelten die bisherigen Ansprüche weiter.",
+          "quellen": [
+            {
+              "name": "altenpflege.de: Bundestag soll am 11. Dezember abstimmen",
+              "url": "https://www.altenpflege.de/magazin/pflegepolitik-recht/pflegereform-bundestag-11-dezember-abstimmen-717"
+            },
+            {
+              "name": "Deutsches Ärzteblatt: Koalition einigt sich auf Nachbesserungen",
+              "url": "https://www.aerzteblatt.de/news/koalition-einigt-sich-auf-nachbesserungen-im-pflegegesetz-1ed7f972-acea-444b-ac99-4a3e34619fdc"
+            },
+            {
+              "name": "Pflegeneuordnungsgesetz-Radar (dco-care)",
+              "url": "https://dco-care.de/wissen/pnog-radar/"
+            },
+            {
+              "name": "buerger-geld.org: Droht im Bundesrat die Blockade?",
+              "url": "https://www.buerger-geld.org/news/pflege/pflegereform-droht-im-bundesrat-am-18-dezember-die-blockade-zu-pflegegeld-und-pflegegrad-1/"
+            }
+          ]
+        },
+        {
+          "titel": "Warum die Reform kommen soll: Milliardenloch von rund 7,6 Milliarden Euro",
+          "unterzeile": "Defizit 2027 ohne Gegenmaßnahmen",
+          "text": "Als Grund für die Reform nennen die Quellen die Finanzlage der Pflegeversicherung: Ohne Reform fehlten ihr 2027 rund acht Milliarden Euro. Der PKV-Verband rechnet mit einem Defizit von 7,6 Milliarden Euro. Dass das Geld nicht von allein zusammenkommt, bestreitet kaum jemand; strittig ist, wer die Last trägt. Die Nachbesserungen der Koalition betreffen deshalb vor allem Leistungen, die Pflegebedürftige und Angehörige direkt spüren – Entlastungsbetrag, Verhinderungspflege und Pflegegeld.",
+          "quellen": [
+            {
+              "name": "cash-online: Pflegereform 2027 – PKV-Verband warnt vor Milliardendefizit",
+              "url": "https://www.cash-online.de/a/pflegereform-2027-aktueller-stand-pkv-verband-warnt-vor-milliardendefizit-732180/"
+            },
+            {
+              "name": "nacionale: Pflegereform noch offen",
+              "url": "https://www.nacionale.com/de/articles/ist-pflegereform-beschlossen-bundestag-abstimmung-dezember-bundesrat-1-januar-2027"
+            }
+          ]
+        },
+        {
+          "titel": "Eigenanteil im Pflegeheim: Rund 3.364 Euro im ersten Jahr",
+          "unterzeile": "In NRW sind es sogar rund 3.671 Euro",
+          "text": "Pflegebedürftige im Heim zahlen im ersten Aufenthaltsjahr im Bundesschnitt rund 3.364 Euro im Monat selbst, je nach Bundesland zwischen etwa 2.891 und 3.761 Euro. Nordrhein-Westfalen liegt mit rund 3.671 Euro im oberen Bereich. Die Zahlen stammen aus Auswertungen auf Basis der vdek-Daten (Stand 1. Juli 2026); eine ältere vdek-Mitteilung nannte 3.245 Euro. Die Pflegekasse zahlt einen Leistungszuschlag auf den pflegebedingten Anteil, der mit der Aufenthaltsdauer wächst – und genau darüber wird auch bei der Reform gestritten.",
+          "quellen": [
+            {
+              "name": "pflegetor.de: Pflegeheim-Kosten 2026",
+              "url": "https://www.pflegetor.de/ratgeber/pflegeheim-kosten-eigenanteil"
+            },
+            {
+              "name": "vdek: Eigenanteile Pflegeheim (Auswertung)",
+              "url": "https://www.vdek.com/presse/pressemitteilungen/2026/eigenanteile-pflegeheim-auswertung.html"
+            }
+          ]
+        },
+        {
+          "titel": "Barmer-Pflegereport: Eigenanteil könnte bis 2035 auf knapp 4.600 Euro steigen",
+          "unterzeile": "Modellrechnung – auch mit der Reform",
+          "text": "Laut Barmer-Pflegereport steigt der Gesamteigenanteil im ersten Heimjahr bis 2035 auf knapp 4.600 Euro im Monat (Preise von 2026), selbst wenn die geplante Reform kommt. In Preisen von 2035 wären es etwa 5.300 Euro. Der einrichtungseinheitliche Eigenanteil stieg von 590 Euro (2017) auf 2.088 Euro (Mitte 2026). Haupttreiber seien gestiegene Löhne. Die Barmer hält den Entwurf für unzureichend und kritisiert, dass aus dem Ziel, Eigenanteile zu begrenzen, nur noch das Ziel geworden sei, ihren Anstieg zu bremsen. Wichtig: Das ist eine Modellrechnung, keine amtliche Statistik.",
+          "quellen": [
+            {
+              "name": "netz-trends: Barmer erwartet 2035 knapp 4.600 Euro",
+              "url": "https://www.netz-trends.de/pflegeheim-eigenanteil-barmer-pflegereport-dezember-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "Krankenstand in der Altenpflege: 32,7 Fehltage im Jahr",
+          "unterzeile": "Zehn Tage mehr als im Durchschnitt aller Berufe",
+          "text": "Nach einer TK-Auswertung (Pressemitteilung vom 11. Mai 2026) fehlten Altenpflegekräfte 2025 im Schnitt 32,7 Tage krankheitsbedingt, Pflegekräfte insgesamt 27,8 Tage – gegenüber 17,7 Tagen im Durchschnitt aller Berufstätigen. Der WIdO-Fehlzeiten-Report 2026 meldet bei AOK-Versicherten einen Anstieg der Burnout-Ausfalltage um 77 Prozent in zehn Jahren. In der Altenpflege liegen die Krankschreibungen mit 29,5 je 100 Beschäftigte deutlich über dem Bundesdurchschnitt von 17,4. Die Kassen nutzen unterschiedliche Kennzahlen, die Werte sind daher nicht direkt vergleichbar; die Zahlen hier stammen aus Fachportalen, die auf die Originalberichte verweisen.",
+          "quellen": [
+            {
+              "name": "OpenUp: Krankenstand in der Pflege",
+              "url": "https://openup.com/de/blog/krankenstand-pflege/"
+            },
+            {
+              "name": "ad-hoc-news: Burnout – Ausfalltage bei AOK-Versicherten steigen um 77 Prozent",
+              "url": "https://www.ad-hoc-news.de/wissenschaft/burnout-am-arbeitsplatz-ausfalltage-bei-aok-versicherten-steigen-um-77-prozent/70270500"
+            }
+          ]
+        },
+        {
+          "titel": "Personalbemessung: Rothgang-Studie sieht 36 Prozent Mehrbedarf",
+          "unterzeile": "Fast alles bei den Assistenzkräften",
+          "text": "Die Rothgang-Studie zur neuen Personalbemessung in der Altenpflege kam auf einen Mehrbedarf von rund 36 Prozent insgesamt. Bei Pflegefachpersonen sind es nur 3,5 Prozent, bei Assistenzkräften dagegen 69 Prozent. Umgerechnet sind das mehr als 100.000 Vollzeitäquivalente. Für die Praxis heißt das: Die Verschiebung geht weg von der reinen Fachkraftquote hin zu mehr qualifizierten Helfern im Team.",
+          "quellen": [
+            {
+              "name": "MEDWING: Neue Personalbemessung in der Altenpflege",
+              "url": "https://medwing.com/de/de/magazine/artikel/personalbemessung-altenpflege"
+            },
+            {
+              "name": "CareRockets: Personalbemessung § 113c SGB XI",
+              "url": "https://carerockets.com/de/blog/personalbemessung-pflege-2023"
+            }
+          ]
+        },
+        {
+          "titel": "Barmer: Pflegebedürftige +74,9 Prozent, Heimplätze nur +6,5 Prozent",
+          "unterzeile": "Die Versorgungslücke zwischen 2015 und 2023",
+          "text": "Zwischen 2015 und 2023 wuchs die Zahl der Pflegebedürftigen mit Pflegegrad 2 bis 5 laut Barmer-Pflegereport um 74,9 Prozent, die Zahl der vollstationären Plätze aber nur um 6,5 Prozent. 2023 bezogen 31,6 Prozent der Heimbewohner Hilfe zur Pflege. Im Reformszenario rechnet die Barmer für 2035 mit 41 Prozent. Für die Praxis bedeutet das mehr ambulante und häusliche Versorgung und steigenden Druck auf Angehörige – ein Grund, warum Entlastungsbetrag und Verhinderungspflege in der Reform so umkämpft sind.",
+          "quellen": [
+            {
+              "name": "netz-trends: Barmer-Pflegereport",
+              "url": "https://www.netz-trends.de/pflegeheim-eigenanteil-barmer-pflegereport-dezember-2026/"
+            }
+          ]
+        },
+        {
+          "titel": "Fachwissen: Wie der Leistungszuschlag im Heim funktioniert",
+          "unterzeile": "§ 43c SGB XI in vier Stufen",
+          "text": "Die Pflegekasse übernimmt im Heim einen Anteil des pflegebedingten Eigenanteils, der mit der Aufenthaltsdauer steigt: 15 Prozent im ersten Jahr, 30 Prozent ab dem 13. Monat, 50 Prozent ab dem 25. Monat und 75 Prozent ab dem 37. Monat. Unterkunft, Verpflegung und Investitionskosten bleiben davon unberührt. Nach den Beispielrechnungen der Ratgeber sinkt der Gesamteigenanteil ab dem 37. Monat auf etwa 2.111 Euro. Das ist als Orientierung gedacht – die Zahlen schwanken je nach Heim stark.",
+          "quellen": [
+            {
+              "name": "pflegetor.de: Pflegeheim-Kosten und Eigenanteil",
+              "url": "https://www.pflegetor.de/ratgeber/pflegeheim-kosten-eigenanteil"
+            },
+            {
+              "name": "pflegegeld-rechner.eu: Pflegeheim-Eigenanteil 2026",
+              "url": "https://pflegegeld-rechner.eu/pflegeheim-eigenanteil-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "Steam Machine: Ab Donnerstag in 15 Edion-Läden in Japan",
+          "unterzeile": "512 GB für 189.980 Yen, 2 TB für 249.980 Yen",
+          "text": "Valves Steam Machine geht in Japan am 10. Dezember in den stationären Handel: 15 Edion-Filialen, darunter Namba, Yokohama und Kyoto Kawaramachi, verkaufen sie und lassen Kunden vorher ausprobieren. Die Preise inklusive Steuer liegen bei 189.980 Yen für die 512-GB-Version und 249.980 Yen für das 2-TB-Modell; Bundles mit Steam Controller kosten 15.000 Yen mehr. Bis dahin war die Steam Machine in Japan nur online erhältlich; der Vertrieb läuft über KOMODO. Die 512-GB-Version ist seit dem 20. November ohne Warteliste lieferbar, das 2-TB-Modell war zuletzt teils ausverkauft.\n\nFür Europa liefern die Quellen keine neuen Preise. Valve hatte die Steam Machine im Juni 2026 gestartet.",
+          "quellen": [
+            {
+              "name": "Yomimono: Steam Machine heads to 15 Edion stores on December 10",
+              "url": "https://yomimono.id/steam-machine-heads-to-15-edion-stores-on-december-10"
+            },
+            {
+              "name": "GeekRadar: Steam Machine reaches 15 Japanese stores",
+              "url": "https://geekradar.co/article/steam-machine-japan-edion-stores-december"
+            },
+            {
+              "name": "GIGAZINE: Steam Machine released in Japan",
+              "url": "https://gigazine.net/gsc_news/en/20260623-steam-machine-released/"
+            }
+          ]
+        },
+        {
+          "titel": "Game Pass (auch PC): The Precinct am 8., Schedule I am 10. Dezember",
+          "unterzeile": "BioShock-Remaster-Termin bleibt ein Gerücht",
+          "text": "Auf Xbox Game Pass kommt am 8. Dezember The Precinct (Ultimate, Premium und PC Game Pass), am 10. Dezember folgt Schedule I für Cloud, Xbox Series X|S und PC. Schedule I war 2025 im Early Access auf Steam ein Hit mit einem Spitzenwert von 459.075 gleichzeitigen Spielern. Außerdem sollen am 9. Dezember „There Are No Ghosts at the Grand“ als Game Preview auf PC und am 8. Dezember The Grinch 2 dazukommen. Ob die BioShock-Remaster am 10. Dezember erscheinen, ist nicht bestätigt: Sie tauchten in einem Xbox-App-Leak auf und verschwanden kurzzeitig von der „Coming Soon“-Liste.",
+          "quellen": [
+            {
+              "name": "Insert Future: Game Pass in December",
+              "url": "https://insertfuture.com/en/article/game-pass-december-2026-games-first-wave"
+            },
+            {
+              "name": "Gaming Route: Schedule I Game Pass Release Date",
+              "url": "https://gamingroute.com/schedule-i-game-pass-release-date/"
+            },
+            {
+              "name": "GamePro: Xbox Game Pass im Dezember 2026",
+              "url": "https://www.gamepro.de/artikel/xbox-game-pass-dezember-2026,3463992.html"
+            }
+          ]
+        },
+        {
+          "titel": "PC-Neuerscheinungen der Woche",
+          "unterzeile": "Von The Regreening bis Mourning Tide",
+          "text": "Laut PC Gamer und Steams Upcoming-Seite erscheinen diese Woche unter anderem The Regreening und Trollheim: Gnomes (Early Access) am 7. Dezember, Don't Fret, Drunken Goddess Reflux und Guns of Eschaton am 8. Dezember, Wish Upon A Llama und Theatre of War: Rearmed am 9. Dezember, 10 Million Pixels und Stage Tour am 10. Dezember sowie Mourning Tide am 11. Dezember. Bei einzelnen Titeln widersprechen sich die Quellen, etwa bei Dragon Quest Monsters: The Withered World. Schau vor dem Kauf auf die Steam-Seite, Termine verschieben sich schnell.",
+          "quellen": [
+            {
+              "name": "PC Gamer: PC game release dates December 2026",
+              "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/"
+            },
+            {
+              "name": "Steam: Upcoming Releases",
+              "url": "https://store.steampowered.com/explore/upcoming/"
+            },
+            {
+              "name": "Steamranker: Steam Games Coming Out in December 2026",
+              "url": "https://steamranker.com/calendar/2026/december"
+            }
+          ]
+        },
+        {
+          "titel": "Path of Exile 2: Was in der Vollversion (1.0) am 11. Dezember steckt",
+          "unterzeile": "Free-to-play auf PC, PS5 und Xbox",
+          "text": "Am 11. Dezember (Pacific Time) erscheint Path of Exile 2 in der Version 1.0 und wird dann komplett free-to-play. Plattformen sind PC (eigener Client, Steam, Epic Games Store), PS5 und Xbox Series X|S, Mac-Unterstützung wurde ebenfalls angekündigt. Mit 1.0 kommen laut Berichten die Akte 5 und 6 mit 24 neuen Gebieten dazu. Die Quellen sind sich uneins, ob das Datum im August oder auf der ExileCon am 6. November angekündigt wurde; der Termin selbst ist aber übereinstimmend der 11. Dezember.",
+          "quellen": [
+            {
+              "name": "GameNGuide: Path of Exile 2 1.0 Release Date",
+              "url": "https://www.gamenguide.com/articles/108875/20260826/path-exile-2-10-release-date-set-december-2026-pc-consoles.htm"
+            },
+            {
+              "name": "Newsy Today: Path of Exile 2 launches 1.0 free-to-play",
+              "url": "https://www.newsy-today.com/path-of-exile-2-launches-1-0-free-to-play-dec-11/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "8.12.: The Precinct im Game Pass",
+          "10.12.: Steam Machine bei Edion (Japan), Schedule I im Game Pass",
+          "10./11.12.: The Game Awards (Nacht auf Freitag in Deutschland)",
+          "11.12.: Path of Exile 2 1.0",
+          "17.12.–4.1.: Steam Winter Sale"
+        ],
+        "quellen": [
+          {
+            "name": "GameSpot: Steam Winter Sale Dates",
+            "url": "https://www.gamespot.com/articles/when-is-the-next-steam-sale-date/1100-6532422/"
+          },
+          {
+            "name": "GamePro: Game Awards 2026",
+            "url": "https://www.gamepro.de/artikel/game-awards-2026-nominierungen-gta-6-und-co,3463203.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Mouse Work erscheint heute: Mini-Spiele mit der Joy-Con-Maus",
+          "unterzeile": "Test fällt überwiegend positiv aus, ein Kritiker sieht Grenzen",
+          "text": "Mouse Work (Nitrome/PM Studios) erscheint heute für die Switch 2 und setzt komplett auf die Maussteuerung der Joy-Con. Niche Gamer lobt die starke Nutzung der Mausfunktion mit herausfordernden, aber zugänglichen Mini-Spielen. Indie Games Plus beschreibt eine Kampagne mit Zwischensequenzen, verschiedenen Jobs und Boss-Kämpfen, wobei im Koop Teamwork gegen die Timer nötig ist. Etwas kritischer ist News Minimalist: Manche Mini-Spiele verlangten körperlich kaum machbare Bewegungen, was die Grenzen des Steuerungskonzepts zeige.",
+          "quellen": [
+            {
+              "name": "Nintendo Life: Mouse Work arrives this December",
+              "url": "https://www.nintendolife.com/news/2026/11/mouse-work-the-switch-2-game-using-joy-con-mouse-controls-is-finally-releasing"
+            },
+            {
+              "name": "Niche Gamer: Mouse Work Review",
+              "url": "https://nichegamer.com/reviews/mouse-work-review/"
+            },
+            {
+              "name": "Indie Games Plus: Mouse Work Preview",
+              "url": "https://indiegamesplus.com/mouse-work-preview/"
+            }
+          ]
+        },
+        {
+          "titel": "Riders Republic und Professor Layton am 9. Dezember",
+          "unterzeile": "Zwei Termine, ein Datums-Widerspruch",
+          "text": "Laut Nintendos Dezember-Liste erscheinen am 9. Dezember Riders Republic Premium Edition (Switch 2) sowie Professor Layton und die Neue Welt des Dampfes (Switch 2 und Switch). Bei Layton nennen andere Seiten den 10. Dezember; das Spiel soll auch für PS5 und PC erscheinen. Schon seit dem 4. Dezember läuft Monster Hunter Wilds auf der Switch 2, seit dem 3. Dezember Xenoblade Chronicles 3 als Switch-2-Edition, Rayman Legends Retold und Dragon Quest Monsters: Die welkende Welt.",
+          "quellen": [
+            {
+              "name": "Nintendo: Diese Spiele erscheinen im Dezember 2026",
+              "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Diese-Spiele-erscheinen-im-Dezember-2026--3255475.html"
+            },
+            {
+              "name": "Gamereactor: Switch-Lineup Dezember 2026",
+              "url": "https://www.gamereactor.de/nintendo-terminiert-die-switch-lineup-termine-fuer-dezember-2026-monster/"
+            }
+          ]
+        },
+        {
+          "titel": "Switch 2: 26,35 Millionen Einheiten bis Ende September",
+          "unterzeile": "Plus 2,67 Millionen im letzten Quartal",
+          "text": "Nach Nintendos Quartalsbericht zum 30. September 2026 liegt der kumulierte Absatz der Switch 2 bei 26,35 Millionen Einheiten, ein Plus von 2,67 Millionen gegenüber dem Vorquartal. Damit hat sie laut Maniac die Lebensverkäufe der ursprünglichen Xbox überholt. Dritte Schätzungen wie VGChartz sehen die Switch 2 im Jahr 2026 bei 8,69 Millionen verkauften Einheiten, die PS5 bei 6,59 Millionen; das sind aber Schätzungen und keine offiziellen Zahlen. Eine andere Quelle nennt für Ende Juni 23,86 Millionen, was leicht abweicht.",
+          "quellen": [
+            {
+              "name": "Maniac.de: Switch & Switch 2 Verkaufszahlen",
+              "url": "https://www.maniac.de/news/switch-switch-2-aktuelle-verkaufszahlen-von-hard-software/"
+            },
+            {
+              "name": "VGChartz: PS5 outsells Switch 2, September 2026",
+              "url": "https://www.vgchartz.com/article/469440/ps5-outsells-switch-2-worldwide-hardware-estimates-for-september-2026/"
+            }
+          ]
+        },
+        {
+          "titel": "Mouse: P.I. For Hire auf der Switch 2: Wertungen zwischen 7,5 und 9 von 10",
+          "unterzeile": "Nicht zu verwechseln mit Mouse Work",
+          "text": "Der Ego-Shooter Mouse: P.I. For Hire ist ein anderes Spiel als Mouse Work. Nintendo Life vergibt 9 von 10 Punkten, bemängelt aber, dass sich der Titel mit der Zeit abnutze, weil viel geschossen und kaum ermittelt werde. Nintendo World Report gibt 7,5 und verzeichnet Ruckler im Performance-Modus. Auf Metacritic liegt der Kritikerschnitt bei 75; ein Tester nennt dauernde Framerate-Einbrüche.",
+          "quellen": [
+            {
+              "name": "Nintendo Life: Review Mouse: P.I. For Hire",
+              "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/mouse-p-i-for-hire"
+            },
+            {
+              "name": "Metacritic: Mouse: P.I. For Hire (Switch 2)",
+              "url": "https://www.metacritic.com/game/mouse-pi-for-hire/critic-reviews/?platform=nintendo-switch-2"
+            },
+            {
+              "name": "Nintendo World Report: Review",
+              "url": "http://www.nintendoworldreport.com/review/75403/mouse-pi-for-hire-switch-2-review"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Neue Spiele der Woche",
+        "punkte": [
+          "7.12.: Mouse Work (Switch 2)",
+          "8.12.: The Precinct (Game Pass, u. a. Xbox, PC)",
+          "9.12.: Riders Republic Premium Edition, Professor Layton und die Neue Welt des Dampfes (laut Nintendo; teils 10.12. genannt)",
+          "10.12.: Schedule I (Game Pass, Xbox/PC)"
+        ],
+        "quellen": [
+          {
+            "name": "Nintendo: Dezember-Releases",
+            "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Diese-Spiele-erscheinen-im-Dezember-2026--3255475.html"
+          },
+          {
+            "name": "Insert Future: Game Pass Dezember",
+            "url": "https://insertfuture.com/en/article/game-pass-december-2026-games-first-wave"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "Zimbra: Neun Lücken veröffentlicht, fünf ohne Patch",
+          "unterzeile": "Auch ein Backdoor-Effekt über Delegation",
+          "text": "Rapid7 hat neun Schwachstellen in der Mailsoftware Zimbra veröffentlicht, fünf davon sind laut Berichten ohne Patch. Dazu zählen eine gespeicherte XSS-Lücke (CVE-2026-93648, CVSS 9.3) und eine Umgehung der Rechteprüfung (CVE-2026-137843, CVSS 8.1). Mit der zweiten behalten Angreifer den Postfachzugriff selbst nach einem Passwortwechsel. Zimbra 10.1.22 korrigiert nach den Quellen nur fünf Fehler im mitgelieferten NGINX-Proxy. Angriffe auf die neuen Lücken sind bisher nicht bestätigt; eine ältere SNMP-Lücke wurde im Spätsommer aktiv ausgenutzt. Wenn du Zimbra betreibst: Hinweise des Herstellers beobachten und Zugänge einschränken.",
+          "quellen": [
+            {
+              "name": "heise security: Alerts",
+              "url": "https://www.heise.de/security/Alerts"
+            },
+            {
+              "name": "S-EDV: Zimbra – Neun Lücken offengelegt, fünf ohne Patch",
+              "url": "https://s-edv.com/news/zimbra-rapid7-neun-luecken-loginas-cve-2026-137843-ohne-patch"
+            },
+            {
+              "name": "Brandefense: Zimbra December 2026 Vulnerabilities",
+              "url": "https://brandefense.io/security-news/zimbra-december-2026-vulnerabilities/"
+            }
+          ]
+        },
+        {
+          "titel": "Microsoft-Patchday morgen: Windows-11-Updates gegen 19 Uhr",
+          "unterzeile": "Anzahl der Lücken noch offen",
+          "text": "Der reguläre Dezember-Patchday von Microsoft ist am Dienstag, 8. Dezember. Die Windows-11-Updates werden nach dem üblichen Zeitplan gegen 19 Uhr deutscher Zeit erwartet. Wie viele Sicherheitslücken geschlossen werden, steht laut ghacks noch nicht fest. Plane den Neustart also lieber für den Abend oder den Mittwoch ein.",
+          "quellen": [
+            {
+              "name": "ghacks: Windows 11 Dezember-Update 2026 – Patchday am 8.12.",
+              "url": "https://www.ghacks.net/de/2026/12/06/windows-11-dezember-update-2026-patchday/"
+            },
+            {
+              "name": "h5m: Microsoft Patchday Termine",
+              "url": "https://h5m.de/microsoft-patchday"
+            }
+          ]
+        },
+        {
+          "titel": "WordPress, Typo3, Cacti: Mehrere Lücken werden bereits angegriffen",
+          "unterzeile": "Die heise-Alerts der letzten Tage",
+          "text": "Laut heise security werden aktuell mehrere Schwachstellen ausgenutzt. Das WordPress-Plugin WP Rocket hat eine kritische Lücke, über die Code eingeschleust werden kann (2. Dezember). Bei Cacti wird eine Lücke namens „4HTTP2ROOT“ angegriffen (1. Dezember), ebenso Typo3 und Rejetto HFS. Außerdem gibt es Angriffe auf Acronis Backup for cPanel/WHM und Plesk (4. Dezember). Ein manipulierter USB-Stick kann unter Linux Root-Rechte verschaffen („USB2SHELL“, 2. Dezember). Wireshark 4.6.10 schließt dutzende Sicherheitsprobleme.",
+          "quellen": [
+            {
+              "name": "heise security: Alerts",
+              "url": "https://www.heise.de/security/Alerts"
+            }
+          ]
+        },
+        {
+          "titel": "Raspberry Pi OS: Täglich frische Downloads für mehr Sicherheit",
+          "unterzeile": "Kleine Nachricht, große Wirkung",
+          "text": "Das Raspberry-Pi-Projekt stellt laut heise Alerts das Betriebssystem jetzt täglich neu zum Download bereit – laut heise-Alerts „für bessere Sicherheit“. Es ist keine Sicherheitsmeldung zu einer Lücke, sondern eine Änderung im Bereitstellungsprozess. Mehr als diese Zeile liefert die Quelle nicht; Details musst du im heise-Beitrag nachlesen.",
+          "quellen": [
+            {
+              "name": "heise security: Alerts (Eintrag vom 30. November)",
+              "url": "https://www.heise.de/security/Alerts"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Patchday vorbereiten",
+    "text": "Morgen Abend kommen die Windows-Updates. Speichere offene Arbeit, plane den Neustart nicht mitten in eine Zockersession – und prüfe nach dem Update, ob dein Backup noch läuft. Bei Mails von Paketdiensten gilt weiter: nie auf den Link klicken, Sendungsnummer direkt auf der Seite des Dienstes eingeben."
+  }
+}
