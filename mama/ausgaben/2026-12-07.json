@@ -1,0 +1,626 @@
+{
+  "gruss": "Guten Morgen, liebe Mama! Es ist Montag, der 7. Dezember. Draußen wird es winterlich. Mach dir einen warmen Tee und lies in Ruhe, was heute wichtig ist.",
+  "aufmacher": {
+    "rubrik": "Deutschland",
+    "titel": "Morgen wählt Sachsen-Anhalt einen neuen Regierungschef",
+    "unterzeile": "Im Landtag in Magdeburg könnte es mehrere Wahlgänge geben",
+    "text": "Morgen, am Dienstag, 8. Dezember, wählt der Landtag von Sachsen-Anhalt in Magdeburg den neuen Ministerpräsidenten. Das ist der Chef der Landesregierung. Die Sitzung beginnt um 9.30 Uhr.\n\nDie Wahl ist spannend, denn keine Gruppe im Landtag hat von allein genug Stimmen. Für den Sieg braucht man 42 von 83 Stimmen. Die AfD hat 39 Sitze. CDU, Grüne, Linke und SPD zusammen haben auch 39. Das BSW hat 5. Genannt werden die Kandidaten Ulrich Siegmund (AfD), Eva von Angern (Linke) und Petra Grimm-Benne (SPD).\n\nKlappt es morgen nicht, gibt es spätestens bis zum 15. Dezember einen zweiten Wahlgang. Bis dahin bleibt die jetzige Regierung unter Sven Schulze von der CDU im Amt. Mehr dazu auf Seite 4.",
+    "quellen": [
+      {
+        "name": "ZDFheute: Wie die Wahl des Ministerpräsidenten abläuft",
+        "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html"
+      },
+      {
+        "name": "Landtag Sachsen-Anhalt",
+        "url": "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Neue Rettungswache für den Süden geplant",
+          "unterzeile": "Die Stadt will ein Grundstück an der Solinger Straße kaufen",
+          "text": "Die Stadt Mülheim möchte im Süden eine neue Rettungswache bauen. Dafür soll sie ein Grundstück an der Solinger Straße kaufen. Es ist etwa 6.500 Quadratmeter groß. Heute steht dort ein Discounter.\n\nAuf dem Platz sollen die Rettungswache, ein Haus für die dritte Einheit der Freiwilligen Feuerwehr und ein Lager für den Bevölkerungsschutz entstehen. Der Stadtrat soll am 17. Dezember darüber sprechen.\n\nEin dritter Standort wird schon lange gebraucht. Seit 2018 arbeitet der Rettungsdienst im Süden nur mit einer Übergangslösung in Saarn. Ein früher geplanter Platz an der Mintarder Straße fiel weg. Er liegt seit der Flut im Juli 2021 in einem Hochwassergebiet.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Der Tag bei uns am 4. Dezember",
+              "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-4-dezember-2824178"
+            }
+          ]
+        },
+        {
+          "titel": "Pestalozzi-Schule gewinnt den Umweltpreis",
+          "unterzeile": "Schulgarten und „Grünes Klassenzimmer“ überzeugen",
+          "text": "Die Pestalozzi-Schule hat in diesem Jahr den TUK-Award des Wasserversorgers RWW gewonnen. Der Preis geht an Projekte zu Trinkwasser, Umwelt und Klima. Die Schule hat einen Schulgarten, ein „Grünes Klassenzimmer“ im Freien, Wildbienen-Projekte und eine Wasserschule. Den zweiten Platz holte der Sportverein TBD Speldorf. Zwei dritte Plätze gingen an den Verein DJK Tura 05 Dümpten und die Willy-Brandt-Schule. Insgesamt gab es 2.750 Euro Preisgeld.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Pestalozzi-Schule gewinnt RWW-Umweltpreis",
+              "url": "https://www.radiomuelheim.de/artikel/pestalozzi-schule-gewinnt-rww-umweltpreis-2824116"
+            }
+          ]
+        },
+        {
+          "titel": "Goldene Ehrennadel für Gunter Zimmermeyer",
+          "unterzeile": "Er sorgt seit vielen Jahren für mehr Sicherheit im Straßenverkehr",
+          "text": "Gunter Zimmermeyer ist der Vorsitzende der Mülheimer Verkehrswacht. Er hat jetzt die Goldene Ehrennadel der Deutschen Verkehrswacht bekommen. Das ist die höchste Auszeichnung des Verbandes. Überreicht wurde sie bei der Mitgliederversammlung am 20. November. Zimmermeyer hat die Mülheimer Verkehrswacht im Jahr 2010 wieder zum Leben erweckt. Lange Zeit war er auch stellvertretender Präsident des bundesweiten Verbandes.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Der Tag bei uns am 4. Dezember",
+              "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-4-dezember-2824178"
+            }
+          ]
+        },
+        {
+          "titel": "Streit um alte Häuser an der Lerchenstraße",
+          "unterzeile": "Eine Initiative möchte, dass die Häuser erst geprüft werden",
+          "text": "Eine Bürgerinitiative wehrt sich gegen Abrisspläne an der Lerchenstraße und der Boverstraße. Sie bittet die Stadt, zuerst ernsthaft zu prüfen, ob man die Häuser sanieren kann. Erst danach solle über einen Abriss entschieden werden. Wie es weitergeht, ist noch offen.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Lokalnachrichten",
+              "url": "https://www.radiomuelheim.de/"
+            }
+          ]
+        },
+        {
+          "titel": "Walkmühlenstraße bleibt länger gesperrt",
+          "unterzeile": "Regen und Frost bremsen die Bauarbeiter",
+          "text": "Auf der Walkmühlenstraße wird die Straßendecke ausgebessert. Die Arbeiten zwischen der Brücke B1 und der Essener Straße dauern länger als geplant. Der Grund sind Regen und Frost. Die Stadt hatte Anfang Dezember als Ende genannt, genau den 5. Dezember. Ob die Straße schon wieder frei ist, steht in der Meldung nicht. Plane im Zweifel einen Umweg ein.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Der Altstadt-Adventsmarkt: Noch bis Sonntag, 13. Dezember",
+          "unterzeile": "Holzhäuschen, Glühwein und Geschenke für Kinder",
+          "text": "Der Adventsmarkt in der Altstadt hat noch eine gute Woche geöffnet. Du findest dort handgemachte Waren in kleinen Holzhäuschen, dazu Glühwein und Leckereien. Montags ist geschlossen.\n\nDienstags bis donnerstags ist von 16 bis 20 Uhr offen, freitags von 16 bis 21 Uhr. Samstags kannst du von 14 bis 21 Uhr kommen und sonntags von 14 bis 20 Uhr. Am letzten Tag, dem 13. Dezember, schließt der Markt schon um 19 Uhr.\n\nFür Kinder gibt es etwas Besonderes. Der Nikolaus und die Weihnachtsengel verschenken Kuscheltiere. Wochentags ab 16 Uhr, am Wochenende ab 14 Uhr.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Mülheimer Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            }
+          ]
+        },
+        {
+          "titel": "Der Weihnachtstreff am Forum läuft bis zum 23. Dezember",
+          "unterzeile": "Jeden Tag von 11 bis 20 Uhr",
+          "text": "Der Weihnachtstreff steht auf dem Kurt-Schumacher-Platz vor dem Forum. Er ist noch bis zum 23. Dezember offen, jeden Tag von 11 bis 20 Uhr. Es gibt Glühwein, Kakao, Reibekuchen, Bratwurst, Crêpes und gebrannte Mandeln. Dazu kommen ein großer Weihnachtsbaum und ein Kinderkarussell. Veranstalter ist das Mülheimer Stadtmarketing.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Mülheimer Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            }
+          ]
+        },
+        {
+          "titel": "Schlossweihnacht in Broich: Noch zwei Wochenenden",
+          "unterzeile": "Mittelalter-Markt mit Spielleuten und Krippenspiel",
+          "text": "Die Broicher Schlossweihnacht gibt es noch am 12. und 13. sowie am 19. und 20. Dezember. Sie findet auf Schloß Broich und im MüGa-Park statt. Samstags ist von 13 bis 22 Uhr geöffnet, sonntags von 11 bis 20 Uhr.\n\nEs ist ein Markt wie im Mittelalter, mit Feuer, Backwaren und Geräuchertem. Spielleute und Gaukler unterhalten die Gäste. Mehrmals am Tag werden Szenen der Weihnachtsgeschichte gespielt. Laut Radio Mülheim kostet der Eintritt für Erwachsene 10 Euro, für Kinder 6 Euro. Eine Familienkarte kostet 29 Euro.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Mülheimer Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            },
+            {
+              "name": "Radio Mülheim: Der Tag bei uns am 4. Dezember",
+              "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-4-dezember-2824178"
+            }
+          ]
+        },
+        {
+          "titel": "Das Stadtmagazin KULT für Dezember",
+          "unterzeile": "Lesestoff zum Anschauen im Internet",
+          "text": "Das Online-Stadtmagazin „KULT“ der Stadt Mülheim ist für den Dezember neu erschienen. Du kannst es im Internet lesen. Ein Blick hinein lohnt sich, wenn du Ideen für die Adventszeit suchst.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Heute bis Freitag, 11. Dezember: Wanderausstellung des Bundestages im Historischen Rathaus (Wandelhalle)",
+          "Bis So 13. Dezember: Altstadt-Adventsmarkt (Mo geschlossen)",
+          "Sa 12. und So 13. Dezember: Broicher Schlossweihnacht",
+          "Bis Mi 23. Dezember: Weihnachtstreff am Forum, täglich 11 bis 20 Uhr",
+          "Do 17. Dezember: Der Stadtrat berät über die neue Rettungswache"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Aktuelle Meldungen",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+          },
+          {
+            "name": "Radio Mülheim: Der Tag bei uns am 4. Dezember",
+            "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-4-dezember-2824178"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Sachsen-Anhalt: Wie die Wahl morgen ablaufen kann",
+          "unterzeile": "Es kann mehrere Wahlgänge geben",
+          "text": "Morgen, am Dienstag, 8. Dezember, wählt der Landtag in Magdeburg den neuen Regierungschef von Sachsen-Anhalt. Um 9.30 Uhr beginnt die Sitzung. Ursprünglich war der 15. Dezember geplant. Die AfD wollte den früheren Termin.\n\nAls Kandidaten sind bisher Ulrich Siegmund von der AfD, Eva von Angern von der Linken und Petra Grimm-Benne von der SPD genannt. Die Wahl ist geheim. Im ersten und zweiten Wahlgang braucht man 42 von 83 Stimmen. Die AfD hat 39 Sitze. CDU, Grüne, Linke und SPD zusammen haben ebenfalls 39. Das BSW hat 5 Sitze.\n\nKlappt es im ersten Wahlgang nicht, muss es spätestens bis zum 15. Dezember einen zweiten geben. Bis dahin bleibt die jetzige Regierung unter Sven Schulze von der CDU im Amt. Die CDU im Land hat nach der Landtagswahl Sepp Müller zum neuen Vorsitzenden gewählt.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Wie die Wahl des Ministerpräsidenten abläuft",
+              "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html"
+            },
+            {
+              "name": "Landtag Sachsen-Anhalt",
+              "url": "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026"
+            },
+            {
+              "name": "ZDFheute: Politik Deutschland",
+              "url": "https://www.zdfheute.de/politik/deutschland"
+            }
+          ]
+        },
+        {
+          "titel": "Wohnungen bauen: Das wollen Union und SPD ändern",
+          "unterzeile": "Neue Regeln sollen schon ab Januar gelten",
+          "text": "Die Regierungsparteien CDU/CSU und SPD haben sich bei den Bauregeln geeinigt. Neue Wohnungen sollen in ganz Deutschland Vorrang vor anderen Interessen bekommen, auch vor dem Naturschutz. Abgewogen werden muss aber weiterhin.\n\nPläne für Baugebiete sollen schneller fertig werden, in der Regel in zwei Jahren. Gemeinden sollen auch mehr Möglichkeiten gegen verfallene „Schrottimmobilien“ bekommen. Der Bundestag soll nächste Woche abstimmen, der Bundesrat möglichst am 18. Dezember. Dann könnten die Regeln am 1. Januar 2027 starten.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Baurecht und Wohnungsbau",
+              "url": "https://www.zdfheute.de/politik/deutschland/baurecht-wohnungsbau-beschleunigung-koalition-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Fühlen wir uns unsicherer, als wir sind?",
+          "unterzeile": "Zahlen und Gefühl passen nicht zusammen",
+          "text": "Viele Menschen haben mehr Angst vor Verbrechen als früher. Nach einer Umfrage von 2025 fühlt sich fast die Hälfte der Deutschen im öffentlichen Raum unsicher. Das ist doppelt so viel wie 2017.\n\nDie Zahlen sehen etwas anders aus. Alle Straftaten zusammen sind seit 2014 um gut 9 Prozent zurückgegangen. Gewalttaten haben dagegen in zehn Jahren um 17 Prozent zugenommen. Die Kriminologin Nicole Bögelein sagt: Deutschland gehört zu den sichersten Ländern der Welt. Gewaltvideos in sozialen Netzwerken können die Angst aber größer machen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Kriminalität und Sicherheitsgefühl",
+              "url": "https://www.zdfheute.de/politik/deutschland/kriminalitaet-deutschland-sicherheitsgefuehl-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Karlspreis 2027 geht an Kanadas Regierungschef",
+          "unterzeile": "Mark Carney wird in Aachen geehrt",
+          "text": "Der Internationale Karlspreis geht im nächsten Jahr an Mark Carney, den Ministerpräsidenten von Kanada. Das hat das Karlspreis-Direktorium am 5. Dezember bekannt gegeben. Der Preis wird für Verdienste um die Zusammenarbeit in Europa vergeben. Die Jury lobt, dass Carney die Partnerschaft zwischen Kanada und Europa vertieft hat. Die Preisverleihung findet in Aachen statt. Ein genaues Datum nennt die Meldung nicht.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Karlspreis für Mark Carney",
+              "url": "https://www.zdfheute.de/panorama/karlspreis-2027-mark-carney-premierminister-kanada-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "35 leuchtende Trecker für kranke Kinder",
+          "unterzeile": "Eine Spendenfahrt zur Kinder-Krebsstation in Hamburg",
+          "text": "Am Samstag, 5. Dezember, sind 35 hell geschmückte Trecker durch die Dunkelheit gefahren. Sie fuhren von Hammoor zum Universitätsklinikum Hamburg-Eppendorf. Dort gibt es eine Station für Kinder mit Krebs.\n\nDie Aktion ist eine Spendenfahrt. Sie soll den kranken Kindern Hoffnung und ganz praktische Hilfe bringen. Es gibt sie seit dem Jahr 2020.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Trecker-Spendenaktion",
+              "url": "https://www.zdfheute.de/video/panorama-hamburg-trecker-spendenaktion-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Junge Menschen helfen mehr, als man denkt",
+          "unterzeile": "Gut 27 Millionen Menschen in Deutschland engagieren sich",
+          "text": "In Deutschland helfen gut 27 Millionen Menschen ehrenamtlich. Das sagt Lilian Schwalb, die Chefin eines Netzwerks für bürgerschaftliches Engagement. Die Meinung, junge Leute wollten nicht mitmachen, nennt sie schlicht falsch. Eine Umfrage zeige: Junge Menschen sind sehr aktiv. Viele, die noch nicht dabei sind, würden gern anfangen.\n\nEhrenamt kann auch gegen Einsamkeit helfen, sagt sie. Man lernt neue Menschen kennen. Der Einstieg geht oft in der Nachbarschaft. Man darf eine Aufgabe erst ausprobieren und auch Nein sagen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Warum junge Menschen aktiver sind als ihr Ruf",
+              "url": "https://www.zdfheute.de/panorama/ehrenamt-junge-menschen-engagement-deutschland-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Krampus und Perchten in den Alpen",
+          "unterzeile": "Ein alter Brauch rund um den Nikolaustag",
+          "text": "Rund um den 6. Dezember ziehen in den Alpen Gestalten mit furchterregenden Masken durch die Dörfer. Man nennt sie Krampusse oder Perchten. Es sind Menschen, die sich verkleiden. Sie gelten als Begleiter des heiligen Nikolaus. Manche meinen, der Brauch komme von alten Winterdämonen. Er hat jedenfalls viel Tradition.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Krampus und Perchten",
+              "url": "https://www.zdfheute.de/video/panorama-krampus-perchten-alpen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Lichterfest in Lyon",
+          "unterzeile": "Ein buntes Lichtspiel leuchtet über die Stadt",
+          "text": "In Lyon in Frankreich gibt es zurzeit ein buntes Lichterfest. Ein Film zeigt ein farbiges Lichtspiel, bei dem Hügel wie große Augen aussehen. Die Bilder sind schön anzusehen, ein kleiner Gruß aus der Ferne für einen dunklen Dezembertag.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Lichterfest in Lyon",
+              "url": "https://www.zdfheute.de/video/panorama-lichterfest-frankreich-lyon-video-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Fast blind, aber noch im Cockpit",
+          "unterzeile": "Ein Fluglehrer von Sylt gibt nicht auf",
+          "text": "Jürgen Spittler ist Fluglehrer auf Sylt. Er hat ein schweres Augenleiden und sieht fast nichts mehr. Trotzdem sitzt er weiter im Cockpit. Das Video von ZDFheute erzählt seine Geschichte.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Pilot Jürgen Spittler",
+              "url": "https://www.zdfheute.de/panorama/pilot-blind-augeninfarkt-juergen-spittler-sylt-fluglehrer-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Dortmund gewinnt das Revierderby",
+          "unterzeile": "Guirassy schießt das Tor des Tages",
+          "text": "Borussia Dortmund hat das Revierderby bei Schalke 04 mit 1:0 gewonnen. Das einzige Tor schoss Serhou Guirassy in der 19. Minute. Maximilian Beier legte es vor. Dortmund war in der ersten Halbzeit klar besser, ließ aber viele Chancen aus.\n\nNach der Pause drückte Schalke. Ein Schuss von Hee-Chan Hwang landete am Pfosten. Torwart Gregor Kobel hielt mehrere Bälle. Dortmund bleibt Tabellenführer. Schalke steht auf dem Relegationsplatz und hat seit zehn Pflichtspielen nicht gewonnen.\n\nVor dem Spiel gab es Ärger auf der Tribüne. Nach Angaben der Polizei wurden fünf Menschen verletzt. Das ist schade für ein Fest des Fußballs.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Revierderby",
+              "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fussball-schalke-dortmund-derby-100.html"
+            },
+            {
+              "name": "ZDFheute: Sport",
+              "url": "https://www.zdfheute.de/sport"
+            }
+          ]
+        },
+        {
+          "titel": "HSV siegt bei Union Berlin",
+          "unterzeile": "Ein später Treffer entscheidet",
+          "text": "Der Hamburger SV hat bei Union Berlin 1:0 gewonnen. Das Tor fiel spät im Spiel. Für Union war es ein bitterer Tag. Es war das erste Spiel mit dem neuen Trainer Jess Thorup.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Union Berlin gegen HSV",
+              "url": "https://www.zdfheute.de/sport/fussball-bundesliga/video/union-berlin-hamburger-sv-saison-2026-27-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Frankfurt dreht das Spiel gegen Bremen",
+          "unterzeile": "Ein Topspiel mit gutem Ende für die Eintracht",
+          "text": "Eintracht Frankfurt hat das Spitzenspiel gegen Werder Bremen noch gedreht. Die Frankfurter lagen zuerst zurück und gewannen am Ende. Das Ergebnis nennt die Quelle in der Übersicht nicht.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Frankfurt gegen Bremen",
+              "url": "https://www.zdfheute.de/sport/fussball-bundesliga/video/eintracht-frankfurt-werder-bremen-saison-2026-27-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz gemeldet: Augsburg, Freiburg und Elversberg",
+          "unterzeile": "Weitere Spiele vom Wochenende",
+          "text": "Der FC Augsburg hat den 1. FC Köln 2:0 geschlagen. Damit setzt Augsburg seine Siegesserie fort. Freiburg und Hoffenheim trennten sich 1:1. Für Hoffenheim traf Adam Daghim zum Ausgleich. Der SV Elversberg gewann gegen den VfB Stuttgart. Die Stuttgarter machten dabei viele Fehler.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Augsburg gegen Köln",
+              "url": "https://www.zdfheute.de/sport/fussball-bundesliga/video/fc-augsburg-1-fc-koeln-saison-2026-27-100.html"
+            },
+            {
+              "name": "ZDFheute: Freiburg gegen Hoffenheim",
+              "url": "https://www.zdfheute.de/sport/fussball-bundesliga/video/sc-freiburg-tsg-hoffenheim-saison-2026-27-100.html"
+            },
+            {
+              "name": "ZDFheute: Sport",
+              "url": "https://www.zdfheute.de/sport"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Ergebnisse vom Wochenende",
+        "punkte": [
+          "Schalke 04 – Borussia Dortmund 0:1",
+          "Union Berlin – Hamburger SV 0:1",
+          "FC Augsburg – 1. FC Köln 2:0",
+          "SC Freiburg – TSG Hoffenheim 1:1",
+          "Tabellenführer: Borussia Dortmund"
+        ],
+        "quellen": [
+          {
+            "name": "ZDFheute: Revierderby",
+            "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fussball-schalke-dortmund-derby-100.html"
+          },
+          {
+            "name": "ZDFheute: Sport",
+            "url": "https://www.zdfheute.de/sport"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten",
+      "artikel": [
+        {
+          "titel": "Handball-EM: Deutsche Frauen sind schon in der Hauptrunde",
+          "unterzeile": "33:13 gegen Serbien",
+          "text": "Die deutschen Handballerinnen haben bei der Europameisterschaft auch ihr zweites Spiel gewonnen. Gegen Serbien siegten sie am Nikolaustag mit 33:13. Zur Pause stand es 19:9. Damit sind sie schon in der Hauptrunde. Auch Gruppensieger sind sie nach Berichten bereits.\n\nZum Auftakt hatte die Mannschaft von Bundestrainer Markus Gaugisch Schweden mit 29:23 besiegt. Das letzte Vorrundenspiel gegen die Slowakei steht am Dienstag an.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Deutschland gegen Serbien",
+              "url": "https://www.zdfheute.de/sport/handball-em-dhb-frauen-serbien-njinkeu-100.html"
+            },
+            {
+              "name": "Handball-Team: Deutschland gegen Serbien",
+              "url": "https://handball.nationalmannschaft.net/frauen-em-2026-deutschland-serbien/"
+            },
+            {
+              "name": "ZDFheute: Deutschland gegen Schweden",
+              "url": "https://www.zdfheute.de/sport/handball-em-schweden-deutschland-vorrunde-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Fußball: So geht es für die Nationalmannschaft zur EM 2028",
+          "unterzeile": "Die Gegner stehen fast fest",
+          "text": "Die Auslosung für die Qualifikation zur Europameisterschaft 2028 ist gemacht. Gewinnt Deutschland im März 2027 gegen Belgien, spielt es ab September 2027 gegen Wales, Georgien und Zypern. Scheidet Deutschland aus, geht es gegen die Türkei, die Slowakei, San Marino und Aserbaidschan. Die EM selbst ist vom 9. Juni bis 9. Juli 2028 in England, Wales, Schottland und Irland. Trainer Jürgen Klopp will sich direkt qualifizieren.",
+          "quellen": [
+            {
+              "name": "ZDFheute: EM-Qualifikation",
+              "url": "https://www.zdfheute.de/sport/fussball-dfb-maenner-em-qualifikation-auslosung-belfast-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Wintersport: Gute und schwere Tage",
+          "unterzeile": "Biathlon, Ski alpin und Skispringen am Wochenende",
+          "text": "Im Riesenslalom von Beaver Creek hat der Deutsche Anton Grammel wieder ein gutes Ergebnis erreicht. Beim Biathlon in Hochfilzen war das Staffelrennen der Männer sehr knapp. Die Frauen-Staffel verpasste das Podest. Die deutschen Skispringer erlebten erneut einen Rückschlag. Und die Snowboarder in China schieden früh aus.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Sport",
+              "url": "https://www.zdfheute.de/sport"
+            },
+            {
+              "name": "ZDFheute: Biathlon-Staffel Männer",
+              "url": "https://www.zdfheute.de/sport/wintersport/video/biathlon-staffel-maenner-highlights-hochfilzen-100.html"
+            },
+            {
+              "name": "ZDFheute: Riesenslalom Beaver Creek",
+              "url": "https://www.zdfheute.de/sport/wintersport/video/riesenslalom-beaver-creek-6-dezember-highlights-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Formel 1: Verstappen gewinnt das letzte Rennen",
+          "unterzeile": "Saisonfinale in Abu Dhabi",
+          "text": "Max Verstappen hat das Saisonfinale der Formel 1 in Abu Dhabi gewonnen. Damit ist die Saison 2026 zu Ende.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Sport",
+              "url": "https://www.zdfheute.de/sport"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Bill Kaulitz verliert seine Augenbrauen",
+          "unterzeile": "Eine verlorene Wette bei „Wetten, dass..?“",
+          "text": "Bei „Wetten, dass..?“ am Samstag aus Halle hat Bill Kaulitz einen Wetteinsatz verloren. Er musste sich beide Augenbrauen abrasieren. Als Gäste waren bei der Show unter anderem Dwayne Johnson, Nina Chuba und Herbert Grönemeyer angekündigt. Die Show lief ab 20.15 Uhr live.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Bill Kaulitz verliert beide Augenbrauen",
+              "url": "https://www.zdfheute.de/video/panorama-wetteinsatz-verloren-augebraue-bill-wetten-dass-video-100.html"
+            },
+            {
+              "name": "ZDFheute: Wetteinsätze bei „Wetten, dass..?“",
+              "url": "https://www.zdfheute.de/panorama/wetten-dass-wetteinsatz-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Wenn eine Wette Gutes bewirkt",
+          "unterzeile": "Ein Rückblick auf „Wetten, dass..?“",
+          "text": "1981 wettete Karlheinz Böhm gegen das Publikum. Er dachte, nicht einmal ein Drittel der Zuschauer würde für die Menschen in der Sahelzone spenden. Er behielt recht. Trotzdem kamen rund 1,2 Millionen D-Mark zusammen. Im selben Jahr gründete er „Menschen für Menschen“.\n\nAndere Wetten waren lustiger. Armin Rohde lief 2003 nur mit einer Schürze über die Bühne. Und 2022 stach eine Baggerfahrerin sechs rohe Eier mit der Baggerschaufel an. Bully Herbig und Christoph Maria Herbst tanzten danach im roten Tutu.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Wetteinsätze bei „Wetten, dass..?“",
+              "url": "https://www.zdfheute.de/panorama/wetten-dass-wetteinsatz-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "„Let’s Dance“ feiert Weihnachten",
+          "unterzeile": "Am 18. Dezember gibt es eine Sonder-Show",
+          "text": "Am 18. Dezember läuft „Let’s Dance – Die große Weihnachtsshow“. Sechs Prominente tanzen um den Titel „Christmas Dancing Star 2026“. Wer dabei ist, steht bei Prisma.",
+          "quellen": [
+            {
+              "name": "Prisma: Let’s Dance mit Weihnachtsausgabe",
+              "url": "https://www.prisma.de/news/tv/Lets-Dance-mit-Weihnachtsausgabe-Diese-Promis-sind-dabei,58534531"
+            }
+          ]
+        },
+        {
+          "titel": "Joko und Klaas gegen ihren eigenen Sender",
+          "unterzeile": "Weihnachtsshow am 23. Dezember",
+          "text": "Am 23. Dezember um 20.15 Uhr treten Joko und Klaas in einer Weihnachtsshow gegen ProSieben an. Das ist ihr eigener Haussender. Die Sendung heißt „Joko & Klaas gegen ProSieben – Die Weihnachtsshow“.",
+          "quellen": [
+            {
+              "name": "Freenet: Diese TV-Shows feiern 2026 Weihnachten",
+              "url": "https://mail.freenet.de/unterhaltung/tv/diese-beliebten-tv-shows-feiern-2026-weihnachten-40522408.html"
+            },
+            {
+              "name": "Prisma: Let’s Dance mit Weihnachtsausgabe",
+              "url": "https://www.prisma.de/news/tv/Lets-Dance-mit-Weihnachtsausgabe-Diese-Promis-sind-dabei,58534531"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "Die Weihnachtskarte von Charles und Camilla",
+          "unterzeile": "Das Königspaar lächelt aus dem Buckingham-Palast",
+          "text": "König Charles III. und Königin Camilla haben ihre Weihnachtskarte für 2026 veröffentlicht. Das Foto entstand im Buckingham-Palast in London. Auf der Karte steht der Wunsch für ein frohes Weihnachtsfest und ein glückliches neues Jahr.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Promi-News",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+            },
+            {
+              "name": "ZDFheute: Neues aus der Welt der Stars",
+              "url": "https://www.zdfheute.de/panorama/stars-promi-news-bilder-aktuell-dezember-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Jennifer Hudson singt beim Papst",
+          "unterzeile": "Ein Treffen im Vatikan",
+          "text": "Die Sängerin Jennifer Hudson hat Papst Leo XIV. im Vatikan getroffen. Das Foto der beiden stammt vom 5. Dezember. Laut Bildunterschrift sang sie für den Papst.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Neues aus der Welt der Stars",
+              "url": "https://www.zdfheute.de/panorama/stars-promi-news-bilder-aktuell-dezember-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Timothée Chalamet beim Fußball in Berlin",
+          "unterzeile": "Ein Hollywoodstar schaut zu",
+          "text": "Der Schauspieler Timothée Chalamet war in Berlin bei einem Fußballspiel der sechsten Liga. Auf einem Foto macht er mit seinem Handy ein Bild vom Spielfeld. Ein Datum nennt die Bildunterschrift nicht.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Neues aus der Welt der Stars",
+              "url": "https://www.zdfheute.de/panorama/stars-promi-news-bilder-aktuell-dezember-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Bob-Ross-Bild wird in München versteigert",
+          "unterzeile": "Das Gemälde heißt „Mountain Splendor“",
+          "text": "Der berühmte Fernsehmaler Bob Ross hat viele Landschaften gemalt. Eines davon, „Mountain Splendor“, wurde in München versteigert. Das Auktionshaus Ketterer Kunst hat es gezeigt. Den Preis nennt die Quelle nicht.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Neues aus der Welt der Stars",
+              "url": "https://www.zdfheute.de/panorama/stars-promi-news-bilder-aktuell-dezember-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Alicia Keys bei der Super Bowl 2027",
+          "unterzeile": "Die Sängerin tritt auf",
+          "text": "Die Sängerin Alicia Keys soll bei der Super Bowl 2027 auftreten. Das meldete ZDFheute am 2. Dezember. Die Super Bowl ist das große Endspiel im amerikanischen Football.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Promi-News",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend (Montag)",
+        "punkte": [
+          "20.15 Uhr, Pro7: „Mission: Impossible – Fallout“ (Actionfilm, bis etwa 23.10 Uhr)",
+          "20.15 Uhr, Arte: „Wahl der Waffen“ (Krimi von 1981)",
+          "20.15 Uhr, Kabel eins: „Die Mumie“",
+          "Bitte vorher im Programm prüfen. Die Angaben können abweichen."
+        ],
+        "quellen": [
+          {
+            "name": "TV Movie: Fernsehprogramm",
+            "url": "https://www.tvmovie.de/tv/fernsehprogramm-morgen"
+          },
+          {
+            "name": "Kino-Zeit: TV-Tipps für Montag, 07.12.2026",
+            "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-montag-den-07-12-2026"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Adventskranz und Kerzen: So bleibt es sicher",
+          "unterzeile": "Tipps der Feuerwehr",
+          "text": "In der Adventszeit brennen wieder viele Kerzen. Die Feuerwehren geben dazu ein paar einfache Tipps. Stelle den Adventskranz auf eine Unterlage, die nicht brennt. Lösche alle Kerzen, wenn du den Raum verlässt. Wechsle Kerzen aus, bevor sie ganz heruntergebrannt sind.\n\nTannengrün wird mit der Zeit trocken und brennt dann leicht. Zünde auf einem trockenen Kranz keine Kerzen mehr an. Den Weihnachtsbaum stellst du am besten weit weg von Heizung, Vorhängen und Möbeln. Die Feuerwehr Lünen nennt mindestens 50 Zentimeter. Halte einen Eimer Wasser oder einen Feuerlöscher bereit. Im Notfall wählst du die 112.",
+          "quellen": [
+            {
+              "name": "Feuerwehr Lünen: Sichere Weihnachten",
+              "url": "https://www.luenen.de/de/aktuelles/meldungen/2026-12-02_sichere-weihnachten-tipps-der-feuerwehr.php"
+            },
+            {
+              "name": "Feuerwehr Heidelberg: Brandgefahren in der Adventszeit",
+              "url": "https://www.heidelberg.de/Feuerwehr/feuerwehr/Aktuelles/04_12_2026+brandgefahren+in+der+adventszeit.html"
+            },
+            {
+              "name": "Feuerwehr Gilching: 10 Tipps für eine sichere Adventszeit",
+              "url": "https://www.feuerwehr-gilching.de/2026/12/10-tipps-fuer-eine-sichere-adventszeit/"
+            }
+          ]
+        },
+        {
+          "titel": "Richtig heizen und lüften",
+          "unterzeile": "Rat der Verbraucherzentrale",
+          "text": "Wenn du die Heizung ein Grad herunterdrehst, sparst du etwa 6 Prozent Heizenergie. Die Verbraucherzentrale nennt etwa 20 Grad fürs Wohnzimmer und 18 Grad fürs Schlafzimmer. In selten genutzten Räumen sind 16 Grad genug. Kälter sollte es nicht werden, sonst kann Schimmel entstehen.\n\nLüfte lieber kurz und kräftig als mit gekipptem Fenster. Im Winter reichen drei bis fünf Minuten mit ganz offenem Fenster. Lass die Heizkörper frei, damit die Wärme in den Raum kommt.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: 10 einfache Tipps zum Heizkosten sparen",
+              "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
+            },
+            {
+              "name": "Verbraucherzentrale: Richtiges Heizen und Lüften",
+              "url": "https://www.verbraucherzentrale.de/energiebildung-fuer-ukrainerinnen/heizen-lueften-schimmel"
+            },
+            {
+              "name": "Heizsparer: Richtig heizen und lüften",
+              "url": "https://www.heizsparer.de/spartipps/heizkosten/richtig-heizen-und-lueften"
+            }
+          ]
+        },
+        {
+          "titel": "Erkältung oder Grippe? So erkennst du den Unterschied",
+          "unterzeile": "Eine Erklärung einer Apothekerin",
+          "text": "Eine Erkältung kommt langsam und wird nach und nach schlimmer. Der Alltag geht meist noch. Eine echte Grippe beginnt oft plötzlich. Das Fieber steigt schnell, dazu kommen starke Kopf- und Gliederschmerzen und große Müdigkeit. Dann fällt schon das Aufstehen schwer.\n\nGegen Grippe gibt es Medikamente vom Arzt. Sie wirken am besten in den ersten 48 Stunden. Ältere Menschen und Menschen mit Vorerkrankungen sollten sich deshalb früh melden. Auch bei hohem Fieber, Atemnot oder Schmerzen in der Brust gehst du zum Arzt. Die Angaben stammen von der Apothekerin Regine Schnitter des Versandhändlers DocMorris.",
+          "quellen": [
+            {
+              "name": "Presseportal: Erkältung oder Grippe? Diese Tipps sollte man kennen",
+              "url": "https://www.presseportal.de/pm/28577/6399133"
+            }
+          ]
+        },
+        {
+          "titel": "Sport nach einer Krankheit: Lass dir Zeit",
+          "unterzeile": "Das Herz braucht Ruhe",
+          "text": "Nach einer Erkältung mit Fieber solltest du mindestens zwei Tage ohne Fieber sein. Dann fängst du ganz leicht wieder an, zum Beispiel mit einem Spaziergang. Nach einer Grippe empfiehlt die Apothekerin etwa eine Woche Pause. Wer sich zu früh anstrengt, riskiert eine Herzmuskelentzündung. Das gilt auch, wenn du dich schon fit fühlst.",
+          "quellen": [
+            {
+              "name": "Presseportal: Erkältung oder Grippe? Diese Tipps sollte man kennen",
+              "url": "https://www.presseportal.de/pm/28577/6399133"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Plätzchen mit Paul",
+    "text": "Als Oma Hilde am Montagmorgen die Gardine aufzog, lag der erste Reif auf dem Gartenzaun. Sie lächelte und stellte den Wasserkessel auf. Heute wollte sie Plätzchen backen. Auf dem Tisch standen schon Mehl, Zucker und die alte Blechdose mit den Ausstechformen. Es gab einen Stern, ein Herz und einen kleinen Tannenbaum. Der Teig duftete nach Butter und Vanille.\n\nGegen Mittag klingelte es. Draußen stand die Nachbarsjunge Paul mit roten Wangen. „Darf ich helfen?“, fragte er. Hilde band ihm eine Schürze um, die ihm bis zu den Füßen reichte. Zusammen rollten sie den Teig aus. Paul stach die Sterne aus, und Hilde legte sie aufs Blech.\n\nEin Plätzchen wurde ein bisschen schief. Paul wollte es schon wegwerfen. „Das schmeckt am besten“, sagte Hilde und teilte es in zwei Hälften. Sie saßen am warmen Ofen und kauten still. Draußen fiel der erste zarte Schnee. Paul nahm ein Tütchen Plätzchen für seine Mama mit. Hilde schaute ihm nach, bis er an der Ecke verschwand. Dann stellte sie eine Kerze ins Fenster. Es war ein stiller, guter Tag."
+  }
+}
