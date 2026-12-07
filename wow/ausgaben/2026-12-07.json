@@ -1,0 +1,560 @@
+{
+ "gruss": "Guten Morgen, Forever-Spieler! Es ist Montag, der 7. Dezember: Hotfix-Tag, Darkmoon-Faire-Start in Mulgore und noch zwei Nächte bis zu den ersten Raids.",
+ "aufmacher": {
+  "rubrik": "Raid-Start",
+  "titel": "Zwei Tage vor dem Raid-Start: Reset-Zeiten, Größen und Eingänge auf einen Blick",
+  "unterzeile": "Barrow Deeps, Hyjal Summit und Onyxia's Lair öffnen am 9. Dezember um 15 Uhr PST – wann bei uns der Wochen-Reset läuft",
+  "text": "Blizzard hat die Eckdaten der ersten drei Forever-Raids veröffentlicht: Barrow Deeps (10 Spieler, 8 Bosse), Hyjal Summit (20 Spieler, 13 Bosse) und Onyxia's Lair (40 Spieler, ein Boss). Sie öffnen weltweit gleichzeitig am 9. Dezember um 15:00 Uhr PST für Level-60-Charaktere. Umgerechnet ist das bei uns kurz nach Mitternacht in der Nacht zu Donnerstag (23:00 UTC = 0:00 Uhr MEZ).\n\nDer wöchentliche Reset liegt laut Blizzard in Europa mittwochs um 5:00 Uhr CET, in Nordamerika dienstags um 7:00 Uhr PST. Alle Raids einer Region setzen gleichzeitig zurück. Blizzard schreibt allerdings, die Raids seien „aktuell“ mit wöchentlichem Reset geplant – eine Änderung ist also nicht ausgeschlossen.\n\nZur Beute hat Blizzard noch nichts veröffentlicht. Für Onyxia braucht jeder Raider das Drakefire Amulet im Inventar; Blizzard rät, vorab Fire Resistance aufzubauen.",
+  "quellen": [
+   {
+    "name": "Blizzard: Forever-Raids gehen am 9. Dezember live",
+    "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Der Hotfix, der das Leveln verändert hat: Mehr Health, mehr Schaden",
+     "unterzeile": "Was am 1. Dezember in einem „ganz normalen“ Dienstags-Hotfix steckte",
+     "text": "Am 1. Dezember hat Blizzard per Hotfix Stamina aufgewertet: Jeder Punkt über 20 gibt nun 15 statt 10 Health. Bandagen, Essen und Heiltränke heilen 25 Prozent mehr, Getränke stellen 25 Prozent mehr Mana wieder her.\n\nGleichzeitig machen Gegner in der Außenwelt 20 Prozent mehr Schaden, Gegner in Dungeons ab Level 50 zehn Prozent mehr. PC Gamer nennt das einen gewaltigen Umbruch für das ganze Spiel, der in einem unscheinbaren Hotfix versteckt war.\n\nDazu kamen Klassen-Fixes, etwa für Mage (Fingers of Frost, Heating Up), Priest (Mana Burn), Shaman (Windfury Totem) und Warlock (Succubus-Crit).",
+     "quellen": [
+      {
+       "name": "Timesaver: Patch Notes & Hotfixes",
+       "url": "https://timesaver.gg/guides/wow-forever/patch-notes"
+      },
+      {
+       "name": "PC Gamer: Health-Änderungen",
+       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/"
+      }
+     ]
+    },
+    {
+     "titel": "Hotfixes vom 3. Dezember: Eye for an Eye, Shank und Tribute-Buffs",
+     "unterzeile": "Kleine Fixes für Paladin, Rogue, Warlock und alle Klassen",
+     "text": "Eye for an Eye trifft jetzt den Angreifer statt dein aktuelles Ziel und löst nicht mehr bei kritischen Heal-over-Time-Heilungen aus. Sanctified Judgements füllt zusammen mit Benediction nicht mehr zu viel Mana auf. Beim Rogue wirkt Relentless Strikes nicht mehr auf jedem Rang wie 5/5, und der Shank-Cooldown wird durch Preparation zurückgesetzt. Außerdem bleiben Dire-Maul-Tribute-Buffs nicht mehr über den Tod hinaus bestehen, und der Discombobulator Ray wirft Ziele jetzt vom Mount.",
+     "quellen": [
+      {
+       "name": "Timesaver: Patch Notes & Hotfixes",
+       "url": "https://timesaver.gg/guides/wow-forever/patch-notes"
+      }
+     ]
+    },
+    {
+     "titel": "Rogue-Gifte vorübergehend Bind-on-Pickup",
+     "unterzeile": "Blizzard bessert nach, bis ein Bug behoben ist",
+     "text": "Laut einer Zusammenfassung der Hotfix-Notes vom 4. Dezember sind alle Rogue-Gifte und Blinding Powder vorübergehend Bind-on-Pickup, während Blizzard einen Bug behebt. Außerdem verhindert ein Fix, dass Elder Bloodmanes Purge in Blackmaw Hold Spieler-Buffs entfernt. Wer Gifte handeln oder verkaufen wollte, sollte das bis zur Rücknahme nicht einplanen.",
+     "quellen": [
+      {
+       "name": "Blizzard: Hotfixes 4. Dezember",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
+      },
+      {
+       "name": "Wowhead Blue Tracker (Spiegel der Hotfix-Liste)",
+       "url": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-4-2026-world-of-warcraft-blizzard-news-24315281"
+      }
+     ]
+    },
+    {
+     "titel": "Zweite Tuning-Welle heute: Noch nichts bestätigt",
+     "unterzeile": "27 Änderungen stehen auf „4. oder 7. Dezember“",
+     "text": "Nach dem Stand von Timesaver sind im Klassen-Tuning bisher nur sieben Hunter-Zeilen als live bestätigt. Weitere 27 Zeilen (Rogue 10, Paladin 6, Druid 6, Priest 2, Shaman 3) stehen auf „4. oder 7. Dezember“. Für den 7. Dezember selbst war dort noch kein Build bestätigt. Zum Redaktionsschluss lag keine offizielle Liste für heute vor – schau in Blizzards Hotfix-Seite.",
+     "quellen": [
+      {
+       "name": "Timesaver: Patch Notes & Hotfixes",
+       "url": "https://timesaver.gg/guides/wow-forever/patch-notes"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Stand der Patches",
+    "punkte": [
+     "Client-Patch: 1.60.1 (laut Timesaver; keine offiziellen Build-Nummern in den Hotfix-Notes)",
+     "1. Dez: Stamina, Heilung und Gegnerschaden angepasst",
+     "3. Dez: Paladin-, Rogue-, Warlock-Fixes",
+     "4. Dez: Hunter-Tuning live",
+     "7. Dez: zweite Tuning-Welle angekündigt, noch unbestätigt"
+    ],
+    "quellen": [
+     {
+      "name": "Timesaver: Patch Notes",
+      "url": "https://timesaver.gg/guides/wow-forever/patch-notes"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Rogue: Die Zahlen hinter den Buffs",
+     "unterzeile": "Gifte und Combo-Finisher legen deutlich zu",
+     "text": "Laut Berichten zum Class Tuning steigt bei allen Rogues der Schaden: Deadly Poison um 35 Prozent, Instant Poison um 20 Prozent, Eviscerate um 11 Prozent sowie Garrote und Rupture um jeweils 18 Prozent. Die Änderungen waren für den 7. Dezember angekündigt; die Hotfix-Liste von Blizzard nannte bisher nur den Hunter.\n\nBeachte: Die Zuordnung der Änderungen zu den beiden Wellen ist in den Quellen nicht einheitlich – verbindlich ist Blizzards Liste.",
+     "quellen": [
+      {
+       "name": "Out of Games: Class Tuning",
+       "url": "https://outof.games/news/10417-wow-forever-hotfixes-bring-major-class-tuning-with-tank-buffs-and-hunter-nerfs/"
+      },
+      {
+       "name": "MMO Huts: Class Tuning",
+       "url": "https://mmohuts.com/news/wow-forever-class-tuning-hits-hunters-rogues-tanks-in-december-hotfixes"
+      }
+     ]
+    },
+    {
+     "titel": "Paladin: Righteous Fury von 33 auf 80 Prozent",
+     "unterzeile": "Mehr Threat für Tanks, weniger Schaden bei Seals und Holy Shield",
+     "text": "Righteous Fury soll laut den Berichten von 33 auf 80 Prozent Threat-Bonus steigen. Im Gegenzug sinkt der Schaden von Seal of Fury, Judgement of Fury und Holy Shield um etwa 18 Prozent. Die Änderung zielt auf Tank-Paladine, die bisher beim Threat hinterherhinkten. Genaue Live-Werte findest du nach dem Hotfix im Spiel.",
+     "quellen": [
+      {
+       "name": "MMO Huts: Class Tuning",
+       "url": "https://mmohuts.com/news/wow-forever-class-tuning-hits-hunters-rogues-tanks-in-december-hotfixes"
+      },
+      {
+       "name": "Out of Games: Class Tuning",
+       "url": "https://outof.games/news/10417-wow-forever-hotfixes-bring-major-class-tuning-with-tank-buffs-and-hunter-nerfs/"
+      }
+     ]
+    },
+    {
+     "titel": "Bear-Druid: Mehr Überleben, weniger Threat-Multiplikatoren",
+     "unterzeile": "Natural Reaction, Thick Hide und Lacerate im Fokus",
+     "text": "Bear-Druids bekommen laut Berichten mehr Survivability über Natural Reaction und Thick Hide, und Lacerate verdoppelt den Waffenschaden pro Stack. Dafür sinken einige Threat-Multiplikatoren, darunter Maul, Lacerate und Primal Bite. Ob die Bilanz im Raid für Tanks netto positiv ausfällt, zeigt erst der Praxistest ab Mittwoch.",
+     "quellen": [
+      {
+       "name": "MMO Huts: Class Tuning",
+       "url": "https://mmohuts.com/news/wow-forever-class-tuning-hits-hunters-rogues-tanks-in-december-hotfixes"
+      },
+      {
+       "name": "Out of Games: Class Tuning",
+       "url": "https://outof.games/news/10417-wow-forever-hotfixes-bring-major-class-tuning-with-tank-buffs-and-hunter-nerfs/"
+      }
+     ]
+    },
+    {
+     "titel": "Hunter live: Was neben Arcane Shot noch geändert wurde",
+     "unterzeile": "Strider Kick, Lone Wolf und Volley",
+     "text": "Neben Arcane Shot (rund minus 30 Prozent) und Summon Hawk (rund minus 25 Prozent) hat Blizzard am 4. Dezember Lone Wolf von 20 auf 15 Prozent gesenkt, Volley mit 30 Sekunden Cooldown versehen und Strider Kick den Cooldown mit Aimed Shot und Multi-Shot teilen lassen. Hunter's Mark gibt auf maximalem Rang nur noch 90 statt 143 Ranged Attack Power.",
+     "quellen": [
+      {
+       "name": "Blizzard: Hotfixes 4. Dezember",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
+      },
+      {
+       "name": "Timesaver: Patch Notes",
+       "url": "https://timesaver.gg/guides/wow-forever/patch-notes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Onyxia in drei Phasen – und was Blizzard geändert hat",
+     "unterzeile": "Klassik-Ablauf als Grundlage, aber „nachgeschärft“",
+     "text": "Blizzard hat die Forever-Fähigkeiten nicht veröffentlicht. Timesaver beschreibt deshalb den Classic-Ablauf als Basis: Phase 1 (100 bis 65 Prozent) am Boden mit Flame Breath, Tail Sweep, Knock Away und Wing Buffet; Phase 2 (65 bis 40 Prozent) in der Luft mit Fireballs, Deep Breath und Whelps; Phase 3 (40 bis 0 Prozent) mit Bellowing Roar und aufbrechendem Boden.\n\nLaut Blizzard wurde Onyxia hochgetunt und Deep Breath verändert. Plane die ersten Abende deshalb vorsichtig.",
+     "quellen": [
+      {
+       "name": "Timesaver: Onyxia-Guide",
+       "url": "https://timesaver.gg/blog/wow-forever-onyxia-raid-guide"
+      },
+      {
+       "name": "Blizzard: Raids live",
+       "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+      }
+     ]
+    },
+    {
+     "titel": "Onyxia-Loot: Vieles fehlt im Client – Spekulation inklusive",
+     "unterzeile": "Clientdaten sind kein Beweis für die finale Loot-Tabelle",
+     "text": "Laut Timesaver stecken Head of Onyxia, die drei Kopf-Quest-Belohnungen, Onyxia Hide Backpack, Scale of Onyxia und die Sacks of Gems in den Client-Daten. Dagegen fehlen alle neun Tier-2-Helme sowie Items wie Deathbringer und Eskhandar's Collar. Das ist Datamining-Stand: Blizzard kann Items per Hotfix nachreichen, die Vermutung einer anderen Beute-Auswahl ist reine Spekulation.",
+     "quellen": [
+      {
+       "name": "Timesaver: Onyxia-Guide",
+       "url": "https://timesaver.gg/blog/wow-forever-onyxia-raid-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Drei Raids, drei Größen: Wo geht es rein?",
+     "unterzeile": "Barrow Deeps hat drei Eingänge",
+     "text": "Barrow Deeps erreichst du über Mount Hyjal, Winterspring und Blackmaw Hold. Hyjal Summit liegt am Gipfel nahe Nordrassil und bietet laut Blizzard mehrere Wege über den Berg. Onyxia's Lair liegt in Dustwallow Marsh. Eine Beute-Tabelle für Barrow Deeps und Hyjal Summit ist nicht öffentlich; ein Guide meldet, die Entwickler hätten nur gesagt, das erste Tier-Set verteile sich auf alle drei Dezember-Raids.",
+     "quellen": [
+      {
+       "name": "Blizzard: Raids live",
+       "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+      },
+      {
+       "name": "Only Farms: Barrow Deeps",
+       "url": "https://onlyfarms.gg/guides/wow-forever-barrow-deeps/"
+      }
+     ]
+    },
+    {
+     "titel": "Blackmaw Hold: Loot-Bug im November",
+     "unterzeile": "Community Manager: Wer organisch profitierte, hat nichts falsch gemacht",
+     "text": "Am 17. November meldete ein Blizzard-Community-Manager, dass eine Gruppe von Nicht-Elite-Gegnern in Blackmaw Hold fälschlich das volle Elite-Dungeon-Loot droppte. Der Fix kam am Folgetag. Wer den Dungeon einfach ein paar Mal gelaufen ist, habe nichts falsch gemacht; bei erheblichem Missbrauch sollen Gold entfernt und Accounts gesperrt werden. Die Quelle ist eine Fan-Seiten-Zusammenfassung des Forenposts.",
+     "quellen": [
+      {
+       "name": "Forever-Guides: Blue Posts",
+       "url": "https://forever-guides.com/en/wow-forever/blueposts"
+      },
+      {
+       "name": "Blizzard-Forum Blue Tracker (Fan-Spiegel)",
+       "url": "https://theforeverera.com/en/blue/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Hyjal: 55 bis 60 – aber Quest-Level zählen",
+     "unterzeile": "Die Spanne stammt aus dem Group Finder, nicht von Blizzard",
+     "text": "Mount Hyjal wird allgemein als 55–60-Gebiet geführt. Timesaver weist darauf hin, dass die Spanne aus dem Ingame-Group-Finder stammt; offiziell hat Blizzard keinen Bereich veröffentlicht. Games.gg zählt die meisten Quests auf Level 57 oder 58, einige früh ab Level 54. Foren-Spieler raten, bei Level 58 zu starten, damit dir nicht vor Level 60 die Quests ausgehen.",
+     "quellen": [
+      {
+       "name": "Timesaver: Hyjal Zone Guide",
+       "url": "https://timesaver.gg/blog/wow-forever-mount-hyjal-zone-guide"
+      },
+      {
+       "name": "Games.gg: Hyjal Guide",
+       "url": "https://games.gg/world-of-warcraft/guides/wow-forever-mount-hyjal-guide-level-quests-rewards-and-raids/"
+      }
+     ]
+    },
+    {
+     "titel": "Anreise ohne Attunement: Darkwhisper Gorge",
+     "unterzeile": "Und eine Mail-Kette für Taschenplatz",
+     "text": "Hyjal erreichst du über das südliche Winterspring durch die Darkwhisper Gorge. Es gibt weder eine Eintrittsquest noch ein Attunement. Games.gg empfiehlt, zuerst beide Flugpunkte freizuschalten und dann Sebelias Mail-Quest-Kette auf Level 56 zu machen, die einen 18-Slot-Beutel und einen Speed-Trinket bringt.",
+     "quellen": [
+      {
+       "name": "Games.gg: Hyjal Guide",
+       "url": "https://games.gg/world-of-warcraft/guides/wow-forever-mount-hyjal-guide-level-quests-rewards-and-raids/"
+      }
+     ]
+    },
+    {
+     "titel": "Leveln wird härter: Spieler fordern Rollback",
+     "unterzeile": "Mehr Health, aber auch 20 Prozent mehr Schaden draußen",
+     "text": "PC Games berichtet über Spieler, die nach dem Hotfix vom 1. Dezember das Leveln als schwerer empfinden und in offiziellem Forum und auf Reddit einen Rollback fordern. Blizzard hat sich dazu in den uns vorliegenden Quellen nicht geäußert. Dungeons ab Level 50 sind zehn Prozent härter, die Außenwelt 20 Prozent.",
+     "quellen": [
+      {
+       "name": "PC Games: Health-Update",
+       "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Update-Pet-Classes-Health-Blizzard-Hotfix-Forever-1561861/"
+      },
+      {
+       "name": "PC Gamer: Health-Änderungen",
+       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/"
+      }
+     ]
+    },
+    {
+     "titel": "Winter Veil: Daten stammen aus dem Client",
+     "unterzeile": "Start 15. Dezember, Quests für Level 1 bis 40",
+     "text": "Laut Client-Kalender beginnt Feast of Winter Veil am 15. Dezember 2026 um 6 Uhr Realmzeit in Ironforge und Orgrimmar. Die Quests laufen laut Endgame Tools und ForeverDB von Level 1 bis 40; die erste heißt „Winter's Presents“. Das Ende nennen die Quellen unterschiedlich (1. oder 2. Januar). Offiziell angekündigt war das Event bis Ende November nicht; Quest- und Händlerdaten sind teils Classic-Daten.",
+     "quellen": [
+      {
+       "name": "Kami Labs: Winter Veil laut Client",
+       "url": "https://kami-labs.fr/en/wow-forever/voile-d-hiver-wow-forever/"
+      },
+      {
+       "name": "Guided.news: Winter-Veil-Einkaufsliste",
+       "url": "https://guided.news/en/guides/wow-forever-winter-veil-shopping-list-preparation/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "72 Tier-Rezepte gegen Malleable Essence of Nature",
+     "unterzeile": "Aisarra Nightmeadow in Hyjal nimmt kein Gold",
+     "text": "Handwerks-Tier-Sets sind neu: Aisarra Nightmeadow in Mount Hyjal verkauft 72 Tier-Rezepte ab Skill 300. Bezahlt wird nicht mit Gold, sondern mit Malleable Essence of Nature. Die gibt es laut einer Preis-Übersicht nur durch das Entzaubern von Beute aus Hyjal Summit und Barrow Deeps. Preise für Tier-Teile oder die Essence gibt es noch nicht.",
+     "quellen": [
+      {
+       "name": "Out of Games: Crafting Profit",
+       "url": "https://outof.games/realms/forever/auctions/crafting/"
+      },
+      {
+       "name": "Conquest Capped: neue Rezepte",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-new-recipes/"
+      }
+     ]
+    },
+    {
+     "titel": "Essence-Preise: Tracker widersprechen sich",
+     "unterzeile": "Essence of Fire etwa bei 1 Gold, Water bei 3 bis 6 Gold",
+     "text": "Ein Tracker nannte für Essence of Fire am 5. Dezember einen typischen Preis von etwa 1 Gold 2 Silber (Spanne 39 Silber bis 3 Gold 95). Essence of Water liegt je nach Seite bei etwa 3 bis 6 Gold, Essence of Earth bei rund 2 Gold. Die Zahlen hängen stark von der Messmethode ab – prüfe live im Auktionshaus.",
+     "quellen": [
+      {
+       "name": "WoWFAH: Essence of Fire",
+       "url": "https://wowfah.com/item/essence-of-fire"
+      },
+      {
+       "name": "Out of Games: Crafting Profit",
+       "url": "https://outof.games/realms/forever/auctions/crafting/"
+      }
+     ]
+    },
+    {
+     "titel": "Alchemy: Essence-of-Water-Transmutes vorn",
+     "unterzeile": "Margen zwischen rund 33 und über 90 Prozent – je nach Tracker",
+     "text": "Auf einem Crafting-Tracker gelten Essence-of-Water-Transmutes als eine der profitabelsten Alchemy-Rezepte. Bei Leatherworking nennt eine ältere Liste Stormshroud Shoulders mit rund 51 Prozent Marge. Alle Werte sind Momentaufnahmen und verschieben sich schnell.",
+     "quellen": [
+      {
+       "name": "Out of Games: Crafting Profit",
+       "url": "https://outof.games/realms/forever/auctions/crafting/"
+      },
+      {
+       "name": "Booty Bay Broker: Crafting",
+       "url": "https://bootybaybroker.com/forever/crafting"
+      }
+     ]
+    },
+    {
+     "titel": "Onyxia-Potions: Zwei Greater Fire Protection pro Kopf",
+     "unterzeile": "Ein Gold-Sink für den ersten Raid-Abend",
+     "text": "Greater Fire Protection Potions absorbieren 1.950 bis 3.250 Feuerschaden für zwei Minuten. Timesaver empfiehlt zwei pro Spieler: eine für Phase 2, eine für Phase 3. Bei 40 Raidern geht da einiges an Nachfrage zusammen – wer Alchemy hat, kann davon profitieren. Das ist eine Einschätzung, keine Preisprognose.",
+     "quellen": [
+      {
+       "name": "Timesaver: Onyxia-Guide",
+       "url": "https://timesaver.gg/blog/wow-forever-onyxia-raid-guide"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Streams Charts: Fast Classic-Rekord",
+     "unterzeile": "1.119.734 gegenüber 1.132.957 Zuschauern",
+     "text": "Laut Streams Charts erreichte der Forever-Launch 1.119.734 gleichzeitige Zuschauer in der Twitch-Kategorie World of Warcraft. Das ist der höchste Wert seit WoW Classic 2019, dessen Rekord mit 1.132.957 weiter besteht. Die Ankündigung im September kam auf 807.223, der Beta-Start auf 599.618. Ein Medium nennt 1,6 Millionen für die Ankündigung – ohne Messquelle, also mit Vorsicht zu genießen.",
+     "quellen": [
+      {
+       "name": "Streams Charts: Launch-Zuschauer",
+       "url": "https://streamscharts.com/news/world-warcraft-forever-launch-viewership"
+      },
+      {
+       "name": "Kami Labs: Beta-Zahlen",
+       "url": "https://kami-labs.fr/en/wow-forever/beta-wow-forever-audience-twitch-joueurs/"
+      }
+     ]
+    },
+    {
+     "titel": "Zuschauer sind keine Spieler",
+     "unterzeile": "Blizzard nennt keine Spielerzahl",
+     "text": "Blizzards Rekord-Aussage kommt ohne Spielerzahl. Peak-Zuschauer in der Twitch-Kategorie sagen nichts darüber, wie viele Leute gleichzeitig spielen. Ein Drittanbieter-Tracker zeigte in einer Momentaufnahme 467 Streams mit 41.335 Zuschauern.",
+     "quellen": [
+      {
+       "name": "Kami Labs: kein Spielerzahl-Wert",
+       "url": "https://kami-labs.fr/en/wow-forever/record-lancement-wow-forever/"
+      },
+      {
+       "name": "WoW4Ever: Live-Streamer",
+       "url": "https://wow4ever.quest/en/live"
+      }
+     ]
+    },
+    {
+     "titel": "GameSpot: Forever hat ein Streamer-Problem",
+     "unterzeile": "Gildengrößen von rund 74.000 Mitgliedern – nach Stream-Screenshot",
+     "text": "GameSpot widmet dem Streamer-Einfluss auf Forever einen Artikel und nennt Asmongolds Allianz-Gilde Olympus auf dem PvP-Server mit knapp 74.000 Mitgliedern. Diese Zahl stammt laut Recherche aus einem Stream-Screenshot, nicht aus einer offiziellen Zählung.",
+     "quellen": [
+      {
+       "name": "GameSpot: WoW Forever Has A Streamer Problem",
+       "url": "https://www.gamespot.com/articles/wow-forever-has-a-streamer-problem/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Fire-Resistance-Ausrüstung für Onyxia",
+     "unterzeile": "Das Amulett ist nur der Anfang",
+     "text": "Das Drakefire Amulet gibt +15 Fire Resistance und +10 Stamina. Guides nennen außerdem den Wildfire Cape (+20 FR, Emberseer in UBRS), Enchant Cloak – Fire Resistance (+12) und den Onyxia Scale Cloak (+16, erst nach einem Kill). Paladin-Aura und Shaman-Totem helfen zusätzlich. Eine getestete Ziel-Zahl gibt es noch nicht, weil Onyxia bisher niemand besiegt hat.",
+     "quellen": [
+      {
+       "name": "Coach Carry: Fire Resistance",
+       "url": "https://coachcarry.com/blog/wow-forever-fire-resistance-gear"
+      },
+      {
+       "name": "Timesaver: Onyxia-Guide",
+       "url": "https://timesaver.gg/blog/wow-forever-onyxia-raid-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Sayge-Antworten: Quellen weichen ab",
+     "unterzeile": "Damage-Buff mit Antwort 1 und 1",
+     "text": "Warcraft Tavern nennt für den Damage-Buff die Antworten 1, 1; für Resistance 1, 2 oder 2, 3; für Armor 1, 3 oder 4, 3; für Spirit 2, 1 oder 4, 2. Andere Guides haben abweichende Antworten für Stamina, Strength und Agility. Teste im Spiel und prüfe nach. In Raids wirken World Buffs in Forever laut Guides nicht – sie lohnen für Quests und Dungeons.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Darkmoon Faire",
+       "url": "https://www.warcrafttavern.com/forever/guides/darkmoon-faire/"
+      },
+      {
+       "name": "LFCarry: Darkmoon Faire",
+       "url": "https://lfcarry.com/guides/wow-forever-darkmoon-faire"
+      }
+     ]
+    },
+    {
+     "titel": "Drakefire-Questkette: Erste Etappen",
+     "unterzeile": "Allianz in den Burning Steppes, Horde in den Badlands",
+     "text": "Allianz startet bei Helendis Riverhorn in den Burning Steppes, Horde bei Warlord Goretooth in den Badlands. Beide Ketten führen durch Blackrock Spire und enden mit Blut von General Drakkisath in Upper Blackrock Spire. Ein Guide meldet, das Amulett brauche nur Level 50 – die Kette lässt sich also vor Level 60 beginnen. Blizzard rät, früh zu starten und Freunde für die Elite-Quests mitzunehmen.",
+     "quellen": [
+      {
+       "name": "Blizzard: Raids live",
+       "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+      },
+      {
+       "name": "Raiddex: Onyxia-Attunement",
+       "url": "https://raiddex.com/en/wow-forever/guides/onyxia-attunement"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Longdale und Hazzikostas: Teams bleiben unverändert",
+     "unterzeile": "Neue Rollen, gleiche Raid-Termine",
+     "text": "Ion Hazzikostas wird Executive Producer von World of Warcraft, Holly Longdale wechselt zu Franchise Development und Strategic Ventures. Laut dem Brief der beiden bleiben die Teams hinter WoW, auch Forever, unverändert, die Raids bleiben für den 9. Dezember geplant.",
+     "quellen": [
+      {
+       "name": "Blizzard: Brief von Longdale und Hazzikostas",
+       "url": "https://news.blizzard.com/en-us/article/24315284/a-note-from-holly-longdale-and-ion-hazzikostas"
+      },
+      {
+       "name": "Warcraft Tavern: neue Rollen",
+       "url": "https://www.warcrafttavern.com/wow/news/holy-longdale-ion-hazzikostas-get-new-roles-at-blizzard"
+      }
+     ]
+    },
+    {
+     "titel": "Roadmap: Neue Raids im Frühjahr 2027",
+     "unterzeile": "Alle rund 17 Wochen ein Content-Patch",
+     "text": "Berichte zur Roadmap nennen für Frühjahr 2027 zwei neue Raids (10 und 20 Spieler), zwei neue Dungeons und ein PvP-Season-Refresh, im Sommer einen Umbau eines ikonischen Raids und einen weiteren neuen Raid. Ein Entwickler sprach von etwa 17 Wochen zwischen Content-Patches, manches soll zeitverzögert freigeschaltet werden. Die Quellen sind Zusammenfassungen; verbindlich ist Blizzards Panel-Recap.",
+     "quellen": [
+      {
+       "name": "Blizzard: What's Next Panel Recap",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24303862/world-of-warcraft-forever-whats-next-panel-recap"
+      },
+      {
+       "name": "esports.gg: Roadmap",
+       "url": "https://esports.gg/news/world-of-warcraft/wow-forever-roadmap-2026-and-2027/"
+      }
+     ]
+    },
+    {
+     "titel": "Entwickler-Interview: Raids etwa auf Naxxramas-Niveau",
+     "unterzeile": "Gespräch vom 7. November mit Zierhut und Greenfield",
+     "text": "In einem Entwickler-Interview vom 7. November sagten Kris Zierhut und Josh Greenfield, die Raids starten weltweit gleichzeitig am 9. Dezember und seien in der Schwierigkeit an einen typischen Naxxramas-Boss angelehnt. Das ist eine Zusammenfassung aus zweiter Hand.",
+     "quellen": [
+      {
+       "name": "Half-Baked Warcraft: Interview-Übersicht",
+       "url": "https://halfbakedwarcraft.com/wow-forever-developer-interviews/"
+      },
+      {
+       "name": "Warcraft Tavern: neue Rollen",
+       "url": "https://www.warcrafttavern.com/wow/news/holy-longdale-ion-hazzikostas-get-new-roles-at-blizzard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Raid-Öffnung: Mi 15 Uhr PST = Do 0 Uhr MEZ",
+     "unterzeile": "Weltweit gleichzeitig",
+     "text": "Blizzard öffnet Barrow Deeps, Hyjal Summit und Onyxia's Lair am 9. Dezember um 15:00 Uhr PST. In Mitteleuropa ist das Donnerstag, 10. Dezember, 0:00 Uhr (Umrechnung der Redaktion). Der erste Wochen-Reset folgt in Europa mittwochs um 5:00 Uhr CET.",
+     "quellen": [
+      {
+       "name": "Blizzard: Raids live",
+       "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+      }
+     ]
+    },
+    {
+     "titel": "Darkmoon Faire: Mulgore bis 13. Dezember",
+     "unterzeile": "Danach wieder Elwynn Forest",
+     "text": "Der Jahrmarkt steht ab Montag, 7. Dezember, in Mulgore südwestlich von Thunder Bluff. Method.gg und Warcraft Tavern beschreiben Tickets, Items und Buffs. Der Darkmoon Storage Box kostet 50 Tickets bei Gelvas Grimegate.",
+     "quellen": [
+      {
+       "name": "Method: Darkmoon Faire",
+       "url": "https://www.method.gg/wow-forever/the-darkmoon-faire-in-wow-forever-when-where-and-all-items"
+      },
+      {
+       "name": "Warcraft Tavern: Darkmoon Faire",
+       "url": "https://www.warcrafttavern.com/forever/guides/darkmoon-faire/"
+      }
+     ]
+    },
+    {
+     "titel": "Celebration Pass: Angebot endet heute",
+     "unterzeile": "365 Tage Game Time zum Sonderpreis",
+     "text": "Die WoW-News-Seite führt einen Celebration Pass mit 365 Tagen Spielzeit zum Sonderpreis, der Aktionszeitraum läuft bis zum 7. Dezember. Den Preis nennen unsere Quellen nicht.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW News",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news"
+      }
+     ]
+    },
+    {
+     "titel": "Feast of Winter Veil ab 15. Dezember",
+     "unterzeile": "Laut Client-Daten, nicht offiziell bestätigt",
+     "text": "Das Event beginnt laut Client am 15. Dezember um 6 Uhr Realmzeit. Gelistet sind Quests für Level 1 bis 40. Das Enddatum ist unklar (1. oder 2. Januar).",
+     "quellen": [
+      {
+       "name": "Kami Labs: Winter Veil",
+       "url": "https://kami-labs.fr/en/wow-forever/voile-d-hiver-wow-forever/"
+      },
+      {
+       "name": "Guided.news: Winter Veil",
+       "url": "https://guided.news/en/guides/wow-forever-winter-veil-shopping-list-preparation/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine",
+    "punkte": [
+     "Mo 7.12.: Darkmoon Faire in Mulgore (bis 13.12.), zweite Tuning-Welle angekündigt",
+     "Mi 9.12., 15 Uhr PST (Do 0 Uhr MEZ): Raids öffnen",
+     "Reset EU: mittwochs 5 Uhr CET",
+     "15.12.: Winter Veil (laut Client)"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard: Raids live",
+      "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Amulett vor dem Raid prüfen",
+  "text": "Schau heute Abend nach, ob dein Drakefire Amulet im Inventar liegt – ohne es kommt niemand nach Onyxia's Lair. Ein Platz im Rucksack ist sicherer als ein späteres Hetzen kurz vor dem Pull. Vergiss die Fire-Protection-Potions nicht."
+ }
+}
