@@ -1,0 +1,637 @@
+{
+ "gruss": "Guten Morgen, liebe Mama! Es ist Mittwoch, der 9. Dezember. Heute gibt es ernste Nachrichten aus der Politik. Aber auch Musik, Sport und kleine, schöne Geschichten. Hol dir einen Tee und lies in Ruhe.",
+ "aufmacher": {
+  "rubrik": "Deutschland",
+  "titel": "Sachsen-Anhalt hat einen neuen Regierungschef",
+  "unterzeile": "Ulrich Siegmund von der AfD wurde gestern in Magdeburg gewählt",
+  "text": "Gestern hat der Landtag von Sachsen-Anhalt einen neuen Ministerpräsidenten gewählt. Das ist der Regierungschef des Landes. Es ist Ulrich Siegmund von der AfD. Im ersten Wahlgang reichte es nicht. Im zweiten bekam er 44 von 83 Stimmen.\n\nLaut der Nachrichtenagentur dpa ist es das erste Mal seit 1945, dass eine als rechtsextrem eingestufte Partei den Regierungschef eines Landes stellt. Kanzler Merz sprach von einer „tiefen Zäsur“. Er bot trotzdem eine sachliche Zusammenarbeit an.\n\nIn Magdeburg demonstrierten mehr als 2.000 Menschen. Zuerst blieb es friedlich. Später gab es einige Rangeleien. Die Polizei griff ein.",
+  "quellen": [
+   {
+    "name": "Landtag Sachsen-Anhalt: Ulrich Siegmund (AfD) ist Ministerpräsident",
+    "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
+   },
+   {
+    "name": "ZDFheute: Reaktionen im Liveblog",
+    "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Aus Mülheim",
+   "artikel": [
+    {
+     "titel": "Das frühere AOK-Haus soll ein Bürgeramt werden",
+     "unterzeile": "Die Stadt sucht jetzt Firmen für den Umbau",
+     "text": "Die Stadt Mülheim hat einen Plan für das frühere AOK-Gebäude. Es soll ein Verwaltungsgebäude werden. Auch das Bürgeramt soll dort einziehen.\n\nDer Umbau wird europaweit ausgeschrieben. Das heißt: Firmen aus ganz Europa können sich bewerben. Gestern hat der Finanzausschuss darüber beraten. Am 17. Dezember soll dann der Rat der Stadt entscheiden.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Nachrichten aus Mülheim",
+       "url": "https://www.radiomuelheim.de/nachrichten/nachrichten-aus-muelheim"
+      }
+     ]
+    },
+    {
+     "titel": "Die Ruhrbahn nimmt weiter Bargeld",
+     "unterzeile": "Du kannst bei Bus und Bahn vorerst weiter bar zahlen",
+     "text": "Einige Verkehrsunternehmen im Gebiet des VRR verkaufen ab Januar 2027 nur noch ohne Bargeld. Die Ruhrbahn macht das vorerst nicht mit. Du kannst also weiter mit Münzen und Scheinen bezahlen.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Nachrichten aus Mülheim",
+       "url": "https://www.radiomuelheim.de/nachrichten/nachrichten-aus-muelheim"
+      }
+     ]
+    },
+    {
+     "titel": "Kita-Gebühren: Neue Betreuungszeiten kommen",
+     "unterzeile": "Eltern sollen ab 2027 mehr Auswahl haben",
+     "text": "Ab August 2027 sollen Kinder in der Kita 30 oder 40 Stunden pro Woche betreut werden können. Darum muss die Stadt ihre Gebührenordnung ändern. Der Rat soll bei seiner nächsten Sitzung eine erste, kleine Änderung beschließen. Eine größere Überarbeitung kommt erst später.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Kita-Beiträge in Mülheim",
+       "url": "https://www.radiomuelheim.de/artikel/kita-beitraege-in-muelheim-neue-betreuungszeiten-kommen-2826282"
+      }
+     ]
+    },
+    {
+     "titel": "Ruhrpreis für eine Chemikerin und ein Theaterkollektiv",
+     "unterzeile": "Zwei Preisträger für Kunst und Wissenschaft",
+     "text": "Die Stadt hat den Ruhrpreis für Kunst und Wissenschaft 2026 vergeben. Er geht an die Chemikerin Serena DeBeer und an das Theaterkollektiv Subbotnik.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Aktuelle Meldungen",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+      }
+     ]
+    },
+    {
+     "titel": "Arbeitslosenzahl im November kaum gestiegen",
+     "unterzeile": "Eine ruhige Nachricht vom Arbeitsmarkt",
+     "text": "In Mülheim ist die Zahl der Arbeitslosen im November nur ganz leicht gestiegen. Das meldet die Stadt.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Aktuelle Meldungen",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kurz gemeldet",
+    "punkte": [
+     "Bundestags-Ausstellung im Rathaus: noch bis Freitag, 11. Dezember",
+     "Auf der A52 an der Mintarder Ruhrtalbrücke dauern die Reparaturen wegen des Wetters noch bis in die kommende Woche"
+    ],
+    "quellen": [
+     {
+      "name": "Radio Mülheim: Nachrichten aus Mülheim",
+      "url": "https://www.radiomuelheim.de/nachrichten/nachrichten-aus-muelheim"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Mülheim erleben",
+   "artikel": [
+    {
+     "titel": "Weihnachtskonzert der Musikschule in der Stadthalle",
+     "unterzeile": "Drei große Orchester spielen am Samstag",
+     "text": "Am Samstag, 12. Dezember, spielen die Orchester der Musikschule in der Stadthalle. Das Konzert beginnt um 18 Uhr im Theatersaal.\n\nDu hörst drei Orchester: das Concertino, das Blasorchester und das Sinfonieorchester. Die Preise für die Karten gibt die Stadthalle noch bekannt. Ruf am besten vorher kurz an oder schau auf die Internetseite.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Weihnachtsorchesterkonzert am 12.12.2026",
+       "url": "https://www1.muelheim-ruhr.de/veranstaltungen/weihnachtsorchesterkonzert_am_12.12.2026/468121"
+      },
+      {
+       "name": "Stadthalle Mülheim: Tickets & Termine",
+       "url": "https://www.stadthalle-muelheim.de/veranstaltung-besuchen/veranstaltungskalender"
+      }
+     ]
+    },
+    {
+     "titel": "Sinfoniekonzert mit der Baltic Sea Philharmonic",
+     "unterzeile": "Sonntagnachmittag in der Stadthalle",
+     "text": "Am Sonntag, 13. Dezember, gibt es ein Sinfoniekonzert. Es spielt die Baltic Sea Philharmonic. Los geht es um 17 Uhr.",
+     "quellen": [
+      {
+       "name": "Stadthalle Mülheim: Tickets & Termine",
+       "url": "https://www.stadthalle-muelheim.de/veranstaltung-besuchen/veranstaltungskalender"
+      },
+      {
+       "name": "Theater- und Konzertbüro Mülheim",
+       "url": "https://kultur.muelheim-ruhr.de/theater-und-konzertbuero"
+      }
+     ]
+    },
+    {
+     "titel": "Noch mehr Musik in der Stadthalle",
+     "unterzeile": "Candlelight-Konzert und „Rock Sympho Show“",
+     "text": "Am 12. Dezember gibt es im Kammermusiksaal ein Candlelight-Konzert. Das ist ein Konzert bei Kerzenschein. Am 14. Dezember folgt die „Rock Sympho Show“. Welcher Titel zu welchem Abend gehört, ist im Kalender nicht ganz klar. Schau darum vor dem Kartenkauf noch einmal nach.",
+     "quellen": [
+      {
+       "name": "Stadthalle Mülheim: Tickets & Termine",
+       "url": "https://www.stadthalle-muelheim.de/veranstaltung-besuchen/veranstaltungskalender"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine",
+    "punkte": [
+     "Bis So 13. Dez.: Altstadt-Adventsmarkt",
+     "Bis Mi 23. Dez.: Mülheimer Weihnachts-Treff, täglich 11 bis 20 Uhr, Eintritt frei",
+     "Sa 12. Dez., 18 Uhr: Weihnachtskonzert der Musikschule, Stadthalle",
+     "So 13. Dez., 17 Uhr: Baltic Sea Philharmonic, Stadthalle",
+     "Mo 14. Dez.: „Rock Sympho Show“, Stadthalle"
+    ],
+    "quellen": [
+     {
+      "name": "Stadt Mülheim: Mülheimer Weihnachtsmärkte",
+      "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+     },
+     {
+      "name": "Stadthalle Mülheim: Tickets & Termine",
+      "url": "https://www.stadthalle-muelheim.de/veranstaltung-besuchen/veranstaltungskalender"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Deutschland",
+   "artikel": [
+    {
+     "titel": "Sachsen-Anhalt hat einen AfD-Ministerpräsidenten",
+     "unterzeile": "Ulrich Siegmund im zweiten Wahlgang gewählt",
+     "text": "Der Landtag in Magdeburg hat gestern Ulrich Siegmund von der AfD zum Ministerpräsidenten gewählt. Das ist der Regierungschef des Landes. Im ersten Wahlgang bekam er 41 Stimmen. Das reichte nicht. Im zweiten Wahlgang waren es 44 von 83 Stimmen.\n\nIn der Pause gab es eine Unterbrechung von 90 Minuten. Kurz vor der Vereidigung ging im Gebäude der Feueralarm los. Alle mussten raus. Der Landtagspräsident nahm den Eid ab, während das Haus geräumt wurde.\n\nLaut der Nachrichtenagentur dpa stellt damit zum ersten Mal seit 1945 eine als rechtsextrem eingestufte Partei den Regierungschef eines Landes.",
+     "quellen": [
+      {
+       "name": "Landtag Sachsen-Anhalt: Ulrich Siegmund (AfD) ist Ministerpräsident",
+       "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
+      },
+      {
+       "name": "Tagesanzeiger: Sachsen-Anhalt",
+       "url": "https://www.tagesanzeiger.ch/sachsen-anhalt-bekommt-deutschland-den-ersten-afd-ministerpraesidenten-648483552470"
+      }
+     ]
+    },
+    {
+     "titel": "Das sagen Politiker zur Wahl",
+     "unterzeile": "Von „tiefer Zäsur“ bis „schwarzer Tag“",
+     "text": "Kanzler Friedrich Merz sprach von einer „tiefen Zäsur für unser Land“. Er schrieb Siegmund aber auch einen Brief und bot eine sachliche Zusammenarbeit an. CSU-Chef Markus Söder nannte es einen „schwarzen Tag“.\n\nSiegmund sagte, er wolle ein Ministerpräsident für alle Bürger sein, die sich an Recht und Gesetz halten.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Reaktionen im Liveblog",
+       "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
+      },
+      {
+       "name": "Handelsblatt: Merz äußert sich zur AfD-Wahl",
+       "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-merz-aeussert-sich-zur-afd-wahl-in-magdeburg/100137034.html"
+      }
+     ]
+    },
+    {
+     "titel": "Demonstration in Magdeburg",
+     "unterzeile": "Meist friedlich, am Ende einige Rangeleien",
+     "text": "Mehr als 2.000 Menschen haben in Magdeburg demonstriert. Zuerst war alles friedlich. Nach der Wahl gab es dann Rangeleien, und die Polizei griff ein. Am Abend gab es außerdem einen Gottesdienst im Magdeburger Dom.",
+     "quellen": [
+      {
+       "name": "t-online: Rangeleien nach AfD-Wahl in Magdeburg",
+       "url": "https://www.t-online.de/nachrichten/deutschland/id_101566938/rangeleien-nach-afd-wahl-in-magdeburg-polizei-greift-ein.html"
+      },
+      {
+       "name": "ZDFheute: Reaktionen im Liveblog",
+       "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegereform: Abstimmung am Freitag geplant",
+     "unterzeile": "Pflegegrad 1 soll vorerst bleiben",
+     "text": "Der Bundestag will am Freitag, 11. Dezember, über die Pflegereform abstimmen. Der Termin ist aber noch nicht ganz sicher. Der Bundesrat soll am 18. Dezember folgen. Starten soll die Reform am 1. Januar 2027.\n\nDie Regierungsparteien haben am 4. Dezember noch etwas geändert. Menschen mit Pflegegrad 1 sollen ihr Geld für Entlastung und Pflegehilfsmittel bis Mitte 2028 behalten. Vorher war ein früheres Ende geplant.",
+     "quellen": [
+      {
+       "name": "Pflegesonar: Pflegereform 2027",
+       "url": "https://www.pflegesonar.de/pflegereform-2027/"
+      },
+      {
+       "name": "Juhi: Fahrplan durch Bundestag und Bundesrat",
+       "url": "https://www.juhi.de/blog/pflegereform-2027-wann-wird-entschieden"
+      },
+      {
+       "name": "Aerzteverbund: Pflegegrad 1 bleibt",
+       "url": "https://aerzteverbund.de/pflegereform-pflegegrad-1-bleibt-2028/"
+      }
+     ]
+    },
+    {
+     "titel": "Das ändert sich im Januar",
+     "unterzeile": "Deutschlandticket und Mindestlohn",
+     "text": "Im neuen Jahr wird manches teurer, manches besser. Das Deutschlandticket kostet ab Januar 66,80 Euro im Monat. Bisher sind es 63 Euro. Der Mindestlohn steigt auf 14,60 Euro pro Stunde. Die Grenze für Minijobs liegt dann bei 633 Euro. Einige Dinge sind noch nicht endgültig beschlossen. Gib also später noch einmal acht.",
+     "quellen": [
+      {
+       "name": "MS Aktuell: Änderungen im Januar 2027",
+       "url": "https://ms-aktuell.de/welt/aenderungen-januar-2027-04-12-2026/"
+      },
+      {
+       "name": "Bürgergeld.org: Änderungen im Januar 2027",
+       "url": "https://www.buerger-geld.org/news/finanzen/aenderungen-im-januar-2027-mindestlohn-1460-euro-hoehere-zuzahlungen-und-was-fuer-rentner-und-familien-noch-offen-ist/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Das Wetter",
+    "punkte": [
+     "Am Wochenende (12./13. Dezember): stellenweise Glätte, Frost und Nebel",
+     "Höchstwerte etwa zwischen minus 2 und plus 5 Grad",
+     "Mehr Schnee und Glätte vor allem im Süden und Südosten"
+    ],
+    "quellen": [
+     {
+      "name": "web.de: Wetter am Wochenende",
+      "url": "https://web.de/magazine/panorama/wetter/wetter-wochenende-dauerfrost-glaette-drohen-43014972"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Aus aller Welt",
+   "artikel": [
+    {
+     "titel": "Ein Plüschtier-Weihnachtsbaum in Japan",
+     "unterzeile": "1.038 kleine Figuren an einer Tanne",
+     "text": "In Yokohama hängen 1.038 kleine Plüschfiguren an einem etwa vier Meter hohen Weihnachtsbaum. Das gab es noch nie. Guinness World Records hat dafür einen Weltrekord anerkannt. Die Firma Bandai Spirits hat den Baum im Einkaufszentrum Queens Square geschmückt.\n\nEin schöner Anblick für Kinder und Erwachsene.",
+     "quellen": [
+      {
+       "name": "Sumikai: 1.038 Plüschtiere bescheren Japan einen Guinness-Weltrekord",
+       "url": "https://sumikai.com/nachrichten-aus-japan/1-038-plueschtiere-bescheren-japan-einen-ungewoehnlichen-guinness-weltrekord-383913/"
+      }
+     ]
+    },
+    {
+     "titel": "Ein Weihnachtsbaum aus 1.300 Büchern",
+     "unterzeile": "Eine Bücherei in Maine zeigt ihre Kunst",
+     "text": "Eine Bibliothek im US-Staat Maine hat einen Christbaum gebaut. Er besteht aus 1.300 Büchern. So sieht man Bücher einmal ganz anders.",
+     "quellen": [
+      {
+       "name": "GMX: Panorama",
+       "url": "https://www.gmx.net/magazine/panorama/"
+      }
+     ]
+    },
+    {
+     "titel": "100 Nikoläuse auf Motorrollern",
+     "unterzeile": "Ein bunter Anblick in Köln",
+     "text": "In Köln sind etwa 100 Nikoläuse auf Motorrollern durch die Stadt gefahren. Das berichtet GMX. Was für ein Bild: rote Mäntel und weiße Bärte im Verkehr.",
+     "quellen": [
+      {
+       "name": "GMX: Panorama",
+       "url": "https://www.gmx.net/magazine/panorama/"
+      }
+     ]
+    },
+    {
+     "titel": "Der größte Weihnachtsbaum der Welt leuchtet wieder",
+     "unterzeile": "In Gubbio in Italien",
+     "text": "In Gubbio in Italien leuchtet an einem Berghang wieder ein riesiger Weihnachtsbaum aus Lichtern. Er ist vom 7. Dezember 2026 bis zum 10. Januar 2027 zu sehen. Er gilt als größter Weihnachtsbaum der Welt.",
+     "quellen": [
+      {
+       "name": "Nachrichtenübersicht zu Weihnachtsbäumen (Presseportal)",
+       "url": "https://www.presseportal.de/st/Weihnachtsbaum"
+      },
+      {
+       "name": "WMN: Der größte Weihnachtsbaum der Welt",
+       "url": "https://www.wmn.de/travel/hier-steht-der-groesste-weihnachtsbaum-der-welt-guinness-buch-der-rekorde-id865636"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Sport: Fußball-Bundesliga",
+   "artikel": [
+    {
+     "titel": "Bayern verliert 3:5 gegen Slavia Prag",
+     "unterzeile": "Eine bittere Nacht in der Champions League",
+     "text": "Der FC Bayern hat gestern Abend in der Champions League gegen Slavia Prag 3:5 verloren. Zur Pause lag Prag schon 3:1 vorn. Für Bayern trafen Hiroki Ito, Lennart Karl und Michael Olise.\n\nFür Slavia war es laut Eurosport der erste Sieg in dieser Liga seit 2007. Bayern steht jetzt auf Platz 16. Mit Siegen gegen Manchester United und Real Betis ist aber noch viel möglich.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Bayern blamiert sich gegen Slavia Prag",
+       "url": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-bayern-muenchen-slavia-prag-tore-ergebnis-100.html"
+      },
+      {
+       "name": "Bundesliga.com: Match Report",
+       "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-sk-slavia-prague-match-report-highlights-matchday-6-40339"
+      }
+     ]
+    },
+    {
+     "titel": "Heute Abend: Dortmund gegen Inter Mailand",
+     "unterzeile": "Anpfiff ist um 21 Uhr",
+     "text": "Borussia Dortmund spielt heute Abend im Signal Iduna Park gegen Inter Mailand. Anpfiff ist um 21 Uhr. Der BVB will einen großen Schritt in Richtung K.-o.-Runde machen. Zu sehen ist das Spiel bei DAZN.\n\nSerhou Guirassy hat in dieser Champions-League-Saison schon vier Tore geschossen.",
+     "quellen": [
+      {
+       "name": "News.de: BVB will K.-o.-Phase klarmachen (dpa)",
+       "url": "https://www.news.de/sport/859297969/showdown-gegen-inter-bvb-will-k-o-phase-klarmachen-champions-league-news-der-dpa-aktuell/1/"
+      },
+      {
+       "name": "Bundesliga.com: Dortmund gegen Inter",
+       "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/borussia-dortmund-vs-fc-internazionale-mailand/lineup"
+      }
+     ]
+    },
+    {
+     "titel": "Auch Leipzig und Stuttgart sind im Einsatz",
+     "unterzeile": "Zwei weitere deutsche Teams in Europa",
+     "text": "Gestern spielte RB Leipzig bei Manchester United. Heute Abend tritt der VfB Stuttgart gegen Lille an. Beide Spiele beginnen um 21 Uhr. Das Ergebnis aus Manchester kannten wir beim Schreiben nicht.",
+     "quellen": [
+      {
+       "name": "DFL: Spieltage 12 bis 18 (PDF)",
+       "url": "https://media.bundesliga-gruppe.de/sites/2/2026/11/6dGjDeP9_BL_Spieltage-12-18.pdf"
+      },
+      {
+       "name": "Anstoßzeiten.de: Bundesliga 2026/27",
+       "url": "https://anstosszeiten.de/bundesliga/"
+      }
+     ]
+    },
+    {
+     "titel": "Die Bundesliga macht eine kurze Pause",
+     "unterzeile": "Der 13. Spieltag ist am Wochenende",
+     "text": "In dieser Woche spielt die Bundesliga nicht. Der 13. Spieltag ist von Freitag bis Sonntag, vom 11. bis 13. Dezember. Dortmund steht nach dem Sieg im Revierderby bei Schalke mit 27 Punkten ganz oben. Bayern ist einen Punkt dahinter.",
+     "quellen": [
+      {
+       "name": "Anstoßzeiten.de: Bundesliga 2026/27",
+       "url": "https://anstosszeiten.de/bundesliga/"
+      },
+      {
+       "name": "Sky Sport: Bundesliga-Übertragung",
+       "url": "https://sport.sky.de/fussball/artikel/bundesliga-uebertragung-alle-spiele-live-im-tv-und-stream/12385049/34943"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Tabellenspitze",
+    "punkte": [
+     "1. Dortmund: 27 Punkte",
+     "2. Bayern München: 26 Punkte",
+     "Nächster Spieltag: 11. bis 13. Dezember"
+    ],
+    "quellen": [
+     {
+      "name": "Sky Sport: Bundesliga-Übertragung",
+      "url": "https://sport.sky.de/fussball/artikel/bundesliga-uebertragung-alle-spiele-live-im-tv-und-stream/12385049/34943"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Sport: weitere Sportarten",
+   "artikel": [
+    {
+     "titel": "Handball-EM: Deutsche Frauen gewinnen auch gegen die Slowakei",
+     "unterzeile": "Sechs Punkte, Hauptrunde sicher",
+     "text": "Die deutschen Handballerinnen haben bei der Europameisterschaft gestern in Bratislava die Slowakei 29:18 geschlagen. Es war der dritte Sieg im dritten Spiel. Damit stehen sie zum ersten Mal seit 2008 in der Hauptrunde.\n\nDie beste Werferin war Leuchter mit acht Toren. Vorher hatte das Team Schweden 29:23 und Serbien 33:13 besiegt.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Deutschland schlägt Slowakei",
+       "url": "https://www.zdfheute.de/sport/handball-em-frauen-vorrunde-slowakei-deutschland-100.html"
+      },
+      {
+       "name": "Sportschau: Dritter Kantersieg",
+       "url": "https://www.sportschau.de/handball/frauen-em/deutschland-kocht-auch-die-slowakei-ab,spielbericht-slowakei-deutschland-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Skispringen in Wisła: Schwere Tage für die Deutschen",
+     "unterzeile": "Österreicher gewinnt am Sonntag",
+     "text": "Für die deutschen Skispringer lief es in Polen nicht gut. Olympiasieger Philipp Raimund wurde nur 49. Andreas Wellinger war im ersten Springen als 21. bester Deutscher. Im zweiten Springen wurde Pius Paschke 16. Den Sieg am Sonntag holte Stephan Embacher aus Österreich.",
+     "quellen": [
+      {
+       "name": "Sport1: Skispringer enttäuschen erneut",
+       "url": "https://www.sport1.de/news/wintersport/skispringen/2026/12/raimund-auf-platz-49-skispringer-enttaeuschen-erneut"
+      },
+      {
+       "name": "Skispringen.com: Weltcup Wisła",
+       "url": "https://www.skispringen.com/event/weltcup-wisla-2026-maenner/"
+      }
+     ]
+    },
+    {
+     "titel": "Biathlon: Hettich-Walz Fünfte im Sprint",
+     "unterzeile": "Die Männerstaffel wird Vierte",
+     "text": "Beim Weltcup in Hochfilzen war Janina Hettich-Walz im Sprint Fünfte. Das war das beste deutsche Ergebnis. Julia Tannheimer wurde 13., Vanessa Voigt 19. Die deutsche Männerstaffel wurde Vierte. Zum Podest fehlten nur 7,7 Sekunden.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Wintersport-Liveblog",
+       "url": "https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-100.html"
+      },
+      {
+       "name": "Snow-Online: Biathlon Hochfilzen 2026",
+       "url": "https://www.snow-online.de/skimagazin/biathlon-weltcup-hochfilzen-2026-ergebnisse.htm"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Ergebnisse",
+    "punkte": [
+     "Handball-EM Frauen: Deutschland – Slowakei 29:18",
+     "Handball-EM Frauen: Deutschland – Serbien 33:13",
+     "Handball-EM Frauen: Deutschland – Schweden 29:23"
+    ],
+    "quellen": [
+     {
+      "name": "ZDFheute: Handball-EM der Frauen",
+      "url": "https://www.zdfheute.de/sport/handball-em-frauen-vorrunde-slowakei-deutschland-100.html"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+   "artikel": [
+    {
+     "titel": "Die Helene Fischer Show kommt an Weihnachten",
+     "unterzeile": "Am 25. Dezember um 20:15 Uhr im ZDF",
+     "text": "Helene Fischer hat wieder eine Weihnachtsshow. Sie läuft am 25. Dezember um 20:15 Uhr im ZDF. Aufgezeichnet wurde sie in der Messehalle Düsseldorf.\n\nAls Gäste sind unter anderem Roland Kaiser, Kerstin Ott, Melissa Naschenweng, Nina Chuba, Wincent Weiss und Carolin Kebekus genannt. Auch Giovanni Zarrella ist dabei. Die Liste ist noch nicht vollständig.",
+     "quellen": [
+      {
+       "name": "Fernsehserien.de: Diese Gäste sind 2026 dabei",
+       "url": "https://www.fernsehserien.de/news/die-helene-fischer-show-diese-gaeste-sind-2026-dabei"
+      },
+      {
+       "name": "Schlager Radio: Neue Details",
+       "url": "https://www.schlagerradio.de/helene-fischer-show-2026-neue-details/"
+      }
+     ]
+    },
+    {
+     "titel": "Nina Chuba singt mit Vicky Leandros",
+     "unterzeile": "Ein Duett bei „Wetten, dass..?“",
+     "text": "Bei „Wetten, dass..?“ sang Nina Chuba ein Duett mit Vicky Leandros. Das meldet GMX. Zwei Sängerinnen aus ganz verschiedenen Zeiten auf einer Bühne.",
+     "quellen": [
+      {
+       "name": "GMX: Panorama",
+       "url": "https://www.gmx.net/magazine/panorama/"
+      }
+     ]
+    },
+    {
+     "titel": "Zwölf Promis kämpfen um den Tischtennis-Titel",
+     "unterzeile": "Am Samstag live auf ProSieben",
+     "text": "Am Samstag, 12. Dezember, spielen zwölf Promis mit vier Tischtennis-Profis um einen WM-Titel. Die Show läuft ab 20:15 Uhr live auf ProSieben und Joyn. Diese Angaben stammen von einem Nachrichtenportal.",
+     "quellen": [
+      {
+       "name": "Headtopics: Diese Stars treten gegeneinander an",
+       "url": "https://de.headtopics.com/news/diese-stars-treten-gegeneinander-an-90552687"
+      }
+     ]
+    },
+    {
+     "titel": "Dschungelcamp 2027: Wer geht hin?",
+     "unterzeile": "Bisher nur Gerüchte",
+     "text": "Prisma schreibt, zwölf Promis seien für das Dschungelcamp 2027 im Gespräch. Das sind bisher nur Gerüchte. Namen nennen wir hier nicht. Offiziell ist noch nichts.",
+     "quellen": [
+      {
+       "name": "Prisma: Star-News-Archiv",
+       "url": "https://www.prisma.de/news/stars/archiv/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+   "artikel": [
+    {
+     "titel": "Jackos „Thriller“-Jacke bringt Millionen",
+     "unterzeile": "Versteigerung in Abu Dhabi",
+     "text": "Die rote Jacke aus dem „Thriller“-Video von Michael Jackson wurde in Abu Dhabi versteigert. Nach Angaben von ZDFheute erzielte sie rund 12 Millionen Euro. Andere Quellen nannten vorher nur Schätzungen von über 10 Millionen Dollar. Die genaue Summe ist daher nicht ganz gesichert.\n\n2011 war die Jacke noch für 1,8 Millionen Dollar verkauft worden.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Neues aus der Welt der Stars",
+       "url": "https://www.zdfheute.de/panorama/stars-promi-news-bilder-aktuell-dezember-2026-100.html"
+      },
+      {
+       "name": "Gulf News: Thriller-Jacke",
+       "url": "https://gulfnews.com/entertainment/michael-jacksons-thriller-jacket-heads-to-auction-in-abu-dhabi-how-much-will-it-fetch-1.500708554"
+      }
+     ]
+    },
+    {
+     "titel": "Königin Camilla schmückt den Baum mit kranken Kindern",
+     "unterzeile": "Ein warmer Moment im Clarence House",
+     "text": "Königin Camilla hat schwerkranke Kinder zu sich ins Clarence House eingeladen. Gemeinsam haben sie den königlichen Weihnachtsbaum geschmückt. Die spanische Königsfamilie hat ihre Weihnachtsgrüße aus dem Zarzuela-Palast geschickt.",
+     "quellen": [
+      {
+       "name": "GMX: Panorama",
+       "url": "https://www.gmx.net/magazine/panorama/"
+      }
+     ]
+    },
+    {
+     "titel": "Neues Foto von Prinzessin Sofia von Schweden",
+     "unterzeile": "Sie ist jetzt 42",
+     "text": "Prinzessin Sofia von Schweden ist 42 Jahre alt. Dazu wurde ein neues Foto von ihr veröffentlicht. Das meldet eine Übersicht zu den Royal-Nachrichten vom 7. Dezember.",
+     "quellen": [
+      {
+       "name": "Unofficial Royalty: Royal News Recap, 7. Dezember 2026",
+       "url": "https://www.unofficialroyalty.com/royal-news-recap-for-monday-december-7-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Die Royal Variety Performance im Fernsehen",
+     "unterzeile": "Wohl am 20. Dezember bei ITV",
+     "text": "In London wurde am 20. November die „Royal Variety Performance“ aufgezeichnet. Im britischen Fernsehen (ITV) soll sie am Sonntag, 20. Dezember, laufen. Der Termin ist noch nicht ganz bestätigt.",
+     "quellen": [
+      {
+       "name": "ITV Presscentre: Royal Variety Performance 2026",
+       "url": "https://www.itv.com/presscentre/media-packs/royal-variety-performance-2026"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "TV-Tipps für heute Abend",
+    "punkte": [
+     "20:15 Uhr, Das Erste: „Westend Girl“ (neue Serie)",
+     "20:15 Uhr, Kabel eins: „Tatsächlich Liebe“",
+     "20:15 Uhr, Arte: „Green Border“",
+     "20:15 Uhr, ProSieben: „Joko & Klaas gegen ProSieben“",
+     "22:25 Uhr, 3sat: „Zikaden“"
+    ],
+    "quellen": [
+     {
+      "name": "Kino-Zeit: TV-Tipps für Mittwoch, 9.12.2026",
+      "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-mittwoch-den-09-12-2026"
+     },
+     {
+      "name": "Spielfilm.de: Serien-Tipps am 9. Dezember",
+      "url": "https://www.spielfilm.de/news/103989/tv-serien-tipps"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Zum Schluss: Gesundheit und Haushalt",
+   "artikel": [
+    {
+     "titel": "Erkältung: Was wirklich hilft",
+     "unterzeile": "Warm trinken, inhalieren, Luft befeuchten",
+     "text": "Bei einer leichten Erkältung helfen oft einfache Dinge. Trink genug, am besten warmen Tee wie Kamille, Pfefferminz oder Ingwer. Auch eine Hühnersuppe tut gut.\n\nInhalieren mit Salzlösung kann die Beschwerden lindern. Dampf über einer Schüssel mit heißem Wasser hilft auch. Gib dabei gut acht, dass du dich nicht verbrühst. Gegen trockene Heizungsluft hilft eine Schale mit Wasser auf der Heizung.",
+     "quellen": [
+      {
+       "name": "n1.de: Erkältung – Medikamente im Überblick",
+       "url": "https://n1.de/2026/11/17/erkaeltung-medikamente/"
+      },
+      {
+       "name": "DAK: Hausmittel bei Erkältung",
+       "url": "https://www.dak.de/dak/gesundheit/erkrankungen/lungen-und-atemwegserkrankungen/hausmittel-erkaeltung_136480"
+      }
+     ]
+    },
+    {
+     "titel": "Nasenspray: Nicht länger als sieben Tage",
+     "unterzeile": "Und wann du zum Arzt gehen solltest",
+     "text": "Abschwellendes Nasenspray solltest du nicht länger als sieben Tage am Stück nehmen. Dauert ein trockener Husten länger als drei Wochen, geh zum Arzt. Das gilt auch, wenn du schlecht Luft bekommst.",
+     "quellen": [
+      {
+       "name": "n1.de: Erkältung – Medikamente im Überblick",
+       "url": "https://n1.de/2026/11/17/erkaeltung-medikamente/"
+      }
+     ]
+    },
+    {
+     "titel": "So schützt du dich vor dem nächsten Schnupfen",
+     "unterzeile": "Seife und Vitamin C",
+     "text": "Wasch dir oft die Hände, und zwar 20 bis 30 Sekunden mit Seife. Obst mit viel Vitamin C kann die Abwehr stärken, zum Beispiel schwarze Johannisbeeren und Orangen. Das empfiehlt die Techniker Krankenkasse.",
+     "quellen": [
+      {
+       "name": "Wochenblatt-Reporter: Erkältung im Winter vorbeugen",
+       "url": "https://www.wochenblatt-reporter.de/c-ratgeber/erkaeltung-im-winter-vorbeugen-diese-lebensmittel-staerken-am-besten-die-abwehr_a963781"
+      }
+     ]
+    },
+    {
+     "titel": "Heizung: Rohre dämmen spart Geld",
+     "unterzeile": "Ein kleiner Tipp vom Fachmann",
+     "text": "Heizungsrohre in kalten Räumen, etwa im Keller, sollten gedämmt sein. Das ist laut Verbraucherzentrale schon bei wenigen Metern sinnvoll. Das Material gibt es günstig im Baumarkt. Ein Grad weniger Raumtemperatur spart etwa 6 Prozent Heizkosten. Unter 16 Grad solltest du aber nicht gehen. Sonst kann sich Schimmel bilden.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale NRW: Heizkosten sparen",
+       "url": "https://www.verbraucherzentrale.nrw/wissen/energie/heizen-und-warmwasser/heizung-optimieren-und-heizkosten-sparen-30096"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Plätzchen für den Advent",
+  "text": "Frau Berger zündete am Mittwochmorgen die zweite Kerze am Adventskranz an. Draußen lag leichter Frost auf dem Fensterbrett. In der Küche duftete es nach Zimt und Orangen. Sie hatte beschlossen, heute Plätzchen zu backen, auch wenn niemand etwas bestellt hatte.\n\nDer Teig wurde schnell fertig. Als die ersten Sterne im Ofen lagen, klingelte es. Draußen stand die kleine Nachbarstochter Lina mit roten Wangen. „Riecht das gut!“, sagte sie und hielt eine Dose hoch. Darin lag eine selbst gemalte Karte.\n\nFrau Berger bat sie herein. Sie setzten sich zusammen an den Tisch. Lina durfte mit dem Pinsel die Sterne bestreichen. Dabei erzählte sie von ihrem Wunschzettel, der ganz lang war. Frau Berger hörte zu und lachte oft.\n\nAls die Sterne fertig waren, packten sie eine Tüte für Linas Eltern. Eine zweite Tüte ging an den Mann von nebenan, der allein wohnte. Zum Schluss blieb ein einzelner Stern übrig. Den aßen die beiden gleich warm.\n\nAm Abend saß Frau Berger mit einer Tasse Tee am Fenster. Sie sah die Lichter in den Häusern. Und sie dachte: Das Schönste an der Adventszeit ist, dass man teilen kann."
+ }
+}
