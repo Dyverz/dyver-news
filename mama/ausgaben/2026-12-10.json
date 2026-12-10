@@ -1,0 +1,515 @@
+{
+  "gruss": "Guten Morgen, liebe Mama! Heute ist Donnerstag, der 10. Dezember. Draußen ist es grau und glatt, drinnen ist es hoffentlich gemütlich. Heute gibt es eine wichtige Neuigkeit über Organspenden, Nachrichten aus Mülheim und ein paar Weihnachtsshows im Fernsehen. Hol dir einen Tee und lies in Ruhe.",
+  "aufmacher": {
+    "rubrik": "Deutschland",
+    "titel": "Organspende: Das soll sich ab 2030 ändern",
+    "unterzeile": "Der Bundestag hat ein neues Gesetz beschlossen",
+    "text": "Der Bundestag hat am Mittwoch ein neues Gesetz zur Organspende beschlossen. 355 Abgeordnete stimmten dafür, 211 dagegen, 14 enthielten sich.\n\nDas Gesetz heißt Widerspruchsregelung. Das heißt: Erwachsene gelten künftig als Organspender, wenn sie nicht ausdrücklich Nein gesagt haben. Wer nicht spenden möchte, kann das zum Beispiel im Organspenderegister festhalten. Angehörige werden nur gefragt, ob ihnen ein Wille des Verstorbenen bekannt ist.\n\nDas Gesetz soll ab 2030 gelten. Bis dahin soll es mehr Aufklärung geben. Du musst jetzt nichts tun. Aber es ist gut, schon einmal in Ruhe darüber nachzudenken und mit der Familie zu sprechen.",
+    "quellen": [
+      {
+        "name": "ZDFheute: Organspende, Bundestag beschließt Widerspruchsregelung",
+        "url": "https://www.zdfheute.de/politik/deutschland/organspende-bundestag-widerspruch-einverstaendnis-100.html"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Das dritte Kita-Jahr soll kostenlos werden",
+          "unterzeile": "Das Land NRW plant Entlastung für Familien, auch in Mülheim",
+          "text": "Das Land Nordrhein-Westfalen möchte mehr Familien beim Kita-Geld helfen. Ab dem 1. August 2027 sollen Eltern in den letzten drei Jahren vor der Schule keine Gebühren mehr zahlen. Bisher sind es zwei Jahre.\n\nMülheims Oberbürgermeister Marc Buchholz findet das gut. Er sagt, es helfe Familien ganz konkret. Gute Bildung für die Kleinen solle nicht vom Geldbeutel der Eltern abhängen.\n\nNoch ist es ein Plan. Zuerst müssen die Parteien im Landtag über den Gesetzentwurf beraten. Dann entscheidet der Landtag.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Kostenfreies drittes Kita-Jahr entlastet Mülheimer Familien",
+              "url": "https://cms.muelheim-ruhr.de/kostenfreies-drittes-kita-jahr-entlastet-muelheimer-familien"
+            }
+          ]
+        },
+        {
+          "titel": "Das Tierheim wünscht sich Hilfe für die Weihnachtszeit",
+          "unterzeile": "109 Tiere warten auf ein neues Zuhause",
+          "text": "Im Mülheimer Tierheim an der Horbeckstraße leben gerade 109 Tiere. Es sind 41 Katzen, 41 Hunde, 13 Kaninchen und mehrere Vögel. Alle suchen ein neues Zuhause. Das Tierheim bittet in der Adventszeit um Spenden. Willkommen sind Geld, Futter oder Gutscheine von Futterhändlern. Sachspenden wie Decken oder Spielzeug können nicht angenommen werden, denn es fehlt der Platz zum Lagern. Wer persönlich etwas abgeben möchte, meldet sich vorher unter 0208 / 372 211. Eine Tierbescherung gibt es in diesem Jahr nicht.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Dein Rathaus-Reporter, Tierheim",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/dein-rathaus-reporter/dein-rathaus-reporter-muelheimer-tierheim-will-auch-tieren"
+            }
+          ]
+        },
+        {
+          "titel": "Feuerwehr löscht brennende Papierladung in Dümpten",
+          "unterzeile": "Niemand wurde verletzt",
+          "text": "Am Dienstagmorgen ist in Dümpten die Ladung eines Lastwagens in Brand geraten. Es war Altpapier. Der Lastwagen stand an der Magdalenenstraße. Die Feuerwehr wurde am frühen Morgen alarmiert und löschte das Feuer. Der Einsatz dauerte etwa zwei Stunden. Verletzt wurde zum Glück niemand.",
+          "quellen": [
+            {
+              "name": "Presseportal: Feuerwehr löscht brennende Altpapierladung in Dümpten",
+              "url": "https://www.presseportal.de/blaulicht/pm/115880/6405859"
+            },
+            {
+              "name": "news.de: Polizei-News Mülheim, 08.12.26",
+              "url": "https://www.news.de/lokales/860253637/blaulicht-news-polizei-einsatz-muelheim-an-der-ruhr-08-12-26-feuerwehreinsatz-heute/1/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Der Altstadt-Adventsmarkt hat bald Schluss",
+          "unterzeile": "Nur noch dieses Wochenende",
+          "text": "Der Adventsmarkt in der Mülheimer Altstadt läuft noch bis Sonntag, den 13. Dezember. Er hat am Freitag von 16 bis 21 Uhr geöffnet. Am Samstag ist von 14 bis 21 Uhr offen. Am Sonntag kannst du von 14 bis 19 Uhr kommen. Montags ist der Markt geschlossen.\n\nWer noch ein kleines Geschenk oder einen warmen Becher braucht, sollte sich also bald auf den Weg machen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            }
+          ]
+        },
+        {
+          "titel": "Die Broicher Schlossweihnacht geht weiter",
+          "unterzeile": "Zwei Wochenenden bleiben noch",
+          "text": "Am Schloss Broich und im MüGa-Park gibt es noch zwei Weihnachtswochenenden. Sie sind am 12. und 13. Dezember und am 19. und 20. Dezember. Samstags ist von 13 bis 22 Uhr geöffnet. Sonntags ist von 11 bis 20 Uhr geöffnet. Die Eintrittspreise stehen auf den Seiten der Veranstalter.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            }
+          ]
+        },
+        {
+          "titel": "Der Weihnachts-Treff vor dem FORUM",
+          "unterzeile": "Noch bis zum 23. Dezember",
+          "text": "Der Mülheimer Weihnachts-Treff steht am Kurt-Schumacher-Platz vor dem FORUM. Er ist noch bis zum 23. Dezember offen. Du kannst jeden Tag von 11 bis 20 Uhr vorbeischauen. Das ist gut, wenn du zwischendurch beim Einkaufen eine kleine Pause machen möchtest.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            }
+          ]
+        },
+        {
+          "titel": "Der Bundestag zu Gast im Rathaus",
+          "unterzeile": "Ausstellung nur noch bis Freitag",
+          "text": "Im Historischen Rathaus zeigt der Deutsche Bundestag noch bis Freitag, den 11. Dezember, eine Ausstellung. Sie erklärt, wie das Parlament arbeitet und wer die Abgeordneten sind. Es gibt Schautafeln, Bildschirme und Quizspiele. Der Eintritt ist frei. Du gehst durch den Turmeingang an der Friedrich-Ebert-Straße. Heute ist von 9 bis 17 Uhr geöffnet, am Freitag von 9 bis 14 Uhr. Infomaterial darfst du kostenlos mitnehmen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Wanderausstellung des Deutschen Bundestages",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/wanderausstellung-des-deutschen-bundestages-im-historischen"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Heute, 9 bis 17 Uhr: Bundestags-Ausstellung im Historischen Rathaus",
+          "Fr, 11. Dezember, 9 bis 14 Uhr: letzter Tag der Ausstellung",
+          "Sa, 12. Dezember, 18 Uhr: Weihnachtskonzert der Musikschule, Stadthalle",
+          "Sa und So, 12./13. Dezember: Schlossweihnacht in Broich und letztes Altstadt-Wochenende",
+          "Bis 23. Dezember, täglich 11 bis 20 Uhr: Weihnachts-Treff vor dem FORUM"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Weihnachtsmärkte",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+          },
+          {
+            "name": "Stadt Mülheim: Weihnachtsorchesterkonzert",
+            "url": "https://www1.muelheim-ruhr.de/veranstaltungen/weihnachtsorchesterkonzert_am_12.12.2026/468121"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Die Rentenreform wird verschoben",
+          "unterzeile": "Die Regierung braucht mehr Zeit",
+          "text": "Die Regierung will die Rentenreform nicht mehr vor Weihnachten beschließen. Sie soll erst 2027 kommen. Kanzler Friedrich Merz hätte es gern früher gehabt.\n\nDer Streit dreht sich um die sogenannte Kapitalrente. Das ist ein neuer Baustein für die Altersvorsorge neben der gesetzlichen Rente. Vor allem junge Politiker der CDU und CSU wollten ihn unbedingt dabei haben. Der SPD-Fraktionschef sagt, die Einführung sei kompliziert und brauche Zeit.\n\nDie Kapitalrente soll nun Teil eines großen Pakets werden. Sie soll zum 1. Januar 2028 starten.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Koalition verschiebt Rentenreform",
+              "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Tanken: Die 12-Uhr-Regel soll wieder weg",
+          "unterzeile": "Zum Jahreswechsel könnte sich etwas ändern",
+          "text": "Seit dem 1. April dürfen Tankstellen den Preis für Benzin und Diesel nur einmal am Tag erhöhen, und zwar um 12 Uhr. Senken dürfen sie jederzeit. Die Regierungsparteien wollen diese Regel zum Jahreswechsel wieder abschaffen. Die SPD sagt, sie habe sich nicht bewährt. Auch der ADAC begrüßt das. Ab Januar soll dafür für drei Monate ein Spritpreisdeckel gelten. Das ist eine Obergrenze für die Preise an der Tankstelle. Der Tankrabatt läuft Ende Dezember aus.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Koalition will 12-Uhr-Regel beim Tanken abschaffen",
+              "url": "https://www.zdfheute.de/politik/koalition-12-uhr-regel-tanken-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Manuela Schwesig will SPD-Chefin werden",
+          "unterzeile": "Entscheidung im Januar",
+          "text": "Manuela Schwesig möchte den Vorsitz der SPD übernehmen. Sie ist Ministerpräsidentin von Mecklenburg-Vorpommern und will das Amt dort behalten. Die Partei soll künftig von zwei Menschen geführt werden. Schwesig sagt, die SPD solle wieder für Orientierung und Klarheit stehen. Bisher hat sich nur Hubertus Heil als weiterer Bewerber gemeldet. Gewählt wird im Januar auf einem Parteitag in Bremen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Schwesig kandidiert für den SPD-Vorsitz",
+              "url": "https://www.zdfheute.de/politik/deutschland/manuela-schwesig-spd-vorsitz-kandidatin-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Merz verteidigt sich im Bundestag",
+          "unterzeile": "Es ging um die Wahl in Sachsen-Anhalt",
+          "text": "Bei der Regierungsbefragung musste Kanzler Merz kritische Fragen beantworten. Es ging um die Wahl von Ulrich Siegmund zum Regierungschef in Sachsen-Anhalt. Merz wies den Vorwurf zurück, dass Abgeordnete der CDU mitgeholfen hätten. Das sei eine „infame Behauptung“, sagte er. Die Wahl sei geheim gewesen. Abgeordnete der Linken störten den Auftritt mit Schildern und bekamen dafür eine Rüge.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Merz verteidigt sich",
+              "url": "https://www.zdfheute.de/politik/deutschland/merz-bundestag-regierungsbefragung-sachsen-anhalt-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Ein Paar in Rinteln hat 650 Weihnachtsbäume im Haus",
+          "unterzeile": "Das ist ein neuer Rekord",
+          "text": "Susanne und Thomas Jeromin aus Rinteln lieben Weihnachtsbäume. In ihrem Haus stehen in diesem Jahr 650 Stück. Im vergangenen Jahr waren es 621. Allein 133 Bäume stehen im Wohnzimmer und 22 im Schlafzimmer. Beim Nachzählen half ein Klickzähler. Damit hat das Paar seinen eigenen Rekord noch einmal übertroffen.",
+          "quellen": [
+            {
+              "name": "leinetal24 (dpa): Kurioser Weltrekord, Paar stellt Hunderte Weihnachtsbäume auf",
+              "url": "https://www.leinetal24.de/niedersachsen/kurioser-weltrekord-unweit-der-nrw-grenze-paar-stellt-hunderte-weihnachtsbaeume-zu-hause-auf-94069390.html"
+            },
+            {
+              "name": "nn.de: 621 Weihnachtsbäume im Haus (Vorjahr)",
+              "url": "https://www.nn.de/panorama/neuer-weltrekordversuch-621-weihnachtsbaume-im-haus-1.14926597"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Bild von Bob Ross bringt 413.000 Euro",
+          "unterzeile": "Erste Versteigerung eines Originals in Deutschland",
+          "text": "Bob Ross hat im Fernsehen gezeigt, wie man Landschaften malt. Jetzt wurde in München eines seiner Bilder versteigert. Es heißt „Mountain Splendor“ und entstand 1986. Es brachte 413.000 Euro ein. Geschätzt waren nur 40.000 bis 60.000 Euro. Der Käufer kommt aus Niederbayern und möchte unbekannt bleiben. Das Geld hilft dem öffentlichen Fernsehen in den USA.",
+          "quellen": [
+            {
+              "name": "ms-aktuell: Gemälde von Bob Ross für 413.000 Euro versteigert",
+              "url": "https://ms-aktuell.de/welt/bob-ross-auktion-06-12-2026/"
+            },
+            {
+              "name": "Berliner Kurier: Bob-Ross-Gemälde versteigert",
+              "url": "https://www.berliner-kurier.de/article/bob-ross-gemaelde-413000-euro-versteigert-muenchen-10671944"
+            }
+          ]
+        },
+        {
+          "titel": "Das Wetter am Wochenende: Schnee, Regen und Glätte",
+          "unterzeile": "Zieh dich warm an und geh vorsichtig",
+          "text": "Das Wetter bleibt grau und ungemütlich. In der Nacht zum Freitag kann es stellenweise glatt werden. Am Wochenende kommt ein neues Tief. Am Samstag fällt im Westen eher Regen, im Osten manchmal Schnee. Am Sonntag sinkt die Schneefallgrenze, aber oft gibt es eher Schneematsch als richtigen Schnee. Nachts bleibt es frostig. Der Wetterdienst warnt vor Glätte in großen Teilen Deutschlands. Die Vorhersage kann sich noch ändern.",
+          "quellen": [
+            {
+              "name": "Rheinpfalz: Es bleibt ungemütlich in Deutschland",
+              "url": "https://www.rheinpfalz.de/panorama_artikel,-es-bleibt-ungem%C3%BCtlich-in-deutschland-_arid,5956501.html"
+            },
+            {
+              "name": "ad-hoc-news: Wetter, Schnee, Regen und Glätte bis Sonntag",
+              "url": "https://www.ad-hoc-news.de/unterhaltung/kultur/wetter-in-deutschland-schnee-regen-und-glaette-bis-sonntag/70660156"
+            }
+          ]
+        },
+        {
+          "titel": "Schulbus rutscht im Schnee in den Graben",
+          "unterzeile": "19 Kinder verletzt, ein Unfall in Niederbayern",
+          "text": "In Niederbayern ist bei Schneetreiben ein Schulbus von der Straße abgekommen und in einen Graben gekippt. Es geschah am Mittwoch bei Obernzell. 19 Kinder wurden verletzt, drei von ihnen etwas schwerer. Alle kamen ins Krankenhaus. Wir wünschen den Kindern gute Besserung.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Schulbusunfall im Schneetreiben",
+              "url": "https://www.zdfheute.de/video/schulbus-unfall-niederbayern-19-kinder-verletzt-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Dortmund ist Tabellenführer",
+          "unterzeile": "Der BVB siegte auf Schalke mit 1:0",
+          "text": "Nach dem 12. Spieltag steht Borussia Dortmund ganz oben. Der BVB hat 27 Punkte. Er gewann am Sonntag mit 1:0 bei Schalke 04.\n\nDahinter liegt der FC Bayern mit 26 Punkten. Bayern schlug am Freitag Paderborn mit 1:0. Dritter ist Leverkusen mit 25 Punkten. Freiburg hat 24 und Leipzig 22 Punkte. Ganz unten steht Mönchengladbach mit 5 Punkten.",
+          "quellen": [
+            {
+              "name": "Wikipedia: Fußball-Bundesliga 2026/27",
+              "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2026/27"
+            },
+            {
+              "name": "Sport1: Bundesliga Ergebnisse",
+              "url": "https://www.sport1.de/daten/fussball/bundesliga/ergebnisse"
+            }
+          ]
+        },
+        {
+          "titel": "Dortmund gewinnt in der Nachspielzeit gegen Inter",
+          "unterzeile": "Joker Beier trifft in der 95. Minute",
+          "text": "Gestern Abend hat der BVB in der Champions League Inter Mailand mit 2:1 besiegt. Inter ging kurz vor der Pause in Führung. Guirassy glich nach der Pause per Elfmeter aus. In der Nachspielzeit schoss der eingewechselte Maximilian Beier das Siegtor. Dortmund hat jetzt 13 Punkte und ist Sechster. Es bleiben noch zwei Spiele, gegen Aston Villa und AEK Athen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Joker Beier sticht, BVB mit Last-Minute-Sieg gegen Inter",
+              "url": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-dortmund-inter-mailand-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Leipzig holt ein Unentschieden in Manchester",
+          "unterzeile": "Ein Punkt beim kriselnden United",
+          "text": "RB Leipzig hat am Dienstag in der Champions League bei Manchester United einen Punkt geholt. Das Spiel endete unentschieden. Leipzig hatte vorher nur sechs Punkte und brauchte dringend etwas Zählbares.",
+          "quellen": [
+            {
+              "name": "Flashscore: Champions League live, Bayern gegen Prag unter Zugzwang",
+              "url": "https://www.flashscore.de/news/champions-league-live-der-druck-ist-da-bayern-gegen-prag-unter-zugzwang/E7OBBR9e/"
+            },
+            {
+              "name": "Sportschau: Siege für die Bundesligisten sind fast schon Pflicht",
+              "url": "https://www.sportschau.de/fussball/championsleague/siege-fuer-die-bundesligisten-sind-fast-schon-pflicht,vorschau-cl-spieltag-sechs-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Das steht am 13. Spieltag an",
+          "unterzeile": "Die Bundesliga geht am Freitag weiter",
+          "text": "Am Freitag um 20:30 Uhr spielt der HSV gegen Schalke. Am Samstag trifft Dortmund um 15:30 Uhr auf Augsburg. Zur gleichen Zeit spielt Köln gegen Leipzig. Um 18:30 Uhr empfängt Gladbach die Frankfurter. Am Sonntag um 17:30 Uhr spielt Hoffenheim gegen Bayern. Den Abschluss macht um 19:30 Uhr die Partie Bremen gegen Leverkusen.",
+          "quellen": [
+            {
+              "name": "Sportschau: Spiele und Ergebnisse, 13. Spieltag",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/spiele-und-ergebnisse"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Ergebnisse 12. Spieltag",
+        "punkte": [
+          "Bayern – Paderborn 1:0",
+          "Leipzig – Mainz 1:3",
+          "Leverkusen – Gladbach 3:1",
+          "Freiburg – Hoffenheim 1:1",
+          "Augsburg – Köln 2:0",
+          "Union – HSV 1:2",
+          "Frankfurt – Bremen 2:1",
+          "Schalke – Dortmund 0:1",
+          "Elversberg – Stuttgart 5:2"
+        ],
+        "quellen": [
+          {
+            "name": "Sport1: Bundesliga Ergebnisse",
+            "url": "https://www.sport1.de/daten/fussball/bundesliga/ergebnisse"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten",
+      "artikel": [
+        {
+          "titel": "Handball-EM: Die deutschen Frauen starten in die Hauptrunde",
+          "unterzeile": "Am Freitag geht es gegen Polen",
+          "text": "Die deutschen Handballerinnen haben in der Vorrunde alle drei Spiele gewonnen. Das war zuletzt 2008 so. Gegen die Slowakei hieß es am Ende 29:18. Für die makellose Vorrunde gibt der Handballbund 75.000 Euro Prämie an das Team. Am Freitag, den 11. Dezember, beginnt in Kattowitz die Hauptrunde. Gegner ist Polen. Wir drücken die Daumen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Handball-EM der Frauen, Deutschland schlägt Slowakei",
+              "url": "https://www.zdfheute.de/sport/handball-em-frauen-vorrunde-slowakei-deutschland-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Skispringen: Paschke bester Deutscher in Wisła",
+          "unterzeile": "Wieder kein Springer unter den besten 15",
+          "text": "Beim zweiten Weltcup-Springen in Wisła in Polen gewann Stephan Embacher aus Österreich. Es war schon sein vierter Saisonsieg. Bester Deutscher war Pius Paschke auf Platz 16. Er sieht „kleine Schritte nach vorn“. Drei deutsche Springer schafften es in den zweiten Durchgang. Bei den Frauen sprang Agnes Reisch am Samstag auf Rang neun.",
+          "quellen": [
+            {
+              "name": "Sportschau: Kleine Schritte, aber erneut kein Top-15-Platz für DSV-Springer",
+              "url": "https://www.sportschau.de/wintersport/skispringen/kleine-schritte-aber-erneut-kein-top-15-platz-fuer-dsv-springer,einzel-maenner-wisla-sonntag-100.html"
+            },
+            {
+              "name": "Sportschau: Reisch als beste Deutsche auf Rang neun",
+              "url": "https://www.sportschau.de/wintersport/skispringen/agnes-reisch-springt-in-wisla-auf-rang-neun,skispringen-wisla-frauen-104.html"
+            }
+          ]
+        },
+        {
+          "titel": "Biathlon: Nawrath wird Zweiter im Sprint",
+          "unterzeile": "Gute Tage für die Deutschen in Hochfilzen",
+          "text": "Beim Biathlon in Hochfilzen in Österreich lief Philipp Nawrath im Sprint der Männer auf Platz zwei. Er traf alle zehn Scheiben. Es siegte der Norweger Einar Hedegart. In der Verfolgung musste sich Nawrath dann mit Rang 13 begnügen. Bei den Frauen lief Janina Hettich-Walz im Sprint auf Platz fünf. Die Quellen nennen für die Verfolgung am Samstag abweichende Platzierungen, deshalb lassen wir diese hier weg.",
+          "quellen": [
+            {
+              "name": "snow-online: Biathlon Hochfilzen 2026, Ergebnisse",
+              "url": "https://www.snow-online.de/skimagazin/biathlon-weltcup-hochfilzen-2026-ergebnisse.htm"
+            },
+            {
+              "name": "Wikipedia: Biathlon-Weltcup in Hochfilzen 2026/27",
+              "url": "https://de.wikipedia.org/wiki/Biathlon-Weltcup_in_Hochfilzen_2026/27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Diese Weihnachtsshows kommen im Fernsehen",
+          "unterzeile": "Von Giovanni Zarrella bis Günther Jauch",
+          "text": "In den nächsten Wochen gibt es viele Weihnachtsshows. Am 16. Dezember zeigt das ZDF um 20:15 Uhr „Bares für Rares XXL“ mit Horst Lichter. Am 19. Dezember kommt „Die große Maus-Show“ im Ersten mit Esther Sedlaczek. Am 22. Dezember moderiert Sebastian Pufpaff „TV total feiert Weihnachten“ bei ProSieben. Günther Jauch lädt am 25. und 26. Dezember bei RTL zum Weihnachts-Special von „Wer wird Millionär?“.",
+          "quellen": [
+            {
+              "name": "Rheinpfalz: Diese Shows haben 2026 Weihnachtsspecials",
+              "url": "https://www.rheinpfalz.de/panorama_artikel,-diese-shows-haben-2026-weihnachtsspecials-_arid,5953149.html"
+            }
+          ]
+        },
+        {
+          "titel": "Tim Mälzer kocht an Weihnachten bei „Kitchen Impossible“",
+          "unterzeile": "Am Sonntag, 13. Dezember, bei Vox",
+          "text": "Am Sonntag um 20:15 Uhr läuft bei Vox „Kitchen Impossible – Die Weihnachts-Edition“. Tim Mälzer ist wieder dabei. Einen Tag später, am 14. Dezember, kommt bei Vox „Die Höhle der Löwen – Endlich Weihnachten“.",
+          "quellen": [
+            {
+              "name": "Rheinpfalz: Diese Shows haben 2026 Weihnachtsspecials",
+              "url": "https://www.rheinpfalz.de/panorama_artikel,-diese-shows-haben-2026-weihnachtsspecials-_arid,5953149.html"
+            }
+          ]
+        },
+        {
+          "titel": "„Let’s Dance“ feiert Weihnachten",
+          "unterzeile": "Sechs Promis tanzen am 18. Dezember",
+          "text": "Am 18. Dezember läuft bei RTL „Let’s Dance – Die große Weihnachtsshow“. Victoria Swarovski und Daniel Hartwich führen durch den Abend. Sechs Promis tanzen mit Profis. Wer genau dabei ist, steht in der Programmzeitschrift Prisma.",
+          "quellen": [
+            {
+              "name": "Rheinpfalz: Diese Shows haben 2026 Weihnachtsspecials",
+              "url": "https://www.rheinpfalz.de/panorama_artikel,-diese-shows-haben-2026-weihnachtsspecials-_arid,5953149.html"
+            },
+            {
+              "name": "Prisma: Let’s Dance mit Weihnachtsausgabe",
+              "url": "https://www.prisma.de/news/tv/Lets-Dance-mit-Weihnachtsausgabe-Diese-Promis-sind-dabei,58534531"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "Hollywoodstar Chalamet schaut Amateur-Fußball in Berlin",
+          "unterzeile": "Ein spontaner Besuch am Spielfeldrand",
+          "text": "Der Schauspieler Timothée Chalamet war in Berlin, um den neuen „Dune“-Film vorzustellen. Am Freitagabend ging er spontan zu einem Fußballspiel der Verbandsliga. Es spielten Türkspor und Viktoria Berlin. Er stand im Kapuzenpulli am Rand und wurde zuerst gar nicht erkannt. Das Spiel endete 2:4. Am Samstag war die Deutschlandpremiere des Films.",
+          "quellen": [
+            {
+              "name": "Infranken (dpa): Chalamet schaut bei Verbandsliga-Kick in Berlin vorbei",
+              "url": "https://www.infranken.de/deutschland/timothee-chalamet-schaut-bei-verbandsliga-kick-in-berlin-vorbei-art-6416351"
+            }
+          ]
+        },
+        {
+          "titel": "Alicia Keys singt vor dem Super Bowl",
+          "unterzeile": "Der große Football-Abend ist am 14. Februar",
+          "text": "Die Sängerin Alicia Keys tritt beim Super Bowl 2027 auf. Sie singt bei der Eröffnung, kurz vor dem Spiel. Das Spiel ist am 14. Februar im SoFi Stadium bei Los Angeles. In der Halbzeit tritt Jay-Z auf. Ihr neues Album „Lovers Rose“ erscheint am 5. Februar.",
+          "quellen": [
+            {
+              "name": "ESPN Press Room: Alicia Keys to perform live before Super Bowl LXI",
+              "url": "https://espnpressroom.com/press-release/17-time-grammy-winner-alicia-keys-to-perform-live-before-super-bowl-lxi/"
+            },
+            {
+              "name": "Ticketnews: Alicia Keys to Open Super Bowl LXI",
+              "url": "https://www.ticketnews.com/2026/12/alicia-keys-super-bowl-lxi-opening-ceremony/"
+            }
+          ]
+        },
+        {
+          "titel": "Die Royals im Glanz: Empfang auf Schloss Windsor",
+          "unterzeile": "König Charles, Camilla, William und Kate zusammen",
+          "text": "Am 1. Dezember gab es auf Schloss Windsor einen Empfang für Botschafter aus aller Welt. Die Royals zeigten ein Gruppenbild mit König Charles, Königin Camilla, Prinz William und Prinzessin Kate. Das ist selten. Kate trug ein saphirblaues Kleid und eine Tiara. Zwei Tage später besuchte das Paar einen Marinestützpunkt in Somerset. Dort scherzte Kate, sie sei viel zu schick angezogen. William nannte sie „die glamouröseste Kanonierin aller Zeiten“.",
+          "quellen": [
+            {
+              "name": "PureWow: Royal portrait, December 2026",
+              "url": "https://www.purewow.com/news/king-charles-prince-william-queen-camilla-kate-middleton-royal-family-portrait-december-2026"
+            },
+            {
+              "name": "Hola: Prince William and Kate Middleton, sweet moment",
+              "url": "https://www.hola.com/us/royals/20261204939218/prince-william-unexpected-sweet-moment-kate-middleton/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend",
+        "punkte": [
+          "20:15 Uhr, Das Erste: Der Zürich-Krimi",
+          "20:15 Uhr, ZDF: Die Bergretter",
+          "20:15 Uhr, RTL: Fußball, Europa League",
+          "20:15 Uhr, hr-fernsehen: Quarks, „Kalt erwischt: Was Kälte wirklich mit uns macht“",
+          "Programmänderungen sind möglich."
+        ],
+        "quellen": [
+          {
+            "name": "Spielfilm.de: Serien-Tipps am 10. Dezember",
+            "url": "https://www.spielfilm.de/news/103989/tv-serien-tipps"
+          },
+          {
+            "name": "TV.de: Programm 10.12.2026",
+            "url": "https://tv.de/programm/10.12.2026/20:15/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Hände waschen: Der beste Schutz im Winter",
+          "unterzeile": "20 bis 30 Sekunden mit Seife",
+          "text": "Im Winter sind viele Menschen erkältet. Gutes Händewaschen hilft, sich nicht anzustecken. Wasche die Hände nicht nur, wenn sie schmutzig sind. Tu es nach dem Heimkommen, nach dem Naseputzen und vor dem Essen. Seife die ganze Hand ein, auch zwischen den Fingern und die Daumen. Das dauert 20 bis 30 Sekunden. Danach gut abtrocknen, denn feuchte Hände geben Keime leichter weiter.",
+          "quellen": [
+            {
+              "name": "infektionsschutz.de: Händewaschen",
+              "url": "https://www.infektionsschutz.de/haendewaschen/"
+            }
+          ]
+        },
+        {
+          "titel": "Richtig lüften spart Heizkosten",
+          "unterzeile": "Kurz und kräftig statt Fenster auf Kipp",
+          "text": "Ein gekipptes Fenster kühlt den Raum aus und tauscht kaum Luft aus. Besser ist Stoßlüften. Öffne das Fenster ganz, drei bis fünf Minuten lang. Danach schließt du es wieder. Drehe dabei die Heizung am Fenster zu. Räume sollten nicht unter 16 Grad auskühlen. Dann bildet sich weniger Schimmel.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Richtiges Heizen und Lüften",
+              "url": "https://www.verbraucherzentrale.de/node/80668"
+            },
+            {
+              "name": "ZDFheute: Richtig lüften",
+              "url": "https://www.zdfheute.de/ratgeber/richtig-lueften-raumklima-luftfeuchtigkeit-schimmel-heizung-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Bei Glätte: Langsam gehen, Hände frei halten",
+          "unterzeile": "Ein Tipp für die glatten Tage",
+          "text": "Der Wetterdienst warnt vor Glätte, besonders nachts und am frühen Morgen. Geh kleine Schritte und nimm dir Zeit. Feste Schuhe mit gutem Profil helfen. Lass die Hände wenn möglich frei und stecke sie nicht in die Taschen. So kannst du dich im Notfall abfangen. Das ist ein Tipp aus der Redaktion.",
+          "quellen": [
+            {
+              "name": "Rheinpfalz: Es bleibt ungemütlich in Deutschland",
+              "url": "https://www.rheinpfalz.de/panorama_artikel,-es-bleibt-ungem%C3%BCtlich-in-deutschland-_arid,5956501.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Der Stern im Küchenfenster",
+    "text": "Frau Lindner wohnte im dritten Stock und hatte einen kleinen Papierstern im Küchenfenster. Jedes Jahr hängte sie ihn am Nikolaustag auf. Er war schon ein wenig vergilbt, aber das machte ihr nichts. Heute Morgen stand sie früh am Fenster und sah, wie der Nebel über den Dächern lag. Sie goss sich einen heißen Tee ein und wärmte sich die Hände an der Tasse. Da klingelte es an der Tür. Draußen stand die kleine Nachbarstochter mit roten Wangen. Sie hielt eine Tüte Plätzchen in der Hand. „Die haben wir gestern gebacken“, sagte sie stolz, „einer ist schief, aber der schmeckt am besten.“ Frau Lindner lachte und bat sie herein. Zusammen saßen sie am Küchentisch und aßen Plätzchen. Der Papierstern leuchtete im Licht der Lampe. Als das Mädchen ging, sagte Frau Lindner leise: „Ein bisschen Licht braucht man im Dezember.“ Und sie dachte sich, dass das Licht oft gar nicht von Kerzen kommt, sondern von Menschen, die an einem grauen Tag einfach klingeln."
+  }
+}
