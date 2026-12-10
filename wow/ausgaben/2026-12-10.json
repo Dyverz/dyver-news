@@ -1,0 +1,636 @@
+{
+  "gruss": "Guten Morgen, Forever-Spieler! Die Raids sind offen, die ersten Gilden haben Onyxia im Visier oder schon besiegt.",
+  "aufmacher": {
+    "rubrik": "Dungeons & Raids",
+    "titel": "Onyxia fällt in den ersten Stunden: Fan-Tracker zählt 45 Gilden",
+    "unterzeile": "Hyjal Summit und Barrow Deeps bleiben im Rennen, Barrow Deeps hat noch eine verschlossene Tür",
+    "text": "Einen Tag nach der Öffnung der ersten drei Raids ist das Rennen in vollem Gang. Laut dem Fan-Tracker WoW Forever Progress hat die Gilde Hanterbart Onyxia als Erste besiegt (Zeitstempel 10.12.2026, 02:09), dahinter folgen OWNAGE, Just Pull und Invoke. In der Spalte „Guilds“ steht die Zahl 45.\n\nIn Hyjal Summit führt Numen mit 9 von 13 Bossen, in Barrow Deeps Rename mit 5 von 8. Die letzten drei Bosse in Barrow Deeps sind noch zu: Sie brauchen die Brooch of the Wardens samt Ruf bei den Watchers, und ein Entwickler sprach von „wahrscheinlich mehr als einer Woche“.\n\nAlle Tracker-Zahlen stammen von einer inoffiziellen Seite und sind Momentaufnahmen; Zeitzone und Bedeutung der Gildenzahl sind unklar. Offiziell gilt: Alle drei Raids setzen wöchentlich zurück, nur Onyxia verlangt das Drakefire Amulet.",
+    "quellen": [
+      {
+        "name": "WoW Forever Progress: Onyxia's Lair (Fan-Tracker)",
+        "url": "https://wowforeverprogress.com/en/raids/onyxias-lair"
+      },
+      {
+        "name": "WoW Forever Progress (Fan-Tracker)",
+        "url": "https://wowforeverprogress.com/en"
+      },
+      {
+        "name": "Shane the Gamer: Raids Open Today",
+        "url": "https://www.shanethegamer.com/news/wow-forever-raids-open-today-week-one-bosses-tank-changes/"
+      },
+      {
+        "name": "Blizzard: Raid Overview",
+        "url": "http://worldofwarcraft.blizzard.com/en-us/news/24303009"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Hotfixes & Patches",
+      "artikel": [
+        {
+          "titel": "Hotfixes vom 9. Dezember: Hauptstädte bekommen Buffs, Starterzonen verlieren sie",
+          "unterzeile": "Letzter Feinschliff am Raid-Tag: Buffs, Enchants und Quests",
+          "text": "Blizzard hat am 9. Dezember eine weitere Hotfix-Runde veröffentlicht. Warchief's Blessing, Might of Stormwind und Rallying Cry of the Dragonslayer wirken jetzt in allen sechs Hauptstädten. Gleichzeitig greifen Warchief's Blessing und Might of Stormwind nicht mehr in Durotar, The Barrens, Elwynn Forest, Westfall und Redridge Mountains.\n\nDie Entwickler begründen das laut Notizen damit, dass in den Hauptstädten das soziale Zusammenkommen im Vordergrund steht und niedrigstufige Charaktere nicht dauerhaft gebufft herumlaufen sollen. Außerdem sind die Darkmoon Faire Decks jetzt funktionsfähig.\n\nDazu kommt eine Anpassung bei Verzauberungen: Lesser Deflection (Armschiene) und Deflection (Halskette) geben nun +5 Defense statt +2.",
+          "quellen": [
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            },
+            {
+              "name": "Wowhead Blue Tracker: Hotfixes 9. Dezember",
+              "url": "https://www.wowhead.com/blue-tracker/topic/us/wow-forever-hotfixes-december-9-2026-2403040"
+            }
+          ]
+        },
+        {
+          "titel": "Stratholme: Ezra Grimm und Dathrohan verhalten sich verlässlicher",
+          "unterzeile": "Zwei Dauerbrenner im Dungeon repariert",
+          "text": "Premium Grimm Tobacco lässt jetzt zuverlässig Ezra Grimm spawnen. Grand Crusader Dathrohan verwandelt sich immer bei 40 Prozent Gesundheit. Beides stand laut den Hotfix-Notizen vom 9. Dezember auf der Liste. Wer Stratholme für Beute oder Quests läuft, sollte damit weniger Frust haben.",
+          "quellen": [
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Quest-Fixes: Alcaz Prison, Searing Gorge und mehr",
+          "unterzeile": "Mehrere Hand-ins und Spawns korrigiert",
+          "text": "„The Man in the Iron Chains“ kann nun bei Mason Connery am Eingang von Alcaz Prison abgegeben werden. Paladine können „The Bloody Missive“ bei Bartender Lillian im Theramore Inn erneut kaufen. Die Looting-Zeit des Twilight Artifact für „Release Them“ in Searing Gorge wurde deutlich verkürzt, und der Respawn von Magregan Deepshadow für „Amulet of Secrets“ wurde angepasst. Die Gamepad-Interaktion mit dem Carved Figurine für „Wet Job“ ist verbessert.",
+          "quellen": [
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Rückblick: Alterac Valley wurde am 25. November umgebaut",
+          "unterzeile": "Weniger Kill-Farming, mehr Ziele",
+          "text": "Mit den Hotfixes vom 25. November hat Blizzard Alterac Valley deutlich verändert. Honor und Ruf für General-Kills sind stark reduziert, Ruf für Ziele wie Türme, Friedhöfe und Minen ist erhöht. Der „Long Match“-Bonus greift schon nach 20 statt 60 Minuten. Generäle und Warmasters bekommen 4 Stacks Buffs für 20 Minuten, solange Ziele existieren; jedes eroberte Ziel entfernt einen Stack. Außerdem haben gegnerische Kreaturen mehr Schaden und Leben.",
+          "quellen": [
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Patch & Hotfixes",
+        "punkte": [
+          "Patch-Stand laut Wowhead: 1.60.1 (Raid-Übersicht, zuletzt aktualisiert 9. Dezember)",
+          "9. Dez.: Buffs in allen 6 Hauptstädten",
+          "9. Dez.: Deflection-Verzauberungen +5 Defense",
+          "Stratholme: Ezra Grimm und Dathrohan repariert",
+          "Eine konkrete Build-Nummer nennen die Hotfix-Notizen nicht"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+            "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+          },
+          {
+            "name": "Wowhead: Raids Overview",
+            "url": "https://www.wowhead.com/forever/guide/raids-overview-hub-dates-locations"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klassen & Balance",
+      "artikel": [
+        {
+          "titel": "Stamina und Heilung: Der große Hotfix vom 1. Dezember",
+          "unterzeile": "Mehr Leben fürs Leveln und für Dungeon-Gear",
+          "text": "Mit dem Hotfix vom 1. Dezember gibt Stamina über 20 Punkte hinaus 15 statt 10 Gesundheit pro Punkt. Bandagen, Essen und Heiltränke heilen 25 Prozent mehr, Getränke geben 25 Prozent mehr Mana. Die Entwickler schätzen das auf etwa 25 Prozent mehr Gesundheit für typische Level-Charaktere und rund 35 Prozent für Level-60-Dungeon- und Honor-Gear.\n\nDie gleichen Änderungen gelten laut Notizen auch im PvP. Für Raids ist das relevant, weil Tanks und Heiler mit dem neuen Gesundheitspool planen müssen.",
+          "quellen": [
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Balance-Druide: Neue Talente seit dem 25. November",
+          "unterzeile": "Starlight Wrath, Moon and Stars und Dreamstate",
+          "text": "Bei den Balance-Druiden hat Blizzard am 25. November Talente umgebaut: Improved Wrath ist jetzt Starlight Wrath (Starfire-Cast um 0,1 bis 0,5 Sekunden kürzer), Improved Moonfire wurde zu Moon and Stars. Eclipse erhöht die Crit-Chance von Wrath um 7/13/20 Prozent, Moonfury wurde durch Dreamstate ersetzt. Moonkin Form gibt +10 Prozent Arcane- und Nature-Schaden, und Genesis wirkt nun auch auf Hurricane und Tranquility.",
+          "quellen": [
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Affliction-Hexenmeister: Soul Siphon und Wrack neu gefasst",
+          "unterzeile": "Hotfix vom 10. November",
+          "text": "Am 10. November wurde Affliction umgebaut. Soul Siphon verstärkt Drain Life, Drain Soul und Wrack um 4/8/12 Prozent pro Corruption, Siphon Life und Bane of Agony auf dem Ziel, bis maximal 36 Prozent. Wrack macht 30 Prozent weniger Schaden und wirkt 6 Sekunden mit Schatten-Ticks im Sekundentakt. Während eines Channels ticken Siphon Life, Corruption und Bane of Agony doppelt so schnell.",
+          "quellen": [
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Enhancement-Schamane: Beta-Änderungen zurückgedreht",
+          "unterzeile": "Windfury soll wieder im Mittelpunkt stehen",
+          "text": "Laut den Hotfix-Notizen vom 10. November machen die Enhancement-Änderungen Beta-Anpassungen rückgängig, um vor den Raids den Fokus auf Windfury wiederherzustellen. Stormstrike macht 100 Prozent Waffenschaden (vorher 150) bei 8 Sekunden Cooldown (vorher 6). Mental Dexterity wandelt Intellect zu 33/66/100 Prozent in Angriffskraft um. Maelstrom Weapon hat jetzt 6 bis 10 Aktivierungen pro Minute statt fester 20.",
+          "quellen": [
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Tanks: Vor dem Onyxia-Pull die Bedrohung testen",
+          "unterzeile": "Ein Rat zur neuen Threat-Lage",
+          "text": "Nach den Tuning-Änderungen vom 7. Dezember rät Shane the Gamer Raid-Leitern, Threat an Trash-Gruppen zu testen, bevor Onyxia gepullt wird, da weitere Anpassungen erwartet werden. Genannt werden Righteous Fury (Threat-Bonus 80 statt 33 Prozent) und die gesenkten Threat-Multiplikatoren der Bären-Druiden bei Maul (1,2 statt 1,75). Das ist die Einschätzung eines Fan-Portals, keine offizielle Aussage.",
+          "quellen": [
+            {
+              "name": "Shane the Gamer: Raids Open Today",
+              "url": "https://www.shanethegamer.com/news/wow-forever-raids-open-today-week-one-bosses-tank-changes/"
+            },
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Zahlen im Überblick",
+        "punkte": [
+          "Stamina über 20: 15 HP pro Punkt (vorher 10)",
+          "Heiltränke, Bandagen, Essen: +25 %",
+          "Stormstrike: 100 % Waffenschaden, 8 s Cooldown",
+          "Wrack: -30 % Schaden"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+            "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Dungeons & Raids",
+      "artikel": [
+        {
+          "titel": "Onyxia fällt zuerst: Fan-Tracker sieht 45 Gilden mit Kill",
+          "unterzeile": "Hanterbart steht auf Platz 1 der Rangliste",
+          "text": "Die ersten drei Raids sind offen, und Onyxia's Lair ist laut dem Fan-Tracker WoW Forever Progress bereits mehrfach gefallen. Als Welt- und EU-Erste führt der Tracker die Gilde Hanterbart mit einem Zeitstempel vom 10.12.2026 um 02:09; dahinter folgen OWNAGE, Just Pull, Invoke und Dawnwatch Raiders. In der Spalte „Guilds“ steht die Zahl 45.\n\nWas die Zahl genau bedeutet und in welcher Zeitzone die Stempel laufen, erklärt die Seite nicht. Die Daten kommen automatisch aus Warcraft Logs. Es handelt sich also um eine inoffizielle Quelle, die wir als Momentaufnahme werten.",
+          "quellen": [
+            {
+              "name": "WoW Forever Progress: Onyxia's Lair (Fan-Tracker)",
+              "url": "https://wowforeverprogress.com/en/raids/onyxias-lair"
+            },
+            {
+              "name": "WoW Forever Progress (Fan-Tracker)",
+              "url": "https://wowforeverprogress.com/en"
+            }
+          ]
+        },
+        {
+          "titel": "Rennen um Hyjal Summit und Barrow Deeps läuft",
+          "unterzeile": "Numen und Rename vorne – noch kein Gesamt-Clear",
+          "text": "Laut Fan-Tracker führt in Hyjal Summit die Gilde Numen mit 9 von 13 Bossen, gefolgt von Vexillum (9/13) und Welcome Forever (7/13). In Barrow Deeps liegt Rename mit 5 von 8 vorn, dahinter Rhapsody. Erste Kills stammen u. a. von Numen (Tracker Stillwind) und Northwind (Elder Tangleclaw).\n\nWeil drei Bosse in Barrow Deeps vorerst verschlossen sind, ist ein kompletter Clear dort noch nicht möglich. Die Stände ändern sich laufend und stammen von einer Fan-Seite.",
+          "quellen": [
+            {
+              "name": "WoW Forever Progress (Fan-Tracker)",
+              "url": "https://wowforeverprogress.com/en"
+            }
+          ]
+        },
+        {
+          "titel": "Barrow Deeps: Drei Bosse bleiben vorerst zu",
+          "unterzeile": "Brooch of the Wardens braucht Ruf bei den Watchers",
+          "text": "Von den acht Bossen in Barrow Deeps sind fünf zum Start offen. Die letzten drei hinter einer verschlossenen Tür öffnen sich erst, wenn man die Brooch of the Wardens zusammensetzt, wofür Ruf bei The Watchers nötig ist. Ein Entwickler sagte laut Shane the Gamer, das werde „wahrscheinlich mehr als eine Woche“ dauern, und die Kämpfe seien schwerer. Warcraft Tavern erwartet ebenfalls, dass die Tür mindestens eine Woche oder länger zubleibt.",
+          "quellen": [
+            {
+              "name": "Shane the Gamer: Raids Open Today",
+              "url": "https://www.shanethegamer.com/news/wow-forever-raids-open-today-week-one-bosses-tank-changes/"
+            },
+            {
+              "name": "Warcraft Tavern: First Raids Are Now Live",
+              "url": "https://www.warcrafttavern.com/forever/news/wow-forevers-first-raids-are-now-live"
+            }
+          ]
+        },
+        {
+          "titel": "Wöchentlicher Reset, Attunement nur für Onyxia",
+          "unterzeile": "Die Eckdaten laut Blizzard",
+          "text": "Laut Blizzards Raid-Übersicht setzen alle drei Raids wöchentlich zurück und sind für Level 60 gedacht. Nur Onyxia's Lair verlangt eine Attunement über das Drakefire Amulet. Barrow Deeps (10 Spieler, 8 Bosse) hat Eingänge über Mount Hyjal, Winterspring und Blackmaw Hold; Hyjal Summit (20 Spieler, 13 Bosse) bietet mehrere Wege über den Berg.",
+          "quellen": [
+            {
+              "name": "Blizzard: Raid Overview",
+              "url": "http://worldofwarcraft.blizzard.com/en-us/news/24303009"
+            }
+          ]
+        },
+        {
+          "titel": "Piraten-Raid in Stranglethorn: nur ein Teaser",
+          "unterzeile": "Noch kein Termin",
+          "text": "Kotaku erwähnt einen angeteaserten Raid mit Piraten-Thema in Stranglethorn Vale, mit neuen Elementaren, Dark-Iron-Zwergen und einem Oger mit Kanone. Konkrete Daten gibt es nicht. Shane the Gamer berichtet außerdem, ein weiterer 10er- und ein 20er-Raid seien „reportedly“ für ein Frühjahrs-Update 2027 geplant; bestätigt ist das nicht.",
+          "quellen": [
+            {
+              "name": "Kotaku: World Of Warcraft: Forever, One Month Later",
+              "url": "https://kotaku.com/world-of-warcraft-forever-one-month-later-2001006272"
+            },
+            {
+              "name": "Shane the Gamer: Raids Open Today",
+              "url": "https://www.shanethegamer.com/news/wow-forever-raids-open-today-week-one-bosses-tank-changes/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Die drei Raids",
+        "punkte": [
+          "Barrow Deeps: 10 Spieler, 8 Bosse",
+          "Hyjal Summit: 20 Spieler, 13 Bosse",
+          "Onyxia's Lair: 40 Spieler, Drakefire Amulet nötig",
+          "Reset: wöchentlich"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard: Raid Overview",
+            "url": "http://worldofwarcraft.blizzard.com/en-us/news/24303009"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Quests, Leveln & Gebiete",
+      "artikel": [
+        {
+          "titel": "Level 50 bis 60: Felwood, Winterspring, dann Hyjal",
+          "unterzeile": "Guides sind sich beim Weg weitgehend einig, bei den Stufen nicht",
+          "text": "Mehrere Leveling-Guides empfehlen für die Endphase die Reihenfolge Felwood, Winterspring, dann Mount Hyjal; Plaguelands lassen sich dazwischenschieben. Wann man nach Hyjal wechselt, variiert: Manche Guides sagen ab etwa 55 bis 56, andere sehen Hyjal im Bereich 55 bis 60. Am häufigsten ist eine Route mit Felwood und Winterspring für 52 bis 56 und Hyjal für 56 bis 60.\n\nHyjal erreicht man zu Fuß von Winterspring aus über Darkwhisper Gorge. Die Stufenangaben sind Fremdangaben und sollten im Spiel geprüft werden.",
+          "quellen": [
+            {
+              "name": "WoW Handbook: 50–60 Leveling",
+              "url": "https://wowhandbook.com/leveling/50-60/"
+            },
+            {
+              "name": "Leprestore: Mount Hyjal Leveling 55–60",
+              "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-mount-hyjal-leveling-guide/"
+            },
+            {
+              "name": "Mobalytics: Horde Leveling Guide 1–60",
+              "url": "https://mobalytics.gg/wow-forever/guides/horde-leveling-guide"
+            }
+          ]
+        },
+        {
+          "titel": "Riverglades: 150 neue Quests für Stufe 35 bis 45",
+          "unterzeile": "Neue Zone laut Blizzard",
+          "text": "Zu den neuen Gebieten zählen laut Blizzard Mount Hyjal, Shen'dralas, die Riverglades und Zephras Isle. Die Riverglades bieten mehr als 150 neue Quests für ungefähr Stufe 35 bis 45, Zephras Isle ist das Startgebiet für die Stufen 1 bis 12. Insgesamt gibt es über 1.000 neue Quests zwischen 1 und 60.",
+          "quellen": [
+            {
+              "name": "Blizzard: World of Warcraft: Forever Now Live!",
+              "url": "https://news.blizzard.com/en-us/article/24315820"
+            }
+          ]
+        },
+        {
+          "titel": "Quests geben Gold: Ersatz für die fehlende XP-Umwandlung",
+          "unterzeile": "Hotfix vom 10. November",
+          "text": "Seit dem 10. November gewähren die meisten Quests ab Level 48 Gold. Die Entwickler erklären, das ersetze die XP-zu-Gold-Umwandlung, die es in WoW: Forever nicht gibt. Wer also ohnehin zu Level 60 questet, sammelt dabei Gold fürs Reiten und den Auktionshaus-Start.",
+          "quellen": [
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Dungeon-XP: +50 % seit November, aber nichts für triviale Gegner",
+          "unterzeile": "Zwei Hotfixes zum Dungeon-Leveln",
+          "text": "Am 9. November wurde die Erfahrung aus allen Dungeon-Kills um 50 Prozent erhöht. Am 13. November kam die Gegenregel: Das Töten von Gegnern mit trivialem Level in Dungeons gibt der Gruppe 0 XP. Kotaku berichtet, dass Blizzard die Dungeon-XP seit der Beta angepasst hat, um Dungeon-Spam zu vermeiden, und dass viele Spieler damit weiterhin nicht zufrieden sind.",
+          "quellen": [
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            },
+            {
+              "name": "Kotaku: World Of Warcraft: Forever, One Month Later",
+              "url": "https://kotaku.com/world-of-warcraft-forever-one-month-later-2001006272"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Gebiete in Zahlen",
+        "punkte": [
+          "Zephras Isle: Stufen 1–12",
+          "Riverglades: 150+ Quests, ca. Stufe 35–45",
+          "Über 1.000 neue Quests insgesamt",
+          "Dungeons: neun neue 5er für Stufe 13–60"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard: World of Warcraft: Forever Now Live!",
+            "url": "https://news.blizzard.com/en-us/article/24315820"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Berufe, Gold & Auktionshaus",
+      "artikel": [
+        {
+          "titel": "Auktionshaus am 9. Dezember: Mooncloth bei rund 59 Gold",
+          "unterzeile": "Momentaufnahme von einem EU-PvP-Horde-Haus",
+          "text": "Timesaver listet für den 9. Dezember auf dem EU-PvP-Horde-Haus Black Lotus bei rund 16 Gold 15 Silber, Refined Deeprock Salt bei rund 41 Gold und Mooncloth bei rund 58 Gold 90 Silber. Eine Momentaufnahme von CoachCarry vom 2. Dezember auf einem Alliance-PvE-Haus nannte Mooncloth bei 54 Gold. Preise unterscheiden sich je nach Server, Fraktion und Datum; Timesaver verkauft selbst Gold und Boosts.",
+          "quellen": [
+            {
+              "name": "Timesaver: Auction House Prices (9. Dezember)",
+              "url": "https://timesaver.gg/wow-forever/auction-prices"
+            },
+            {
+              "name": "CoachCarry: Profession Cooldowns Gold",
+              "url": "https://coachcarry.com/blog/wow-forever-profession-cooldowns-gold-guide"
+            }
+          ]
+        },
+        {
+          "titel": "Welcher Beruf lohnt sich? Leatherworking vorn bei der Zahl",
+          "unterzeile": "MaxDPS-Daten vom 8. Dezember",
+          "text": "Laut MaxDPS (Stand 8. Dezember, Americas Normal Alliance) hatte Leatherworking die meisten Rezepte, die teurer verkauft werden als ihre Materialien: 146 von 591. Die größte Einzelmarge hatte Sageblade (Blacksmithing). Die Margen sind Listenpreise minus Material, vor Abzug von AH-Gebühr und Deposit, und ein Listenpreis ist kein Verkauf.",
+          "quellen": [
+            {
+              "name": "MaxDPS: Gold Guide",
+              "url": "https://maxdps.com/forever/gold"
+            }
+          ]
+        },
+        {
+          "titel": "Auktionshaus-Gebühren: 5 % in Fraktionsstädten, 15 % bei den Goblins",
+          "unterzeile": "Wo du verkaufst, entscheidet",
+          "text": "Laut Raiddex behält das Auktionshaus deiner Fraktion 5 Prozent des Verkaufspreises, die neutralen Goblin-Auktionshäuser 15 Prozent. Das lohnt sich beim Rechnen von Margen. Als Goldsenken nennt der Guide unter anderem das Reittraining auf Level 40 und 60.",
+          "quellen": [
+            {
+              "name": "Raiddex: Gold Farming",
+              "url": "https://raiddex.com/en/wow-forever/guides/gold-farming"
+            }
+          ]
+        },
+        {
+          "titel": "Gold-Handel: Blizzard bannt bei großen Transfers",
+          "unterzeile": "Auch Unbeteiligte erwischt",
+          "text": "Laut Kotaku haben Spieler große Mengen Gold per Echtgeld gekauft, was die Wirtschaft störte. Blizzard sperrt inzwischen Spieler, die große Goldbeträge verschieben, was Kotaku zufolge auch legitime Spieler getroffen hat. Hohe Transfers zwischen eigenen Charakteren sollten daher gut überlegt sein.",
+          "quellen": [
+            {
+              "name": "Kotaku: World Of Warcraft: Forever, One Month Later",
+              "url": "https://kotaku.com/world-of-warcraft-forever-one-month-later-2001006272"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Preise 9. Dezember (EU PvP Horde, Timesaver)",
+        "punkte": [
+          "Black Lotus: ca. 16g 15s",
+          "Refined Deeprock Salt: ca. 41g",
+          "Mooncloth: ca. 58g 90s",
+          "Preise schwanken stark je Server"
+        ],
+        "quellen": [
+          {
+            "name": "Timesaver: Auction House Prices (9. Dezember)",
+            "url": "https://timesaver.gg/wow-forever/auction-prices"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Community: Rekorde, Gilden, Streamer, Server",
+      "artikel": [
+        {
+          "titel": "Ein Monat Forever: So viele Spieler wie seit 15 Jahren nicht",
+          "unterzeile": "Kotaku zieht Bilanz",
+          "text": "Kotaku berichtet in einer Monatsbilanz, Blizzard habe mehr wöchentliche Spieler gemeldet als in World of Warcraft seit 15 Jahren, zurück bis Cataclysm. Forever startete am 4. November; die meisten Spieler kamen mit wenigen Problemen rein, ab Tag zwei war der Login für alle offen.",
+          "quellen": [
+            {
+              "name": "Kotaku: World Of Warcraft: Forever, One Month Later",
+              "url": "https://kotaku.com/world-of-warcraft-forever-one-month-later-2001006272"
+            }
+          ]
+        },
+        {
+          "titel": "PvP-Balance: Blizzard sperrte Horde-Charaktere auf PvP-Rulesets",
+          "unterzeile": "Alliance hatte es zu schwer",
+          "text": "Laut Kotaku fühlte sich Alliance-PvP sehr schwer an. Blizzard blockierte deshalb zeitweise die Erstellung von Horde-Charakteren auf PvP-Realms, bis die Alliance-Zahlen aufholten.",
+          "quellen": [
+            {
+              "name": "Kotaku: World Of Warcraft: Forever, One Month Later",
+              "url": "https://kotaku.com/world-of-warcraft-forever-one-month-later-2001006272"
+            }
+          ]
+        },
+        {
+          "titel": "38 Gilden vor dem Start im Rennen",
+          "unterzeile": "Der Fan-Tracker zählt mit",
+          "text": "Bevor die Raids öffneten, führte der Fan-Tracker WoW Forever Progress 38 Gilden als startbereit. Nach dem Start zeigt er 45 Gilden bei Onyxia. Auch hier gilt: inoffizielle Zählung, Daten aus Warcraft Logs.",
+          "quellen": [
+            {
+              "name": "WoW Forever Progress (Fan-Tracker)",
+              "url": "https://wowforeverprogress.com/en"
+            }
+          ]
+        },
+        {
+          "titel": "Das Rätsel um den „Dawn Waker“",
+          "unterzeile": "Community sucht weiter",
+          "text": "Laut Kotaku lösen Spieler weiterhin ein Community-Rätsel namens The Dawn Waker, das angeblich zu einem Schwert führt. Ebenfalls gefunden wurden Gimmick-Items wie Linken's Boots of Iron (Zelda-Anspielung), der Sleeping Bag und die Night Watchman's Torch.",
+          "quellen": [
+            {
+              "name": "Kotaku: World Of Warcraft: Forever, One Month Later",
+              "url": "https://kotaku.com/world-of-warcraft-forever-one-month-later-2001006272"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Guides & Tipps",
+      "artikel": [
+        {
+          "titel": "Drakefire Amulet: So läuft die Onyxia-Attunement",
+          "unterzeile": "Alliance und Horde gehen unterschiedliche Wege",
+          "text": "Wer Onyxia's Lair betreten will, braucht das Drakefire Amulet im Inventar. Blizzard stellt klar, dass es nicht angelegt sein muss. Die Questreihe ist fraktionsabhängig und führt durch Blackrock Depths und Upper Blackrock Spire. Laut ForeverDB schließt die Alliance sie mit General Drakkisath ab, die Horde über Emberstrife und Rexxar. Das Blut bringt man bei Haleh bzw. Rexxar zurück.",
+          "quellen": [
+            {
+              "name": "Blizzard: Raid Overview",
+              "url": "http://worldofwarcraft.blizzard.com/en-us/news/24303009"
+            },
+            {
+              "name": "ForeverDB: Onyxia-Attunement",
+              "url": "https://foreverdb.net/guide/onyxia-attunement"
+            }
+          ]
+        },
+        {
+          "titel": "Fire Resistance für Onyxia: Es gibt keine offizielle Zielzahl",
+          "unterzeile": "Gesichert ist nur: vorher aufbauen",
+          "text": "Blizzard rät, vor Onyxia Feuerresistenz aufzubauen. Eine verbindliche Zielzahl nennt Blizzard nicht. Guides nennen Cloak-Verzauberungen, Fire Resistance Aura und Totem sowie Fire Protection Potions, die laut einem Guide 975 bis 1625 Feuerschaden absorbieren. Die Zahlen widersprechen sich teils und sind ungetestet; vor allem Tanks sollten zuerst bedient werden.",
+          "quellen": [
+            {
+              "name": "Blizzard: Raid Overview",
+              "url": "http://worldofwarcraft.blizzard.com/en-us/news/24303009"
+            },
+            {
+              "name": "Wow-forever.gg: Fire Resistance für Onyxia",
+              "url": "https://wow-forever.gg/guides/onyxia-fire-resistance/"
+            }
+          ]
+        },
+        {
+          "titel": "Weltbuffs: Sie bleiben beim Zonenwechsel, fallen aber im Raid",
+          "unterzeile": "Hotfix-Hinweis",
+          "text": "Laut Wowhead wurde am 9. Dezember repariert, dass Weltbuffs beim Zonenwechsel abfallen. Sie fallen aber weiterhin ab, sobald man eine Raid-Instanz betritt. Plane Buffs also nicht vor der Tür, sondern nach den Mechaniken drinnen.",
+          "quellen": [
+            {
+              "name": "Wowhead Blue Tracker: Hotfixes 9. Dezember",
+              "url": "https://www.wowhead.com/blue-tracker/topic/us/wow-forever-hotfixes-december-9-2026-2403040"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+      "artikel": [
+        {
+          "titel": "Roadmap: Was nach dem Raid-Start kommt",
+          "unterzeile": "Panel-Recap listet die nächsten Schritte",
+          "text": "Blizzards Panel-Recap nennt nach dem 9. Dezember weitere Raids und Dungeons, PvP-Updates, mehr Weltinhalte und Quests im Level-1-bis-60-Weg, Hardcore und einen überarbeiteten ikonischen Raid. Hyjal Summit und Barrow Deeps sollen neue Tier-Sets und ein Legendary bringen. Zudem gilt: keine Flugmounts und keine Level-Skalierung.",
+          "quellen": [
+            {
+              "name": "Blizzard: What's Next Panel Recap",
+              "url": "https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap"
+            }
+          ]
+        },
+        {
+          "titel": "Hardcore: Winter-Fenster, aber kein Datum",
+          "unterzeile": "Offizielle Hardcore-Realms sind bestätigt",
+          "text": "Blizzards Launch-Post sagt, ein Hardcore-Ruleset komme „irgendwann nach dem Start“. PC Gamer berichtet vom BlizzCon-Panel, dass Hardcore im Winter-Fenster der Roadmap liegt. Ein konkretes Datum gibt es in den geprüften Quellen nicht; einzelne Fan-Seiten widersprechen sich, sie sind hier nicht übernommen.",
+          "quellen": [
+            {
+              "name": "Blizzard: World of Warcraft: Forever Now Live!",
+              "url": "https://news.blizzard.com/en-us/article/24315820"
+            },
+            {
+              "name": "PC Gamer: Hardcore bis Winter",
+              "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-get-a-hardcore-mode-by-winter-say-devs-whichll-be-interesting-given-all-the-new-and-undiscovered-ways-to-die/"
+            }
+          ]
+        },
+        {
+          "titel": "Class Tuning: Entwickler wollten vor den Raids handeln",
+          "unterzeile": "Daten von Level-60-Spielern",
+          "text": "Laut Shane the Gamer stützte Blizzard die Änderungen auf Daten von Level-60-Spielern und wollte sie vor Raid-Öffnung einspielen, damit Gilden keinen Wert aus bereits verteilten Items verlieren. In den Hotfix-Notizen vom 7. Dezember nennen die Entwickler Class Tuning auf Basis der Spieler, die Level 60 erreichen.",
+          "quellen": [
+            {
+              "name": "Shane the Gamer: Raids Open Today",
+              "url": "https://www.shanethegamer.com/news/wow-forever-raids-open-today-week-one-bosses-tank-changes/"
+            },
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Entwickler zu XP und Gold: Ersatz statt Umwandlung",
+          "unterzeile": "Kommentar im Hotfix",
+          "text": "Zur Gold-Belohnung bei Quests erklären die Entwickler in den Notizen vom 10. November, sie ersetze die XP-zu-Gold-Umwandlung, die es in WoW: Forever nicht gibt. Zu den Welt-Anpassungen gehört außerdem, dass die Bevölkerung in überfüllten Zonen reduziert wurde, auf PvP-Rulesets stärker.",
+          "quellen": [
+            {
+              "name": "Blizzard: WoW Forever Hotfixes (Notizen bis 9. Dezember)",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Termine & Events",
+      "artikel": [
+        {
+          "titel": "Feast of Winter Veil: 15. Dezember bis 2. Januar",
+          "unterzeile": "Datum laut Gfinity, offizielle Ankündigung nicht verlinkt",
+          "text": "Gfinity nennt für das Winter Veil in Forever den Zeitraum vom 15. Dezember 2026 bis 2. Januar 2027, Geschenke unter den Bäumen in Ironforge und Orgrimmar ab dem 25. Dezember. Die Seite verlinkt keine offizielle Blizzard-Ankündigung, eine andere Quelle sprach zuletzt von Daten aus den Spieldateien. Das Datum gilt daher als wahrscheinlich, aber nicht offiziell bestätigt.",
+          "quellen": [
+            {
+              "name": "Gfinity: Feast of Winter Veil",
+              "url": "https://www.gfinityesports.com/article/world-of-warcraft-forever-feast-of-winter-veil-dates-quests-rewards"
+            }
+          ]
+        },
+        {
+          "titel": "Winter-Veil-Quests und mögliche Belohnungen",
+          "unterzeile": "Nach Gfinity",
+          "text": "Zu den genannten Quests gehören „Greatfather Winter is Here!“, „You're a Mean One…“ (der Abominable Greench, Level-36-Elite) und „The Hero of the Day“. Genannte Belohnungen sind Pets wie Tiny Snowman und Winter Reindeer ab dem 25. Dezember, Spielzeuge wie die Wand of Holiday Cheer sowie Rezepte wie Gingerbread Cookie und Hot Apple Cider. Alles unbestätigt.",
+          "quellen": [
+            {
+              "name": "Gfinity: Feast of Winter Veil",
+              "url": "https://www.gfinityesports.com/article/world-of-warcraft-forever-feast-of-winter-veil-dates-quests-rewards"
+            }
+          ]
+        },
+        {
+          "titel": "Barrow Deeps: Tür zu den letzten drei Bossen",
+          "unterzeile": "Frühestens nach einer Woche",
+          "text": "Der Entwickler sprach von „wahrscheinlich mehr als einer Woche“, bis die letzten drei Bosse in Barrow Deeps zugänglich sind. Ein genaues Datum gibt es nicht.",
+          "quellen": [
+            {
+              "name": "Shane the Gamer: Raids Open Today",
+              "url": "https://www.shanethegamer.com/news/wow-forever-raids-open-today-week-one-bosses-tank-changes/"
+            }
+          ]
+        },
+        {
+          "titel": "Ausblick: Hardcore im Winter, nächste Raids im Frühjahr 2027",
+          "unterzeile": "Zeitplan noch beweglich",
+          "text": "Hardcore liegt laut PC Gamer im Winter-Fenster, weitere Raids sollen laut Shane the Gamer „reportedly“ mit einem Frühjahrs-Update 2027 kommen. Beides ist ohne offiziellen Termin.",
+          "quellen": [
+            {
+              "name": "PC Gamer: Hardcore bis Winter",
+              "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-get-a-hardcore-mode-by-winter-say-devs-whichll-be-interesting-given-all-the-new-and-undiscovered-ways-to-die/"
+            },
+            {
+              "name": "Shane the Gamer: Raids Open Today",
+              "url": "https://www.shanethegamer.com/news/wow-forever-raids-open-today-week-one-bosses-tank-changes/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Wöchentlicher Raid-Reset",
+          "15. Dez.: Winter Veil (laut Gfinity)",
+          "25. Dez.: Geschenke unter den Bäumen (laut Gfinity)",
+          "2. Jan.: Winter Veil endet (laut Gfinity)"
+        ],
+        "quellen": [
+          {
+            "name": "Gfinity: Feast of Winter Veil",
+            "url": "https://www.gfinityesports.com/article/world-of-warcraft-forever-feast-of-winter-veil-dates-quests-rewards"
+          }
+        ]
+      }
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Amulett prüfen",
+    "text": "Bevor du abends zu Onyxia aufbrichst: Schau ins Inventar. Das Drakefire Amulet muss laut Blizzard in der Tasche liegen, aber nicht angelegt sein. Und lege vor dem Pull fest, wer Feuerresistenz-Tränke mitbringt."
+  }
+}
