@@ -1,0 +1,635 @@
+{
+  "gruss": "Guten Morgen, liebe Mama! Heute ist Freitag, der 11. Dezember. Draußen ist es kalt und nass, drinnen darf es gemütlich sein. Heute gibt es Nachrichten von den Nobelpreisen, aus Mülheim und vom Wochenende. Hol dir einen Tee und lies in Ruhe.",
+  "aufmacher": {
+    "rubrik": "Aus aller Welt",
+    "titel": "Zwei Deutsche bekommen den Nobelpreis für Medizin",
+    "unterzeile": "In Stockholm und Oslo wurden die Preise verliehen",
+    "text": "Gestern wurden in Stockholm und Oslo die Nobelpreise verliehen. Zwei Deutsche waren dabei: Peter Hegemann und Georg Nagel bekommen den Preis für Medizin. Sie teilen ihn mit Karl Deisseroth aus den USA. Die drei haben erforscht, wie man Zellen mit Licht an- und ausschalten kann.\n\nDen Friedensnobelpreis erhielt Navi Pillay aus Südafrika. Sie war früher Menschenrechts-Beauftragte der UN. In ihrer Rede warnte sie davor, dass das Völkerrecht offen missachtet wird.\n\nJeder Preis ist mit 12 Millionen schwedischen Kronen verbunden. Das sind knapp 1,07 Millionen Euro. Am Abend gab es das große Festessen im Stockholmer Rathaus.",
+    "quellen": [
+      {
+        "name": "news.de/dpa: Nobelpreise in Stockholm und Oslo verliehen",
+        "url": "https://www.news.de/panorama/860262034/nobelpreise-in-stockholm-und-oslo-verliehen-nobelpreis-verleihung-news-der-dpa-aktuell-zu-nobelpreisen-auszeichnungen-und-internationale-beziehung/1"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Mülheim feiert Chanukka auf dem Synagogenplatz",
+          "unterzeile": "Die vierte Kerze wurde angezündet",
+          "text": "Am Montag haben die Stadt und die Jüdische Gemeinde zusammen Chanukka gefeiert. Das ist das jüdische Lichterfest. Es fand auf dem Synagogenplatz statt.\n\nDort wurde die vierte Kerze entzündet. Chanukka dauert acht Tage. Jeden Tag kommt eine Kerze dazu. So wird es von Tag zu Tag heller.\n\nEin schönes Zeichen für ein gutes Miteinander in der Stadt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        },
+        {
+          "titel": "Bitte keine Batterien ins Altpapier",
+          "unterzeile": "Nach dem Brand in Dümpten warnt die MEG",
+          "text": "Vor ein paar Tagen brannte in Dümpten die Papierladung eines Müllwagens. Vermutlich hat eine falsch entsorgte Batterie das Feuer ausgelöst. Das sagt die MEG, die Entsorgungsfirma der Stadt. Sie warnt: Batterien gehören nicht in Papier oder Restmüll. Alte Batterien kannst du im Handel oder auf dem Recyclinghof abgeben.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Batterie löst Altpapier-Brand in Dümpten aus",
+              "url": "https://www.radiomuelheim.de/artikel/muelheim-batterie-loest-altpapier-brand-in-duempten-aus-2829288"
+            },
+            {
+              "name": "Radio Mülheim: Der Tag bei uns am 10. Dezember",
+              "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-10-dezember-2829584"
+            }
+          ]
+        },
+        {
+          "titel": "Bahn: Störung zwischen Mülheim und Duisburg",
+          "unterzeile": "Vielleicht bis zum Wochenende",
+          "text": "Auf der Strecke zwischen Mülheim und Duisburg gibt es eine technische Störung. Es kann bis zum Wochenende zu Ausfällen und Verspätungen kommen. Betroffen sind die Linien S3, RE42 und RE11. Wenn du heute mit dem Zug fahren willst, plane etwas mehr Zeit ein. Schau vorher in die Fahrplan-Auskunft.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Störung im Bahnverkehr, Ende offen",
+              "url": "https://www.radiomuelheim.de/artikel/stoerung-im-bahnverkehr-ende-offen-2829280"
+            }
+          ]
+        },
+        {
+          "titel": "Vorsicht bei falschen Polizisten am Telefon",
+          "unterzeile": "Die Polizei warnt vor Betrugsanrufen",
+          "text": "Die Polizei meldet mehr Betrugsanrufe in Essen und Mülheim. Die Anrufer geben sich als Polizisten aus. Sie haben es vor allem auf ältere Menschen abgesehen. Der wichtigste Rat: Gib am Telefon nie Geld oder Schmuck heraus und nenne keine Bankdaten. Leg auf und ruf selbst die 110 an.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Betrügerische Anrufe",
+              "url": "https://www.radiomuelheim.de/artikel/essen-muelheim-an-der-ruhr-vermehrt-betruegerische-anrufe-2828591"
+            }
+          ]
+        },
+        {
+          "titel": "Nach zwei Angriffen: Verdächtiger festgenommen",
+          "unterzeile": "Kurz und sachlich",
+          "text": "In Mülheim wurden am 9. und 10. Dezember zwei Männer mit einer Stichwaffe schwer verletzt. Die Polizei hat am Donnerstag einen Tatverdächtigen festgenommen. Mehr dazu steht noch nicht fest.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Verdächtiger nach Messerangriffen gefasst",
+              "url": "https://www.radiomuelheim.de/artikel/muelheim-verdaechtiger-nach-messerangriffen-gefasst-2829130"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Die Ausstellung des Bundestages im Rathaus ist noch bis heute (11. Dezember) zu sehen.",
+          "Die „medl Night of Champions“ für Mülheimer Sportler ist am 13. März 2027. Der Kartenvorverkauf läuft."
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+          },
+          {
+            "name": "Stadt Mülheim: Startseite",
+            "url": "https://cms.muelheim-ruhr.de/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Weihnachtskonzert der Musikschule am Samstag",
+          "unterzeile": "Drei Orchester spielen in der Stadthalle",
+          "text": "Am Samstag, 12. Dezember, ist das traditionelle Weihnachtskonzert der Musikschule. Es beginnt um 18 Uhr im Theatersaal der Stadthalle. Drei Orchester spielen: erst das Concertino, dann das Sinfonieorchester und zum Schluss das Blasorchester. Es lohnt sich, wenn du Lust auf Musik hast und mal junge Musiker hören möchtest.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtskonzert der Musikschule",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/weihnachtskonzert-der-musikschule"
+            }
+          ]
+        },
+        {
+          "titel": "Broicher Schlossweihnacht an zwei Wochenenden",
+          "unterzeile": "Am Schloss Broich ist es weihnachtlich",
+          "text": "Die Broicher Schlossweihnacht gibt es am 12. und 13. Dezember. Sie wiederholt sich am 19. und 20. Dezember. Sie findet am Schloss Broich statt. Ein Besuch passt gut zu einem Spaziergang an der Ruhr.",
+          "quellen": [
+            {
+              "name": "Mein Mülheim: Broicher Schlossweihnacht 2026",
+              "url": "https://www.mein-muelheim.de/event/broicher-schlossweihnacht-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Candlelight-Konzert: Queen trifft ABBA",
+          "unterzeile": "Samstagabend im Kammermusiksaal",
+          "text": "Am Samstag, 12. Dezember, gibt es in der Stadthalle ein Candlelight-Konzert. Das heißt: Musik im Kerzenschein. Gespielt werden Lieder von Queen und ABBA. Das Konzert ist im Kammermusiksaal.",
+          "quellen": [
+            {
+              "name": "Mein Mülheim: Veranstaltungen",
+              "url": "https://www.mein-muelheim.de/"
+            }
+          ]
+        },
+        {
+          "titel": "Sinfoniekonzert mit der Baltic Sea Philharmonic",
+          "unterzeile": "Sonntag in der Stadthalle",
+          "text": "Am Sonntag, 13. Dezember, spielt die Baltic Sea Philharmonic im Theatersaal der Stadthalle. Das Konzert eröffnet die 70. Spielzeit der Sinfoniekonzerte in Mülheim.",
+          "quellen": [
+            {
+              "name": "Reservix: Baltic Sea Philharmonic in Mülheim",
+              "url": "https://muelheim-theater-konzertbuero.reservix.de/tickets-baltic-sea-philharmonic-in-muelheim-stadthalle-theatersaal-am-13-12-2026/e2517443"
+            },
+            {
+              "name": "Mein Mülheim: Veranstaltungen",
+              "url": "https://www.mein-muelheim.de/"
+            }
+          ]
+        },
+        {
+          "titel": "Altstadt-Adventsmarkt: Letztes Wochenende",
+          "unterzeile": "Bis Sonntag, 13. Dezember",
+          "text": "Der Mülheimer Altstadt-Adventsmarkt endet am Sonntag. Er hat dann von 14 bis 19 Uhr geöffnet. Der Eintritt ist frei. Jeden Abend um 19 Uhr gibt es eine kleine Friedensaktion mit Wunderkerzen. Der Weihnachtstreff in der Stadt läuft noch bis zum 23. Dezember.",
+          "quellen": [
+            {
+              "name": "Alle Weihnachtsmärkte: Altstadt-Adventsmarkt",
+              "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/muelheim-an-der-ruhr/muelheimer-altstadt-adventsmarkt-804306.html"
+            },
+            {
+              "name": "Mein Mülheim: Weihnachtstreff",
+              "url": "https://www.mein-muelheim.de/event/muelheimer-weihnachtstreff-2026"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Sa 12.12., 18 Uhr: Weihnachtskonzert der Musikschule, Stadthalle",
+          "Sa 12./So 13.12.: Broicher Schlossweihnacht",
+          "Sa 12.12.: Candlelight Queen vs. ABBA, Stadthalle",
+          "So 13.12.: Sinfoniekonzert Baltic Sea Philharmonic, Stadthalle",
+          "So 13.12., 14–19 Uhr: Letzter Tag Altstadt-Adventsmarkt",
+          "Mo 14.12., 20 Uhr: Rock Sympho Show, Stadthalle (ab 52 Euro)"
+        ],
+        "quellen": [
+          {
+            "name": "Mein Mülheim: Veranstaltungen",
+            "url": "https://www.mein-muelheim.de/"
+          },
+          {
+            "name": "MVP: Rock Sympho Show",
+            "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/prime-orchestra-rock-sympho-show-stadthalle-muelheim-an-der-ruhr/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Der Bundestag beschließt neue Regeln für Strom aus Sonne und Wind",
+          "unterzeile": "Das Gesetz ist wichtig, damit es ab Januar weitergeht",
+          "text": "Der Bundestag hat am Donnerstag ein Gesetz zur Förderung von Ökostrom beschlossen. Es sichert, dass neue Solar- und Windanlagen auch im nächsten Jahr Geld vom Staat bekommen können. Ohne das Gesetz wäre das ab Januar nicht mehr möglich gewesen.\n\nFür kleine Solaranlagen bis 20 Kilowatt bleibt eine feste Vergütung für 20 Jahre. Sie liegt 2027 und 2028 bei 7 Cent pro Kilowattstunde.\n\nAußerdem beschloss der Bundestag ein Paket für die Stromnetze und 58 Netzprojekte, die dringend gebraucht werden. Mehr Strom aus Sonne und Wind braucht auch mehr Leitungen.",
+          "quellen": [
+            {
+              "name": "Deutscher Bundestag: Abstimmung zur Energiepolitik",
+              "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-energiepolitik-1243970"
+            }
+          ]
+        },
+        {
+          "titel": "Ministerpräsidenten treffen den Kanzler",
+          "unterzeile": "Erstmals mit dabei: der neue Regierungschef aus Sachsen-Anhalt",
+          "text": "Am Donnerstag trafen sich die Ministerpräsidenten der Länder. Erstmals nahm Ulrich Siegmund (AfD) teil, der neue Ministerpräsident von Sachsen-Anhalt. Am Nachmittag war ein Treffen mit Kanzler Friedrich Merz im Kanzleramt vorgesehen.",
+          "quellen": [
+            {
+              "name": "news.de: Nachrichten des Tages, 10.12.2026",
+              "url": "https://www.news.de/panorama/860259367/10-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-10-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+            }
+          ]
+        },
+        {
+          "titel": "Prozess gegen Andreas Scheuer: Urteil am 17. Dezember",
+          "unterzeile": "Es geht um die gescheiterte Pkw-Maut",
+          "text": "Vor dem Landgericht Berlin ging es am Donnerstag um die Schlussvorträge im Prozess gegen den früheren Verkehrsminister Andreas Scheuer. Es geht um die Frage, ob er vor einem Untersuchungsausschuss falsch ausgesagt hat. Er weist das zurück. Das Urteil ist für den 17. Dezember angesetzt. Eine Zeitung nennt den 18. Dezember, das ist also noch nicht ganz sicher.",
+          "quellen": [
+            {
+              "name": "news.de: Nachrichten des Tages, 10.12.2026",
+              "url": "https://www.news.de/panorama/860259367/10-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-10-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+            },
+            {
+              "name": "Stuttgarter Zeitung: Urteil womöglich Mitte Dezember",
+              "url": "https://www.stuttgarter-zeitung.de/politik/falschaussage-zu-maut-prozess-gegen-scheuer-urteil-womoeglich-mitte-dezember-79717248.html"
+            }
+          ]
+        },
+        {
+          "titel": "Wohngeld: Am Freitag stimmt der Bundestag ab",
+          "unterzeile": "Die geplanten Kürzungen sollen teils zurückgenommen werden",
+          "text": "Heute stimmt der Bundestag über Änderungen beim Wohngeld ab. Wohngeld ist ein Zuschuss zur Miete für Menschen mit wenig Geld. Der erste Plan sah vor, den Heizkosten-Anteil zu halbieren. Nach Kritik will die Koalition das zurücknehmen. Die übliche Erhöhung zum 1. Januar 2027 soll aber ausfallen. Wer Wohngeld bekommt, sollte schauen, wann sein Bewilligungszeitraum endet, und rechtzeitig einen neuen Antrag stellen. Noch ist die Regelung nicht endgültig.",
+          "quellen": [
+            {
+              "name": "gegen-hartz.de: Wohngeld 2027",
+              "url": "https://www.gegen-hartz.de/news/wohngeld-2027-fuer-menschen-mit-schwerbehinderung-steht-am-freitag-viel-auf-dem-spiel"
+            },
+            {
+              "name": "Bundestag: Diese Woche im Bundestag (KW 50)",
+              "url": "https://www.mitmischen.de/parlament/diese-woche-im-bundestag-ueberblick/diese-woche-im-bundestag-kw50-2026"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Einfach erklärt",
+        "punkte": [
+          "Wohngeld: Zuschuss zur Miete für Haushalte mit kleinem Einkommen.",
+          "Bundesrat: Die Länderkammer muss dem Wohngeld-Gesetz noch zustimmen."
+        ],
+        "quellen": [
+          {
+            "name": "gegen-hartz.de: Wohngeld 2027",
+            "url": "https://www.gegen-hartz.de/news/wohngeld-2027-fuer-menschen-mit-schwerbehinderung-steht-am-freitag-viel-auf-dem-spiel"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Ein Weihnachtsbaum aus nur 39 Atomen",
+          "unterzeile": "Er ist so klein, dass man ihn nur mit einem Spezialgerät sieht",
+          "text": "Forschende haben den kleinsten Weihnachtsbaum der Welt gebaut. Er besteht aus nur 39 Kohlenstoff-Atomen und ist einen Nanometer hoch. Das ist ein Millionstel Millimeter. Man bräuchte rund 50.000 solcher Bäume nebeneinander, um die Breite eines Haares zu erreichen.\n\nDas Team aus Deutschland, der Schweiz und Portugal nannte ihn „Christmascene“. Der Baum kann sogar leuchten. Ein Video zeigt ihn in Blau, Grün, Rot und Gelb.\n\nDahinter steckt ernste Forschung für neue Technik der Zukunft. Das Bild des Weihnachtsbaums ist ein netter Gruß dazu.",
+          "quellen": [
+            {
+              "name": "news.de/dpa: Tannenbaum so klein wie ein Fünfzigtausendstel Haaresbreite",
+              "url": "https://www.news.de/panorama/860261938/tannenbaum-so-klein-wie-ein-fuenfzigtausendstel-haaresbreite-weihnachten-news-der-dpa-aktuell-zu-forschung-chemie-und-brauchtum/1/"
+            }
+          ]
+        },
+        {
+          "titel": "Neun Wisente aus dem Moor gerettet",
+          "unterzeile": "In Polen half der Frost den Tieren nicht",
+          "text": "In Westpommern in Polen sind neun Wisente in einem Moor stecken geblieben. Der Boden war oben gefroren. Die Tiere brachen mit den Hufen ein und sanken tiefer. Ein Naturfotograf entdeckte sie und rief Hilfe. Feuerwehr, Förster und Naturschützer brauchten etwa anderthalb Stunden. Mit Seilen zogen sie die erschöpften Tiere heraus. Dann liefen die Wisente in den Wald.",
+          "quellen": [
+            {
+              "name": "Yahoo Nachrichten (dpa): Frost wird zur Falle, Wisente brechen im Moor ein",
+              "url": "https://de.nachrichten.yahoo.com/frost-falle-wisente-brechen-moor-163202880.html"
+            }
+          ]
+        },
+        {
+          "titel": "Das Wetter am Wochenende: wechselhaft und kühl",
+          "unterzeile": "Mal Regen, mal Schnee",
+          "text": "Der Deutsche Wetterdienst erwartet am Samstag eine Mischung aus Wolken, Schnee- und Schneeregenschauern. Im Westen und Nordwesten regnet es meist. Es wird 1 bis 6 Grad warm. Am Sonntag breitet sich von Westen Regen aus. In der Mitte und im Süden fällt anfangs bis in tiefe Lagen Schnee. Im Nordosten schneit es. Die Höchstwerte liegen zwischen 0 und 9 Grad. Zieh dich warm an und plane bei Glätte mehr Zeit ein.",
+          "quellen": [
+            {
+              "name": "Wetterprognose-Wettervorhersage.de (nach DWD)",
+              "url": "https://www.wetterprognose-wettervorhersage.de/wetter-jahreszeiten/winter/wetter-winter-2026-2027/13978-winterwetter-vor-weihnachten-bleibt-moeglich-die-position-eines-hochs-entscheidet.html"
+            },
+            {
+              "name": "Deutscher Wetterdienst: Wochenvorhersage",
+              "url": "https://www.wettergefahren.de/warnungen/warnsituation/wochenvorhersage.html"
+            }
+          ]
+        },
+        {
+          "titel": "Digitaler Euro: Unterhändler einigen sich vorläufig",
+          "unterzeile": "Es geht um den rechtlichen Rahmen",
+          "text": "Unterhändler der EU-Staaten und des Europaparlaments haben sich vorläufig auf einen Rechtsrahmen für den digitalen Euro geeinigt. Das teilte die irische Ratspräsidentschaft mit. Der digitale Euro wäre eine Art Bargeld fürs Handy oder die Karte, ausgegeben von der Europäischen Zentralbank. Ob und wann er kommt, ist damit aber noch nicht entschieden.",
+          "quellen": [
+            {
+              "name": "news.de: Nachrichten des Tages, 10.12.2026",
+              "url": "https://www.news.de/panorama/860259367/10-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-10-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+            },
+            {
+              "name": "Rat der EU: Digitaler Euro",
+              "url": "https://www.consilium.europa.eu/de/policies/digital-euro"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Wetter-Tipp",
+        "punkte": [
+          "Bei Schnee und Regen: feste Schuhe mit gutem Profil tragen."
+        ]
+      }
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Heute Abend: Hamburg gegen Schalke",
+          "unterzeile": "Der 13. Spieltag startet um 20.30 Uhr",
+          "text": "Der 13. Spieltag der Bundesliga beginnt heute Abend um 20.30 Uhr. Der Hamburger SV empfängt Schalke 04 im Volksparkstadion. Schalke gewann am letzten Wochenende nicht: Das Revierderby verlor der Klub 0:1 gegen Dortmund.",
+          "quellen": [
+            {
+              "name": "Anstoßzeiten.de: 13. Spieltag",
+              "url": "https://anstosszeiten.de/bundesliga/spieltag-13/"
+            },
+            {
+              "name": "ZDFheute: Sport-Wochenende",
+              "url": "https://www.zdfheute.de/briefing/zdfsportstudio-update/handball-em-biathlon-skispringen-wintersport-revierderby-fussball-bundesliga-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Dortmund führt die Tabelle an",
+          "unterzeile": "27 Punkte nach 12 Spielen",
+          "text": "Borussia Dortmund steht an der Tabellenspitze. Der BVB hat 27 Punkte aus 12 Spielen. Dahinter folgen Bayern München mit 26 und Bayer Leverkusen mit 25 Punkten. Am Samstag spielt Dortmund zu Hause gegen den FC Augsburg.",
+          "quellen": [
+            {
+              "name": "Sportschau: Bundesliga-Tabelle",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+            },
+            {
+              "name": "DFB-Datencenter: 13. Spieltag",
+              "url": "https://datencenter.dfb.de/de/competitions/bundesliga/seasons/2026-2027/matchday/13"
+            }
+          ]
+        },
+        {
+          "titel": "Bayern spielt am Sonntag in Hoffenheim",
+          "unterzeile": "Anstoß ist um 17.30 Uhr",
+          "text": "Der FC Bayern München tritt am Sonntag bei der TSG Hoffenheim an. Anstoß ist um 17.30 Uhr. Am Sonntagabend um 19.30 Uhr spielt Werder Bremen gegen Bayer Leverkusen. Beide Mannschaften sind Verfolger des Spitzenreiters.",
+          "quellen": [
+            {
+              "name": "Anstoßzeiten.de: 13. Spieltag",
+              "url": "https://anstosszeiten.de/bundesliga/spieltag-13/"
+            }
+          ]
+        },
+        {
+          "titel": "Der Spieltag im Überblick",
+          "unterzeile": "Wer spielt wann?",
+          "text": "Am Samstag um 15.30 Uhr spielen gleichzeitig Dortmund gegen Augsburg, Stuttgart gegen Union Berlin, Köln gegen Leipzig und Paderborn gegen Elversberg. Um 18.30 Uhr folgt Gladbach gegen Frankfurt. Am Sonntag um 15.30 Uhr spielen Mainz und Freiburg gegeneinander.",
+          "quellen": [
+            {
+              "name": "Anstoßzeiten.de: 13. Spieltag",
+              "url": "https://anstosszeiten.de/bundesliga/spieltag-13/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Tabellenspitze nach 12 Spielen",
+        "punkte": [
+          "1. Borussia Dortmund: 27 Punkte",
+          "2. Bayern München: 26 Punkte",
+          "3. Bayer Leverkusen: 25 Punkte"
+        ],
+        "quellen": [
+          {
+            "name": "DFB-Datencenter",
+            "url": "https://datencenter.dfb.de/de/competitions/bundesliga/seasons/2026-2027/matchday/13"
+          },
+          {
+            "name": "Sportschau: Tabelle",
+            "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten",
+      "artikel": [
+        {
+          "titel": "Handball-EM: Die deutschen Frauen starten in die Hauptrunde",
+          "unterzeile": "Heute um 18 Uhr gegen Polen",
+          "text": "Die deutschen Handballfrauen haben die Vorrunde ohne Punktverlust überstanden. Sie gewannen gegen Schweden, Serbien und die Slowakei. Heute um 18 Uhr beginnt die Hauptrunde in Kattowitz gegen Polen. Die ARD zeigt das Spiel.\n\nDanach geht es gegen Frankreich (Sonntag, 18 Uhr), Kroatien (Dienstag, 20.30 Uhr) und die Niederlande (Mittwoch, 18 Uhr). Nur die besten zwei Teams der Gruppe kommen weiter.",
+          "quellen": [
+            {
+              "name": "Sportschau: So geht es weiter für Deutschland",
+              "url": "https://www.sportschau.de/handball/frauen-em/so-geht-es-weiter-fuer-deutschland-bei-der-handball-em,deutschland-hauptrunde-zeitplan-100.html"
+            },
+            {
+              "name": "ZDFheute: Handball-EM, DHB-Frauen mit schwierigen Gegnern",
+              "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-polen-faeroeer-inseln-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Ruhrderby in der 3. Liga: Essen gegen Duisburg",
+          "unterzeile": "Samstag um 14 Uhr, das Stadion ist ausverkauft",
+          "text": "Am Samstag spielt Rot-Weiss Essen zu Hause gegen den MSV Duisburg. Anstoß ist um 14 Uhr an der Hafenstraße. Die Karten sind ausverkauft. Duisburg ist Zweiter mit 38 Punkten, Essen Dritter mit 36. An der Spitze steht Viktoria Köln, ebenfalls mit 38 Punkten. Das Spiel gibt es bei MagentaSport zu sehen.",
+          "quellen": [
+            {
+              "name": "news.de: RWE gegen MSV Duisburg",
+              "url": "https://www.news.de/sport/860260981/rot-weiss-essen-msv-duisburg-im-live-stream-tv-uebertragung-vorbericht-und-tabelle-am-12-12-2026-in-der-3-liga-26-27/1/"
+            },
+            {
+              "name": "Rot-Weiss Essen: Fan-Hinweise",
+              "url": "https://www.rot-weiss-essen.de/2026/12/10/fan-hinweise-zum-heimspiel-gegen-duisburg/"
+            }
+          ]
+        },
+        {
+          "titel": "Bob: Friedrich und Nolte siegen in Innsbruck",
+          "unterzeile": "Deutsche Erfolge am vergangenen Wochenende",
+          "text": "Im Bob gab es am letzten Wochenende deutsche Siege. Francesco Friedrich und Simon Wulff gewannen den Zweierbob der Männer. Deutsche Teams besetzten das ganze Podest. Laura Nolte und Deborah Levi siegten bei den Frauen im Zweierbob in Innsbruck/Igls. Friedrich gewann außerdem den Viererbob.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Sport-Wochenende",
+              "url": "https://www.zdfheute.de/briefing/zdfsportstudio-update/handball-em-biathlon-skispringen-wintersport-revierderby-fussball-bundesliga-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Biathlon-Weltcup in Le Grand-Bornand",
+          "unterzeile": "Bis Sonntag, 13. Dezember",
+          "text": "Der Biathlon-Weltcup ist an diesem Wochenende in Le Grand-Bornand in Frankreich. Laut Kalender gibt es am Freitag den Sprint der Männer, am Samstag die Verfolgungsrennen und am Sonntag die Massenstarts. Die Termine können sich noch ändern.",
+          "quellen": [
+            {
+              "name": "Snow-Online: Biathlon-Weltcup Kalender",
+              "url": "https://www.snow-online.com/skimag/ibu-world-cup-biathlon-schedule-dates-and-venues.htm"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Handball-EM: Hauptrunde der DHB-Frauen",
+        "punkte": [
+          "Fr 11.12., 18 Uhr: Polen (ARD)",
+          "So 13.12., 18 Uhr: Frankreich (ARD)",
+          "Di 15.12., 20.30 Uhr: Kroatien (ZDF)",
+          "Mi 16.12., 18 Uhr: Niederlande (ZDF)"
+        ],
+        "quellen": [
+          {
+            "name": "Sportschau",
+            "url": "https://www.sportschau.de/handball/frauen-em/so-geht-es-weiter-fuer-deutschland-bei-der-handball-em,deutschland-hauptrunde-zeitplan-100.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Motsi Mabuse hört bei der „Let’s Dance“-Tour auf",
+          "unterzeile": "Im Fernsehen bleibt sie in der Jury",
+          "text": "Motsi Mabuse nimmt Abschied von der Live-Tour zu „Let’s Dance“. Ihre letzte Tour-Show war in Wien. Als Grund nannte sie die vielen Flüge, die langen Nächte und das ständige Kofferpacken. Im Fernsehen bleibt sie aber dabei: Anfang 2027 sitzt sie wieder in der Jury.",
+          "quellen": [
+            {
+              "name": "Schlagerpuls: Motsi Mabuse hört bei Live-Tour auf",
+              "url": "https://www.schlagerpuls.com/news/lets-dance-motsi-mabuse-hoert-bei-live-tour-zur-show-auf/"
+            },
+            {
+              "name": "Werra-Rundschau: Motsi Mabuse nimmt Abschied",
+              "url": "https://www.werra-rundschau.de/boulevard/lets-dance-jurorin-motsi-mabuse-nimmt-abschied-rtl-statement-zr-94630738.html"
+            }
+          ]
+        },
+        {
+          "titel": "Das sind die Promis des Jahres 2026",
+          "unterzeile": "Christian Ulmen liegt vorn",
+          "text": "Ein Rückblick zeigt, wer 2026 bei Google besonders gesucht wurde. Auf Platz eins liegt Christian Ulmen. Es folgt Jürgen Klopp. Auf Platz fünf steht Gil Ofarim. Das Ranking misst, wie stark das Interesse an einer Person gestiegen ist.",
+          "quellen": [
+            {
+              "name": "trend magazin: Diese Promis bewegten Deutschland 2026",
+              "url": "https://www.trendmagazin.ch/stars/star-news/1501392/ulmen-klopp-vonn-diese-promis-bewegten-deutschland-2026/"
+            }
+          ]
+        },
+        {
+          "titel": "„Schlag den Star“: Die Jahresshow am 19. Dezember",
+          "unterzeile": "ProSieben ändert die Besetzung",
+          "text": "Die letzte Ausgabe von „Schlag den Star“ läuft am Samstag, 19. Dezember, um 20.15 Uhr bei ProSieben. Statt Isi Glück und Leony treten nun andere Kandidaten gegeneinander an.",
+          "quellen": [
+            {
+              "name": "DIGITAL FERNSEHEN: Schlag den Star, Advents-Ausgabe",
+              "url": "https://www.digitalfernsehen.de/news/inhalte/fernsehen/schlag-den-star-prosieben-tauscht-promis-fuer-advents-ausgabe-aus-1192810/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "Bei den dänischen Royals wird nicht um den Baum getanzt",
+          "unterzeile": "Eine Weihnachtstradition, die es dort nicht gibt",
+          "text": "Um den Weihnachtsbaum tanzen und singen: Das ist in Dänemark ein bekannter Brauch. Die Königsfamilie macht dabei aber nicht mit. Die frühere Königin Margrethe sagte einmal: „Wir singen ein wenig, aber wir tanzen nicht um den Baum.“",
+          "quellen": [
+            {
+              "name": "Abendzeitung: Diese Weihnachtstradition gibt es bei den dänischen Royals nicht",
+              "url": "https://www.abendzeitung-muenchen.de/promis/diese-weihnachtstradition-gibt-es-bei-den-daenischen-royals-nicht-art-1178889"
+            }
+          ]
+        },
+        {
+          "titel": "Empfang auf Schloss Windsor: Prinzessin Kate im Mittelpunkt",
+          "unterzeile": "Mehr als 1.000 Diplomaten waren eingeladen",
+          "text": "Anfang Dezember lud das Königspaar Diplomaten nach Schloss Windsor ein. Dabei waren auch Prinz William und Prinzessin Kate. Die Presse schrieb, Kate habe mit ihrem Auftritt die Blicke auf sich gezogen.",
+          "quellen": [
+            {
+              "name": "news.de: Prinzessin Kate strahlt bei Royals-Comeback",
+              "url": "https://www.news.de/promis/860235955/prinzessin-kate-strahlt-bei-royals-comeback-bei-diplomaten-empfang-prinzessin-von-wales-stiehlt-koenig-charles-in-windsor-die-show/1/"
+            }
+          ]
+        },
+        {
+          "titel": "Harry Styles und Zoë Kravitz am Strand in Sydney",
+          "unterzeile": "Händchenhalten am Bondi Beach",
+          "text": "Der Sänger Harry Styles und die Schauspielerin Zoë Kravitz wurden Hand in Hand am Bondi Beach in Sydney gesehen. Im April hatten Medien über ihre Verlobung berichtet. Dabei beriefen sie sich auf Personen aus dem Umfeld. Die beiden selbst haben sich dazu öffentlich nicht geäußert.",
+          "quellen": [
+            {
+              "name": "Abendzeitung: Harry Styles und Zoë Kravitz am Bondi Beach",
+              "url": "https://www.abendzeitung-muenchen.de/promis/harry-styles-und-zoe-kravitz-hand-in-hand-am-bondi-beach-art-1178886"
+            },
+            {
+              "name": "Hawaii News Now: Report confirms engagement",
+              "url": "https://www.hawaiinewsnow.com/2026/04/27/harry-styles-zo-kravitz-are-engaged-report-confirms/"
+            }
+          ]
+        },
+        {
+          "titel": "Diese Filme und Sendungen laufen heute Abend",
+          "unterzeile": "Weihnachtskomödie, Krimi und Show",
+          "text": "Im Ersten läuft um 20.15 Uhr die Weihnachtskomödie „Immer wieder Weihnachten“. Das ZDF zeigt den Start der 17. Staffel der „Chefin“ mit Katharina Böhm. Bei Sat.1 läuft „The Voice of Germany“. Auf RTL gibt es Fußball.",
+          "quellen": [
+            {
+              "name": "TV.de: Programm Freitag, 11.12.2026, 20.15 Uhr",
+              "url": "https://tv.de/programm/11.12.2026/20:15/"
+            },
+            {
+              "name": "Spielfilm.de: TV-Tipps",
+              "url": "https://www.spielfilm.de/news/103989/tv-serien-tipps"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend, 20.15 Uhr",
+        "punkte": [
+          "Das Erste: „Immer wieder Weihnachten“ (Komödie)",
+          "ZDF: „Die Chefin“, Staffelstart",
+          "Sat.1: „The Voice of Germany“",
+          "ProSieben: „Dune“ (Film)",
+          "ARTE: „Marie Curie – Elemente des Lebens“"
+        ],
+        "quellen": [
+          {
+            "name": "TV.de",
+            "url": "https://tv.de/programm/11.12.2026/20:15/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Immer mehr Menschen sind erkältet",
+          "unterzeile": "Das Robert-Koch-Institut meldet ein hohes Niveau",
+          "text": "Erstmals in diesem Winter melden Fachleute ein hohes Niveau bei Atemwegserkrankungen. Etwa jeder Elfte ist erkältet. Das schreibt ZDFheute mit Blick auf Zahlen des Robert-Koch-Instituts. Der Mediziner Leif Erik Sander sagt: Jetzt ist ein guter Zeitpunkt für die Grippe-Impfung. Frag dazu am besten in deiner Hausarztpraxis.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Erkältung, Grippe und Co",
+              "url": "https://www.zdfheute.de/wissen/erkaeltung-grippe-welle-rki-108.html"
+            }
+          ]
+        },
+        {
+          "titel": "Händewaschen und Schlaf helfen mehr als Vitamin C",
+          "unterzeile": "So bleibst du gesund",
+          "text": "Der Mediziner Leif Erik Sander rät zu regelmäßigem Händewaschen und genug Schlaf. Hausmittel wie Vitamin C helfen laut ihm weniger. Wasche dir die Hände nach dem Einkaufen und nach dem Heimkommen.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Erkältung, Grippe und Co",
+              "url": "https://www.zdfheute.de/wissen/erkaeltung-grippe-welle-rki-108.html"
+            }
+          ]
+        },
+        {
+          "titel": "Das ändert sich im Januar bei Geld und Post",
+          "unterzeile": "Mindestlohn, Deutschlandticket und Briefporto",
+          "text": "Zum Jahreswechsel soll einiges teurer werden. Das Deutschlandticket soll von 63 auf 66,80 Euro im Monat steigen. Ein Standardbrief soll 1,15 Euro kosten statt 95 Cent. Das ist noch nicht ganz sicher genehmigt. Der Mindestlohn steigt auf 14,60 Euro. Die Mütterrente III soll am 1. Januar beginnen. Eine allgemeine Rentenerhöhung gibt es im Januar nicht. Sie wird erst im Juli erwartet.",
+          "quellen": [
+            {
+              "name": "netz-trends.de: Änderungen 2027",
+              "url": "https://www.netz-trends.de/aenderungen-2027-mindestlohn-14-60-euro-porto-und-deutschlandticket-teurer/"
+            },
+            {
+              "name": "gegen-hartz.de: Rente ab 2027",
+              "url": "https://www.gegen-hartz.de/news/rente-ab-2027-7-aenderungen-die-rentner-im-geldbeutel-zu-spueren-bekommen"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Mein Tipp",
+        "punkte": [
+          "Stoßlüften: Fenster kurz ganz öffnen, dann wieder schließen.",
+          "Heizung kurz vorher herunterdrehen."
+        ]
+      }
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Der Kaffee am Fenster",
+    "text": "Frau Berger stand früh am Küchenfenster. Draußen fiel nasser Schnee und blieb nicht liegen. Sie machte sich einen Kaffee und nahm ihre dicke Wolljacke vom Haken. Auf der Fensterbank stand ein kleiner Teller mit Nüssen. Seit dem Nikolaustag kam jeden Morgen ein Eichhörnchen vorbei. Heute ließ es auf sich warten. Frau Berger wärmte sich die Hände an der Tasse und wartete geduldig. Da hörte sie ein leises Kratzen am Fensterbrett. Das Eichhörnchen saß da, mit nassem Fell und großen Augen. Es nahm sich eine Nuss und verschwand wieder im Baum. Frau Berger musste lächeln. Sie dachte: So ein kleiner Gast macht den Morgen gleich heller. Dann schaltete sie das Radio ein und summte ein Weihnachtslied mit. Es war ein ganz gewöhnlicher Freitag, aber er fühlte sich plötzlich besonders an."
+  }
+}
