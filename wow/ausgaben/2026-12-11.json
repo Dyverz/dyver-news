@@ -1,0 +1,653 @@
+{
+  "gruss": "Guten Morgen, Forever-Spieler! Nach der ersten Raid-Nacht hat Blizzard schon nachjustiert.",
+  "aufmacher": {
+    "rubrik": "Dungeons & Raids",
+    "titel": "Nach Tag 1: Blizzard senkt den Nahkampfschaden in Barrow Deeps und Hyjal Summit um 25 %",
+    "unterzeile": "Vexillum räumt Hyjal als Erste, Greenfield nennt die Raids „ein bisschen härter als erwartet“",
+    "text": "Einen Tag nach dem Start der ersten drei Raids hat Blizzard Barrow Deeps und Hyjal Summit per Hotfix entschärft. Der Nahkampfschaden aller Gegner sinkt um 25 %, dazu kommen Einzelanpassungen: Chillhowl und Well of Sorrow haben 20 % weniger Leben, Bandalar, Ancient of Decay und Anara Chillwind ebenfalls. Bei Anara ist Starfall jetzt langsamer und mit Indikator versehen.\n\nVorher hatte Josh „Aggrend“ Greenfield laut Berichten eingeräumt, die Raids seien „a bit harder than we expected“. Blizzard stimme neue Bosse zum Start bewusst eher zu hart ab, weil Nerfs sicherer seien als zu leichte Raids.\n\nDie Spitze hat den Raid schon hinter sich: Laut Wowhead und Master of Warcraft fiel in Hyjal Summit The Wild King für Vexillum nach 4 Stunden 23 Minuten. Onyxia soll Hanterbart schon nach rund sieben Minuten besiegt haben. In Barrow Deeps stehen mehrere Gilden bei 5 von 8 Bossen. Alle Platzierungen sind Community-Angaben.",
+    "quellen": [
+      {
+        "name": "Blizzard-Forum: WoW Forever Raid Adjustments – December 10",
+        "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1"
+      },
+      {
+        "name": "Wowhead: Massive WoW Forever Raid Nerfs",
+        "url": "https://www.wowhead.com/forever/news/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit-384190"
+      },
+      {
+        "name": "TweakTown: Blizzard admits raids are overtuned",
+        "url": "https://www.tweaktown.com/news/115218/blizzard-admits-wow-forever-raids-are-overtuned-they-were-a-bit-harder-than-we-expected/index.html"
+      },
+      {
+        "name": "Wowhead: World First Hyjal Summit cleared by Vexillum",
+        "url": "https://www.wowhead.com/forever/news/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever-384174"
+      },
+      {
+        "name": "Master of Warcraft: Vexillum clears Hyjal, Onyxia falls in nine minutes",
+        "url": "https://www.masterofwarcraft.net/2026/12/wow-forever-world-first-vexillum-hyjal-onyxia.html"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Hotfixes & Patches",
+      "artikel": [
+        {
+          "titel": "Raid-Hotfix nach Tag 1: Nahkampfschaden aller Gegner um 25 % gesenkt",
+          "unterzeile": "Blizzard dreht an Barrow Deeps und Hyjal Summit",
+          "text": "Einen Tag nach dem Raid-Start hat Blizzard beide Raids per Hotfix entschärft. Laut den Notizen im Blizzard-Forum sinkt der Nahkampfschaden aller Gegner in beiden Raids um 25 %. Dazu kommen Anpassungen an einzelnen Bossen und Trash-Gruppen, die frühe und mittlere Bosse betreffen.\n\nWowhead fasst das in der Schlagzeile als „Massive Raid Nerfs“ zusammen. Offiziell begründet wird die Runde laut einer Spiegelung des Blue Posts damit, dass einige frühe Bosse zu viel Schaden oder Leben haben und die Heilanforderungen höher sind als gewünscht. Raids sollen für viele Gruppen gut machbar sein, die ambitionierten Ziele bleiben den Endbossen vorbehalten.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: WoW Forever Raid Adjustments – December 10",
+              "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1"
+            },
+            {
+              "name": "Wowhead: Massive WoW Forever Raid Nerfs",
+              "url": "https://www.wowhead.com/forever/news/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit-384190"
+            },
+            {
+              "name": "forever-guides.com: Blue posts",
+              "url": "https://forever-guides.com/en/wow-forever/blueposts"
+            }
+          ]
+        },
+        {
+          "titel": "Barrow Deeps im Detail: Chillhowl, Khalith und Well of Sorrow werden weicher",
+          "unterzeile": "Mehr als ein Dutzend Einzeländerungen",
+          "text": "Die Notizen nennen für Barrow Deeps viele Einzelpunkte: Deepscar Brute verursacht mit War Stomp 30 % und mit Cleave 40 % weniger Schaden, Cleave trifft nur noch 3 statt 5 Ziele. Chillhowl verliert 20 % Leben, sein Blizzard macht 10 % weniger Schaden, außerdem wurde ein Bug behoben, bei dem Stalagmite Upheaval einen Spieler doppelt traf. Bei Khalith the Dreadspinner sinkt das Leben von Khalith und Broodweaver Arrax um je 10 %. Elder Tangleclaw und seine Totems haben 20 % weniger Leben, Well of Sorrow ebenfalls 20 % weniger Leben und 20 % weniger Schaden pro Stapel Power Overwhelming.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: WoW Forever Raid Adjustments – December 10",
+              "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1"
+            }
+          ]
+        },
+        {
+          "titel": "Hyjal Summit im Detail: Snow Giant, Anara Chillwind und The Wild King",
+          "unterzeile": "Auch die Endbereiche bekommen Feinschliff",
+          "text": "Beim Snow Giant trifft Frostbolt Volley nur noch 10 statt 15 Ziele (bei 20 % mehr Schaden), Frost Nova macht 50 % weniger Schaden. Bandalar, Ancient of Decay und Anara Chillwind verlieren je 20 % Leben. Bei Anara ist Starfall nun 0,5 Sekunden langsamer, zeigt einen Indikator und erfasst die Zielposition erst beim Cast-Ende. The Wild King macht mit Dreamfall 10 % weniger Schaden; außerdem wurde ein Bug behoben, der Dreamfall oder Convoke the Spirits manchmal verhinderte.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: WoW Forever Raid Adjustments – December 10",
+              "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1"
+            }
+          ]
+        },
+        {
+          "titel": "Bekanntes Problem: „The Wild King Must Die“ gibt keine Belohnung",
+          "unterzeile": "Fix soll nächste Woche kommen, Entschädigung später",
+          "text": "Blizzard nennt als bekannten Fehler, dass die Quest „The Wild King Must Die“ aktuell keine Belohnung gibt. Ein Fix ist für die kommende Woche geplant. Wer die Quest vorher abschließt, soll in einem späteren Hotfix entschädigt werden.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: WoW Forever Raid Adjustments – December 10",
+              "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Stand der Hotfixes",
+        "punkte": [
+          "Letzter offizieller Hotfix-Post: 9. Dezember (siehe Blizzard-Notizen)",
+          "10. Dezember: Raid-Anpassungen im Forum, Nahkampfschaden aller Gegner −25 %",
+          "Build-Nummer: in den ausgewerteten Quellen nicht genannt",
+          "Fan-Seiten melden weitere, nicht offiziell notierte Client-Hotfixes (z. B. längerer Onyxia-Enrage); unbestätigt"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard: WoW Forever Hotfixes 9. Dezember",
+            "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+          },
+          {
+            "name": "Blizzard-Forum: WoW Forever Raid Adjustments – December 10",
+            "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1"
+          },
+          {
+            "name": "foreverchanges.pro: Patch Notes (Fan-Seite)",
+            "url": "https://foreverchanges.pro/patch-notes"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klassen & Balance",
+      "artikel": [
+        {
+          "titel": "Hunter: Die Nerfs im Detail – Arcane Shot, Hunter's Mark, Volley",
+          "unterzeile": "Blizzard: Über- und Unterperformer näher zusammenbringen",
+          "text": "Blizzard hat den Schaden aller Hunter-Specs gesenkt. Laut Berichten fällt der Schaden von Arcane Shot auf allen Rängen um rund 30 %, Rang 8 von 280 auf 196. Die Manakosten wurden auf feste 11 % des Basismanas gesetzt.\n\nHunter's Mark gibt auf dem höchsten Rang nur noch 90 statt 143 Angriffskraft auf Distanz. Trueshot Aura und Lone Wolf wurden ebenfalls gesenkt, Lone Wolf von 20 auf 15 %. Volley bekommt 30 Sekunden Abklingzeit, Strider Kick teilt sich den Cooldown mit Aimed Shot und Multi-Shot. Quellen nennen unterschiedliche Daten (4. bis 7. Dezember); Blizzard erwartet weitere Anpassungen, sobald mehr Spieler stärkere Ausrüstung haben.",
+          "quellen": [
+            {
+              "name": "Game Rant: Hunter nerf",
+              "url": "https://gamerant.com/world-of-warcraft-forever-hunter-nerf-patch-notes/"
+            },
+            {
+              "name": "Icy Veins: Hunters silently nerfed",
+              "url": "https://www.icy-veins.com/wow-forever/news/hunters-just-got-silently-nerfed-in-wow-forever-and-its-more-than-just-volley/"
+            },
+            {
+              "name": "Team Overpowered: Class Tuning Dec 4 & 7",
+              "url": "https://teamoverpowered.com/forever/news/wow-forever-class-tuning-december-4-and-7-hunter-nerfs-rogue-buffs/"
+            }
+          ]
+        },
+        {
+          "titel": "Pets: Hunter- und Warlock-Begleiter mit 25 % mehr Leben",
+          "unterzeile": "Dafür weniger Autoattack-Schaden",
+          "text": "Laut den Hotfix-Berichten haben Hunter- und Warlock-Pets 25 % mehr Basisleben und Lebensskalierung, damit sie mit dem höheren Stamina-Wert der Spieler mithalten. Ihr Autoattack-Schaden wurde um 20 % gesenkt, um eine unbeabsichtigte Steigerung zurückzunehmen. Hunter-Pets übernehmen ihre Trefferwertung nun vom Ranged Hit des Hunters, nachdem sie zu viel Treffer bekommen hatten. Mend Pet und Health Funnel heilen laut einem Bericht 25 % mehr; diese Details stammen aus Zusammenfassungen, die Zuordnung in den Notizen ist teils unklar.",
+          "quellen": [
+            {
+              "name": "Massively OP: Hunter- und Warlock-Pets, Crafting (9. Dezember)",
+              "url": "https://massivelyop.com/2026/12/09/world-of-warcraft-forever-buffs-hunter-and-warlock-pets-while-also-refining-its-crafting-system/"
+            },
+            {
+              "name": "SSBCrack: Hotfixes Pets und Craftsman's Writs",
+              "url": "https://news.ssbcrack.com/wow-forever-hotfixes-adjust-hunter-and-warlock-pets-rework-craftsmans-writs/"
+            }
+          ]
+        },
+        {
+          "titel": "Rogue, Shadow Priest, Shaman: Wer zuletzt Buffs bekam",
+          "unterzeile": "Die Tuning-Runden vom 4. bis 8. Dezember im Überblick",
+          "text": "Blizzard hat Rogues, Shadow Priests und Shamans gebufft, Holy Paladins und Druiden-Tanks wurden ebenfalls angefasst. Bei Rogues stieg der Schaden von Eviscerate um 11 %. Shadow Weaving gibt laut Zusammenfassungen jetzt 3 % statt 2 % Schattenschaden pro Stapel, Vampiric Embrace heilt nur noch auf Basis von 10 % statt 20 % des Schattenschadens. Beim Paladin wurde Oath of Light laut einem Bericht um etwa 50 % verstärkt.",
+          "quellen": [
+            {
+              "name": "Massively OP: Class tuning (8. Dezember)",
+              "url": "https://massivelyop.com/2026/12/08/wow-forever-flings-out-a-round-of-class-tuning-while-retail-wow-rolls-back-keybinds/"
+            },
+            {
+              "name": "Team Overpowered: Class Tuning Dec 4 & 7",
+              "url": "https://teamoverpowered.com/forever/news/wow-forever-class-tuning-december-4-and-7-hunter-nerfs-rogue-buffs/"
+            }
+          ]
+        },
+        {
+          "titel": "Raid-Comp zum Start: Community-Vorschläge, nichts Offizielles",
+          "unterzeile": "2 Tanks, 5 Heiler, 13 DPS als Ausgangspunkt",
+          "text": "Für Hyjal Summit nennen Guide-Seiten übereinstimmend einen Startaufbau mit zwei Tanks, rund fünf Heilern und dem Rest DPS. Eine Tier-Liste stuft Restoration Shaman als besonders stark ein. Blizzard hat keine Rollenvorgaben veröffentlicht, das sind Fan- und Händlerseiten und bis zu den ersten Kills Schätzungen. Nach den Raid-Nerfs vom 10. Dezember dürfte sich einiges verschieben.",
+          "quellen": [
+            {
+              "name": "wowforevertierlist.com: Raid Comp",
+              "url": "https://wowforevertierlist.com/raids/composition"
+            },
+            {
+              "name": "Timesaver: Raid Tier List (Fan-Seite)",
+              "url": "https://timesaver.gg/guides/wow-forever/tier-list/raid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Dungeons & Raids",
+      "artikel": [
+        {
+          "titel": "Vexillum räumt Hyjal Summit als Erste: 13/13 nach 4 Stunden 23 Minuten",
+          "unterzeile": "Numen und Progress folgen im Abstand von Stunden",
+          "text": "Die EU-Gilde Vexillum hat laut Wowhead den Weltrekord in Hyjal Summit geholt. Nach der Übersicht von Master of Warcraft fiel The Wild King um 03:23 UTC, 4 Stunden und 23 Minuten nach dem Start. Auf Platz 2 liegt Numen (5 h 43 min), auf Platz 3 Progress (5 h 59 min), danach folgt als erste US-Gilde „who“ (9 h 39 min).\n\nDas Rennen war laut PC Games eng, die Führung wechselte mehrfach. Die Zeiten sind von der Community erfasst und nicht offiziell beglaubigt, Combat Logs können das Ranking noch ändern.",
+          "quellen": [
+            {
+              "name": "Wowhead: World First Hyjal Summit cleared by Vexillum",
+              "url": "https://www.wowhead.com/forever/news/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever-384174"
+            },
+            {
+              "name": "Master of Warcraft: Vexillum clears Hyjal, Onyxia falls in nine minutes",
+              "url": "https://www.masterofwarcraft.net/2026/12/wow-forever-world-first-vexillum-hyjal-onyxia.html"
+            },
+            {
+              "name": "PC Games: Race to World First",
+              "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Race-to-World-First-Progress-Raids-1562251/"
+            }
+          ]
+        },
+        {
+          "titel": "Onyxia fällt nach rund sieben Minuten – beim ersten Versuch",
+          "unterzeile": "Hanterbart (EU, Horde) gilt als Erstkill",
+          "text": "Die meisten Tracker führen Hanterbart (EU, PvP, Horde) als Gilde mit dem Onyxia-Erstkill: beim ersten Versuch, Kampfdauer 7:02 Minuten, Kill um 23:09 UTC, etwa neun Minuten nach der Raid-Öffnung. Eine Seite nennt stattdessen die Gilde OWNAGE; die übrigen Quellen sprechen dafür, dass das ein Fehler ist. Es handelt sich um Community-Tracker, nicht um Blizzard-Angaben.",
+          "quellen": [
+            {
+              "name": "Master of Warcraft: Vexillum clears Hyjal, Onyxia falls in nine minutes",
+              "url": "https://www.masterofwarcraft.net/2026/12/wow-forever-world-first-vexillum-hyjal-onyxia.html"
+            },
+            {
+              "name": "aotc.gg: WoW Forever Raids",
+              "url": "https://www.aotc.gg/forever/raids"
+            },
+            {
+              "name": "wowforeverprogress.com: Onyxia",
+              "url": "https://wowforeverprogress.com/en/raids/onyxias-lair/onyxia"
+            }
+          ]
+        },
+        {
+          "titel": "Barrow Deeps: Fünf von acht Bossen, dann ist Schluss",
+          "unterzeile": "Vier Gilden stehen bei 5/8, die Tür braucht das Brooch",
+          "text": "In Barrow Deeps haben laut Master of Warcraft mehrere Gilden, darunter Rename, Hotted ATV Crash, Rhapsody und Eternal, fünf der acht Bosse besiegt. Die letzten drei Bosse liegen hinter einer Tür, die das Brooch of the Wardens öffnet. Dafür sammelt man Bruchstücke von den ersten fünf Bossen und braucht genug Ruf bei den Watchers. Laut PC Games geht es frühestens nach dem nächsten Raid-Lockout weiter. Welche Ruf-Stufe nötig ist, nennen die Quellen unterschiedlich.",
+          "quellen": [
+            {
+              "name": "Master of Warcraft: Vexillum clears Hyjal, Onyxia falls in nine minutes",
+              "url": "https://www.masterofwarcraft.net/2026/12/wow-forever-world-first-vexillum-hyjal-onyxia.html"
+            },
+            {
+              "name": "PC Games: Race to World First",
+              "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Race-to-World-First-Progress-Raids-1562251/"
+            },
+            {
+              "name": "zockify: Barrow Deeps",
+              "url": "https://www.zockify.com/forever/raids/barrow-deeps/"
+            },
+            {
+              "name": "Willo Companion: Barrow Deeps Door",
+              "url": "https://willocompanion.com/articles/barrow-deeps-door-watchers-reputation-wow-forever"
+            }
+          ]
+        },
+        {
+          "titel": "Onyxia in drei Phasen: Das sagen die Guides",
+          "unterzeile": "Nicht alles ist bestätigt",
+          "text": "Guides beschreiben drei Phasen: am Boden bis 65 % Leben, Luftphase bis 40 %, dann wieder Boden mit Raid-Fear. In der Luftphase entscheiden Deep Breath und die Whelps über Wipes. Die Quellen widersprechen sich, ob der Kampf gegenüber Classic geändert wurde. Wo es um Zahlen geht (Anzahl Tanks und Heiler), handelt es sich um Schätzungen der Community.",
+          "quellen": [
+            {
+              "name": "Timesaver: Onyxia Guide",
+              "url": "https://timesaver.gg/blog/wow-forever-onyxia-raid-guide"
+            },
+            {
+              "name": "bald.gg: Onyxia's Lair Guide",
+              "url": "https://bald.gg/wow-forever/blog/wow-forever-onyxias-lair-raid-guide"
+            },
+            {
+              "name": "Umbral Market: Onyxia's Lair",
+              "url": "https://umbralmarket.com/forever/guides/onyxias-lair"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Quests, Leveln & Gebiete",
+      "artikel": [
+        {
+          "titel": "Level 55 bis 60: Guides streiten über die Zonenreihenfolge",
+          "unterzeile": "Un'Goro, Silithus, Winterspring – und am Ende Hyjal",
+          "text": "Für die letzten Stufen empfehlen Guides eine Route über Un'Goro Crater, Felwood, Burning Steppes, Plaguelands, Winterspring und Silithus. Mount Hyjal wird über Darkwhisper Gorge in Winterspring erreicht und ist die Endzone auf Stufe 60. Die Level-Bänder gehen auseinander: Un'Goro wird mal bei 48 bis 55, mal bei 55 bis 56 geführt. Die zuverlässigste Quelle ist die Levelanzeige im Spiel.",
+          "quellen": [
+            {
+              "name": "hardcorehelper.com: Leveling 55–60",
+              "url": "https://www.hardcorehelper.com/forever/guides/wow-forever-leveling-guide-55-60"
+            },
+            {
+              "name": "wowforevertierlist.com: Leveling 50–60",
+              "url": "https://wowforevertierlist.com/leveling/50-60"
+            }
+          ]
+        },
+        {
+          "titel": "Shaper's Terrace: Dungeon für Stufe 58 bis 60 mit Un'Goro-Kristallen",
+          "unterzeile": "Vorbereitung lohnt sich",
+          "text": "Laut Guides ist Shaper's Terrace ein Dungeon für Stufe 58 bis 60, in dem Kristalle aus Un'Goro eine Rolle spielen. Wer den Dungeon plant, sollte die Kristalle vorher sammeln. Die Angaben stammen von Fan-Seiten, die Level-Bänder sind nicht offiziell.",
+          "quellen": [
+            {
+              "name": "hardcorehelper.com: Leveling 55–60",
+              "url": "https://www.hardcorehelper.com/forever/guides/wow-forever-leveling-guide-55-60"
+            }
+          ]
+        },
+        {
+          "titel": "Rund 100 bis 120 Stunden bis Stufe 60? Eine Schätzung",
+          "unterzeile": "Nur eine Projektion",
+          "text": "Eine Guide-Seite schätzt, dass man auf 100 bis 120 Spielstunden bis Stufe 60 kommt. Sie kennzeichnet das selbst als Projektion, nicht als Messung. Dungeon-XP, Route und Klasse verschieben den Wert stark.",
+          "quellen": [
+            {
+              "name": "wowforevertierlist.com: Leveling 50–60",
+              "url": "https://wowforevertierlist.com/leveling/50-60"
+            }
+          ]
+        },
+        {
+          "titel": "Wild-King-Quest ohne Belohnung: Wer in Hyjal Summit war, sollte abwarten",
+          "unterzeile": "Blizzard will entschädigen",
+          "text": "Die Quest „The Wild King Must Die“ liefert aktuell keine Belohnung. Ein Fix ist für nächste Woche angekündigt, Spieler, die sie schon abgeschlossen haben, sollen in einem späteren Hotfix entschädigt werden.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: WoW Forever Raid Adjustments – December 10",
+              "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Berufe, Gold & Auktionshaus",
+      "artikel": [
+        {
+          "titel": "Preise nach der Raid-Nacht: Thorium Bar bei rund 20 Silber",
+          "unterzeile": "Stichprobe von 11. Dezember, 00:37 UTC",
+          "text": "Ein Preis-Tracker nennt als Median in den USA für Thorium Bar 19 Silber 99 Kupfer, in der EU 21 Silber 44 Kupfer. Bolt of Runecloth liegt bei etwa 29 Silber, Rune Thread bei rund 45 Silber. Auf EU PvP Horde stehen Flask of Supreme Power bei 41 Gold 38 Silber und Flask of the Titans bei 43 Gold 65 Silber, Black Lotus bei 13 Gold 78 Silber. Der Anbieter verkauft selbst Gold, die Zahlen sind eine Momentaufnahme.",
+          "quellen": [
+            {
+              "name": "Timesaver: Auktionshaus-Preise",
+              "url": "https://timesaver.gg/wow-forever/auction-prices"
+            }
+          ]
+        },
+        {
+          "titel": "Was eine Raid-Nacht kostet: 15 bis 25 Gold ohne, rund 100 mit Flasks",
+          "unterzeile": "Annahme: drei Stunden ohne Wipe",
+          "text": "Nach den Dec-9-Preisen kostet eine Raid-Nacht je nach Rolle in den USA 15,69 Gold (Tank) bis 24,67 Gold (Melee) ohne Flasks. Mit zwei Flasks sind es etwa 97 bis 111 Gold. Flask of the Titans liegt bei 43,30 Gold, rund 31 % mehr als am 7. Dezember. Drei Greater Fire Protection Potions für Onyxia kosten etwa 4,50 Gold. Wipes machen es teurer, das sind Angebotspreise, keine Verkäufe.",
+          "quellen": [
+            {
+              "name": "Timesaver: Raid-Consumables (Dec 9 Preise)",
+              "url": "https://timesaver.gg/blog/wow-forever-raid-stockpile"
+            }
+          ]
+        },
+        {
+          "titel": "Crafting-Kosten gesunken: Über 150 Rezepte betroffen",
+          "unterzeile": "Der Hotfix vom 8. Dezember im Zahlenvergleich",
+          "text": "Blizzard hat die Materialkosten vieler Ruf-Rezepte deutlich gesenkt. Icy Veins nennt mehr als 150 Rezepte, WoWAuctions zählt 191 und rechnet mit 34 % niedrigeren Kosten bei Medianpreisen. EndGameTools kommt auf 4.059 statt 5.507 Materialien. Betroffen sind laut EndGameTools vor allem Tailoring (101), Leatherworking (35) und Blacksmithing (32). Die Zählungen weichen ab.",
+          "quellen": [
+            {
+              "name": "Wowhead: Massive Crafting Cost Nerfs",
+              "url": "https://www.wowhead.com/forever/news/massive-crafting-cost-nerfs-in-wow-forever-384156"
+            },
+            {
+              "name": "Icy Veins: Over 150 Crafting Recipes Cheaper",
+              "url": "https://www.icy-veins.com/wow-forever/news/over-150-crafting-recipes-just-got-cheaper-in-wow-forever/"
+            },
+            {
+              "name": "WoWAuctions: Reputation-Rezepte",
+              "url": "https://www.wowauctions.net/blog/wow-forever-reputation-recipes-hotfix"
+            },
+            {
+              "name": "EndGameTools: Crafting cost cuts",
+              "url": "https://endgametools.com/en/wow-forever/news/wow-forever-crafting-cost-cuts"
+            }
+          ]
+        },
+        {
+          "titel": "Gold im Umlauf: Auktionshaus-Tracker sehen starken Anstieg",
+          "unterzeile": "Methoden unterscheiden sich",
+          "text": "AHledger meldet rund 17,5 Millionen Gold in Auktionen auf 22 Megaservern, ein Plus von 59 % zur Vorwoche. Forever Economy zeigt, dass der tägliche Handelsumsatz von etwa 220.000 Gold am 18. November auf etwa 676.000 Gold am 4. Dezember stieg. Beide Tracker rechnen anders, die Zahlen sind nur im Trend vergleichbar.",
+          "quellen": [
+            {
+              "name": "AHledger: WoW Forever Auction House",
+              "url": "https://ahledger.com/"
+            },
+            {
+              "name": "Forever Economy",
+              "url": "https://forever-economy.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Community: Rekorde, Gilden, Streamer, Server",
+      "artikel": [
+        {
+          "titel": "Hyjal-Rennen: Drei EU-Gilden in einer Nacht fertig",
+          "unterzeile": "Vexillum vor Numen und Progress",
+          "text": "Das erste inoffizielle Race to World First lief in der Nacht vom 9. auf den 10. Dezember. Laut PC Games setzte sich Vexillum knapp gegen Numen und Progress durch, die Platzierungen wechselten mehrfach. Die erste US-Gilde im Ziel war laut Master of Warcraft „who“ nach 9 Stunden 39 Minuten.",
+          "quellen": [
+            {
+              "name": "PC Games: Race to World First",
+              "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Race-to-World-First-Progress-Raids-1562251/"
+            },
+            {
+              "name": "Master of Warcraft: Vexillum clears Hyjal, Onyxia falls in nine minutes",
+              "url": "https://www.masterofwarcraft.net/2026/12/wow-forever-world-first-vexillum-hyjal-onyxia.html"
+            }
+          ]
+        },
+        {
+          "titel": "Wer hat Onyxia zuerst gelegt? Ein Tracker widerspricht",
+          "unterzeile": "Hanterbart oder OWNAGE",
+          "text": "Die Mehrheit der Tracker nennt Hanterbart (EU, PvP, Horde) mit Kill um 23:09 UTC. Die Seite wowforeverprogress.com führt auf der Onyxia-Unterseite OWNAGE als erste Gilde, listet aber im Ranking Hanterbart vorn. Der Widerspruch ist nicht geklärt; offiziell bestätigt Blizzard keine Weltrekorde.",
+          "quellen": [
+            {
+              "name": "aotc.gg: WoW Forever Raids",
+              "url": "https://www.aotc.gg/forever/raids"
+            },
+            {
+              "name": "wowforeverprogress.com: Raid Progress",
+              "url": "https://wowforeverprogress.com/en"
+            },
+            {
+              "name": "wowforeverprogress.com: Onyxia",
+              "url": "https://wowforeverprogress.com/en/raids/onyxias-lair/onyxia"
+            }
+          ]
+        },
+        {
+          "titel": "Gut 200 Gilden gleichzeitig im Raid, aber die Mehrheit in Hyjal",
+          "unterzeile": "Momentaufnahme eines Trackers",
+          "text": "Ein Progress-Tracker zeigte 200 Gilden beim Raiden: 136 in Hyjal Summit, 53 in Barrow Deeps und 10 in Onyxia's Lair. Das ist nur ein Schnappschuss, keine Gesamtstatistik, und die Zählung hängt davon ab, welche Gilden den Tracker nutzen.",
+          "quellen": [
+            {
+              "name": "wowforeverprogress.com: Raid Progress",
+              "url": "https://wowforeverprogress.com/en"
+            }
+          ]
+        },
+        {
+          "titel": "Die neuen Raids sind weniger einsteigerfreundlich als gedacht",
+          "unterzeile": "Fazit von PC Games",
+          "text": "PC Games kommt nach der ersten Nacht zu dem Schluss, dass die neuen Raids weniger einsteigerfreundlich sind als erwartet. In Hyjal überlebte gegen die Top-Gilden kaum ein Boss mehr als fünf Pulls, Onyxia sei anspruchsvoller als gedacht, aber auch Pickup-Gruppen schafften sie schnell. Die Zeitung erwartet, dass bessere Ausrüstung und Balancing die Bosse leichter machen.",
+          "quellen": [
+            {
+              "name": "PC Games: Race to World First",
+              "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Race-to-World-First-Progress-Raids-1562251/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Guides & Tipps",
+      "artikel": [
+        {
+          "titel": "Onyxia: Fire Resistance, Amulett, Cloak und Potions",
+          "unterzeile": "Wichtig: keine offizielle Zielzahl",
+          "text": "Blizzard empfiehlt Fire Resistance, nennt aber keinen Zielwert. Guides führen das Drakefire Amulet mit +15 und den Onyxia Scale Cloak mit +16 Feuerresistenz an, der Cloak setzt einen Scale-of-Onyxia-Drop voraus. Greater Fire Protection Potions absorbieren nur zwei Minuten lang und haben zwei Minuten Abklingzeit, also für die schmerzhaften Phasen aufheben. Ob der Fire Resistance Totem im Raid wirkt, ist laut den Guides unbestätigt.",
+          "quellen": [
+            {
+              "name": "FullBoosts: Onyxia Guide",
+              "url": "https://fullboosts.com/blog/wow-forever/articles/wow-forever-onyxias-lair-raid-guide-phases-loot-fire-resistance"
+            },
+            {
+              "name": "Timesaver: Onyxia Guide",
+              "url": "https://timesaver.gg/blog/wow-forever-onyxia-raid-guide"
+            }
+          ]
+        },
+        {
+          "titel": "Barrow Deeps: Brooch-Bruchstücke sammeln und Watchers-Ruf vorbereiten",
+          "unterzeile": "So kommst du in Woche 2 weiter",
+          "text": "Die ersten fünf Bosse lassen Bruchstücke des Brooch of the Wardens fallen; zum Schmieden braucht man genug Ruf bei den Watchers. Als bestätigte Rufquelle gilt die Unsullied Owl Statuette mit 1.500 Ruf. Welche Ruf-Stufe nötig ist, nennt Blizzard laut Guides nicht, eine Seite nennt Honored als Annahme. Für den Lockout-Wechsel also Statuetten und Fragmente vorab planen.",
+          "quellen": [
+            {
+              "name": "zockify: Barrow Deeps",
+              "url": "https://www.zockify.com/forever/raids/barrow-deeps/"
+            },
+            {
+              "name": "Willo Companion: Barrow Deeps Door",
+              "url": "https://willocompanion.com/articles/barrow-deeps-door-watchers-reputation-wow-forever"
+            }
+          ]
+        },
+        {
+          "titel": "Raid-Abend planen: Kosten, Rollen und Reset",
+          "unterzeile": "Ein Spickzettel",
+          "text": "Rechne mit etwa 15 bis 25 Gold Consumables pro Abend plus rund 100 mit Flasks, wenn du sie nimmst. Prüfe vor dem Pull, wer Feuerschutz-Tränke mitbringt, und klär Tank- und Heiler-Zahl mit der Gruppe, da Blizzard keine Vorgaben macht. Plane die Pulls nach den Nerfs vom 10. Dezember neu.",
+          "quellen": [
+            {
+              "name": "Timesaver: Raid-Consumables (Dec 9 Preise)",
+              "url": "https://timesaver.gg/blog/wow-forever-raid-stockpile"
+            },
+            {
+              "name": "wowforevertierlist.com: Raid Comp",
+              "url": "https://wowforevertierlist.com/raids/composition"
+            },
+            {
+              "name": "Blizzard-Forum: WoW Forever Raid Adjustments – December 10",
+              "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+      "artikel": [
+        {
+          "titel": "Greenfield: Raids „ein bisschen härter als erwartet“",
+          "unterzeile": "Blizzard übertunt bei Launch bewusst",
+          "text": "Josh „Aggrend“ Greenfield sagte laut Berichten, die Debüt-Raids seien „a bit harder than we expected“. Das Team wolle zuerst Live-Daten prüfen und dann entscheiden. Er erklärte, Blizzard stimme neue Bosse zum Start bewusst eher zu hoch ab, weil Nerfs sicherer seien als zu leichte Raids.\n\nKurz darauf kamen die Anpassungen vom 10. Dezember. Wie viel davon vorher feststand, ist in den Berichten nicht einheitlich: Einige Meldungen sprachen noch von keinem Plan.",
+          "quellen": [
+            {
+              "name": "TweakTown: Blizzard admits raids are overtuned",
+              "url": "https://www.tweaktown.com/news/115218/blizzard-admits-wow-forever-raids-are-overtuned-they-were-a-bit-harder-than-we-expected/index.html"
+            },
+            {
+              "name": "GamesRadar: Raid „a bit harder than we expected“",
+              "url": "https://www.gamesradar.com/games/world-of-warcraft/blizzard-says-the-new-wow-forever-raid-thats-whipping-everyones-butt-is-a-bit-harder-than-we-expected/"
+            },
+            {
+              "name": "Wowhead: Aggrend responds to raid difficulty",
+              "url": "https://www.wowhead.com/news/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty-384181"
+            },
+            {
+              "name": "MMO-Champion: Blizzard Reviewing Potential Adjustments",
+              "url": "https://www.mmo-champion.com/content/14773-Blizzard-Reviewing-Potential-Adjustments-to-WoW-Forever-Raids"
+            }
+          ]
+        },
+        {
+          "titel": "Kostenloser Test bis Stufe 10 auf Windows",
+          "unterzeile": "Skyborne und Startgebiet nicht enthalten",
+          "text": "Blizzard hat für WoW Forever eine kostenlose Testversion bis Stufe 10 veröffentlicht, laut PC Games nur auf Windows und über den Battle.net-Shop. Sie umfasst alle neun Klassen, ohne die Skyborne und die Startzone Zephras Isle. Es gelten Einschränkungen wie 100 Gold Limit, kein Handel, keine Post, kein Auktionshaus und keine Gilden. Danach braucht man ein Abo oder Spielzeit.",
+          "quellen": [
+            {
+              "name": "PC Games: Kostenlose Testversion",
+              "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/play-without-a-subscription-what-the-free-trial-offers-1562250/"
+            },
+            {
+              "name": "Massively OP: Raids und Free Trial (10. Dezember)",
+              "url": "https://massivelyop.com/2026/12/10/world-of-warcraft-forever-opens-up-its-raids-along-with-a-free-trial-up-to-level-10/"
+            },
+            {
+              "name": "MMO Huts: Raids und Level-10-Trial",
+              "url": "https://mmohuts.com/news/world-of-warcraft-forever-opens-its-first-three-raids-and-adds-a-level-10-free-trial"
+            }
+          ]
+        },
+        {
+          "titel": "Fraktionsbalance: Testcharaktere ohne Einfluss, Zonenziele per Hotfix",
+          "unterzeile": "Greenfield zu den PvP-Rulesets",
+          "text": "Greenfield sagte laut Wowhead, dass sich auf den meisten PvP-Realms keine Horde-Charaktere mehr erstellen lassen. Zum Gerücht über Testkonten erklärte er laut Berichten, es gebe nach intensiver Prüfung keine Belege für einen Einfluss. Per Hotfix wurden Bevölkerungsziele bestimmter Zonen angepasst.",
+          "quellen": [
+            {
+              "name": "Wowhead: Greenfield zu PvP-Rulesets",
+              "url": "https://www.wowhead.com/forever/news/start-making-other-arrangements-josh-greenfield-expands-on-pvp-ruleset-character-383854"
+            }
+          ]
+        },
+        {
+          "titel": "Hardcore: weiter nur „Winter“",
+          "unterzeile": "Kein Termin",
+          "text": "Für den Hardcore-Modus nennt Blizzard weiter nur „Winter“, ohne Datum. Fan-Seiten führen ihn nach den Raids im Fahrplan. Genaue Todesregeln und Self-Found sind laut Guides nicht geklärt.",
+          "quellen": [
+            {
+              "name": "wowforevertierlist.com: Hardcore Release",
+              "url": "https://wowforevertierlist.com/hardcore/release-date"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Termine & Events",
+      "artikel": [
+        {
+          "titel": "Darkmoon Faire in Mulgore läuft nur noch bis Sonntag",
+          "unterzeile": "Danach ist Elwynn Forest dran",
+          "text": "Die Dezember-Messe steht in Mulgore am Fuß von Thunder Bluff, vom 7. bis 13. Dezember. Eine Quelle nennt als Ende Montag, 14. Dezember, 04:00 Uhr Serverzeit. Die nächste Messe folgt laut Kalender vom 4. bis 10. Januar in Elwynn Forest. Wenn du Buffs oder die Decks nutzen willst, ist dieses Wochenende das Zeitfenster.",
+          "quellen": [
+            {
+              "name": "Wowhead: Darkmoon Faire Guide",
+              "url": "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
+            },
+            {
+              "name": "wowcalc.net: WoW Forever Kalender",
+              "url": "https://wowcalc.net/en/forever/wiki/calendar"
+            }
+          ]
+        },
+        {
+          "titel": "Feast of Winter Veil startet am 15. Dezember",
+          "unterzeile": "Enddatum je nach Quelle 1. oder 2. Januar",
+          "text": "Der Wintersfest-Event beginnt am Dienstag, 15. Dezember, und läuft laut Ingame-Kalender bis 2. Januar, eine Seite nennt den 1. Januar. Greatfather Winter besucht laut Quellen Ironforge und Orgrimmar.",
+          "quellen": [
+            {
+              "name": "wowcalc.net: WoW Forever Kalender",
+              "url": "https://wowcalc.net/en/forever/wiki/calendar"
+            },
+            {
+              "name": "Wowhead: Darkmoon Faire Guide",
+              "url": "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
+            }
+          ]
+        },
+        {
+          "titel": "Raid-Reset kommt nächste Woche – dann geht es in Barrow Deeps weiter",
+          "unterzeile": "Lockout entscheidet",
+          "text": "Nach PC Games kann der Fortschritt in Barrow Deeps frühestens nach dem nächsten Raid-Lockout weitergehen. Ein Guide nennt als Reset Mittwoch früh, in der Quelle wird der Zeitpunkt in belgischer Zeit angegeben; prüfe den genauen Wert im Ingame-Kalender.",
+          "quellen": [
+            {
+              "name": "PC Games: Race to World First",
+              "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Race-to-World-First-Progress-Raids-1562251/"
+            },
+            {
+              "name": "zockify: Barrow Deeps",
+              "url": "https://www.zockify.com/forever/raids/barrow-deeps/"
+            }
+          ]
+        },
+        {
+          "titel": "Ausblick: Hardcore im Winter",
+          "unterzeile": "Genaues Datum unbekannt",
+          "text": "Das nächste große Ziel auf dem Fahrplan ist Hardcore im Winter, ein Termin wurde bisher nicht genannt.",
+          "quellen": [
+            {
+              "name": "wowforevertierlist.com: Hardcore Release",
+              "url": "https://wowforevertierlist.com/hardcore/release-date"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Diese Woche",
+        "punkte": [
+          "bis 13. Dez.: Darkmoon Faire in Mulgore",
+          "15. Dez.: Feast of Winter Veil beginnt",
+          "Mi 16. Dez.: wöchentlicher Raid-Reset (laut Guide)",
+          "4.–10. Jan.: Darkmoon Faire in Elwynn Forest"
+        ],
+        "quellen": [
+          {
+            "name": "Wowhead: Darkmoon Faire Guide",
+            "url": "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
+          },
+          {
+            "name": "wowcalc.net: WoW Forever Kalender",
+            "url": "https://wowcalc.net/en/forever/wiki/calendar"
+          }
+        ]
+      }
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Nach dem Hotfix neu planen",
+    "text": "Wenn du heute Abend raidest, such nicht nach alten Taktiken: Die Bosse haben seit gestern weniger Leben und Schaden. Frag deine Gruppe, wer Fire-Protection-Tränke und Flasks mitbringt, und sprich vorher ab, wie viele Heiler ihr wirklich braucht."
+  }
+}
