@@ -1,0 +1,633 @@
+{
+ "gruss": "Guten Morgen, Tim! Freitag, 11. Dezember: Heute stimmt der Bundestag über die Pflegereform ab, in Mülheim ermittelt die Mordkommission nach zwei Messerangriffen, und in LA wurden die Game Awards vergeben. Hier ist dein Kurier.",
+ "aufmacher": {
+  "rubrik": "Altenpflege",
+  "titel": "Heute entscheidet der Bundestag über die Pflegereform",
+  "unterzeile": "Schlussabstimmung ab 9 Uhr, Bundesrat soll am 18. Dezember folgen",
+  "text": "Der Bundestag stimmt heute über das Pflegeneuordnungsgesetz (PNOG) ab. Laut Ablaufplan gibt es ab 9 Uhr zuerst eine einfache Abstimmung über den Regierungsentwurf, dann die namentliche Schlussabstimmung. Der Gesundheitsausschuss hatte den Entwurf am Mittwoch mit den Stimmen von Union und SPD gebilligt, AfD, Grüne und Linke waren dagegen.\n\nKurz vor der Abstimmung hat die Koalition 39 Änderungen eingebracht: Die Verhinderungspflege bleibt als eigene Leistung, der Entlastungsbetrag von 131 Euro im Monat bleibt, und für Pflegegrad 1 gibt es Bestandsschutz bis Mitte 2028. Danach soll der Bundesrat am 18. Dezember beraten, Start wäre der 1. Januar 2027. Die Termine stammen teils aus Planungsunterlagen und können sich noch ändern.\n\nOffen bleibt die Finanzierung: Nach dem Kabinettsentwurf fehlen ohne Maßnahmen 2027 rund 7,6 Milliarden Euro, nach einer Schätzung des GKV-Spitzenverbands bleibt trotz Reform eine Lücke von etwa 1,35 Milliarden. Ein Ergebnis der Abstimmung lag beim Schreiben noch nicht vor.",
+  "quellen": [
+   {
+    "name": "kma-online: Gesundheitsausschuss billigt Pflegereform",
+    "url": "https://www.kma-online.de/aktuelles/pflege/detail/pnog-gesundheitsausschuss-billigt-geaenderte-pflegereform-56687"
+   },
+   {
+    "name": "Bundestag: Ablaufplan",
+    "url": "https://www.bundestag.de/resource/blob/473454/Ablaufplan-kommende-Woche.pdf"
+   },
+   {
+    "name": "juhi: Fahrplan Bundestag und Bundesrat",
+    "url": "https://www.juhi.de/blog/pflegereform-2027-wann-wird-entschieden"
+   },
+   {
+    "name": "cash-online: Pflegeversicherung vor dem nächsten Engpass",
+    "url": "https://www.cash-online.de/a/pflegeversicherung-vor-dem-naechsten-engpass-was-die-reform-wirklich-bringt-731251/"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Mülheim an der Ruhr",
+   "artikel": [
+    {
+     "titel": "Zwei Messerangriffe in 24 Stunden: Tatverdächtiger festgenommen",
+     "unterzeile": "Mordkommission ermittelt, das Motiv ist unklar",
+     "text": "In Mülheim sind innerhalb von 24 Stunden zwei Männer bei Messerangriffen lebensgefährlich verletzt worden. Beide kamen ins Krankenhaus. Eine Mordkommission hat die Ermittlungen übernommen, die Staatsanwaltschaft prüft laut Berichten einen versuchten Tötungsdelikt.\n\nAm Donnerstagmittag nahmen Einsatzkräfte einen Mann auf der Auerstraße fest. Die Polizei hatte zuvor ein Foto eines mutmaßlichen Täters vom ersten Tatort veröffentlicht. Nach Angaben eines Berichts hat die Polizei zunächst nicht bestätigt, dass der Festgenommene die Person auf dem Foto ist; laut n-tv hat sich der Tatverdacht inzwischen erhärtet und die Fotofahndung wurde beendet.\n\nDas Motiv ist weiter unklar, zu Hintergründen und möglichem Zusammenhang der beiden Taten hat die Polizei zunächst nichts mitgeteilt. Die Quellen unterscheiden sich in Details wie der Uhrzeit des ersten Angriffs. Für den Festgenommenen gilt die Unschuldsvermutung.",
+     "quellen": [
+      {
+       "name": "Hasepost: Zwei Messerangriffe in Mülheim",
+       "url": "https://hasepost.de/zwei-messerangriffe-in-muelheim-verdaechtiger-festgenommen-787297/"
+      },
+      {
+       "name": "Euronews: Zwei lebensgefährliche Messerattacken in Mülheim",
+       "url": "https://de.euronews.com/2026/12/10/zwei-lebensgefahrliche-messerattacken-in-mulheim-polizei-warnt-vor-fluchtigem-verdachtigen"
+      },
+      {
+       "name": "nrw-aktuell.tv",
+       "url": "https://www.nrw-aktuell.tv/2026/12/mulheim-der-ruhr-zwei-manner-bei.html"
+      }
+     ]
+    },
+    {
+     "titel": "Uhlenhorstweg: Baum stürzt auf fahrendes Auto",
+     "unterzeile": "Zwei Leichtverletzte, Straße in beide Richtungen gesperrt",
+     "text": "Am Donnerstag ist auf dem Uhlenhorstweg ein Baum auf ein fahrendes Auto gestürzt. Laut den Meldungen wurden zwei Personen leicht verletzt. Ein weiteres Fahrzeug kollidierte mit dem Baum, der auf der Fahrbahn lag, der Uhlenhorstweg war in beide Richtungen gesperrt. Die Feuerwehr war nach rund anderthalb Stunden fertig. Wenn du dort entlang musst: Bei Wind und Frost lieber mit etwas Reserve planen.",
+     "quellen": [
+      {
+       "name": "news.de: Polizei-News Mülheim, 10.12.26",
+       "url": "https://www.news.de/lokales/860262331/blaulicht-news-polizei-einsatz-muelheim-an-der-ruhr-10-12-26-unfall-und-brand-heute/1/"
+      },
+      {
+       "name": "ad-hoc-news: FW-MH Baum stürzt auf PKW",
+       "url": "https://ad-hoc-news.de/polizeimeldungen/fw-mh-baum-stuerzt-auf-pkw-zwei-leichtverletzte/70664055"
+      }
+     ]
+    },
+    {
+     "titel": "Stadtfinanzen: Doppelhaushalt 2026/27 steht, Minus von über 80 Millionen im Jahr",
+     "unterzeile": "Hebesätze 2027: Gewerbesteuer 580, Grundsteuer 265",
+     "text": "Mülheim fährt 2026 und 2027 mit einem Doppelhaushalt. Der Rat hat die Haushaltssatzung am 21. Mai 2026 beschlossen, die Bezirksregierung Düsseldorf hat das Haushaltssicherungskonzept genehmigt, die öffentliche Bekanntmachung folgte am 31. August. Laut einem Zeitungsbericht fährt die Stadt in beiden Jahren jeweils mehr als 80 Millionen Euro Verlust ein. Für 2027 sind Aufwendungen von rund 1,08 Milliarden Euro und eine Kreditaufnahme für Investitionen von rund 139,9 Millionen Euro vorgesehen. Die Hebesätze für 2027 liegen bei 580 Prozent (Gewerbesteuer) und 265 Prozent (Grundsteuer). Das ist kein neuer Beschluss, aber der Rahmen, in dem alle Debatten über Geld in der Stadt stattfinden.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Haushalt 2026/2027",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/steuern-und-finanzen/haushaltssteuerung/haushaltssatzungen/haushalt-2026-2027"
+      },
+      {
+       "name": "Amtsblatt: Hebesatzsatzung 2026/2027",
+       "url": "https://amtsblatt.muelheim-ruhr.de/node/5326"
+      },
+      {
+       "name": "Amtsblatt: Haushaltssatzung",
+       "url": "https://amtsblatt.muelheim-ruhr.de/node/5735"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kurz gemeldet",
+    "punkte": [
+     "Stadt kontrolliert regelmäßig an wechselnden Stellen die Höchstgeschwindigkeit.",
+     "Der städtische Veranstaltungskalender listet für Donnerstag u. a. Führungen im Kunsthaus und eine Präsentation im Kunstmuseum."
+    ],
+    "quellen": [
+     {
+      "name": "Stadt Mülheim: Verkehrssicherheit",
+      "url": "https://www.muelheim-ruhr.de/cms/verkehrssicherheit2.html"
+     },
+     {
+      "name": "Veranstaltungskalender Mülheim",
+      "url": "https://www1.muelheim-ruhr.de/veranstaltungen/eroeffnung_muelheim_calling_2025/367723"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Mülheim & Ruhrgebiet",
+   "artikel": [
+    {
+     "titel": "Altstadt-Adventsmarkt: Dieses Wochenende ist Schluss",
+     "unterzeile": "Letzter Tag ist Sonntag, 13. Dezember",
+     "text": "Der Mülheimer Altstadt-Adventsmarkt läuft noch bis zum 13. Dezember, der Eintritt ist frei. Freitag ist von 16 bis 21 Uhr geöffnet, Samstag von 14 bis 21 Uhr, am Sonntag bis 19 Uhr. Die Quellen nennen außerdem eine tägliche Friedensaktion mit Wunderkerzen um 19 Uhr und Nikolausaktionen für Kinder am Wochenende ab 16 Uhr. Wer danach noch Glühwein will: Der Mülheimer Weihnachtstreff am Forum (Hans-Böckler-Platz) läuft bis zum 23. Dezember. Zur Broicher Schlossweihnacht widersprechen sich die Verzeichnisse (12./13. oder 5. Dezember), also vorher beim Veranstalter prüfen.",
+     "quellen": [
+      {
+       "name": "alle-weihnachtsmaerkte.de: Altstadt-Adventsmarkt",
+       "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/muelheim-an-der-ruhr/muelheimer-altstadt-adventsmarkt-804306.html"
+      },
+      {
+       "name": "Stadt Mülheim: Adventsmarkt",
+       "url": "https://www1.muelheim-ruhr.de/veranstaltungen/adventsmarkt_in_der_muelheimer_altstadt/472634"
+      },
+      {
+       "name": "DeineIP: Weihnachtstreff am Forum",
+       "url": "https://www.deineip.de/weihnachtsmarktkalender/muelheimer-weihnachtstreff-am-forum-dein-besinnlicher-besuch-in-der-city/"
+      }
+     ]
+    },
+    {
+     "titel": "Nachbarstädte: Wie lange die Weihnachtsmärkte laufen",
+     "unterzeile": "Bochum bis 23. Dezember, Duisburg bis 30. Dezember",
+     "text": "In Bochum läuft der Weihnachtsmarkt vom 19. November bis 23. Dezember, täglich um 17 und 19 Uhr schwebt dort ein Weihnachtsmann in rund 33 Metern Höhe über den Dr.-Ruer-Platz. Duisburg ist vom 12. November bis 30. Dezember geöffnet; an Heiligabend und am ersten Weihnachtsfeiertag bleibt der Markt zu, am 26. Dezember ist von 13 bis 21 Uhr geöffnet. Der Steeler Weihnachtsmarkt in Essen läuft laut einer Übersicht bis zum 3. Januar 2027. Die Angaben stammen aus Verzeichnissen, Öffnungszeiten also vor dem Besuch prüfen.",
+     "quellen": [
+      {
+       "name": "Ruhr Nachrichten: Weihnachtsmärkte in NRW 2026",
+       "url": "https://www.ruhrnachrichten.de/regionales/weihnachtsmaerkte-nrw-2026-termine-bochum-dortmund-herne-koeln-dom-schloss-solingen-wochenende-w1098331-2001872191"
+      },
+      {
+       "name": "alle-weihnachtsmaerkte.de: Ruhrgebiet",
+       "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/ruhrgebiet/"
+      }
+     ]
+    },
+    {
+     "titel": "Ford-Aus in Köln: SPD wirft Landesregierung Untätigkeit vor",
+     "unterzeile": "Wüst sagt den Beschäftigten Unterstützung zu",
+     "text": "Im NRW-Landtag hat SPD-Fraktionschef Jochen Ott der schwarz-grünen Landesregierung vorgeworfen, das drohende Ende der Ford-Produktion in Köln tatenlos hinzunehmen, und einen Standortgipfel gefordert. Ministerpräsident Hendrik Wüst (CDU) versicherte den Ford-Beschäftigten, sie nicht allein zu lassen. Ott gilt laut dem Bericht als SPD-Spitzenkandidat für die Landtagswahl 2027, das Thema ist also auch Wahlkampf. Zuletzt hatte die FDP Wüst außerdem wegen der kalten Progression in einer Aktuellen Stunde zur Rede gestellt.",
+     "quellen": [
+      {
+       "name": "t-online: NRW-Landtag berät in Sondersitzung über Ford-Aus",
+       "url": "https://duesseldorf.t-online.de/region/duesseldorf/id_101480926/nrw-landtag-beraet-in-sondersitzung-ueber-ford-aus.html"
+      },
+      {
+       "name": "antenne.nrw: Kalte Progression",
+       "url": "https://antenne.nrw/nrw/kalte-progression-fdp-stellt-wuest-im-landtag-zur-rede/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine der Woche",
+    "punkte": [
+     "Fr 11.12., 16–21 Uhr: Altstadt-Adventsmarkt Mülheim",
+     "Sa 12.12., 14–21 Uhr: Altstadt-Adventsmarkt (laut Verzeichnis auch Broicher Schlossweihnacht, Termin unsicher)",
+     "So 13.12., 14–19 Uhr: letzter Tag Altstadt-Adventsmarkt",
+     "bis 23.12.: Weihnachtstreff am Forum Mülheim und Weihnachtsmarkt Bochum",
+     "bis 30.12.: Weihnachtsmarkt Duisburg (24./25.12. zu)"
+    ],
+    "quellen": [
+     {
+      "name": "alle-weihnachtsmaerkte.de: Altstadt-Adventsmarkt",
+      "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/muelheim-an-der-ruhr/muelheimer-altstadt-adventsmarkt-804306.html"
+     },
+     {
+      "name": "Ruhr Nachrichten: Weihnachtsmärkte",
+      "url": "https://www.ruhrnachrichten.de/regionales/weihnachtsmaerkte-nrw-2026-termine-bochum-dortmund-herne-koeln-dom-schloss-solingen-wochenende-w1098331-2001872191"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Deutschland: Politik",
+   "artikel": [
+    {
+     "titel": "Bundestag heute: Pflegereform, Wohngeld und Heizkosten",
+     "unterzeile": "Sitzung beginnt um 9 Uhr, ein Gesetz wurde abgesetzt",
+     "text": "Der Bundestag tagt heute ab 9 Uhr. Am Vormittag steht laut Ablaufplan die Neuordnung der Pflegeversicherung an: erst eine einfache Abstimmung über den Regierungsentwurf, dann die namentliche Schlussabstimmung. Außerdem stimmt das Parlament über die Neuordnung des Wohngeldes ab.\n\nBeim Wohngeld hat die Koalition im Ausschuss die geplante Kürzung gestrichen, es bleibt laut Änderungsantrag bei einer einmaligen Aussetzung der Fortschreibung. Dazu kommen Vereinfachungen wie Pauschalen für Werbungskosten und Auszahlung nur noch auf Konten. Debattiert werden außerdem zwei AfD-Anträge zur Klimapolitik.\n\nVon der Tagesordnung abgesetzt wurde der Gesetzentwurf zu Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung. Ein Finanzportal nennt zusätzlich eine Debatte zum Spritpreisdeckel um 11:20 Uhr; das ist in den amtlichen Unterlagen, die wir gesehen haben, nicht bestätigt. Die Tagesordnung kann sich noch ändern.",
+     "quellen": [
+      {
+       "name": "Bundestag: Wohngeld-Abstimmung",
+       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714"
+      },
+      {
+       "name": "Bundestag: Ablaufplan Plenarsitzungen",
+       "url": "https://www.bundestag.de/resource/blob/473454/Ablaufplan-kommende-Woche.pdf"
+      },
+      {
+       "name": "Bundestag: Tagesordnung Fr.",
+       "url": "https://www.bundestag.de/resource/blob/682198/Tagesordnung-tagesaktuell-Fr-.pdf"
+      }
+     ]
+    },
+    {
+     "titel": "Heizkosten: Vier Grünen-Anträge im Bundestag",
+     "unterzeile": "Sanierung, Wärmepumpen, Fernwärme",
+     "text": "Nach einer halben Stunde Debatte stimmt der Bundestag heute über zwei Anträge der Grünen zu Heizkosten ab. Die Sanierungsoffensive will die EU-Gebäuderichtlinie vollständig umsetzen und fossile Heizkessel bis 2040 auslaufen lassen; der Ausschuss empfiehlt hier die Annahme. Die Wärmepumpenoffensive (nationale Strategie, Förderprogramm zurück, 65-Prozent-Regel behalten) soll dagegen abgelehnt werden. Zwei weitere Anträge, zu Fernwärme-Regeln und „Jetzt handeln“, werden erstmals beraten und an den Ausschuss überwiesen. Konkrete Zahl: Die Förderung für effiziente Wärmenetze soll auf mindestens 3,5 Milliarden Euro pro Jahr steigen.",
+     "quellen": [
+      {
+       "name": "Bundestag: Anträge zu Heizkosten",
+       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-heizkosten-1238718"
+      }
+     ]
+    },
+    {
+     "titel": "Zahlen zum Einordnen: 560-Milliarden-Haushalt, knappe Koalitionsmehrheit",
+     "unterzeile": "Union und SPD stellen 328 von 630 Sitzen",
+     "text": "Der Bundeshaushalt 2027 umfasst laut Bundestag rund 560 Milliarden Euro und ist damit der bisher größte. Die Koalition aus CDU/CSU und SPD stellt nach einer Übersicht von Mitte November 328 der 630 Sitze; für die Mehrheit sind 316 nötig. Das sind zwölf Stimmen Spielraum, was erklärt, warum in der Koalition jede Abstimmung genau beobachtet wird. Die Übersicht stammt von einem Rechner-Portal, die Haushaltszahl aus dem Bundestagsbericht zur Generaldebatte.",
+     "quellen": [
+      {
+       "name": "Bundestag: Generaldebatte",
+       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw37-de-generaldebatte-1194750"
+      },
+      {
+       "name": "koalitions-rechner.de",
+       "url": "https://koalitions-rechner.de/wer-regiert-bundestag.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+   "artikel": [
+    {
+     "titel": "Inflation im November: 2,6 Prozent, Anstieg zum Jahreswechsel erwartet",
+     "unterzeile": "Energie bleibt Preistreiber",
+     "text": "Die Inflationsrate lag im November laut Statistischem Bundesamt bei 2,6 Prozent, nach 2,8 Prozent im Oktober und 3,3 Prozent im September. Die endgültigen Zahlen wurden am 10. Dezember veröffentlicht. Energie war mit einem Plus von 9,6 Prozent der wichtigste Treiber, die Kerninflation lag bei 2,2 Prozent.\n\nDie Entlastung hat allerdings ein Ablaufdatum: Weil die befristete Senkung der Energiesteuer auf Kraftstoffe Ende Dezember ausläuft, erwarten Volkswirte laut Handelsblatt zum Jahreswechsel einen kräftigen Anstieg der Rate. Der harmonisierte Index (HVPI) wird mit 2,7 Prozent genannt.",
+     "quellen": [
+      {
+       "name": "Handelsblatt: Inflationsrate weiter gesunken",
+       "url": "https://www.handelsblatt.com/politik/deutschland/verbraucherpreise-inflationsrate-weiter-gesunken-2027-anstieg-erwartet/100276630.html"
+      },
+      {
+       "name": "retail-news: Inflation im November 2026",
+       "url": "https://retail-news.de/inflation-deutschland-november-2026-sinkt/"
+      },
+      {
+       "name": "aktiencheck: Destatis-Zahlen",
+       "url": "https://aktiencheck.de/artikel/inflation-deutschland-heute-10-dezember-2026-endgueltige-verbraucherpreise"
+      }
+     ]
+    },
+    {
+     "titel": "Tankrabatt endet am 31. Dezember: Bis zu 16,7 Cent mehr pro Liter",
+     "unterzeile": "Spritpreisdeckel ist noch offen",
+     "text": "Die Senkung der Energiesteuer auf Benzin und Diesel um 14,04 Cent je Liter gilt vom 1. Oktober bis 31. Dezember. Mit Mehrwertsteuer ergibt das ab Januar rund 16,7 Cent mehr pro Liter, wenn nichts Neues beschlossen wird. Die Tankstellen geben das laut einer Quelle nicht sofort weiter, weil noch günstiger versteuerter Sprit in den Tanks liegt. Eine Verlängerung ist nicht beschlossen; angekündigt ist ein Spritpreisdeckel, zu dem die Quellen aber auseinandergehen: Mal soll er ab 1. Januar drei Monate gelten, mal kommt er später. Ob das Thema heute im Bundestag auftaucht, ist offiziell nicht bestätigt.",
+     "quellen": [
+      {
+       "name": "netz-trends: Spritpreisdeckel 2027",
+       "url": "https://www.netz-trends.de/spritpreisdeckel-start-tankrabatt-ende-2027/"
+      },
+      {
+       "name": "tankorakel: Tankrabatt-Ende",
+       "url": "https://tankorakel.de/tankrabatt-ende/"
+      },
+      {
+       "name": "bundesverbraucherhilfe: Tankrabatt",
+       "url": "https://www.bundesverbraucherhilfe.de/ratgeber/tankrabatt-oktober-bis-dezember-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "EZB-Sitzung am 17. Dezember: Was die Märkte erwarten",
+     "unterzeile": "Zinsentscheid nächste Woche",
+     "text": "Die Europäische Zentralbank entscheidet am 17. Dezember über die Leitzinsen. Laut einem Bericht von Morningstar erwarten Marktbeobachter, dass sie die Zinsen dann erneut anhebt, nachdem die Inflation zuletzt stärker gesunken ist als erwartet. Das ist eine Einschätzung aus einer einzelnen Quelle, die Entscheidung selbst steht noch aus. Für dich relevant, wenn du einen Kredit mit variablem Zins oder eine Anschlussfinanzierung hast.",
+     "quellen": [
+      {
+       "name": "Morningstar: Inflation sinkt stärker als erwartet",
+       "url": "https://global.morningstar.com/de/wirtschaft/inflation-deutschland-und-der-eurozone-sinkt-strker-als-erwartet-ezb-drfte-im-dezember-die-zinsen-anheben"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+   "artikel": [
+    {
+     "titel": "Pflegereform: Heute Schlussabstimmung im Bundestag",
+     "unterzeile": "Gesundheitsausschuss hat am Mittwoch zugestimmt",
+     "text": "Der Bundestag stimmt heute über das Pflegeneuordnungsgesetz (PNOG) ab, zweite und dritte Lesung ab 9 Uhr. Der Gesundheitsausschuss hat den Entwurf am 9. Dezember mit den Stimmen von CDU/CSU und SPD gebilligt, AfD, Grüne und Linke stimmten dagegen.\n\nDie Koalition hat den Entwurf per Änderungsantrag mit 39 Änderungen angepasst. Die Verhinderungspflege bleibt als eigene Leistung erhalten, der Entlastungsbetrag von 131 Euro im Monat bleibt, und für Pflegegrad 1 gibt es Bestandsschutz bis Mitte 2028. Ziel des Gesetzes ist, die Pflegeversicherung finanziell zu stabilisieren und die Beiträge ab 2027 stabil zu halten.",
+     "quellen": [
+      {
+       "name": "kma-online: Gesundheitsausschuss billigt Pflegereform",
+       "url": "https://www.kma-online.de/aktuelles/pflege/detail/pnog-gesundheitsausschuss-billigt-geaenderte-pflegereform-56687"
+      },
+      {
+       "name": "Pflegekompass: Abstimmung am 11.",
+       "url": "https://pflegekompass.de/magazin/ausgaben/pflegereform-vor-abstimmung"
+      },
+      {
+       "name": "Bundestag: Ablaufplan",
+       "url": "https://www.bundestag.de/resource/blob/473454/Ablaufplan-kommende-Woche.pdf"
+      }
+     ]
+    },
+    {
+     "titel": "Nach der Abstimmung: Bundesrat am 18. Dezember, Start zum 1. Januar",
+     "unterzeile": "Der Fahrplan bis zum Inkrafttreten",
+     "text": "Wenn der Bundestag zustimmt, ist als Nächstes der Bundesrat dran: Mehrere Ratgeber nennen den 18. Dezember als Termin. Inkrafttreten soll das Gesetz am 1. Januar 2027. Die Termine stammen aus Planungsunterlagen und Ratgeberseiten und können sich noch verschieben. Ein Bericht nennt außerdem, dass der Bundesrat zuvor Änderungen am Entwurf gefordert hatte.",
+     "quellen": [
+      {
+       "name": "juhi: Fahrplan durch Bundestag und Bundesrat",
+       "url": "https://www.juhi.de/blog/pflegereform-2027-wann-wird-entschieden"
+      },
+      {
+       "name": "assistenzplus: Wann wird das PNOG beschlossen",
+       "url": "https://www.assistenzplus.de/news/pflegereform-2027-wann-beschlossen"
+      }
+     ]
+    },
+    {
+     "titel": "Kritik von Verbänden: Finanzlücke bleibt, Eigenanteile ungelöst",
+     "unterzeile": "VdK, DGB und GKV-Spitzenverband",
+     "text": "Nach dem Kabinettsentwurf klafft 2027 ohne Maßnahmen ein Defizit von rund 7,6 Milliarden Euro, 2028 sind es 15,4 Milliarden; der Beitragssatz von 3,6 Prozent soll laut Entwurf nicht steigen. Der GKV-Spitzenverband rechnet laut einem Bericht damit, dass nach den Maßnahmen für 2027 noch rund 1,35 Milliarden Euro fehlen. Der VdK kritisiert, dass die Einsparungen vor allem pflegende Familien treffen. Die Frage der Heim-Eigenanteile wurde an eine Pflegekommission verlagert, was der DGB als Verschiebung kritisiert. Die Quellen sind Fach- und Nachrichtenportale; einige sind älter als die letzten Änderungen am Entwurf.",
+     "quellen": [
+      {
+       "name": "cash-online: Pflegeversicherung vor dem nächsten Engpass",
+       "url": "https://www.cash-online.de/a/pflegeversicherung-vor-dem-naechsten-engpass-was-die-reform-wirklich-bringt-731251/"
+      },
+      {
+       "name": "verbandsbuero: Was Verbände fordern",
+       "url": "https://www.verbandsbuero.de/pflegereform-forderungen-verbandskritik/"
+      },
+      {
+       "name": "kma-online",
+       "url": "https://www.kma-online.de/aktuelles/pflege/detail/pnog-gesundheitsausschuss-billigt-geaenderte-pflegereform-56687"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+   "artikel": [
+    {
+     "titel": "Fachkräftemangel in Zahlen: 246 Tage bis zur Besetzung",
+     "unterzeile": "Arbeitslosenquote bei Pflegefachpersonen: rund 1,1 Prozent",
+     "text": "Wer in der Altenpflege eine Fachkraft sucht, braucht Geduld: Stellen für examinierte Altenpflegefachkräfte sind laut Auswertung von Bundesagentur-Daten im Bundesschnitt 246 Tage unbesetzt. Die Arbeitslosenquote examinierter Pflegefachpersonen liegt laut Deutschem Pflegerat bei nur rund 1,1 Prozent. Die Altenpflege macht 23 Prozent der Beschäftigten in der Pflege aus, die Krankenpflege 18 Prozent. Bis 2034 wird in Pflege-, Alten- und Behindertenheimen ein zusätzlicher Bedarf von rund 50.000 Pflegekräften (plus 8 Prozent) erwartet.",
+     "quellen": [
+      {
+       "name": "Deutscher Pflegerat: Pflegeprofession 2026",
+       "url": "https://deutscher-pflegerat.de/dpt26/DPT26_Pflege-in-Zahlen-und-Fakten.pdf"
+      },
+      {
+       "name": "BMG: Beschäftigte in der Pflege",
+       "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/pflegekraefte/beschaeftigte"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegemindestlohn: Nächste Stufe im Juli 2027",
+     "unterzeile": "Fachkräfte 21,03 Euro, ab Juli 21,58 Euro",
+     "text": "Aktuell gelten in der Altenpflege 16,52 Euro pro Stunde für Pflegehilfskräfte, 17,80 Euro für qualifizierte Pflegehilfskräfte und 21,03 Euro für Pflegefachkräfte. Zum 1. Juli 2027 steigen die Sätze auf 16,95, 18,26 und 21,58 Euro. Die Regelung gilt in ambulanten, teilstationären und stationären Pflegebetrieben, aber nicht in Krankenhäusern, nicht für Auszubildende und nicht in Privathaushalten. Der Arbeitgeberverband bpa stellt infrage, ob es branchenspezifische Mindestlöhne noch braucht.",
+     "quellen": [
+      {
+       "name": "Bundesregierung: Mindestlohn Altenpflege",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-altenpflege-steigt-2216632"
+      },
+      {
+       "name": "BMAS: Mindestlöhne in der Altenpflege",
+       "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2025/mindestloehne-in-der-altenpflege-sollen-erneut-steigen.html"
+      },
+      {
+       "name": "pflegematch: Pflegemindestlohn",
+       "url": "https://pflegematch.app/ratgeber/pflegemindestlohn"
+      }
+     ]
+    },
+    {
+     "titel": "Barmer Pflegereport 2026: Demenz und fachärztliche Versorgung",
+     "unterzeile": "Heimübergang: bei fast 39 Prozent Demenz",
+     "text": "Der Barmer Pflegereport 2026 zeigt, wie stark Demenz den Weg ins Heim prägt: Demenzbezogene Erkrankungen lagen bei 9,8 Prozent der Menschen vor, die in die häusliche Pflege wechselten, aber bei 38,7 Prozent derer, die in ein Pflegeheim übergingen. Außerdem berichtet die Uni Würzburg über den Report, dass Pflegebedürftige geringer fachärztlich versorgt sind. Für den Pflegealltag heißt das: Mehr Betreuungsbedarf in den Heimen, ohne dass der Report etwas über die Personalbelastung aussagt.",
+     "quellen": [
+      {
+       "name": "Barmer Pflegereport 2026 (PDF)",
+       "url": "https://www.bifg.de/media/dl/Reporte/Pflegereporte/2026/barmer-pflegereport-2026.pdf"
+      },
+      {
+       "name": "Uni Würzburg: Pflegereport 2026",
+       "url": "https://www.med.uni-wuerzburg.de/epidemiologie/institut/aktuelles/single/news/barmer-pflegereport-2026-geringere-fachaerztliche-versorgung-bei-pflegebeduerftigen/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Gaming: Steam & PC",
+   "artikel": [
+    {
+     "titel": "The Game Awards 2026: Die Gewinner der Nacht",
+     "unterzeile": "GTA VI, Witcher 3, Wolverine, IShowSpeed",
+     "text": "Die Zeremonie fand am Donnerstag im Peacock Theater in Los Angeles statt. Laut den Gewinnerlisten ging Best Performance an Manni L. Perez als Lucia Caminos in Grand Theft Auto VI. The Witcher 3 gewann Best Ongoing Game, seinen dritten Game Award und den ersten seit 2015. Marvel's Wolverine holte Innovation in Accessibility, für Insomniac Games der erste Game Award überhaupt.\n\nBest Sports/Racing ging an Star Wars Galactic Racer, Best VR/AR an Little Nightmares VR: Altered Echoes. Im Esport gewannen Team Vitality (Counter-Strike 2) und Yatoro, Content Creator of the Year wurde IShowSpeed.\n\nWer Game of the Year wurde, können wir aus den uns vorliegenden Quellen nicht belegen. Nominiert waren GTA VI, 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem und The Legend of Zelda: Ocarina of Time. Die vollständige Liste findest du bei den Quellen.",
+     "quellen": [
+      {
+       "name": "Variety: Winners List",
+       "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/"
+      },
+      {
+       "name": "TheGamer: Every Winner",
+       "url": "https://www.thegamer.com/every-winner-at-the-game-awards-2026/"
+      },
+      {
+       "name": "Comicbook: Full List of Winners",
+       "url": "https://comicbook.com/gaming/news/game-awards-2026-winners-game-of-the-year/"
+      }
+     ]
+    },
+    {
+     "titel": "Arbeitsspeicher: DDR5-Kits kosten mehr denn je",
+     "unterzeile": "32 GB DDR5-6000 ab 675 Euro",
+     "text": "Laut PCGH-RAM-Barometer vom 7. Dezember kostet das Kingston Fury Beast mit 32 GiB DDR5-6000 CL30 mindestens 675 Euro, am 17. Oktober waren es noch 579 Euro. Obwohl die Spotpreise für Speicherchips seit fünf Wochen fallen, steigen die Kit-Preise im Handel weiter. TrendForce erwartet für das vierte Quartal ein weiteres Plus von 13 bis 18 Prozent bei PC-DRAM-Vertragspreisen und eine Entspannung erst ab Ende 2027, einen Rückgang 2028. Wer nicht muss, sollte mit RAM-Upgrades warten.",
+     "quellen": [
+      {
+       "name": "PCGH: DDR5-Preise Dezember 2026",
+       "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/DDR5-prices-December-2026-RAM-barometer-1562045/"
+      },
+      {
+       "name": "PCGH: DDR5-Chips billiger, Kits teurer",
+       "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/News/DDR5-chips-cheaper-RAM-prices-higher-memory-crisis-December-2026-1562200/"
+      },
+      {
+       "name": "Notebookcheck: TrendForce",
+       "url": "https://www.notebookcheck.com/DDR5-RAM-stays-near-440-as-TrendForce-sees-2028-drop.1470130.0.html"
+      }
+     ]
+    },
+    {
+     "titel": "Grafikkarten: Zwischen August und Dezember wurde keine einzige billiger",
+     "unterzeile": "Radeon erstmals vor GeForce (US-Handel)",
+     "text": "Eine Marktanalyse auf Basis deutscher Preisvergleichsdaten kommt zu dem Ergebnis, dass zwischen Ende August und Anfang Dezember kein beobachtetes Grafikkartenmodell günstiger geworden ist. Die billigste aktuelle Nvidia-Karte, die RTX 5050 mit 8 GB, kostete am 8. Dezember mindestens 411 Euro. Fragster berichtet, dass sich Radeon im US-Onlinehandel erstmals besser verkauft hat als GeForce.",
+     "quellen": [
+      {
+       "name": "Fragster: Grafikkarten im Dezember 2026",
+       "url": "https://www.fragster.de/grafikkarten-im-dezember-2026-radeon-verkauft-sich-erstmals-besser-als-geforce/"
+      },
+      {
+       "name": "Galaxus: PC-Komponenten Preise",
+       "url": "https://www.galaxus.de/de/page/so-haben-sich-die-preise-fuer-pc-komponenten-in-18-monaten-entwickelt-44655"
+      }
+     ]
+    },
+    {
+     "titel": "Neu bei Steam: Path of Exile 2 soll heute in Version 1.0 starten",
+     "unterzeile": "Dazu Early-Access-Neuheiten der Woche",
+     "text": "Laut GameStar erscheint Path of Exile 2 am 11. Dezember in Version 1.0 auf Steam. PC Gamer führt außerdem Guns of Eschaton (8. Dezember) als Highlight der Woche; im Early Access starteten am 7. Dezember unter anderem Steel Wolverines (rundenbasiertes Taktik-Wargame) und Trollheim: Gnomes. Die Quellen widersprechen sich teils bei Terminen, verbindlich ist die jeweilige Steam-Store-Seite.",
+     "quellen": [
+      {
+       "name": "GameStar: Neu bei Steam",
+       "url": "https://www.gamestar.de/artikel/neu-bei-steam,3464550.html"
+      },
+      {
+       "name": "PC Gamer: PC-Releases Dezember 2026",
+       "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/"
+      },
+      {
+       "name": "Steam: Bevorstehende Veröffentlichungen",
+       "url": "https://store.steampowered.com/explore/upcoming/?l=german"
+      }
+     ]
+    },
+    {
+     "titel": "Steam Winter Sale: Alle Details zum Start",
+     "unterzeile": "17. Dezember, 19 Uhr deutscher Zeit",
+     "text": "Der Steam Winter Sale läuft vom 17. Dezember bis 4. Januar 2027, Start ist 10 Uhr pazifischer Zeit, also 19 Uhr in Deutschland. Die Abstimmung für die Steam Awards läuft laut einer Quelle bis 2. Januar. Hardware-Rabatte, etwa aufs Steam Deck, sind laut einer Übersicht nicht angekündigt, und die Rabattliste veröffentlichen Valve und die Publisher vorab nicht.",
+     "quellen": [
+      {
+       "name": "Steamworks: Winter Sale 2026",
+       "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"
+      },
+      {
+       "name": "ipspeedcheck: Winter Sale Termin",
+       "url": "https://ipspeedcheck.de/steam-winter-sale-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Nintendo Switch 2 & Konsolen",
+   "artikel": [
+    {
+     "titel": "Konsolen werden teurer: PS5 und Xbox im Speicherkrisen-Winter",
+     "unterzeile": "Ausverkauft oder weit über Listenpreis",
+     "text": "Konsolen kosten in Deutschland im Dezember deutlich mehr als zum Marktstart und sind oft schwer zu bekommen. Laut einer Auswertung stieg der Preis der PS5 Slim Digital (1 TB) von 385 Euro im November 2025 auf 706 Euro im November 2026, die Xbox Series X von 552 auf 892 Euro. Ein Preis-Ticker nannte am 10. Dezember als niedrigsten Händlerpreis für die PS5 rund 932 Euro, die PS5 Pro ist vielerorts ausverkauft oder kostet deutlich über 1.000 Euro. Die Listenpreise unterscheiden sich je nach Quelle (PS5 Digital 499,99 oder 599,99 Euro), also vor dem Kauf direkt beim Hersteller prüfen. Das Gerücht um eine „Xbox Helix“ für 1.200 bis 1.800 Euro ist unbestätigt.",
+     "quellen": [
+      {
+       "name": "PlayStationInfo: PS5 83 Prozent teurer",
+       "url": "https://www.playstationinfo.de/2026/12/02/ps5-wird-83-prozent-teurer-und-die-speicherkrise-trifft-jetzt-das-gesamte-weihnachtsgeschaeft/"
+      },
+      {
+       "name": "GamePro: PS5-Ticker",
+       "url": "https://www.gamepro.de/artikel/ps5-kaufen-live-ticker,3464378.html"
+      },
+      {
+       "name": "netz-trends: Konsole kaufen",
+       "url": "https://www.netz-trends.de/konsole-kaufen-ps5-xbox-dezember-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "eShop-Charts: Ocarina of Time vorn, Monster Hunter Wilds auf Platz 2",
+     "unterzeile": "Rayman Legends Retold auf Rang 3",
+     "text": "In den Switch-2-eShop-Charts der Woche bis zum 6. Dezember führt Zelda: Ocarina of Time. Monster Hunter Wilds und Rayman Legends Retold stiegen neu auf den Plätzen zwei und drei ein. Monster Hunter Wilds erschien am 4. Dezember für die Switch 2, laut Gamereactor liefert Capcom künftige Title-Updates kostenlos.",
+     "quellen": [
+      {
+       "name": "Nintendo Everything: eShop Charts, 6. Dezember",
+       "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-6-2026/"
+      },
+      {
+       "name": "Gamereactor: Dezember-Lineup",
+       "url": "https://www.gamereactor.de/nintendo-terminiert-die-switch-lineup-termine-fuer-dezember-2026-monster/"
+      }
+     ]
+    },
+    {
+     "titel": "Dezember-Lineup der Switch 2: Xenoblade 3, Rayman, Dragon Quest Monsters",
+     "unterzeile": "Nintendos offizielle Liste",
+     "text": "Nintendos offizielle Dezember-Liste nennt für die Switch 2 unter anderem Monster Hunter Wilds, Xenoblade Chronicles 3 Switch 2 Edition (3. Dezember, mit Zusatzinhalten „Heroes' Vault“), Rayman Legends Retold, Dragon Quest Monsters: Die welkende Welt, Eriksholm: The Stolen Dream und THE ASCENT – Ultimate Edition. Das Datum von Professor Layton and the New World of Steam wird je nach Quelle mit 9. oder 10. Dezember angegeben. Eine Nintendo Direct im Dezember haben wir nicht gefunden.",
+     "quellen": [
+      {
+       "name": "Nintendo.de: Diese Spiele erscheinen im Dezember 2026",
+       "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Diese-Spiele-erscheinen-im-Dezember-2026--3255475.html"
+      },
+      {
+       "name": "Gamereactor: Dezember-Termine",
+       "url": "https://www.gamereactor.de/nintendo-terminiert-die-switch-lineup-termine-fuer-dezember-2026-monster/"
+      },
+      {
+       "name": "shattered.io: Switch-2-Spielefahrplan",
+       "url": "https://shattered.io/de/nintendo-direct-switch-2-spielefahrplan-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Game Awards: Ocarina of Time gewinnt Best Art Direction",
+     "unterzeile": "Auch als Game-of-the-Year-Kandidat nominiert",
+     "text": "The Legend of Zelda: Ocarina of Time hat bei den Game Awards den Preis für Best Art Direction gewonnen. Das Spiel war außerdem als eines von sechs Titeln für das Game of the Year nominiert, es ist laut Variety das fünfte Remake, das dafür nominiert wurde. Ob es auch Game of the Year wurde, können wir aus den vorliegenden Quellen nicht belegen.",
+     "quellen": [
+      {
+       "name": "Variety: Winners List",
+       "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/"
+      },
+      {
+       "name": "Variety: Nominierungen",
+       "url": "https://variety.com/2026/awards/news/game-awards-nominations-2026-list-1236949480/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Neue Spiele der Woche",
+    "punkte": [
+     "Di 8.12.: Palia (kostenlos, Switch 2)",
+     "Mi 9.12.: Professor Layton and the New World of Steam; Pokémon Pokopia Expansion Pass Teil 2",
+     "Mo 14.12.: STARDUST: Wish of Witch",
+     "Di 15.12.: Yooka-Laylee and the Impossible Lair: Definitive Edition (19,99 US-Dollar)",
+     "13.–19.12. (US): Switch 2 + Nintendo Switch Sports Resort für 499,99 statt 529,99 US-Dollar"
+    ],
+    "quellen": [
+     {
+      "name": "Nintendo Life: eShop-Woche, 10. Dezember",
+      "url": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-10th-december"
+     },
+     {
+      "name": "Nintendo Everything: Switch 2 eShop Charts",
+      "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-6-2026/"
+     },
+     {
+      "name": "Particle: Nintendo Dec. 10 eShop Update",
+      "url": "https://particle.news/story/nintendo-dec-10-eshop-update-brings-new-switch-and-switch-2-releases-and-a-weeklong-bundle-discount"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Tech & Netz",
+   "artikel": [
+    {
+     "titel": "NemesIIS: Kritische IIS-Lücke wird massenhaft angegriffen",
+     "unterzeile": "Update vom Dezember-Patchday einspielen",
+     "text": "Die kritische Lücke „NemesIIS“ im Microsoft-Webserver IIS wird bereits angegriffen. Laut heise zählte ein Sicherheitsanbieter zunächst 1.579 angegriffene Server in 1.437 Organisationen, wenige Stunden später waren es 2.261 Server. Der Fix steckt im Dezember-Patchday-Update. Admins sollten ihn zeitnah einspielen. Auch für .NET gibt es eine kritische Lücke, zu der ein Proof-of-Concept existiert und laut GreyNoise bereits Angriffe laufen; sie betrifft auch Exchange- und SharePoint-Server.",
+     "quellen": [
+      {
+       "name": "heise: NemesIIS und iis2bleed",
+       "url": "https://www.heise.de/en/news/NemesIIS-and-iis2bleed-Admins-must-patch-Microsoft-IIS-11554196.html"
+      },
+      {
+       "name": "heise: Microsoft-Patchday",
+       "url": "https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html"
+      }
+     ]
+    },
+    {
+     "titel": "Jetzt patchen: Palo Alto, Ivanti, F5 und Cisco im Visier",
+     "unterzeile": "Mehrere Angriffe am Donnerstag gemeldet",
+     "text": "Laut den heise-Meldungen vom Donnerstag wurden Angriffe auf Firewalls von Palo Alto beobachtet, ein Patch ist verfügbar. Bei Ivanti ITSM und VTM sehen Forscher nach kritischen Lücken einen ersten Angriffsversuch. Außerdem werden Lücken in F5 BIG-IP, Cisco Secure Email, .NET und WhatsApp attackiert. Wir haben für diese Meldungen nur die Überschriften des heise-Newstickers gesehen, Details stehen in den verlinkten Artikeln.",
+     "quellen": [
+      {
+       "name": "heise security: Newsticker",
+       "url": "https://www.heise.de/security/Newsticker"
+      }
+     ]
+    },
+    {
+     "titel": "Datenlecks: DHL, NIUS und ein Vorfall beim Grünen-Parteitag",
+     "unterzeile": "Was heise meldet und was wir noch nicht wissen",
+     "text": "Heise meldet am Donnerstag, DHL habe illegalen Zugriff auf interne Systeme gemeldet. Außerdem gibt es ein neues Leck beim Portal NIUS, bei dem Kunden- und Bezahldaten abgeflossen sein sollen, und einen Datenschutzvorfall beim Parteitag der Grünen (Mittwoch). Zu allen drei Fällen kennen wir nur die Überschriften, Umfang und Ursache sind uns nicht bekannt. Zu NIUS berichtet Correctiv schon seit Oktober von mehreren Datenschutzvorfällen. Ob du betroffen bist, sagt dir im Zweifel der Anbieter oder eine Leak-Prüfung deiner E-Mail-Adresse.",
+     "quellen": [
+      {
+       "name": "heise security: Newsticker",
+       "url": "https://www.heise.de/security/Newsticker"
+      },
+      {
+       "name": "Correctiv: Erneutes Datenleck bei NIUS",
+       "url": "https://correctiv.org/aktuelles/datenschutz/2026/11/03/erneutes-datenleck-bei-nius-daten-tausender-abonnenten-ungeschuetzt/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Prüf, ob deine E-Mail-Adresse in einem Datenleck steckt",
+  "text": "Nach den Meldungen über neue Lecks lohnt ein Check: Gib deine Mail-Adressen bei einem Leak-Prüfdienst wie Have I Been Pwned ein und nutze für jeden Dienst ein eigenes Passwort, am besten mit Passwort-Manager und Zwei-Faktor-Anmeldung. Wo ein Dienst betroffen war, Passwort sofort ändern."
+ }
+}
