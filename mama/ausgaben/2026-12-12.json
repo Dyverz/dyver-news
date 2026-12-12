@@ -1,0 +1,561 @@
+{
+ "gruss": "Guten Morgen, liebe Mama! Heute ist Samstag, der 12. Dezember. Mach es dir gemütlich, der Kaffee darf ruhig noch ein paar Minuten warten. Hier sind die Nachrichten für dich.",
+ "aufmacher": {
+  "rubrik": "Deutschland",
+  "titel": "Die Pflegereform ist beschlossen",
+  "unterzeile": "Der Bundestag hat am Freitag abgestimmt. Ab 2027 ändert sich bei den Beiträgen etwas.",
+  "text": "Der Bundestag hat am Freitag ein neues Gesetz für die Pflege beschlossen. Damit will die Regierung Geld für die Pflegeversicherung sichern. Ohne das Gesetz würde in der Kasse viel Geld fehlen.\n\nDie Beiträge sollen stabil bleiben. Dafür müssen manche Menschen mehr zahlen. Wer gut verdient, wird stärker belastet. Auch Menschen ohne Kinder zahlen mehr. Laut einem Bericht steigt ihr Zuschlag Anfang 2027 von 0,6 auf 0,9 Prozentpunkte.\n\nNoch ist es nicht ganz fertig. Der Bundesrat spricht am 18. Dezember zum Schluss darüber. Dort sind die Bundesländer vertreten. Erst dann ist das Gesetz endgültig beschlossen.",
+  "quellen": [
+   {
+    "name": "Handelsblatt: Bundestag beschließt „Erste Hilfe“ für die Pflege",
+    "url": "https://www.handelsblatt.com/politik/deutschland/versorgung-bundestag-beschliesst-erste-hilfe-fuer-die-pflege/100276936.html"
+   },
+   {
+    "name": "Investing.com (dpa-AFX): Bundestag beschließt Pflegereform",
+    "url": "https://de.investing.com/news/general-news/roundup-bundestag-beschliest-pflegereform-3808590"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Aus Mülheim",
+   "artikel": [
+    {
+     "titel": "Eine Karte zeigt, wo es in Mülheim Hilfe und Angebote gibt",
+     "unterzeile": "Die Stadt hat ihre Übersicht auf den neuesten Stand gebracht.",
+     "text": "Die Stadt Mülheim hat eine Online-Karte aktualisiert. Auf der Karte siehst du viele Orte, die im Alltag wichtig sind. Dazu gehören Arztpraxen, Apotheken, Pflegeeinrichtungen, Schulen und Kitas.\n\nDie Karte soll auch der Stadt helfen. So kann sie früh sehen, wo in einem Stadtteil etwas fehlt. Wenn zum Beispiel in einer Gegend keine Praxis in der Nähe ist, fällt das auf. Dann kann die Stadt darüber nachdenken, was zu tun ist.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Mehr Überblick über soziale Angebote",
+       "url": "https://www.radiomuelheim.de/artikel/mehr-ueberblick-ueber-soziale-angebote-2679636"
+      },
+      {
+       "name": "gedenk-dus.de: Mülheim veröffentlicht aktualisierte Karte sozialer Angebote",
+       "url": "https://gedenk-dus.de/kultur/muelheim-veroeffentlicht-aktualisierte-karte-sozialer-angebote/"
+      }
+     ]
+    },
+    {
+     "titel": "Ausstellung „EINSTAND 4“ im Historischen Rathaus",
+     "unterzeile": "Noch bis Ende Januar zu sehen.",
+     "text": "Im Historischen Rathaus gibt es eine Ausstellung mit dem Namen „EINSTAND 4“. Sie läuft vom 4. Dezember bis zum 31. Januar. Oberbürgermeister Marc Buchholz hat die Gäste am Eröffnungstag um 15 Uhr begrüßt. Du hast also viel Zeit, sie dir in Ruhe anzusehen.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: EINSTAND 4",
+       "url": "https://www1.muelheim-ruhr.de/veranstaltungen/einstand_4_am_04.12.2026/486809"
+      }
+     ]
+    },
+    {
+     "titel": "Der Rathausturm leuchtet zur Weihnachtszeit",
+     "unterzeile": "Abends wird es festlich.",
+     "text": "Seit dem 27. November ist der Rathausturm weihnachtlich beleuchtet. Das Licht geht an, sobald es dunkel wird. Wenn du abends in der Stadt bist, lohnt sich ein Blick nach oben.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Aktuelles",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/politik/oberbuergermeister/aktuelles"
+      }
+     ]
+    },
+    {
+     "titel": "Baum stürzt auf ein Auto",
+     "unterzeile": "Zwei Menschen wurden leicht verletzt.",
+     "text": "Am Donnerstag ist in Mülheim ein Baum auf ein Auto gestürzt. Zwei Menschen wurden dabei leicht verletzt. Die Feuerwehr war im Einsatz. Nach rund eineinhalb Stunden war alles erledigt. Bei Wind und Nässe passt man am besten auf, wenn man unter großen Bäumen vorbeigeht.",
+     "quellen": [
+      {
+       "name": "news.de: Polizei-News Mülheim an der Ruhr, 10.12.26",
+       "url": "https://www.news.de/lokales/860262331/blaulicht-news-polizei-einsatz-muelheim-an-der-ruhr-10-12-26-unfall-und-brand-heute/1/"
+      },
+      {
+       "name": "Presseportal: Blaulicht Mülheim",
+       "url": "https://www.presseportal.de/blaulicht/r/M%C3%BClheim+an+der+Ruhr"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kurz gemeldet",
+    "punkte": [
+     "Die Stadt informiert auf ihrer Internetseite über aktuelle Meldungen.",
+     "Die Ausstellung „EINSTAND 4“ im Historischen Rathaus läuft bis zum 31. Januar."
+    ],
+    "quellen": [
+     {
+      "name": "Stadt Mülheim: Aktuelle Meldungen",
+      "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Mülheim erleben",
+   "artikel": [
+    {
+     "titel": "Heute Abend: Weihnachtskomödie im Ringlokschuppen",
+     "unterzeile": "René Steinberg und der Weihnachtsstress.",
+     "text": "Im Ringlokschuppen gibt es heute Abend eine Weihnachtsshow. Der Comedian René Steinberg zeigt sein Programm „Ach, du fröhliche …“. Es geht um den ganz normalen Weihnachtsstress. Das Publikum darf dabei mitmachen. Wenn du lachen magst, ist das ein schöner Abend. Karten gibt es beim Veranstalter. Die Preise findest du dort.",
+     "quellen": [
+      {
+       "name": "Eventfinder: Ringlokschuppen Mülheim",
+       "url": "https://www.eventfinder.de/veranstaltungsort/94213/ringlokschuppen-in-muelheim-an-der-ruhr/"
+      },
+      {
+       "name": "regioactive: Ringlokschuppen",
+       "url": "https://www.regioactive.de/location/muelheim-an-der-ruhr/ringlokschuppen-yXDsBjM3K"
+      }
+     ]
+    },
+    {
+     "titel": "„Fuchsteufelswild“: ein Singspiel über die Wut",
+     "unterzeile": "Theater mit Chor am Samstagabend.",
+     "text": "Im Ringlokschuppen läuft am 12. Dezember das Singspiel „Fuchsteufelswild“. Es geht um die Wut und um das, was sie mit uns macht. Ein Chor singt mit. Eine Quelle nennt auch den 11. Dezember als Termin. Frag am besten vorher beim Haus nach.",
+     "quellen": [
+      {
+       "name": "oazis: Fuchsteufelswild, 12.12.2026",
+       "url": "https://oazis.app/en/event/fuchsteufelswild-ein-singspiel-mulheim-an-der-ruhr-2026-12-12"
+      }
+     ]
+    },
+    {
+     "titel": "Weihnachtsstücke für Kinder im WodoStudio",
+     "unterzeile": "Ab dem 19. Dezember geht es los.",
+     "text": "Für Kinder gibt es im Ringlokschuppen kleine Weihnachtsstücke. Ab dem 19. Dezember um 11 Uhr läuft „Conni kommt – weihnachtlich“. Vom 22. bis 24. Dezember folgen „Wir warten auf den Weihnachtsmann“ und „Nulli und Priesemut“. Das ist ein schöner Tipp, wenn Enkel zu Besuch kommen.",
+     "quellen": [
+      {
+       "name": "Eventfinder: Ringlokschuppen Mülheim",
+       "url": "https://www.eventfinder.de/veranstaltungsort/94213/ringlokschuppen-in-muelheim-an-der-ruhr/"
+      }
+     ]
+    },
+    {
+     "titel": "Weihnachtsmärkte: Das ist an diesem Wochenende geöffnet",
+     "unterzeile": "Altstadt, Schloss und Innenstadt.",
+     "text": "Der Adventsmarkt in der Altstadt ist noch bis zum 13. Dezember offen. Am Samstag ist er von 14 bis 21 Uhr geöffnet, am Sonntag von 14 bis 20 Uhr. Der Eintritt ist frei. Die Broicher Schlossweihnacht findet am Samstag und am Sonntag ein letztes Mal statt. Der Weihnachtstreff vor dem FORUM an der Schloßstraße hat noch bis zum 23. Dezember geöffnet.",
+     "quellen": [
+      {
+       "name": "Mülheimer Weihnachtsmarkt",
+       "url": "https://adventsmarkt-muelheim.de/"
+      },
+      {
+       "name": "Stadt Mülheim: Mülheimer Weihnachtsmärkte",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+      },
+      {
+       "name": "alle-weihnachtsmaerkte.de: Weihnachtstreff am Forum",
+       "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/muelheim-an-der-ruhr/muelheimer-weihnachtstreff-am-forum-214153.html"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine",
+    "punkte": [
+     "Sa 12.12., Ringlokschuppen: René Steinberg, „Ach, du fröhliche …“",
+     "Sa 12.12. und So 13.12.: Broicher Schlossweihnacht",
+     "So 13.12.: Letzter Tag des Altstadt-Adventsmarkts (Sonntag 14 bis 19 Uhr)",
+     "Sa 19.12., 11 Uhr: „Conni kommt – weihnachtlich“ im WodoStudio",
+     "bis 23.12.: Weihnachtstreff vor dem FORUM"
+    ],
+    "quellen": [
+     {
+      "name": "Mülheimer Weihnachtsmarkt",
+      "url": "https://adventsmarkt-muelheim.de/"
+     },
+     {
+      "name": "Ringlokschuppen-Programm",
+      "url": "https://www.eventfinder.de/veranstaltungsort/94213/ringlokschuppen-in-muelheim-an-der-ruhr/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Deutschland",
+   "artikel": [
+    {
+     "titel": "Die Pflegereform kommt: Was sich ändert",
+     "unterzeile": "Mehr Geld für die Pflegekasse.",
+     "text": "Der Bundestag hat das neue Pflegegesetz mit 305 zu 269 Stimmen beschlossen. Eine Quelle nennt diese Zahlen. Sie sind nicht in allen Berichten genannt.\n\nDas Gesetz soll eine große Lücke in der Pflegeversicherung schließen. Dafür zahlen Gutverdiener und Menschen ohne Kinder mehr. Gesundheitsminister Linnemann nennt die Reform „Erste Hilfe“ für die Pflege. Es gibt aber auch viel Kritik.\n\nDer Bundesrat entscheidet am 18. Dezember zum Schluss.",
+     "quellen": [
+      {
+       "name": "Handelsblatt",
+       "url": "https://www.handelsblatt.com/politik/deutschland/versorgung-bundestag-beschliesst-erste-hilfe-fuer-die-pflege/100276936.html"
+      },
+      {
+       "name": "RT DE (Abstimmungszahlen, nur dort genannt)",
+       "url": "https://de-rt.com/inland/300643-pflegereform-beschlossen-hoehere-beitraege-weniger/"
+      }
+     ]
+    },
+    {
+     "titel": "Wohngeld wird einfacher, aber nicht höher",
+     "unterzeile": "Die Kürzungen sind vom Tisch.",
+     "text": "Der Bundestag hat das Wohngeld neu geregelt. Es soll einfacher werden, Wohngeld zu beantragen. Das Einkommen wird mit Pauschalen berechnet. Auch ein Nachweis für Schwerbehinderung oder Pflegebedürftigkeit soll leichter werden.\n\nDie geplanten Kürzungen wurden zurückgenommen. Die Erhöhung für 2027 fällt aber aus. Das Gesetz soll am 1. Januar 2027 gelten.",
+     "quellen": [
+      {
+       "name": "onvista: Bundestag beschließt Reform des Wohngeldes",
+       "url": "https://www.onvista.de/news/2026/12-11-bundestag-beschliesst-reform-des-wohngeldes-keine-erhoehung-naechstes-jahr-0-20-26590800"
+      },
+      {
+       "name": "Bundesregierung: Wohngeld",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/neuordnung-wohngeld-2445796"
+      }
+     ]
+    },
+    {
+     "titel": "Spritpreisdeckel: Der Bundestag hat zugestimmt",
+     "unterzeile": "Union und SPD stimmten dafür.",
+     "text": "Der Bundestag hat am Freitag das Gesetz zum Spritpreisdeckel angenommen. Union und SPD stimmten dafür. Linke, AfD und Grüne waren dagegen. Es geht darum, wie oft Tankstellen ihre Preise erhöhen dürfen. Die Berichte beschreiben die Regel unterschiedlich. Sicher ist nur: Das Gesetz ist im Bundestag beschlossen.",
+     "quellen": [
+      {
+       "name": "Berlin Story News",
+       "url": "https://www.berlinstory.de/news/bundestag-verabschiedet-spritpreisdeckel-12-uhr-regel-gekippt"
+      },
+      {
+       "name": "Bundesregierung: Regierungsbefragung",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/regierungsbefragung-bk-2464438"
+      }
+     ]
+    },
+    {
+     "titel": "Lars Klingbeil will nicht wieder SPD-Chef werden",
+     "unterzeile": "Er sagt es in einem Video.",
+     "text": "Vizekanzler Lars Klingbeil tritt beim Parteitag Mitte Januar in Bremen nicht noch einmal als SPD-Vorsitzender an. Das sagte er in einem Video auf Instagram. Er bleibt aber Finanzminister.",
+     "quellen": [
+      {
+       "name": "Handelsblatt: Klingbeil kandidiert nicht wieder",
+       "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-klingbeil-kandidiert-nicht-wieder-als-spd-chef/100137034.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Aus aller Welt",
+   "artikel": [
+    {
+     "titel": "In Belgien sägen Menschen ihren Weihnachtsbaum selbst",
+     "unterzeile": "Das hilft der Heide.",
+     "text": "In Belgien sind am Wochenende Hunderte Menschen in ein Naturschutzgebiet gekommen. Sie haben dort selbst Weihnachtsbäume gesägt. Das soll der Heide helfen. Wenn kleine Bäume verschwinden, bleibt die Heide offen und hell. So können dort besondere Pflanzen und Tiere leben.",
+     "quellen": [
+      {
+       "name": "Euronews/Yahoo: Nachrichten des Tages",
+       "url": "https://de.nachrichten.yahoo.com/nachrichten-tages-11-dezem-2026-110026503.html"
+      }
+     ]
+    },
+    {
+     "titel": "Gestrickte Katzen im Schaufenster in Paris",
+     "unterzeile": "Das Kaufhaus Printemps zeigt Wollfiguren.",
+     "text": "Das Pariser Kaufhaus Printemps hat sein Weihnachtsfenster mit Wolle gestaltet. Man sieht gestrickte Katzen, Mäuse und Puppen. Sie bewegen sich sogar. Das Fenster heißt „A Well-Knitted Christmas“.",
+     "quellen": [
+      {
+       "name": "Euronews: Nachrichten des Tages",
+       "url": "https://de.euronews.com/video/2026/12/01/nachrichten-des-tages-1-dezember-2026-morgenausgabe"
+      }
+     ]
+    },
+    {
+     "titel": "In London lernen Weihnachtsmänner ihre Rolle",
+     "unterzeile": "Eine „Santa School“ bildet sie aus.",
+     "text": "In London gibt es eine Schule für Weihnachtsmänner. Dort lernen Darsteller, wie sie als Father Christmas auftreten. Ein Video von Euronews zeigt die Ausbildung.",
+     "quellen": [
+      {
+       "name": "Euronews: Londons Santa School",
+       "url": "https://www.euronews.com/video/2026/11/15/uk-londons-santa-school-trains-father-christmas-performers-for-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Ukraine: Trump spricht von zwei kurzen Waffenruhen",
+     "unterzeile": "Das sagt er laut eigenen Worten.",
+     "text": "Der US-Präsident Trump schreibt, Russlands Präsident Putin habe zwei kurze Waffenruhen zugesagt. Die erste soll vom 31. Dezember bis zum 2. Januar gelten. Die zweite soll vom 6. bis zum 8. Januar dauern. Das stammt aus Trumps eigener Nachricht. Eine Bestätigung aus Moskau haben wir nicht gefunden.",
+     "quellen": [
+      {
+       "name": "Euronews/Yahoo: Nachrichten des Tages",
+       "url": "https://de.nachrichten.yahoo.com/nachrichten-tages-11-dezem-2026-170011297.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Sport: Fußball-Bundesliga",
+   "artikel": [
+    {
+     "titel": "Schalke gewinnt in Hamburg mit 3:1",
+     "unterzeile": "Früh drei Tore, der HSV kommt zu spät.",
+     "text": "Am Freitagabend hat Schalke beim Hamburger SV mit 3:1 gewonnen. Schon zur Pause stand es 3:0. Kenan Karaman, Moussa Sylla und Hee Chan Hwang schossen die Tore. Hamburg traf erst in der 83. Minute durch Sebastiaan Bornauw.\n\nFür Schalke war es erst der zweite Sieg in dieser Saison. Der Klub bleibt trotzdem auf dem Relegationsplatz.",
+     "quellen": [
+      {
+       "name": "bundesliga.com: HSV – Schalke",
+       "url": "https://www.bundesliga.com/de/bundesliga/news/hamburger-sv-fc-schalke-04-spieltag-13-spielbericht-highlights-40378"
+      },
+      {
+       "name": "sport.de: Liveticker HSV – Schalke",
+       "url": "https://www.sport.de/fussball/deutschland-bundesliga/ma12194176/hamburger-sv_fc-schalke-04/liveticker/"
+      }
+     ]
+    },
+    {
+     "titel": "Heute spielt Dortmund gegen Augsburg",
+     "unterzeile": "Anstoß ist um 15.30 Uhr.",
+     "text": "Borussia Dortmund steht ganz oben in der Tabelle. Heute empfängt der BVB den FC Augsburg. Das Spiel beginnt um 15.30 Uhr. Gleichzeitig spielen Stuttgart gegen Union Berlin, Köln gegen Leipzig und Paderborn gegen Elversberg. Um 18.30 Uhr folgt Gladbach gegen Frankfurt.",
+     "quellen": [
+      {
+       "name": "Sportschau: Bundesliga-Vorschau 13. Spieltag",
+       "url": "https://www.sportschau.de/regional/swr/swr-bundesliga-vorschau-13-spieltag-100.html"
+      },
+      {
+       "name": "Flashscore: 13. Spieltag",
+       "url": "https://www.flashscore.de/news/bundesliga-2026-27-13-spieltag-live-bei-flashscore/OOnUEOd2/"
+      }
+     ]
+    },
+    {
+     "titel": "Bayern spielt am Sonntag in Hoffenheim",
+     "unterzeile": "Ohne Harry Kane und Joshua Kimmich.",
+     "text": "Der FC Bayern muss am Sonntag ohne Harry Kane und Joshua Kimmich antreten. Vorher gab es in der Champions League eine 3:5-Niederlage gegen Slavia Prag. Am Sonntagabend spielt außerdem Bremen gegen Leverkusen.",
+     "quellen": [
+      {
+       "name": "Wettbasis: Bundesliga 13. Spieltag",
+       "url": "https://www.wettbasis.com/sportwetten-tipps/bundesliga-13-spieltag-wett-tipps-spielplan-prognosen-2026-27"
+      },
+      {
+       "name": "Sportschau: Vorschau 13. Spieltag",
+       "url": "https://www.sportschau.de/regional/swr/swr-bundesliga-vorschau-13-spieltag-100.html"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Spiele am Wochenende",
+    "punkte": [
+     "Fr: Hamburg – Schalke 1:3",
+     "Sa 15.30: Dortmund – Augsburg, Stuttgart – Union, Köln – Leipzig, Paderborn – Elversberg",
+     "Sa 18.30: Gladbach – Frankfurt",
+     "So: Hoffenheim – Bayern, Bremen – Leverkusen",
+     "Dortmund führt die Tabelle an."
+    ],
+    "quellen": [
+     {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/regional/swr/swr-bundesliga-vorschau-13-spieltag-100.html"
+     },
+     {
+      "name": "bundesliga.com",
+      "url": "https://www.bundesliga.com/de/bundesliga/news/hamburger-sv-fc-schalke-04-spieltag-13-spielbericht-highlights-40378"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Sport: weitere Sportarten",
+   "artikel": [
+    {
+     "titel": "Handball-EM: Deutsche Frauen gewinnen 36:24 in Polen",
+     "unterzeile": "Ein klarer Sieg in der Hauptrunde.",
+     "text": "Die deutschen Handballfrauen haben bei der Europameisterschaft Polen mit 36:24 geschlagen. Zur Pause stand es 23:12. Mehrere Berichte sprechen von einem klaren Erfolg. Das nächste Spiel ist laut sport.de am Sonntag gegen Frankreich.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Deutschland mit Kantersieg gegen Polen",
+       "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-hauptrunde-deutschland-polen-100.html"
+      },
+      {
+       "name": "Sportschau: Deutsche Handballerinnen lassen auch Polen keine Chance",
+       "url": "https://www.sportschau.de/handball/frauen-em/deutsche-handballerinnen-lassen-auch-polen-keine-chance,spielbericht-polen-deutschland-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Biathlon: Elvira Öberg gewinnt den Sprint",
+     "unterzeile": "Beste Deutsche im Gesamtwertung ist Hettich-Walz.",
+     "text": "Im Weltcup hat Elvira Öberg am 10. Dezember den Sprint über 7,5 Kilometer gewonnen. Sie schoss ohne Fehler. Lisa Vittozzi wurde Zweite. Die beste Deutsche im Gesamtweltcup ist Janina Hettich-Walz auf Platz 9. Die Quellen sind nicht überall gleich, die Zahlen sind daher mit Vorsicht zu lesen.",
+     "quellen": [
+      {
+       "name": "ski-nordique.net: Gesamtwertung der Damen",
+       "url": "https://www.ski-nordique.net/biathlon-weltcup-202627-gesamtwertung-der-damen-elvira-berg-ubernimmt-gelb-hettich-walz-neunte.6757919-621933.html"
+      },
+      {
+       "name": "snow-online.de: Biathlon Grand Bornand",
+       "url": "https://www.snow-online.de/skimagazin/biathlon-weltcup-grand-bornand-2026-ergebnisse.htm"
+      }
+     ]
+    },
+    {
+     "titel": "Russische Teams sollen im EU-Sport draußen bleiben",
+     "unterzeile": "Das meldet Euronews.",
+     "text": "Russische Mannschaften sollen in der EU nicht mehr an Sportwettbewerben teilnehmen. Das steht in den Nachrichten des Tages vom 11. Dezember. Mehr Einzelheiten nennt die Zusammenfassung nicht.",
+     "quellen": [
+      {
+       "name": "Euronews/Yahoo: Nachrichten des Tages",
+       "url": "https://de.nachrichten.yahoo.com/nachrichten-tages-11-dezem-2026-170011297.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+   "artikel": [
+    {
+     "titel": "Heute Abend: „Ein Herz für Kinder“ im ZDF",
+     "unterzeile": "Johannes B. Kerner sammelt Spenden.",
+     "text": "Heute Abend um 20.15 Uhr läuft die große Spendengala „Ein Herz für Kinder“ live im ZDF. Johannes B. Kerner führt durch den Abend. Mit dem Geld wird Kindern in Not geholfen.\n\nAls Gäste sind Roland Kaiser, Peter Maffay und Johannes Oerding angekündigt. Auch Simone Thomalla und die Brüder Howard und Wayne Carpendale sind dabei. Die Brüder singen zum ersten Mal gemeinsam im Fernsehen. Im letzten Jahr kamen über 26 Millionen Euro zusammen.",
+     "quellen": [
+      {
+       "name": "ad-hoc-news: Ein Herz für Kinder, 12. Dezember 2026",
+       "url": "https://www.ad-hoc-news.de/unterhaltung/boulevard/ein-herz-fuer-kinder-grosse-tv-spendengala-am-12-dezember-2026-live-im-zdf-johannes-b-kerner/70455571"
+      },
+      {
+       "name": "Schlagerpuls: Gäste und neue Details",
+       "url": "https://www.schlagerpuls.com/news/ein-herz-fuer-kinder-gaeste-und-neue-details-zur-spendengala-am-12-12-26-jetzt-bekannt/"
+      }
+     ]
+    },
+    {
+     "titel": "Dschungelcamp: Wer zieht ein? Nur Gerüchte",
+     "unterzeile": "RTL sagt noch nichts.",
+     "text": "In den Zeitungen wird viel geraten, wer im nächsten Dschungelcamp dabei ist. Genannt werden zum Beispiel Schlagersängerin Michelle und Nico Legat. Das sind aber nur Gerüchte. RTL hat noch nichts bestätigt. Die Namen sollen Ende Dezember oder Anfang Januar bekannt werden.",
+     "quellen": [
+      {
+       "name": "inside-starnews.de: Gerüchte um das Dschungelcamp",
+       "url": "https://www.inside-starnews.de/2026/12/10/schlagerstar-reality-redflag-die-geruechte-werden-immer-lauter-ziehen-diese-stars-2027-in-das-dschungelcamp/"
+      },
+      {
+       "name": "news.de: Dschungelcamp-Ticker",
+       "url": "https://www.news.de/tv/857207973/das-dschungelcamp-news-2026-aktuell-nachrichten-im-newsticker-zu-rtl-ich-bin-ein-star-ibes-dschungelcamp-2027-thorsten-legat/1/"
+      }
+     ]
+    },
+    {
+     "titel": "Helene Fischer Show am ersten Weihnachtstag",
+     "unterzeile": "Am 25. Dezember im ZDF.",
+     "text": "Laut einem Pressetext läuft die „Helene Fischer Show“ am 25. Dezember um 20.15 Uhr im ZDF. Als Gäste werden unter anderem Florian Silbereisen, Beatrice Egli, Andrea Berg und die Kastelruther Spatzen genannt. Eine ältere Meldung sagte, das ZDF habe es noch nicht offiziell bestätigt. Schau also vorher ins Programm.",
+     "quellen": [
+      {
+       "name": "Schlagerprofis: Helene Fischer Show 2026",
+       "url": "https://schlagerprofis.de/helene-fischer-show-2026-pressetext-gaeste/"
+      },
+      {
+       "name": "Kukksi: Schlager an Weihnachten",
+       "url": "https://www.kukksi.de/schlager-an-weihnachten-und-silvester-2026-alle-tv-shows-mit-helene-fischer-florian-silbereisen-und-co-im-ueberblick/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+   "artikel": [
+    {
+     "titel": "Prinzessin Kate lädt zum Weihnachtsgottesdienst",
+     "unterzeile": "In der Westminster Abbey kamen über 1.600 Gäste.",
+     "text": "Prinzessin Kate hat am Freitag zum Weihnachtsgottesdienst „Together at Christmas“ in die Westminster Abbey eingeladen. Es kamen mehr als 1.600 Menschen. Kate trug einen Mantel mit Schottenmuster. Ihre Ohrringe haben einst Prinzessin Diana gehört.\n\nVorher sagte sie, es brauche Mut, sich helfen zu lassen. Harry und Meghan waren nicht eingeladen. König Charles und Königin Camilla fehlten laut Brisant ebenfalls.",
+     "quellen": [
+      {
+       "name": "t-online: Prinzessin Kate lädt zu weihnachtlichem Gottesdienst",
+       "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101573460/prinzessin-kate-laedt-zu-weihnachtlichem-gottesdienst.html"
+      },
+      {
+       "name": "Brisant: Westminster Abbey",
+       "url": "https://www.brisant.de/royals/britisches-koenigshaus/gottesdienst-weihnachten-westminster-abbey-wann,prinzessin-kate-648.html"
+      }
+     ]
+    },
+    {
+     "titel": "Kate packt Weihnachtsgeschenke ein",
+     "unterzeile": "Besuch bei einer Wohltätigkeitsgruppe.",
+     "text": "Bei einem Besuch in Yeovilton in England half Prinzessin Kate beim Einpacken von Weihnachtsgeschenken. Die Geschenke sind für die Wohltätigkeitsorganisation Aggie's. Dabei sprach sie über ihre Familienweihnachten mit George, Charlotte und Louis.",
+     "quellen": [
+      {
+       "name": "Hello!: Kate Middleton Christmas plans",
+       "url": "https://www.hellomagazine.com/royalty/939269/kate-middleton-christmas-plans-george-charlotte-louis-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Barbara Schöneberger und Stefan Raab bei RTL",
+     "unterzeile": "Eine Quizshow der Generationen.",
+     "text": "Heute Abend läuft bei RTL die Quizshow „Wer weiß wie wann was war? – Die Show der Generationen“. Barbara Schöneberger und Stefan Raab führen durch den Abend.",
+     "quellen": [
+      {
+       "name": "tv.de: Programm 12.12.2026",
+       "url": "https://tv.de/programm/12.12.2026/20:15/"
+      },
+      {
+       "name": "Kino-Zeit: TV-Tipps 12.12.2026",
+       "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-samstag-den-12-12-2026"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "TV-Tipps für heute Abend, 20.15 Uhr",
+    "punkte": [
+     "Das Erste: Eisgrab – Das Haus am Gletscher (Thriller)",
+     "ZDF: „Ein Herz für Kinder“ mit Johannes B. Kerner",
+     "RTL: „Wer weiß wie wann was war?“ mit Schöneberger und Raab",
+     "Sat.1: Fack Ju Göhte 2",
+     "hr-fernsehen: „Nord bei Nordwest“",
+     "ONE: Miss Marple"
+    ],
+    "quellen": [
+     {
+      "name": "tv.de",
+      "url": "https://tv.de/programm/12.12.2026/20:15/"
+     },
+     {
+      "name": "Kino-Zeit",
+      "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-samstag-den-12-12-2026"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Zum Schluss: Gesundheit und Haushalt",
+   "artikel": [
+    {
+     "titel": "So schützt du dich im Winter vor Erkältung",
+     "unterzeile": "Fünf einfache Dinge.",
+     "text": "Im Winter sind viele Menschen erkältet. Ein paar einfache Dinge helfen. Wasch dir oft die Hände. Huste und niese in die Armbeuge. Fass dir nicht ins Gesicht. Schlafe genug und bewege dich draußen. Das stärkt den Körper.",
+     "quellen": [
+      {
+       "name": "t-online: Grippewelle, Tipps für den Winter",
+       "url": "https://www.t-online.de/gesundheit/krankheiten-symptome/erkaeltungskrankheiten/id_100083966/grippewelle-5-goldene-tipps-fuer-den-winter.html"
+      },
+      {
+       "name": "Verbraucherzentrale Südtirol: Der Grippewelle entgegentreten",
+       "url": "https://www.consumer.bz.it/de/der-grippewelle-entgegentreten"
+      }
+     ]
+    },
+    {
+     "titel": "Obst und Gemüse statt Vitamin-Tabletten",
+     "unterzeile": "Nach Rat der Verbraucherzentrale.",
+     "text": "Die Verbraucherzentrale Südtirol rät zu fünf kleinen Portionen Obst und Gemüse am Tag. Am besten isst man es roh. Brausetabletten oder Pillen mit Vitamin C braucht man dafür nicht.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale Südtirol",
+       "url": "https://www.consumer.bz.it/de/der-grippewelle-entgegentreten"
+      }
+     ]
+    },
+    {
+     "titel": "Trockene Heizungsluft: Lüften hilft",
+     "unterzeile": "Gut für die Nase und den Hals.",
+     "text": "Heizungsluft ist im Winter oft trocken. Das reizt die Schleimhäute. Die Luftfeuchtigkeit sollte in der Wohnung nicht unter 30 Prozent liegen. Auch häufiges Lüften hilft. Die Grippeimpfung sollte man jedes Jahr machen, am besten ab November. Frag dazu deine Ärztin oder deinen Arzt.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale Südtirol",
+       "url": "https://www.consumer.bz.it/de/der-grippewelle-entgegentreten"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Der Plätzchenteller",
+  "text": "Frau Berger stellte am Samstagmorgen eine große Dose auf den Küchentisch. Darin lagen Plätzchen vom Vortag. Sie hatte eine Idee. Ihre Nachbarin Frau Kaya wohnte allein im zweiten Stock. Sie hatte gestern im Treppenhaus husten müssen. Frau Berger suchte einen hübschen Teller aus. Sie legte Sterne, Kringel und Vanillekipferl darauf. Dann deckte sie alles mit einem Tuch zu. Im Treppenhaus roch es nach Tannenzweigen. Sie klingelte zweimal kurz. Frau Kaya öffnete in ihrem Morgenmantel und staunte. „Für mich?“, fragte sie leise. „Ja, für dich“, sagte Frau Berger. Eine Stunde später stand Frau Kaya mit einer Kanne Tee vor ihrer Tür. Sie tranken gemeinsam Tee und aßen Plätzchen. Draußen wurde es hell, und beide lachten viel."
+ }
+}
