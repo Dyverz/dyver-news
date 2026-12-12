@@ -1,0 +1,564 @@
+{
+  "gruss": "Guten Morgen, Forever-Spieler! Der Hotfix vom 11. Dezember macht Raid-Consumables billiger und Anara weicher.",
+  "aufmacher": {
+    "rubrik": "Hotfixes & Patches",
+    "titel": "Hotfix vom 11. Dezember: Flasks und Elixiere werden günstiger, Anara Chillwind abgeschwächt",
+    "unterzeile": "Blizzard senkt die Rezeptkosten für Raid-Consumables und verlängert Elixier-Laufzeiten",
+    "text": "Blizzard hat am 11. Dezember den nächsten Hotfix für WoW: Forever veröffentlicht. Im Mittelpunkt stehen die Berufe: Stat-Elixiere mit 30 Minuten Dauer halten jetzt eine Stunde, und viele Flasks, Elixiere und Potions brauchen weniger Kräuter. Flask of the Titans kostet nun 20 Gromsblood und 6 Stonescale Oil statt 30 und 10. Als Absicht nennt Blizzard niedrigere Raid-Kosten und weniger Elixier-Auffrischungen mitten im Raid.\n\nIn Hyjal Summit wurde Anara Chillwind überarbeitet: Singularity und Starfall machen 35 % weniger Schaden und sind jetzt resistierbar, Lunar Mark trifft nur noch 5 statt 6 Ziele. Außerdem werden niedrige Ränge von Ice Barrier, Mana Shield, Fire und Frost Ward, Power Word: Shield und Drain Life verstärkt, um das Leveln zu erleichtern. Eine Build-Nummer nennt der Post nicht.",
+    "quellen": [
+      {
+        "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+        "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+      },
+      {
+        "name": "World of Warcraft (Blizzard): Hotfixes December 11, 2026",
+        "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Hotfixes & Patches",
+      "artikel": [
+        {
+          "titel": "Hotfix vom 11. Dezember: Raid-Consumables werden günstiger",
+          "unterzeile": "Blizzard senkt Rezeptkosten für Flasks, Elixiere und Potions und verlängert Elixier-Laufzeiten",
+          "text": "Der jüngste Hotfix-Eintrag in Blizzards Sammelpost trägt das Datum 11. Dezember und dreht vor allem an der Alchemie. Als Entwicklerabsicht nennt Blizzard, die Kosten für Raid-Consumables zu senken, Elixier-Auffrischungen mitten im Raid zu verringern und den Materialfluss aus Endgame-Dungeons zu erhöhen.\n\nStat-Elixiere mit 30 Minuten Dauer halten jetzt 1 Stunde. Bestehende 1-Stunden-Elixiere sowie kurze Utility- und Spaß-Tränke bleiben unverändert. Winterfall Firewater und Distilled Firewater halten 30 statt 20 Minuten.\n\nBei den Flasks sinken die Mengen deutlich: Flask of the Titans braucht 20 Gromsblood (vorher 30) und 6 Stonescale Oil (vorher 10), Flask of Distilled Wisdom und Flask of Supreme Power je 20 Dreamfoil (vorher 30) und 6 Icecap beziehungsweise Mountain Silversage (vorher 10), Flask of Chromatic Resistance 20 Icecap (vorher 30) und 6 Mountain Silversage (vorher 10). Dazu kommen Dutzende Elixier- und Trank-Rezepte mit weniger Kräutern; mehrere nutzen statt Imbued Vial nun Crystal Vial.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            },
+            {
+              "name": "World of Warcraft (Blizzard): Hotfixes December 11, 2026",
+              "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+            }
+          ]
+        },
+        {
+          "titel": "Anara Chillwind in Hyjal Summit überarbeitet",
+          "unterzeile": "Singularity und Starfall 35 % schwächer und resistierbar",
+          "text": "Auch Anara Chillwind, die Boss-Wand im Flügel „Southern Peaks“ von Hyjal Summit, bekam am 11. Dezember Änderungen. Singularity und Starfall machen 35 % weniger Schaden und sind jetzt resistierbar. Der Start-Cooldown von Starfall steigt um 2 Sekunden, Lunar Venting verliert 35 % Schaden. Lunar Mark hat 7 Sekunden mehr Cooldown, trifft 5 statt 6 Ziele und macht 4 % weniger Schaden. Lunar Fire wird dagegen um 2 Sekunden schneller.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            },
+            {
+              "name": "World of Warcraft (Blizzard): Hotfixes December 11, 2026",
+              "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+            }
+          ]
+        },
+        {
+          "titel": "Supply Crate, Disenchanting und Spawns",
+          "unterzeile": "Kleinere Änderungen aus dem Hotfix",
+          "text": "Die Damaged Undermine Supply Crate liefert nun mehr Material, gewichtet auf gefragte Raid-Kräuter, und mit deutlich höherer Chance auf ein seltenes Bonus-Material. Neu enthalten sind Dark Rune und Death Lotus. Nicht mehr dabei sind Raw Winter Squid, Stonescale Eel, Devilsaur Leather und Huge Emerald. Das Zerlegen gecrafteter Raid-Items gibt keine Malleable Essence of Nature mehr. In Winterspring wurden zudem zwei Gegner entfernt, die direkt vor dem Barrow-Deeps-Portal spawnten.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Bei Blizzard fehlt die Build-Nummer",
+          "unterzeile": "Offizielle Notes nennen keinen Build",
+          "text": "Der Sammelpost führt die Hotfixes nach Datum und Bereich, nennt aber keine Build-Nummer. Fan-Seiten berichten teils von Hotfixes ohne offizielle Notes; das lässt sich aus Blizzards Post nicht bestätigen. Wer sichergehen will, hält sich an die Einträge im Blizzard-Post und prüft Änderungen im Spiel.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Hotfix 11. Dezember in Stichpunkten",
+        "punkte": [
+          "Alchemie: 30-Min-Stat-Elixiere halten jetzt 1 Stunde",
+          "Flask of the Titans: 20 Gromsblood und 6 Stonescale Oil (vorher 30 und 10)",
+          "Anara Chillwind: Singularity und Starfall -35 % Schaden, resistierbar",
+          "Lower-Rank-Absorbs (Mage, Priest) und Drain Life verstärkt",
+          "Supply Crate: Dark Rune und Death Lotus neu im Pool",
+          "Build-Nummer: im Blizzard-Post nicht genannt"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+            "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klassen & Balance",
+      "artikel": [
+        {
+          "titel": "Tier-Listen gehen auseinander: Hunter vorn, der Rest streitet",
+          "unterzeile": "Fan-Seiten ranken die Raid-Specs unterschiedlich – Hyjal-Daten sind dünn",
+          "text": "Wer sich vor dem ersten Reset Rat in Tier-Listen holt, bekommt kein einheitliches Bild. Conquest Capped schreibt, die ersten Hyjal-Summit-Logs deckten nur zwei Tage und 2 von 13 Bossen ab, meist in Pre-Raid-Gear. Die Seite hob Enhancement Shaman auf S, stufte Survival Hunter auf A und Beast Mastery Hunter auf B zurück.\n\nBoosting Market sieht dagegen Subtlety Rogue und Survival Hunter als S-Tier im Raid, Timesaver nennt Survival Hunter, Subtlety Rogue und Restoration Shaman und will nach der ersten Kill-Woche neu ranken. Das sind Fan-Meinungen und Simulationen, keine Blizzard-Angaben. Einigkeit herrscht nur grob: Hunter-Specs und Enhancement Shaman tauchen fast überall weit oben auf.",
+          "quellen": [
+            {
+              "name": "Conquest Capped: WoW Forever DPS Tier List (Fan-Seite)",
+              "url": "https://conquestcapped.com/guides/wow-forever/dps-tier-list/"
+            },
+            {
+              "name": "Boosting Market: WoW Forever DPS Tier List (Fan-Seite)",
+              "url": "https://boostingmarket.com/blogs/wow-forever-dps-tier-list/"
+            },
+            {
+              "name": "Timesaver: WoW Forever Raid Tier List (Fan-Seite)",
+              "url": "https://timesaver.gg/guides/wow-forever/tier-list/raid"
+            }
+          ]
+        },
+        {
+          "titel": "Absorbs und Drain Life: Niedrige Ränge stärker",
+          "unterzeile": "Hotfix hilft beim Leveln, nicht auf Stufe 60",
+          "text": "Blizzard hebt die unteren Ränge mehrerer Schadensabsorbierer an. Als Absicht nennen die Notes, sie besser an die aktuelle Spieler-Gesundheit anzupassen und das Leveln zu erleichtern, ohne die Spielerstärke auf Stufe 60 zu erhöhen. Mage: Ice Barrier Rang 1–2 +20 %, Rang 3 +10 %; Mana Shield Rang 1–4 +20 %, Rang 5 +8 %; Fire und Frost Ward Rang 1–3 +30 %, Rang 4 +15 %. Priest: Power Word: Shield Rang 1–6 +30 %, Rang 7 +20 %, Rang 8 +15 %, Rang 9 +7 %. Warlock: Drain Life Rang 1–4 +20 %, Rang 5 +9 %. Die jeweils höchsten Ränge bleiben unverändert.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Hunter-Traps: Fixes für Explosive und Frost Trap",
+          "unterzeile": "Teil des Hotfix-Eintrags vom 10. Dezember",
+          "text": "Im Klassenblock des 10. Dezember stehen Fixes für Explosive Trap und Frost Trap des Hunters. Genauere Zahlen nennt der Sammelpost in dem Eintrag nicht. Hunter bleiben damit eine der Klassen mit den meisten Änderungen im aktuellen Hotfix-Verlauf: Am 4. Dezember senkte Blizzard unter anderem Arcane Shot, Hunter's Mark, Trueshot Aura, Lone Wolf, Volley und Summon Hawk, am 8. Dezember folgten Pet-Anpassungen.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Rückblick: Frühe Talente entfernt, Klassen am 7. Dezember getrimmt",
+          "unterzeile": "Unbeabsichtigte Talente wurden erstattet",
+          "text": "Am 7. Dezember entfernte Blizzard unbeabsichtigt frühe Talente und erstattete die Punkte. Außerdem gab es breite Anpassungen für Druid, Paladin, Priest, Rogue und Shaman. Am gleichen Tag wurde festgelegt, dass Bind-on-Pickup-Belohnungen nur noch Spieler erhalten, die beim Kill anwesend sind.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Dungeons & Raids",
+      "artikel": [
+        {
+          "titel": "Anara Chillwind: Positionsspiel statt Gear-Check",
+          "unterzeile": "Guides beschreiben die Boss-Wand von Hyjal Summit",
+          "text": "Laut Warcraft-Tavern-Guide steht Anara Chillwind im Flügel „Southern Peaks“ von Hyjal Summit und hat keine Adds. Gebraucht werden zwei Tanks zum Tauschen, fünf Heiler und starke Dispels. Die Kampfphasen wechseln zwischen Lunar (Arcane-Schaden) und Umbral (Shadow-Schaden); ein Priest oder Paladin kann Shadow Resistance für den Raid liefern.\n\nWichtige Fähigkeiten: Lunar und Umbral Fire sind Debuffs auf dem Tank, die beim Auslaufen oder Dispel jeden im Umkreis von 20 Yards treffen – der Tank läuft vorher weg. Lunar Mark trifft 6, Umbral Mark 3 Spieler; beim Dispel entstehen Collapsing Star (Slow) beziehungsweise Umbral Collapse (Pull), deshalb am besten am Raumrand dispellen. Starfall ist ein schwerer Arcane-AoE, davor Raid hochheilen.\n\nZum Phasenende teleportiert sich Anara in die Mitte. Lunar Cascade wirft drei Mal zurück, Singularity zieht alle heran und ist bei Kontakt tödlich; Sichtlinie lässt sich laut Guide unter der Rampe hinter ihr brechen. Beachte: Der Hotfix vom 11. Dezember hat einige Werte dieses Kampfs verändert.",
+          "quellen": [
+            {
+              "name": "Warcraft Tavern: Anara Chillwind Boss Guide",
+              "url": "https://www.warcrafttavern.com/forever/guides/anara-chillwind/"
+            },
+            {
+              "name": "Conquest Capped: Anara Chillwind Guide",
+              "url": "https://conquestcapped.com/guides/wow-forever/anara-chillwind/"
+            },
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Barrow Deeps: Laut Trackern noch ohne Komplett-Clear",
+          "unterzeile": "Die letzten drei Bosse bleiben hinter der Tür",
+          "text": "Community-Tracker führen Barrow Deeps zuletzt als offen, ein vollständiger Clear war dort nicht verzeichnet. Hintergrund: Die ersten Bosse liefern Bruchstücke des Brooch of the Wardens, nur mit genug Ruf bei The Watchers lässt sich das Schmuckstück schmieden. Guides widersprechen sich, welche Bosse genau gesperrt sind; nach Method sind Chillhowl, Elder Tangleclaw, Amethrax, Khalith the Dreadspinner und Well of Sorrow die ruferzeugenden Bosse mit je 770 Ruf pro Kill. Ein Guide rät für Woche 1 zu einem 5/8-Ziel. Die Stände sind inoffiziell und ändern sich schnell.",
+          "quellen": [
+            {
+              "name": "WoW Forever Raid Progress (Fan-Tracker)",
+              "url": "https://wowforeverprogress.com/en"
+            },
+            {
+              "name": "WoW Forever Guides: Barrow Deeps",
+              "url": "https://wowforever.be/guides/raids/barrow-deeps/"
+            },
+            {
+              "name": "Method: The Watchers Reputation Guide",
+              "url": "https://www.method.gg/wow-forever/the-watchers-reputation-guide-and-all-reputation-rewards-in-wow-forever"
+            }
+          ]
+        },
+        {
+          "titel": "Dungeon-Fixes der Woche: Ghoul Plague, Blackrock Spire, Loot-Regel",
+          "unterzeile": "Kleinere Änderungen aus den Hotfix-Notes",
+          "text": "Am 10. Dezember wurde in den Ruins of Lordaeron Ghoul Plague abgeschwächt, in Blackrock Spire gab es Änderungen an Elite-Klassifizierungen. Am 7. Dezember folgte die Regel, dass BoP-Beute aus Dungeons nur an Spieler geht, die beim Kill dabei waren. Am 9. Dezember korrigierte Blizzard in Stratholme die Bosse Ezra Grimm und Dathrohan.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Quests, Leveln & Gebiete",
+      "artikel": [
+        {
+          "titel": "Neun neue Dungeons im Leveln: Wo sie in die Route passen",
+          "unterzeile": "Fan-Guides nennen Richtwerte, die Sources uneinig sind",
+          "text": "Zockify zählt in Forever 29 Dungeons, davon neun neue. Leveling-Guides ordnen sie ungefähr so in die Route: Drowned City bei Stufe 35–40 vor Stranglethorn, Krol'dok Stronghold im Riverglades-Gebiet bei 40–45, Blackmaw Hold bei 55–60 und Shaper's Terrace in Un'Goro bei 58–60.\n\nRiverglades gilt als wichtigste Zone für Stufe 35 bis 45 mit grob 150 bis 200 neuen Quests – Quellen nennen unterschiedliche Zahlen. Für 55–60 kombinieren Guides Plaguelands, Winterspring, Burning Steppes und Silithus mit Mount Hyjal als Endgame-Option. Level-Spannen sind Schätzungen dritter Seiten und keine Blizzard-Angaben.",
+          "quellen": [
+            {
+              "name": "Zockify: WoW Forever Dungeons",
+              "url": "https://www.zockify.com/forever/dungeons/"
+            },
+            {
+              "name": "GamingRoute: WoW Forever Leveling Guide (Fan-Seite)",
+              "url": "https://gamingroute.com/wow-forever-leveling-guide/"
+            },
+            {
+              "name": "Kakao.gg: WoW: Forever leveling guide",
+              "url": "https://www.kakao.gg/en/games/wow/wow-forever-leveling-guide-where-to-quest-and-run-all-nine-new-dungeons-from-1"
+            }
+          ]
+        },
+        {
+          "titel": "Winterspring: Watchers-Questgeberin und Portal",
+          "unterzeile": "Die Raid-Tür von Barrow Deeps liegt in der Eiszone",
+          "text": "Laut Method schaltet das Gespräch mit Nelanna Keeneye, der Quartiermeisterin der Watchers, die Fraktion frei. Sie steht in Winterspring westlich von Everlook am Lake Kel'Theril und ist für Horde und Allianz nutzbar. Blizzard entfernte im Hotfix vom 11. Dezember zwei Gegner, die direkt vor dem Barrow-Deeps-Portal in Winterspring spawnten.",
+          "quellen": [
+            {
+              "name": "Method: The Watchers Reputation Guide",
+              "url": "https://www.method.gg/wow-forever/the-watchers-reputation-guide-and-all-reputation-rewards-in-wow-forever"
+            },
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Level-60-Klassenquests: Wowhead zeigt, was neu ist",
+          "unterzeile": "Datenbank mit „Changes“-Spalte",
+          "text": "Wowheads Forever-Datenbank listet die Klassenquests ab Stufe 60. Eine Spalte „Changes“ markiert, welche Quests neu, aktualisiert oder unverändert sind. Das hilft Spielern, die bestehende Classic-Erinnerungen mit Forever-Anpassungen abgleichen wollen. Details zu den einzelnen Quests stehen in der Datenbank selbst.",
+          "quellen": [
+            {
+              "name": "Wowhead: Forever Class Quests (Level 60)",
+              "url": "https://www.wowhead.com/forever/quests/classes/min-req-level:60"
+            }
+          ]
+        },
+        {
+          "titel": "Onyxia-Attunement: Ab welchem Level es losgeht",
+          "unterzeile": "Allianz ab 48, Horde ab 55",
+          "text": "Die Allianz-Kette beginnt laut Method mit Dragonkin Menace ab Stufe 48; alles ab A Crumpled Up Note verlangt Stufe 50. Die Horde startet mit Warlord's Command ab Stufe 55. Die Blackrock-Spire-Runs und Drachenkämpfe sind realistisch ab 60. Nach Method dauert die Kette etwa 6–10 Stunden (Allianz) beziehungsweise 8–12 Stunden (Horde).",
+          "quellen": [
+            {
+              "name": "Method: Onyxia's Lair Attunement",
+              "url": "https://www.method.gg/wow-forever/onyxias-lair-attunement-in-wow-forever-how-to-get-the-drakefire-amulet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Berufe, Gold & Auktionshaus",
+      "artikel": [
+        {
+          "titel": "Flask-Rezepte: Ein Drittel weniger Kräuter",
+          "unterzeile": "Rechenbeispiele zum Hotfix",
+          "text": "Flask of the Titans kostet nach dem Hotfix 20 statt 30 Gromsblood, das sind ein Drittel weniger, und 6 statt 10 Stonescale Oil, also 40 % weniger. Vor dem Hotfix lag der Preis der Flask laut Timesaver am 9. Dezember bei rund 43,30 Gold (US) und 40,67 Gold (EU), nach 33,15 und 35,56 Gold am 7. Dezember. Wie der Markt auf die neuen Rezepte reagiert, ist noch offen; belegte Preise nach dem Hotfix liegen nicht vor.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            },
+            {
+              "name": "Timesaver: WoW Forever Raid Consumables (Dec 9 Prices)",
+              "url": "https://timesaver.gg/blog/wow-forever-raid-stockpile"
+            }
+          ]
+        },
+        {
+          "titel": "Supply Crate neu gemischt: Death Lotus, Dark Rune",
+          "unterzeile": "Neues Materialprofil aus Endgame-Dungeons",
+          "text": "Der Hotfix gewichtet die Damaged Undermine Supply Crate auf gefragte Raid-Kräuter und gibt mit deutlich höherer Chance ein seltenes Bonus-Material. Neu im Pool sind Dark Rune und Death Lotus. Aus dem Pool gestrichen wurden Raw Winter Squid, Stonescale Eel, Devilsaur Leather und Huge Emerald. Wer die Kisten bislang wegen dieser Items farmte, sollte seine Rechnung neu machen.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Flask-Verkäufe verdoppelt, Raid-Material plus 43 %",
+          "unterzeile": "Fan-Auswertung zum Vor-Raid-Markt",
+          "text": "Die Seite WoWAuctions meldet, dass sich vor dem Raid-Start die Flask-Käufe verdoppelt haben und Raid-Verbrauchsmaterial um 43 % zulegte; Flask of Supreme Power kostete Ende November rund 22 Gold bei etwa 3.300 Verkäufen am Tag. Dieselbe Quelle behauptet, Blizzard habe am Abend des 7. Dezember den Händlerpreis von sechs neuen Endgame-Dungeon-Materialien von 2,50 Gold auf 50 Silber gesenkt, ohne dass es in den Hotfix-Notes stand. Das stützt sich auf nur eine Fan-Quelle.",
+          "quellen": [
+            {
+              "name": "WoWAuctions: WoW Forever Economy Before the Raids (Fan-Seite)",
+              "url": "https://www.wowauctions.net/blog/wow-forever-economy-month-one"
+            }
+          ]
+        },
+        {
+          "titel": "Rückblick: Craftsman's Writs und neue Quest-Ketten",
+          "unterzeile": "Hotfix vom 8. Dezember",
+          "text": "Am 8. Dezember wurden die Craftsman's Writs zu einmaligen Quests mit höherem Ruf und höherer Gold-Belohnung. Zwei neue Berufs-Questketten kamen hinzu, mehrere Rezepte wurden wiederhergestellt oder repariert. Die Änderung betrifft vor allem Crafter, die Ruf bei den Fraktionen sammeln.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Community: Rekorde, Gilden, Streamer, Server",
+      "artikel": [
+        {
+          "titel": "Twitch-Peak knapp unter dem Classic-Rekord",
+          "unterzeile": "Forever kam auf gut 1,12 Millionen Zuschauer",
+          "text": "Der Forever-Start erreichte laut Streams Charts 1.119.734 Zuschauer-Spitze auf Twitch, die zweithöchste Zahl der Spielgeschichte und die höchste seit 2019. Der Rekord von WoW Classic liegt bei 1.132.957. Am ersten Tag wurden 2,72 Millionen Stunden geschaut, in zwei Tagen 14,47 Millionen. Zuschauer sind allerdings keine Spieler.",
+          "quellen": [
+            {
+              "name": "Streams Charts: WoW Forever launch viewership",
+              "url": "https://streamscharts.com/news/world-warcraft-forever-launch-viewership"
+            },
+            {
+              "name": "Timesaver: WoW Forever Player Count",
+              "url": "https://timesaver.gg/blog/wow-forever-player-count"
+            }
+          ]
+        },
+        {
+          "titel": "Blizzard nennt Rekorde, aber keine Spielerzahl",
+          "unterzeile": "Meiste gleichzeitige Spieler, meiste Rückkehrer",
+          "text": "Blizzard meldete laut Timesaver zwei Rekorde: die meisten gleichzeitig eingeloggten Spieler bei einem WoW-Start und die meisten Rückkehrer der Spielgeschichte. Konkrete Zahlen nannte das Unternehmen nicht. Ein Reddit-Post sprach von „über 2 Millionen“, das ordnet Timesaver als nicht belegte Hochrechnung ein.",
+          "quellen": [
+            {
+              "name": "Timesaver: WoW Forever Player Count",
+              "url": "https://timesaver.gg/blog/wow-forever-player-count"
+            }
+          ]
+        },
+        {
+          "titel": "Wo man das Gilden-Rennen live verfolgt",
+          "unterzeile": "Warcraft Logs und Fan-Tracker",
+          "text": "Das Rennen um Hyjal Summit und Barrow Deeps lässt sich auf Warcraft Logs Forever verfolgen, dazu gibt es Fan-Tracker wie wowforeverprogress.com. Laut Trackern räumte Vexillum Hyjal Summit als Erste, die Onyxia-Erstkills schreibt Master of Warcraft der EU-Horde-Gilde Hanterbart zu. Die Angaben zu Zeiten weichen zwischen Quellen ab, offiziell bestätigte Weltrekorde gibt es nicht.",
+          "quellen": [
+            {
+              "name": "Warcraft Logs Forever: Race to World First (Hyjal Summit)",
+              "url": "https://forever.warcraftlogs.com/zone/race/3002/guild/834815"
+            },
+            {
+              "name": "WoW Forever Raid Progress (Fan-Tracker)",
+              "url": "https://wowforeverprogress.com/en"
+            },
+            {
+              "name": "Master of Warcraft: Vexillum clears Hyjal as Onyxia falls (Fan-Seite)",
+              "url": "https://www.masterofwarcraft.net/2026/12/wow-forever-world-first-vexillum-hyjal-onyxia.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Hyjal Summit: Vexillum laut Trackern zuerst fertig",
+          "Onyxia: laut Master of Warcraft Erstkill durch Hanterbart nach rund neun bis zehn Minuten",
+          "Barrow Deeps: laut Trackern noch ohne Komplett-Clear",
+          "Twitch-Peak beim Launch: 1.119.734"
+        ],
+        "quellen": [
+          {
+            "name": "WoW Forever Raid Progress (Fan-Tracker)",
+            "url": "https://wowforeverprogress.com/en"
+          },
+          {
+            "name": "Master of Warcraft: Vexillum clears Hyjal as Onyxia falls (Fan-Seite)",
+            "url": "https://www.masterofwarcraft.net/2026/12/wow-forever-world-first-vexillum-hyjal-onyxia.html"
+          },
+          {
+            "name": "Streams Charts: WoW Forever launch viewership",
+            "url": "https://streamscharts.com/news/world-warcraft-forever-launch-viewership"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Guides & Tipps",
+      "artikel": [
+        {
+          "titel": "Onyxia-Attunement Schritt für Schritt",
+          "unterzeile": "Die Kette für Allianz und Horde im Überblick",
+          "text": "Die Allianz-Kette startet bei Helendis Riverhorn in Morgan's Vigil mit Dragonkin Menace, führt über „The True Masters“, Blackrock Depths mit Marshal Windsor und Jail Break, die Great Masquerade mit Lady Prestor, Haleh in Winterspring und endet mit Drakkisath in Upper Blackrock Spire.\n\nHorde beginnt mit Blood and Thunder, einer neuen Forever-Vorquest zu Warlord Goretooth, danach Lower Blackrock Spire, Rend Blackhand, Rexxar, 20 Black Dragonspawn Eyes, Emberstrife in Dustwallow Marsh und The Test of Skulls gegen Scryer, Somnus, Chronalis und Axtroz. Auch hier steht am Ende Drakkisath.\n\nDas Amulett muss laut wow.gg und Method im Rucksack liegen, nicht in der Bank. Tipp: Wer die Blackrock-Depths-Teile gruppiert macht, spart Zeit.",
+          "quellen": [
+            {
+              "name": "Method: Onyxia's Lair Attunement",
+              "url": "https://www.method.gg/wow-forever/onyxias-lair-attunement-in-wow-forever-how-to-get-the-drakefire-amulet"
+            },
+            {
+              "name": "wow.gg: Onyxia's Lair Attunement (Alliance)",
+              "url": "https://wow.gg/guides/onyxias-lair-attunement-alliance"
+            }
+          ]
+        },
+        {
+          "titel": "Level-60-Checkliste von mein-mmo",
+          "unterzeile": "Vor dem ersten Raid aufräumen",
+          "text": "mein-mmo nennt acht Punkte: übersprungene Klassenfähigkeiten beim Trainer lernen, Talente prüfen, Dual Specialization für 50 Gold (ab Stufe 40) kaufen, auf Leveling ausgerichtete Legacy-Punkte zurücksetzen, Addons austauschen, Raid-Frames für bis zu 40 Spieler einrichten, Berufe auf 300 bringen und Makros anlegen. Dazu gehört Aufräumen von Inventar, Questlog und Bank.",
+          "quellen": [
+            {
+              "name": "mein-mmo: WoW Forever – Level 60 reached? These ToDos",
+              "url": "https://mein-mmo.de/en/wow-forever-level-60-reached-these-todos-you-need-to-complete-now,1598170/"
+            }
+          ]
+        },
+        {
+          "titel": "Legacy-Punkte: Builds für Leveln, Raid und PvP",
+          "unterzeile": "16 Punkte pro Charakter laut Method",
+          "text": "Nach Method gilt aktuell ein Limit von 16 Legacy-Punkten pro Charakter; der Reset kostet in der Beta 10 Gold, die endgültige Gebühr ist unbestätigt. Empfohlene Starts: Thrill of Adventure mit 5 Punkten fürs Leveln. Raid-Build: Reinforce, Diplomat, The Quick and the Dead, Reagent Economy und Gourmand. Diplomat erhöht Ruf-Gewinne um bis zu 10 %. Der Guide betont, dass es keinen einen besten Build gibt.",
+          "quellen": [
+            {
+              "name": "Method: Best Legacy Talent Builds",
+              "url": "https://www.method.gg/wow-forever/the-best-way-to-spend-your-legacy-points-in-wow-forever-best-legacy-talent-builds"
+            }
+          ]
+        },
+        {
+          "titel": "Watchers-Ruf: Schwellen, Ringe und Mount",
+          "unterzeile": "Method nennt die Stufen und Belohnungen",
+          "text": "Ruf-Schwellen laut Method: Friendly 3.000, Honored 9.000, Revered 21.000, Exalted 42.000 kumuliert. Trash gibt nur bis Friendly Ruf, der Unsullied Owl Statuette bringt 1.500. Die Quest A Ring of Gems schaltet ab Friendly einen Signet frei (Ferocity, Vigilance, Brilliance, Resolve), der mit steigendem Ruf zum Warden's Signet wächst. Exalted-Belohnung ist das Reittier Gray Warden Saber.",
+          "quellen": [
+            {
+              "name": "Method: The Watchers Reputation Guide",
+              "url": "https://www.method.gg/wow-forever/the-watchers-reputation-guide-and-all-reputation-rewards-in-wow-forever"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+      "artikel": [
+        {
+          "titel": "Podcast Episode 10: Design Philosophy – danach Pause bis Januar",
+          "unterzeile": "Greenfield, Mills und Zierhut im Gespräch",
+          "text": "Blizzard hat die zehnte Episode des WoW: Forever Podcasts veröffentlicht. Host Countdown To Classic spricht mit Senior Game Designer Josh Greenfield, Lead Software Engineer Nora Mills und Principal Game Designer Kris Zierhut über die Design-Philosophie. Die nächste Folge erscheint laut Blizzard im Januar. Warcraft Tavern nennt es die letzte Podcast-Folge des Jahres, aufgenommen einen Tag nach dem Raid-Start.",
+          "quellen": [
+            {
+              "name": "Blizzard: Watch the WoW: Forever Podcast – Design Philosophy and More",
+              "url": "https://worldofwarcraft.blizzard.com/news/24315649/watch-the-wow-forever-podcast-design-philosophy-and-more"
+            },
+            {
+              "name": "Warcraft Tavern: Episode 10 of the WoW Forever Podcast",
+              "url": "https://www.warcrafttavern.com/forever/news/episode-10-of-the-wow-forever-podcast-discusses-design-philosophy"
+            }
+          ]
+        },
+        {
+          "titel": "Greenfield äußert sich zur Raid-Schwierigkeit",
+          "unterzeile": "Wowhead meldet eine Reaktion – Inhalt war nicht abrufbar",
+          "text": "Wowhead berichtet unter der Überschrift „Josh ‚Aggrend‘ Greenfield Responds to WoW: Forever's Raid Difficulty“, dass der Designer auf die Kritik an der Schwierigkeit reagiert hat. Der Artikeltext war beim Abruf nicht lesbar, deshalb geben wir keine Zitate wieder. Eine Reaktion ist bereits sichtbar: Der Hotfix vom 10. und 11. Dezember hat Barrow Deeps und Hyjal Summit sowie Anara abgeschwächt.",
+          "quellen": [
+            {
+              "name": "Wowhead: Josh „Aggrend“ Greenfield Responds to WoW: Forever's Raid Difficulty",
+              "url": "https://www.wowhead.com/forever/news/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty-384181"
+            },
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Kurzgeschichte „The Road to Eternity“ am Mount Hyjal",
+          "unterzeile": "Blackthorne will der Wild King werden",
+          "text": "Blizzard hat die Forever-Kurzgeschichte „The Road to Eternity“ veröffentlicht. Sie spielt am Mount Hyjal und folgt Blackthorne, der Anhänger sammelt und danach strebt, der Wild King zu werden; sie wirft die Frage nach den Kosten der Macht auf. Es gibt eine Lesung sowie ein PDF zum Download.",
+          "quellen": [
+            {
+              "name": "Blizzard: WoW Weekly – Raids Are Now Live, Forever Podcast",
+              "url": "https://worldofwarcraft.blizzard.com/news/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly"
+            }
+          ]
+        },
+        {
+          "titel": "Entwicklerabsichten in den Hotfix-Notes",
+          "unterzeile": "Blizzard begründet Änderungen offen",
+          "text": "Im Hotfix-Post nennt Blizzard Gründe: Absorbs und Drain Life sollen an die Spieler-Gesundheit angepasst werden und das Leveln erleichtern, ohne Stufe 60 zu verstärken. Die Consumable-Änderungen sollen Raid-Kosten und Mid-Raid-Auffrischungen senken. Solche Hinweise helfen einzuschätzen, was langfristig bleibt.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Termine & Events",
+      "artikel": [
+        {
+          "titel": "Darkmoon Faire: Ende am Wochenende, nächste Termine",
+          "unterzeile": "Mulgore bis 13./14. Dezember, danach Elwynn im Januar",
+          "text": "Der Darkmoon Faire in Mulgore läuft eine Woche ab 7. Dezember; Fan-Seiten nennen den Schluss am 14. Dezember um 4 Uhr Realm-Zeit, andere den 13. als letzten Tag. Nach einer Fan-Übersicht folgt der Faire vom 4. bis 10. Januar 2027 in Elwynn Forest und vom 8. bis 14. Februar in Mulgore. Genaue Zeiten im In-Game-Kalender prüfen.",
+          "quellen": [
+            {
+              "name": "WoW Forever Classes: Darkmoon Faire Schedule (Fan-Seite)",
+              "url": "https://wowforeverclasses.com/articles/darkmoon-faire-schedule-wow-forever"
+            }
+          ]
+        },
+        {
+          "titel": "Winter Veil ab 15. Dezember: Was belegt ist, was Datamining ist",
+          "unterzeile": "Greench-Boss, Quests und noch unbestätigte Belohnungen",
+          "text": "Das Feast of Winter Veil läuft vom 15. Dezember 2026 bis 2. Januar 2027. Laut Berichten gehören Quests bei Greatfather Winter, Smokywood-Pastures-Geschenke und ein Greench-Weltboss dazu. Mehrere Belohnungen – etwa ein Mount und Pets – stammen aus Datamining von Testrealms und sind unbestätigt. Auch zum Start der Pets gehen die Quellen auseinander.",
+          "quellen": [
+            {
+              "name": "Conquest Capped: Feast of Winter Veil (Fan-Seite)",
+              "url": "https://conquestcapped.com/guides/wow-forever/feast-of-winter-veil/"
+            },
+            {
+              "name": "Gfinity: Feast of Winter Veil in WoW: Forever",
+              "url": "https://www.gfinityesports.com/article/world-of-warcraft-forever-feast-of-winter-veil-dates-quests-rewards"
+            }
+          ]
+        },
+        {
+          "titel": "Hardcore: Winter, aber kein Datum",
+          "unterzeile": "Stand 12. Dezember",
+          "text": "Blizzard hat laut Fan-Seiten bisher kein Datum für den Hardcore-Ruleset genannt. Die Roadmap verortet ihn im Winter 2026/27 nach dem Raid-Start. Er soll als fünfter Ruleset neben Normal, PvP, Roleplay und Roleplay PvP laufen. Regeln zum Tod und zu Self-Found sind offen.",
+          "quellen": [
+            {
+              "name": "Conquest Capped: WoW Forever Hardcore (Fan-Seite)",
+              "url": "https://conquestcapped.com/guides/wow-forever/hardcore/"
+            }
+          ]
+        },
+        {
+          "titel": "2027: Frühjahr und Sommer laut Roadmap",
+          "unterzeile": "Zwei neue Raids im Frühjahr, Revamp im Sommer",
+          "text": "Die BlizzCon-Roadmap sieht laut GameRant für das Frühjahr 2027 einen 10er- und einen 20er-Raid, zwei Dungeons, ein neues Gebiet mit Quests, eine legendäre Questreihe und ein PvP-Refresh vor, im Sommer einen überarbeiteten ikonischen Raid und einen weiteren Raid. Exakte Daten gibt es nicht; ein „März“-Start ist unbestätigt.",
+          "quellen": [
+            {
+              "name": "GameRant: WoW Forever Roadmap",
+              "url": "https://gamerant.com/wow-forever-roadmap-future-updates-release-date/"
+            },
+            {
+              "name": "Zockify: WoW Forever Roadmap",
+              "url": "https://www.zockify.com/forever/roadmap/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Rezeptmengen vor dem Einkauf prüfen",
+    "text": "Viele Alchemie-Rezepte haben sich geändert. Schau vor dem Kräuter-Einkauf ins Rezept-Tooltip, bevor du Mengen aus alten Guides übernimmst. Und weil Elixiere jetzt länger halten, lohnt sich ein Blick in den Buff-Timer vor dem Pull."
+  }
+}
