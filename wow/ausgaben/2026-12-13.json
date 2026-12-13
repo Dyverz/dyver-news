@@ -1,0 +1,554 @@
+{
+ "gruss": "Guten Morgen, Forever-Spieler! Heute vor dem großen Loot-Update: Was ihr an diesem Wochenende wissen solltet.",
+ "aufmacher": {
+  "rubrik": "Raids & Loot",
+  "titel": "Montag kommt das Loot-Update: Raid-Drops bitte behalten",
+  "unterzeile": "Blizzard überarbeitet laut Kaivax die Mehrheit der Drops – Barrow Deeps bleibt bei 5 von 8 Bossen",
+  "text": "Blizzard-Community-Manager Kaivax hat laut Timesaver und wowforeverraid.com angekündigt, dass ein Großteil der Raid-Drops in Barrow Deeps, Hyjal Summit und Onyxia's Lair überarbeitet wird. Frühe Bosse sollen nützlichere Items droppen, spätere bekommen leichte Item-Level-Anhebungen. Die Arbeiten sollen am 14. Dezember fertig sein; bis dahin sollen Spieler Drops nicht verkaufen oder entzaubern.\n\nParallel läuft der Raid-Alltag weiter: Barrow Deeps hat laut aotc.gg keinen kompletten Clear, die letzten drei Bosse hängen am Brooch of the Wardens und Watchers-Ruf. Neue Hotfixes gab es seit der Liste vom 11. Dezember nicht. Dienstag startet das Feast of Winter Veil.",
+  "quellen": [
+   {
+    "name": "Timesaver: Barrow Deeps – Dec 10 Nerfs, 3 Locked Bosses, Loot Buff Dec 14",
+    "url": "https://timesaver.gg/blog/wow-forever-barrow-deeps-raid-guide"
+   },
+   {
+    "name": "wowforeverraid.com: Raid Nerfs",
+    "url": "https://wowforeverraid.com/raid-nerfs"
+   },
+   {
+    "name": "aotc.gg: Barrow Deeps",
+    "url": "https://www.aotc.gg/forever/raids/barrow-deeps"
+   },
+   {
+    "name": "Wowhead: Feast of Winter Veil (15. Dezember 2026 – 2. Januar 2027)",
+    "url": "https://www.wowhead.com/guide/world-events/holidays/feast-of-winter-veil"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Hotfix-Liste bleibt bei 11. Dezember – Blizzard kündigt für Montag Loot-Überarbeitung an",
+     "unterzeile": "Keine neue Hotfix-Runde am Wochenende, aber ein großer Eingriff steht bevor",
+     "text": "Blizzards Sammelpost „WoW: Forever Hotfixes – December 11, 2026“ ist weiterhin der neueste offizielle Eintrag; Blizzard hält die Liste laufend aktuell, ein Eintrag für den 12. oder 13. Dezember ist dort nicht verzeichnet. Auch die Tracker-Seite wowforeverraid.com führt für den 13. Dezember keine neuen Boss-Änderungen.\n\nAngekündigt ist dagegen eine Überarbeitung der Raid-Drops: Community-Managerin bzw. -Manager Kaivax schrieb laut Timesaver, die Arbeit solle am 14. Dezember abgeschlossen sein und „a majority of drops from the raids will be affected“. Frühe Encounter bekommen nützlichere Items, spätere „modest increases to item-levels“. Blizzard rät, Raid-Drops bis dahin zu behalten. Die Quellen hierzu sind Drittseiten, die den Blizzard-Forenpost zitieren.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+      },
+      {
+       "name": "wowforeverraid.com: Raid Nerfs",
+       "url": "https://wowforeverraid.com/raid-nerfs"
+      },
+      {
+       "name": "Timesaver: Barrow Deeps – Dec 10 Nerfs, 3 Locked Bosses, Loot Buff Dec 14",
+       "url": "https://timesaver.gg/blog/wow-forever-barrow-deeps-raid-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Anara Chillwind zum zweiten Mal abgeschwächt",
+     "unterzeile": "Singularity und Starfall jetzt resistbar",
+     "text": "Laut den Hotfix-Notes vom 11. Dezember sinkt der Schaden von Anara Chillwinds Singularity und Starfall um 35 %; beide Fähigkeiten sind nun resistbar. Starfalls Start-Cooldown steigt um 2 Sekunden. Lunar Mark trifft 5 statt 6 Ziele, kommt 7 Sekunden seltener und macht 4 % weniger Schaden, Lunar Fire kommt 2 Sekunden früher, Lunar Venting macht 35 % weniger Schaden. Schon am 10. Dezember hatte Anara 20 % Leben verloren.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+      },
+      {
+       "name": "wowforeverraid.com: Raid Nerfs",
+       "url": "https://wowforeverraid.com/raid-nerfs"
+      }
+     ]
+    },
+    {
+     "titel": "Absorbs und Drain Life: Niedrige Ränge legen zu",
+     "unterzeile": "Ice Barrier, Mana Shield, Wards und Power Word: Shield im Plus",
+     "text": "Der Hotfix vom 11. Dezember hebt die Absorb-Werte an: Ice Barrier Ränge 1–2 +20 %, Rang 3 +10 %; Mana Shield Ränge 1–4 +20 %, Rang 5 +8 %; Fire Ward und Frost Ward Ränge 1–3 +30 %, Rang 4 +15 %; Power Word: Shield Ränge 1–6 +30 %, Rang 7 +20 %, Rang 8 +15 %, Rang 9 +7 %. Drain Life Ränge 1–4 +20 %, Rang 5 +9 %.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Auch Handwerk betroffen: Supply Crate und Alchemie",
+     "unterzeile": "Weniger Kräuter pro Flask, längere Elixiere",
+     "text": "Die 30-Minuten-Stat-Elixiere halten jetzt 1 Stunde, Winterfall und Distilled Firewater 30 statt 20 Minuten. Die Damaged Undermine Supply Crate gibt höhere Mengen und eine höhere Chance auf Rare-Bonus, liefert neu Dark Rune und Death Lotus und verliert vier Items.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+      },
+      {
+       "name": "EndgameTools: WoW Forever Hotfixes of December 11",
+       "url": "https://endgametools.com/en/wow-forever/news/wow-forever-hotfixes-december-11"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Stand der Dinge",
+    "punkte": [
+     "Neueste offizielle Hotfix-Liste: 11. Dezember 2026",
+     "Build-Nummer: in den Notes nicht genannt",
+     "Angekündigt: Raid-Loot-Update, laut Kaivax bis 14. Dezember",
+     "Rat von Blizzard: Raid-Drops bis dahin nicht verkaufen oder entzaubern"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+     },
+     {
+      "name": "Timesaver: Barrow Deeps – Dec 10 Nerfs, 3 Locked Bosses, Loot Buff Dec 14",
+      "url": "https://timesaver.gg/blog/wow-forever-barrow-deeps-raid-guide"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Heiler-Ranglisten widersprechen sich",
+     "unterzeile": "Holy Paladin zwischen C und S, Shaman zwischen A und S",
+     "text": "Wer wissen will, welcher Heiler im Raid vorn liegt, bekommt je nach Seite andere Antworten. Wowhead (Stand 10. Dezember, Patch 1.60.1) sieht Holy Priest und Restoration Druid in S, Restoration Shaman in A, Discipline Priest in B und Holy Paladin in C. Timesaver dagegen hält Restoration Shaman für den einzigen S-Heiler, Holy Priest und Druid für A und den Paladin wegen schwacher Raid-Heilung für C – stark bleibt er beim Tank-Heilen.\n\nÄltere Listen urteilen anders: AllThings.how sieht Priest und Paladin in S und Shaman in A, The Forever Guides setzt alle vier Heiler in A. Es sind Redaktionsmeinungen, kein offizielles Ranking; Blizzard hat keine Tier-Liste veröffentlicht.",
+     "quellen": [
+      {
+       "name": "Wowhead: Healer Tier List WoW Forever",
+       "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/healer-pve-rankings"
+      },
+      {
+       "name": "Timesaver: WoW Forever Healer Tier List",
+       "url": "https://timesaver.gg/guides/wow-forever/tier-list/healers"
+      },
+      {
+       "name": "AllThings.how: WoW Forever Class Tier List",
+       "url": "https://allthings.how/wow-forever-class-tier-list/"
+      },
+      {
+       "name": "The Forever Guides: Best Healer Class",
+       "url": "https://theforeverguides.com/tier-list/healer/"
+      }
+     ]
+    },
+    {
+     "titel": "Paladin-Tuning vom 7. Dezember: Mehr Tank-Threat, Holy Shock stärker",
+     "unterzeile": "Righteous Fury +80 %",
+     "text": "Laut Hotfix-Liste stieg Righteous Fury von +33 % auf +80 % Threat, Improved Righteous Fury gibt 4/8/12 %. Seal of Fury absorbiert 100 % des Schadens, Seal of Fury, Judgement of Fury und Holy Shield machen rund 18 % weniger Schaden. Holy Shock heilt basis 20 % mehr, die Wirkung von Oath of Light steigt um etwa 50 %.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Rogue und Shaman: Zahlen aus der Tuning-Runde",
+     "unterzeile": "Eviscerate +11 %, Maelstrom Weapon überarbeitet",
+     "text": "Aus der Runde vom 7. Dezember: Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote und Rupture je +18 %. Mutilate macht 100 % Waffenschaden (vorher 90 %). Beim Shaman senkt Call of Thunder die Manakosten von Lightning Bolt und Chain Lightning um 50 %, Lightning Mastery hat 2 Minuten Cooldown statt 3.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Hunter-Nerfs vom 4. Dezember im Überblick",
+     "unterzeile": "Arcane Shot rund –30 %",
+     "text": "Arcane Shot macht etwa 30 % weniger Schaden, Hunter's Mark gibt 90 Ranged AP (vorher 143), Trueshot Aura 90 (vorher 100), Lone Wolf +15 % statt +20 %, Volley hat 30 Sekunden Cooldown, Summon Hawk macht etwa 25 % weniger Schaden.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Barrow Deeps: Fünf Bosse offen, die letzten drei hinter der Prison-Tür",
+     "unterzeile": "Kein vollständiger Clear gemeldet",
+     "text": "Der Tracker aotc.gg führt Barrow Deeps weiterhin ohne vollständigen Clear; die am weitesten Gruppen stehen bei 5 von 8 Bossen. Laut Timesaver liegen Del'lynar Songwood, Ravus und Darlissa sowie Sonya Darkhollow hinter der Vord'anaar-Prison-Tür. Die ersten fünf Bosse droppen Shards, mit denen das Brooch of the Wardens neu geschmiedet wird; dafür braucht es genug Ruf bei den Watchers.\n\nBlizzard nennt laut Timesaver weder die nötige Rufstufe noch, ob ein Brooch für die ganze Gruppe reicht. Die Quellen widersprechen sich zudem bei der Zuordnung einzelner Bosse (etwa Well of Sorrow), deshalb: Details als vorläufig betrachten.",
+     "quellen": [
+      {
+       "name": "aotc.gg: Barrow Deeps",
+       "url": "https://www.aotc.gg/forever/raids/barrow-deeps"
+      },
+      {
+       "name": "Timesaver: Barrow Deeps – Dec 10 Nerfs, 3 Locked Bosses, Loot Buff Dec 14",
+       "url": "https://timesaver.gg/blog/wow-forever-barrow-deeps-raid-guide"
+      },
+      {
+       "name": "Kingboost: Barrow Deeps Guide",
+       "url": "https://kingboost.net/blog/wow-forever-raids/wow-forever-barrow-deeps-raid-guide/"
+      },
+      {
+       "name": "MMOExp: Barrow Deeps Raid Guide",
+       "url": "https://www.mmoexp.com/News/wow-forever-barrow-deeps-raid-guide-week-1-bosses-comp-loot-key.html"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal Summit: Vexillum bleibt Welt-Erste",
+     "unterzeile": "13 Bosse in der ersten Nacht",
+     "text": "Wowhead meldet die Gilde Vexillum als Welt-Erste im 20-Spieler-Raid Hyjal Summit; The Wild King fiel als letzter von 13 Bossen. Numen und Progress lagen lange vorn und blieben bei 12 von 13 stehen. Ein anderer Bericht nennt als Zeitpunkt 03:23 UTC am 10. Dezember.",
+     "quellen": [
+      {
+       "name": "Wowhead: World First Hyjal Summit – Vexillum",
+       "url": "https://www.wowhead.com/forever/news/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever-384174"
+      }
+     ]
+    },
+    {
+     "titel": "Onyxia: Keine Blizzard-Änderungen, möglicher Enrage-Wechsel",
+     "unterzeile": "Datamining, nicht bestätigt",
+     "text": "Laut wowforeverraid.com gab es für Onyxia's Lair keine Blizzard-Änderungen. Der versteckte Enrage-Timer scheint nach Hotfix-Daten von 10 auf 12 Minuten gewandert zu sein – Blizzard hat das nicht bestätigt, also bitte als Gerücht behandeln.",
+     "quellen": [
+      {
+       "name": "wowforeverraid.com: Raid Nerfs",
+       "url": "https://wowforeverraid.com/raid-nerfs"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Barrow Deeps – Fortschritt",
+    "punkte": [
+     "Offen: 5 von 8 Bossen",
+     "Gesperrt: 3 Bosse hinter Vord'anaar Prison",
+     "Schlüssel: Brooch of the Wardens (Shards + Watchers-Ruf)",
+     "Loot-Update: laut Kaivax bis 14. Dezember"
+    ],
+    "quellen": [
+     {
+      "name": "Timesaver: Barrow Deeps – Dec 10 Nerfs, 3 Locked Bosses, Loot Buff Dec 14",
+      "url": "https://timesaver.gg/blog/wow-forever-barrow-deeps-raid-guide"
+     },
+     {
+      "name": "aotc.gg: Barrow Deeps",
+      "url": "https://www.aotc.gg/forever/raids/barrow-deeps"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Level 60 erreicht – und dann? Die To-do-Liste",
+     "unterzeile": "mein-mmo sortiert, was als Erstes dran ist",
+     "text": "Mein-mmo hat eine Liste zusammengestellt, was Spieler nach dem Erreichen von Level 60 in WoW Forever erledigen sollten. Die Seite dient als Einstieg, bevor es in Raids, Berufe und Ruf-Fraktionen geht. Für die Details lohnt der Blick in den Originalartikel.",
+     "quellen": [
+      {
+       "name": "mein-mmo: Level-60-Todos",
+       "url": "https://mein-mmo.de/en/wow-forever-level-60-reached-these-todos-you-need-to-complete-now,1598170/"
+      }
+     ]
+    },
+    {
+     "titel": "Watchers-Ruf: Schwellen, Ringe und Mount",
+     "unterzeile": "Method erklärt die Belohnungen",
+     "text": "Method hat einen Guide zum Ruf bei den Watchers samt aller Belohnungen veröffentlicht. Der Ruf ist relevant, weil laut Timesaver die letzten drei Barrow-Deeps-Bosse über das neu geschmiedete Brooch of the Wardens an Watchers-Ruf hängen; die genaue Anforderung nennt Blizzard laut dieser Quelle nicht.",
+     "quellen": [
+      {
+       "name": "Method: The Watchers Reputation Guide",
+       "url": "https://www.method.gg/wow-forever/the-watchers-reputation-guide-and-all-reputation-rewards-in-wow-forever"
+      },
+      {
+       "name": "Timesaver: Barrow Deeps – Dec 10 Nerfs, 3 Locked Bosses, Loot Buff Dec 14",
+       "url": "https://timesaver.gg/blog/wow-forever-barrow-deeps-raid-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Craftsman's Writs: Jetzt einmalige Quests",
+     "unterzeile": "Mehr Ruf und Gold pro Auftrag",
+     "text": "Seit dem Hotfix vom 8. Dezember sind Craftsman's Writs einmalige Quests: Journeyman 175 Ruf (vorher 75) und bis zu 1 Gold, Expert 225 Ruf und bis zu 2 Gold 50, Artisan 300 Ruf und bis zu 6 Gold. Neu sind „You're Hired!“ (3.000 Ruf) und „Special Deliveries“ (4.000 Ruf).",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "Raid-Nacht kostet laut Tracker rund 67 bis 72 Gold",
+     "unterzeile": "Nach dem Flask-Hotfix: minus 28 bis 37 %",
+     "text": "Timesaver rechnet mit Preisen vom 12. Dezember: Eine dreistündige Raid-Nacht mit zwei Flasks kostet in den USA etwa 67 bis 72 Gold, in der EU 62 bis 71 Gold; ohne Flasks sind es etwa 8 bis 13 Gold. Am 9. Dezember waren es noch 97 bis 111 Gold. Flask of the Titans fiel von 43,30 auf 29,60 Gold (–32 %), Dark Rune um 51 %.\n\nDer Autor warnt, dass die Werte Angebotspreise sind und wieder steigen können; Black Lotus, vom Hotfix unberührt, ist nun der größte Kostenfaktor. Die Seite verkauft selbst Gold und Raid-Dienste.",
+     "quellen": [
+      {
+       "name": "Timesaver: Raid Consumables After the Dec 11 Flask Cut",
+       "url": "https://timesaver.gg/blog/wow-forever-raid-stockpile"
+      }
+     ]
+    },
+    {
+     "titel": "Kräuterpreise unter Druck",
+     "unterzeile": "Death Lotus –55 %, Firebloom +23 %",
+     "text": "Eine Preisübersicht vom 12. Dezember zeigt Death Lotus bei 2 Gold 91 (–55,2 %) und Black Lotus bei 11 Gold 69; Firebloom stieg dagegen um 23,3 %. Spieler im Blizzard-Forum berichten, Herb-Bestände entwertet zu sehen. Die Zahlen stammen von Drittseiten.",
+     "quellen": [
+      {
+       "name": "Timesaver: Raid Consumables After the Dec 11 Flask Cut",
+       "url": "https://timesaver.gg/blog/wow-forever-raid-stockpile"
+      },
+      {
+       "name": "EndgameTools: WoW Forever Hotfixes of December 11",
+       "url": "https://endgametools.com/en/wow-forever/news/wow-forever-hotfixes-december-11"
+      }
+     ]
+    },
+    {
+     "titel": "Forum-Meldung: Auktionshaus-Gold nach 60 Minuten?",
+     "unterzeile": "Mögliches unbeabsichtigtes Verhalten",
+     "text": "Ein Bug-Report im Blizzard-Forum behauptet, Verkaufserlöse für stapelbare Waren kämen erst nach 60 statt 2 Minuten an. Der Beitrag gilt als möglicherweise unbeabsichtigt und ist nicht bestätigt; bitte vor Planungen prüfen.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: Auction House Sales Delivery Time Now 60min Was 2min",
+       "url": "https://us.forums.blizzard.com/en/wow/t/auction-house-sales-delivery-time-now-60min-was-2min/2410602"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Twitch: Von 1,12 Millionen zum Alltag",
+     "unterzeile": "Launch-Peak am 4. November, danach deutlich weniger",
+     "text": "Streams Charts und Icy Veins melden rund 1,12 Millionen Twitch-Spitzenzuschauer am Starttag, den 4. November – der zweithöchste Wert für das Spiel. MMOStats nennt für den 11. Dezember 24.980 Live-Zuschauer in 1.122 Streams, einen Peak von 160.284 am 9. Dezember (Raid-Start) und ein Minus von 32 % in der Woche.\n\nSpielerzahlen veröffentlicht Blizzard nicht; die Schätzung von MMOStats (etwa 600.000 täglich, Spanne 320.000 bis 1,5 Mio.) ist sehr grob.",
+     "quellen": [
+      {
+       "name": "Streams Charts: WoW Forever Launch Viewership",
+       "url": "https://streamscharts.com/news/world-warcraft-forever-launch-viewership"
+      },
+      {
+       "name": "Icy Veins: WoW Forever bringt knapp 1,12 Mio. Zuschauer auf Twitch",
+       "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-brings-nearly-1-12-million-viewers-to-twitch/"
+      },
+      {
+       "name": "MMOStats: World of Warcraft: Forever",
+       "url": "https://mmostats.com/game/world-of-warcraft-forever"
+      }
+     ]
+    },
+    {
+     "titel": "Vexillum, Numen, Progress: Das Rennen im Rückblick",
+     "unterzeile": "Hyjal-Clear in weniger als fünf Stunden",
+     "text": "Laut Wowhead und WoW Forever NOW fiel Hyjal Summit in unter fünf Stunden nach Raid-Öffnung; Vexillum klarte alle 13 Bosse zuerst. Spätere Bosse in Barrow Deeps sind für alle gesperrt.",
+     "quellen": [
+      {
+       "name": "Wowhead: World First Hyjal Summit – Vexillum",
+       "url": "https://www.wowhead.com/forever/news/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever-384174"
+      }
+     ]
+    },
+    {
+     "titel": "Hinweis zur Datenlage",
+     "unterzeile": "Tracker und Zahlen sind Drittquellen",
+     "text": "Blizzard nennt keine Spielerzahl. Die Tracker rechnen unterschiedlich; deshalb weichen Werte voneinander ab.",
+     "quellen": [
+      {
+       "name": "Blizzard News: World of Warcraft: Forever Raids Now Live!",
+       "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live"
+      },
+      {
+       "name": "MMOStats: World of Warcraft: Forever",
+       "url": "https://mmostats.com/game/world-of-warcraft-forever"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Raid-Nacht planen: Was die Consumables kosten",
+     "unterzeile": "Rollenweise Kosten laut Timesaver",
+     "text": "Core-Consumables kosten laut Timesaver in den USA etwa 11,37 Gold (Melee), 10,95 (Caster), 12,76 (Healer) und 7,70 (Tank) pro Nacht; mit Flasks sind es 67 bis 72 Gold. Eine Woche mit drei Raid-Nächten liegt bei etwa 201 bis 216 Gold mit Flasks jeden Abend. Wipes treiben die Kosten hoch.",
+     "quellen": [
+      {
+       "name": "Timesaver: Raid Consumables After the Dec 11 Flask Cut",
+       "url": "https://timesaver.gg/blog/wow-forever-raid-stockpile"
+      }
+     ]
+    },
+    {
+     "titel": "Elixiere neu: Wie lange halten sie jetzt?",
+     "unterzeile": "Cheat-Sheet nach Hotfix",
+     "text": "Stat-Elixiere, die 30 Minuten hielten, laufen jetzt 1 Stunde. Winterfall und Distilled Firewater halten 30 Minuten. Laut Timesaver zeigte der Tooltip bei Winterfall teils noch 20 Minuten – maßgeblich sind die Hotfix-Notes.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+      },
+      {
+       "name": "Timesaver: Raid Consumables After the Dec 11 Flask Cut",
+       "url": "https://timesaver.gg/blog/wow-forever-raid-stockpile"
+      }
+     ]
+    },
+    {
+     "titel": "Level-60-Checkliste",
+     "unterzeile": "mein-mmo als Startpunkt",
+     "text": "Wer 60 erreicht hat, findet bei mein-mmo eine To-do-Liste; kombiniert mit Methods Watchers-Guide lässt sich der Weg zum Raid-Einstieg planen.",
+     "quellen": [
+      {
+       "name": "mein-mmo: Level-60-Todos",
+       "url": "https://mein-mmo.de/en/wow-forever-level-60-reached-these-todos-you-need-to-complete-now,1598170/"
+      },
+      {
+       "name": "Method: The Watchers Reputation Guide",
+       "url": "https://www.method.gg/wow-forever/the-watchers-reputation-guide-and-all-reputation-rewards-in-wow-forever"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Kaivax: Raid-Drops werden angepasst",
+     "unterzeile": "Behalten statt entzaubern",
+     "text": "Laut Timesaver und wowforeverraid.com kündigte Blizzard-Mitarbeiter Kaivax an, dass ein großer Teil der Raid-Drops überarbeitet wird. Früh im Raid sollen Items nützlicher werden, später gibt es leichte Item-Level-Anhebungen. Die Arbeit soll am 14. Dezember abgeschlossen sein. Spieler sollen Drops bis dahin behalten. Die Seiten zitieren den Forenpost; den Originalpost konnten wir nicht abrufen.",
+     "quellen": [
+      {
+       "name": "Timesaver: Barrow Deeps – Dec 10 Nerfs, 3 Locked Bosses, Loot Buff Dec 14",
+       "url": "https://timesaver.gg/blog/wow-forever-barrow-deeps-raid-guide"
+      },
+      {
+       "name": "wowforeverraid.com: Raid Nerfs",
+       "url": "https://wowforeverraid.com/raid-nerfs"
+      }
+     ]
+    },
+    {
+     "titel": "Greenfield zum Hardcore-Zeitplan: weiter vage",
+     "unterzeile": "Roadmap sagt „Winter“",
+     "text": "Die offizielle Roadmap nennt vier Jahreszeiten: Herbst Launch, Winter Raids und Hardcore, Frühling und Sommer größere Updates. Ein festes Datum für Hardcore gibt es laut den Roadmap-Seiten nicht. Zum Sommer-Raid sagte Greenfield im Podcast, es solle mehr werden als „tank and spank“.",
+     "quellen": [
+      {
+       "name": "Vi.ki: WoW Forever Roadmap",
+       "url": "https://wowforever.vi.ki/release-and-roadmap"
+      },
+      {
+       "name": "Forevermastery: WoW Forever Roadmap",
+       "url": "https://forevermastery.com/en/guides/wow-forever-roadmap"
+      }
+     ]
+    },
+    {
+     "titel": "Podcast Episode 10 zu Design Philosophy",
+     "unterzeile": "Danach Pause",
+     "text": "Blizzard hat die Podcast-Folge zur Design-Philosophie veröffentlicht; laut vorherigen Berichten folgt danach eine Pause bis Januar.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Podcast – Design Philosophy",
+       "url": "https://worldofwarcraft.blizzard.com/news/24315649/watch-the-wow-forever-podcast-design-philosophy-and-more"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Feast of Winter Veil startet am 15. Dezember",
+     "unterzeile": "Läuft bis 2. Januar 2027",
+     "text": "Wowhead nennt für das Winterfest den Zeitraum 15. Dezember 2026 bis 2. Januar 2027. Aus der Quest für Greatfather Winter: 5 Gingerbread Cookies und 1 Ice Cold Milk ab Level 10 (Zockify). Geschenke unter dem Baum gibt es laut Zockify ab dem 25. Dezember; die Belohnungsdetails stammen aus einem Guide, prüft sie nach Eventstart.",
+     "quellen": [
+      {
+       "name": "Wowhead: Feast of Winter Veil (15. Dezember 2026 – 2. Januar 2027)",
+       "url": "https://www.wowhead.com/guide/world-events/holidays/feast-of-winter-veil"
+      },
+      {
+       "name": "Zockify: WoW Forever Winter Veil",
+       "url": "https://www.zockify.com/forever/events/winter-veil/"
+      },
+      {
+       "name": "Gfinity: WoW Forever Feast of Winter Veil",
+       "url": "https://www.gfinityesports.com/article/world-of-warcraft-forever-feast-of-winter-veil-dates-quests-rewards"
+      }
+     ]
+    },
+    {
+     "titel": "Montag: Loot-Update erwartet",
+     "unterzeile": "Raid-Drops anpassen",
+     "text": "Das Loot-Update soll laut Kaivax bis zum 14. Dezember fertig sein. Halte Raid-Drops bis dahin zurück.",
+     "quellen": [
+      {
+       "name": "Timesaver: Barrow Deeps – Dec 10 Nerfs, 3 Locked Bosses, Loot Buff Dec 14",
+       "url": "https://timesaver.gg/blog/wow-forever-barrow-deeps-raid-guide"
+      },
+      {
+       "name": "wowforeverraid.com: Raid Nerfs",
+       "url": "https://wowforeverraid.com/raid-nerfs"
+      }
+     ]
+    },
+    {
+     "titel": "Roadmap 2027",
+     "unterzeile": "Frühling und Sommer",
+     "text": "Frühling 2027: zwei Raids, zwei Dungeons, ein neues Gebiet, eine Legendary-Questreihe und ein PvP-Saison-Refresh. Sommer 2027: ein überarbeiteter Iconic-Raid, ein neuer Raid und zwei weitere Dungeons. Namen und Daten sind nicht bekannt.",
+     "quellen": [
+      {
+       "name": "Vi.ki: WoW Forever Roadmap",
+       "url": "https://wowforever.vi.ki/release-and-roadmap"
+      },
+      {
+       "name": "Gamerant: WoW Forever Roadmap",
+       "url": "https://gamerant.com/wow-forever-roadmap-future-updates-release-date/"
+      },
+      {
+       "name": "Zockify: WoW Forever Roadmap",
+       "url": "https://www.zockify.com/forever/roadmap/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine",
+    "punkte": [
+     "14. Dez: Raid-Loot-Update erwartet",
+     "15. Dez: Feast of Winter Veil beginnt",
+     "2. Jan 2027: Winter Veil endet",
+     "Hardcore: „Winter“, kein Datum"
+    ],
+    "quellen": [
+     {
+      "name": "Wowhead: Feast of Winter Veil (15. Dezember 2026 – 2. Januar 2027)",
+      "url": "https://www.wowhead.com/guide/world-events/holidays/feast-of-winter-veil"
+     },
+     {
+      "name": "Timesaver: Barrow Deeps – Dec 10 Nerfs, 3 Locked Bosses, Loot Buff Dec 14",
+      "url": "https://timesaver.gg/blog/wow-forever-barrow-deeps-raid-guide"
+     },
+     {
+      "name": "Vi.ki: WoW Forever Roadmap",
+      "url": "https://wowforever.vi.ki/release-and-roadmap"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Drops erst am Montag bewerten",
+  "text": "Wirf vor dem Loot-Update keine Raid-Items weg. Schau Montag in die Hotfix-Notes und vergleiche dann Item-Level und Stats."
+ }
+}
