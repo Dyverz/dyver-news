@@ -1,0 +1,616 @@
+{
+ "gruss": "Guten Morgen, Tim! Es ist Sonntag, der 13. Dezember, dritter Advent. Am Freitag entscheidet der Bundesrat über die Pflegereform, die Barmer hat dazu schon ausgerechnet, was Heimplätze 2035 kosten könnten. Dazu: Rentenpaket vertagt, Game-Awards-Nachlese und ein paar Patches. Kaffee ist fertig, los gehts.",
+ "aufmacher": {
+  "rubrik": "Altenpflege",
+  "titel": "Pflegereform vor dem Bundesrat: Reicht das, was beschlossen wurde?",
+  "unterzeile": "Barmer rechnet mit rund 4.600 Euro Eigenanteil im Heim bis 2035",
+  "text": "Der Bundestag hat die Pflegereform am 11. Dezember mit 305 zu 269 Stimmen beschlossen. Am Freitag, 18. Dezember, ist der Bundesrat dran. Weil es ein Einspruchsgesetz ist, können die Länder es nicht allein stoppen, nur den Vermittlungsausschuss anrufen. Klappt alles, kann das Gesetz zum 1. Januar 2027 starten.\n\nDie Barmer rechnet im neuen Pflegereport vor, dass der Eigenanteil im ersten Heimjahr trotz Reform bis 2035 auf annähernd 4.600 Euro im Monat steigt (in heutigen Preisen). Das ist ein Modell auf Basis des Kabinettsentwurfs. Die Barmer fordert Steuermittel und dass die Länder Investitions- und Ausbildungskosten tragen; das Gesundheitsministerium sagt, die Reform sichere die Finanzen der Pflegeversicherung.\n\nZum Einordnen: Aktuell zahlen Heimbewohner im ersten Jahr im Schnitt 3.364 Euro im Monat (Stand Juli 2026, vdek). Die Seiten 6 und 7 haben die Zahlen im Detail.",
+  "quellen": [
+   {
+    "name": "Barmer: Pflegereport 2026",
+    "url": "https://www.barmer.de/presse/infothek/studien-und-reporte/pflegereport/barmer-pflegereport-2026-1539120"
+   },
+   {
+    "name": "investing.com/dpa-AFX",
+    "url": "https://de.investing.com/news/general-news/roundup-bundestag-beschliest-pflegereform-3808590"
+   },
+   {
+    "name": "cash-online: vdek-Analyse",
+    "url": "https://www.cash-online.de/a/vdek-analyse-eigenanteil-in-pflegeheimen-steigt-auf-3-364-euro-im-monat-722171/"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Mülheim an der Ruhr",
+   "artikel": [
+    {
+     "titel": "Messerangriffe: Tatverdächtiger gefasst, Motiv offen",
+     "unterzeile": "Mordkommission ermittelt weiter",
+     "text": "Nach den beiden Messerangriffen in Mülheim (erst in einem Lebensmittelgeschäft, dann an einer Haltestelle) ist ein Tatverdächtiger festgenommen worden. Laut t-online bestätigte ein Polizeisprecher die Festnahme; ein Motiv nannte die Polizei nicht, die Ermittlungen laufen. In einer gemeinsamen Pressemitteilung von Staatsanwaltschaft Duisburg und Polizei Essen ist von einer Mordkommission die Rede. Zum Zustand der Opfer widersprechen sich die Meldungen: Mal heißt es lebensgefährlich verletzt, mal außer Lebensgefahr. Verlass dich deshalb auf die Mitteilungen der Polizei.",
+     "quellen": [
+      {
+       "name": "t-online: Polizei fasst mutmaßlichen Täter",
+       "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101571084/messerattacken-in-muelheim-polizei-fasst-mutmasslichen-taeter.html"
+      },
+      {
+       "name": "Pressemitteilung Staatsanwaltschaft Duisburg / Polizei Essen",
+       "url": "https://aktuell.meinestadt.de/essen-ruhr/polizeimeldungen/853014199"
+      }
+     ]
+    },
+    {
+     "titel": "Drittes Kita-Jahr beitragsfrei: Land bringt es auf den Weg",
+     "unterzeile": "Ab 1. August 2027 für alle Eltern, Mülheimer Umsetzung noch offen",
+     "text": "Die NRW-Landesregierung hat am 8. Dezember ein drittes beitragsfreies Kita-Jahr auf den Weg gebracht. Ab dem 1. August 2027 sollen die letzten drei Kita-Jahre vor der Einschulung für alle Eltern beitragsfrei sein; bisher gilt das landesweit für die letzten zwei. Auch die Stadt Mülheim hat laut Suchergebnissen mit einer Mitteilung auf den Plan reagiert. Wie die Stadt die Umsetzung genau regelt, steht noch nicht fest. Aktuell gilt in Mülheim die städtische Elternbeitragssatzung.",
+     "quellen": [
+      {
+       "name": "Land NRW: Drittes beitragsfreies Kita-Jahr",
+       "url": "https://www.land.nrw/pressemitteilung/landesregierung-bringt-drittes-beitragsfreies-kita-jahr-auf-den-weg"
+      },
+      {
+       "name": "Stadt Mülheim: Elternbeitragssatzung Kita/OGS",
+       "url": "https://cms.muelheim-ruhr.de/sites/default/files/2025-07/Elternbeitragssatzung%20Kita%20OGS%20TP.pdf"
+      }
+     ]
+    },
+    {
+     "titel": "Betrugsmaschen: Polizei warnt vor Anrufen und hoher Beute",
+     "unterzeile": "Sechsstellige Summe bei einem Fall im November",
+     "text": "Radio Mülheim verweist in den Polizeimeldungen auf Betrüger, die im November eine sechsstellige Summe erbeutet haben, und auf gehäufte Betrugsanrufe in der Region. Die Polizei rät grundsätzlich: am Telefon nie über Geld oder Wertsachen sprechen, nichts an Unbekannte übergeben und im Zweifel auflegen und die 110 wählen. Sag das auch deinen Eltern oder Großeltern weiter.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Polizeimeldungen",
+       "url": "https://www.radiomuelheim.de/nachrichten/polizemeldungen"
+      }
+     ]
+    },
+    {
+     "titel": "Altstadt: Mutmaßliche Diebe nach Flucht gestellt",
+     "unterzeile": "Polizeimeldung vom 25. November",
+     "text": "Zwei mutmaßliche Diebe sind in der Mülheimer Altstadt nach einer Flucht von der Polizei gestellt worden. Das geht aus einer Polizeimeldung vom 25. November hervor. Weitere Einzelheiten nennt die Meldung in den uns vorliegenden Auszügen nicht. Es gilt die Unschuldsvermutung.",
+     "quellen": [
+      {
+       "name": "Polizeimeldung (meinestadt.de)",
+       "url": "https://aktuell.meinestadt.de/essen-ruhr/polizeimeldungen/846466470"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Mülheim & Ruhrgebiet",
+   "artikel": [
+    {
+     "titel": "Dritter Advent im Revier: Diese Märkte öffnen am Sonntag",
+     "unterzeile": "Duisburg-Ruhrort, Oberhausen-Holten und die Printenbuhrg",
+     "text": "Laut Ruhr-Guide laufen am Sonntag, 13. Dezember, unter anderem der Weihnachtsmarkt Ruhrort im Lichterglanz in Duisburg und der Holtener Weihnachtsmarkt in Oberhausen. Die „Printenbuhrg“ (Kunst-, Kultur- und Weihnachtsmarkt auf der Niebuhrg in Oberhausen) geht noch bis zum 13. Dezember. Die Listen können veraltet sein, Öffnungszeiten also vorher beim Veranstalter prüfen.",
+     "quellen": [
+      {
+       "name": "Ruhr-Guide: Weihnachtsmärkte im Ruhrgebiet 2026",
+       "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/weihnachtsmaerkte/weihnachtsmaerkte-im-ruhrgebiet-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Ringlokschuppen: Weihnachtsprogramm mit René Steinberg",
+     "unterzeile": "„Ach, du fröhliche …“ auf Bühne 1",
+     "text": "Im Mülheimer Ringlokschuppen Ruhr läuft das Weihnachtsprogramm „Ach, du fröhliche …“ mit René Steinberg. In den Veranstaltungslisten ist ein Termin am 12. Dezember aufgeführt. Ob es weitere Termine gibt, prüfst du am besten direkt beim Ringlokschuppen.",
+     "quellen": [
+      {
+       "name": "mvp.de: Veranstaltungen Mülheim",
+       "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/?from=120"
+      }
+     ]
+    },
+    {
+     "titel": "Stadtarchiv: Vortrag über Mülheim 1914 bis 1918",
+     "unterzeile": "Donnerstag, 17. Dezember, 18 Uhr",
+     "text": "In der Vortragsreihe zur Mülheimer Geschichte spricht am Donnerstag, 17. Dezember, um 18 Uhr Dr. Stefan Pätzold über die Jahre 1914 bis 1918. Das Programm steht im Veranstaltungsheft der Stadt.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Programmheft (PDF)",
+       "url": "https://kultur.muelheim-ruhr.de/sites/default/files/2025-12/RMG%202026.pdf"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine der Woche",
+    "punkte": [
+     "So 13.12.: Weihnachtsmarkt Ruhrort (Duisburg) und Holtener Weihnachtsmarkt (Oberhausen)",
+     "So 13.12.: Printenbuhrg Oberhausen, letzter Tag",
+     "Do 17.12., 18 Uhr: Vortrag Stadtarchiv Mülheim, 1914–1918",
+     "Do 17.12.: Start Steam Winter Sale (für Daheimgebliebene)",
+     "Fr 18.12.: Bundesrat tagt, u. a. zur Pflegereform"
+    ],
+    "quellen": [
+     {
+      "name": "Ruhr-Guide",
+      "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/weihnachtsmaerkte/weihnachtsmaerkte-im-ruhrgebiet-2026/"
+     },
+     {
+      "name": "Stadt Mülheim: Programmheft (PDF)",
+      "url": "https://kultur.muelheim-ruhr.de/sites/default/files/2025-12/RMG%202026.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Deutschland: Politik",
+   "artikel": [
+    {
+     "titel": "Rentenreform: Kein Kabinettsbeschluss mehr vor Weihnachten",
+     "unterzeile": "Gesamtpaket soll erst 2027 kommen",
+     "text": "Die Rentenreform wird nicht mehr in diesem Jahr vom Kabinett beschlossen. Laut derStandard (Stand 8. Dezember) heißt es aus Regierungskreisen, es gebe keinen Beschluss vor Weihnachten, obwohl Kanzler Merz das angekündigt hatte. Die Koalition wolle die Reform nicht in zwei Teile aufspalten, sondern 2027 als Gesamtpaket beschließen. Merz gab laut Bericht Sozialminister Schweitzer (SPD) die Schuld an der Verzögerung. Die Koalitionseinigung aus dem Kanzleramt steht zudem unter Kostenvorbehalt.\n\nWas das für dich heißt: Wer sich für Details wie die Rente nach 45 Beitragsjahren interessiert, muss weiter warten. Alles Genannte sind Berichte aus Regierungskreisen, keine beschlossenen Regeln.",
+     "quellen": [
+      {
+       "name": "derStandard: Regierung verschiebt Beschluss",
+       "url": "https://www.derstandard.de/story/3000000353096/deutsche-regierung-verschiebt-beschluss-von-rentenreform"
+      },
+      {
+       "name": "Epoch Times: Rentenreform verschoben",
+       "url": "https://www.epochtimes.de/politik/deutschland/rentenreform-verschoben-kein-kabinettsbeschluss-mehr-vor-weihnachten-a5683976.html"
+      }
+     ]
+    },
+    {
+     "titel": "Drittes Entlastungskabinett: Acht Milliarden Euro pro Jahr",
+     "unterzeile": "Koalition beantragt Aktuelle Stunde",
+     "text": "Das Kabinett hat am 2. Dezember das dritte „Entlastungskabinett“ abgehalten. Die Maßnahmen sollen laut Bundesregierung jährlich rund acht Milliarden Euro Entlastung bringen. Die Koalition hat dazu eine Aktuelle Stunde im Bundestag verlangt. Bei den Leistungen für pflegende Angehörige und Pflegebedürftige will sie den Regierungsentwurf dem Vernehmen nach nachbessern.",
+     "quellen": [
+      {
+       "name": "Bundesregierung: Regierungsbefragung Dezember 2026",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/regierungsbefragung-bk-2464438"
+      },
+      {
+       "name": "Das Parlament: Sitzungswoche KW 50",
+       "url": "https://www.das-parlament.de/inland/bundestag/sitzungswochenvorschau-kw50"
+      }
+     ]
+    },
+    {
+     "titel": "Sachsen-Anhalt: Merz reagiert auf AfD-Ministerpräsidenten",
+     "unterzeile": "„Demokratie und Rechtsstaat können nicht abgewählt werden“",
+     "text": "Bei der Regierungsbefragung am 9. Dezember sagte Kanzler Friedrich Merz, Demokratie und Rechtsstaat könnten nicht abgewählt werden. Anlass war die Wahl eines AfD-Politikers zum Ministerpräsidenten in Sachsen-Anhalt am 8. Dezember. Die Opposition hatte dazu Fragen gestellt. Merz verwies außerdem auf wirtschaftliche und militärische Herausforderungen.",
+     "quellen": [
+      {
+       "name": "Bundestag: Regierungsbefragung",
+       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-regierungsbefragung-1154862"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+   "artikel": [
+    {
+     "titel": "Inflation: Endgültig 2,6 Prozent im November",
+     "unterzeile": "Energie bleibt der Preistreiber",
+     "text": "Destatis hat die Novemberinflation am 10. Dezember mit 2,6 Prozent bestätigt, nach 2,8 Prozent im Oktober. Die Kernrate lag laut Schnellschätzung bei 2,2 Prozent. Energie war 9,6 Prozent teurer als vor einem Jahr. Die Angaben stammen aus Finanzportalen, die sich auf die Statistiker berufen.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de: Inflation Deutschland, 10. Dezember",
+       "url": "https://aktiencheck.de/artikel/inflation-deutschland-heute-10-dezember-2026-endgueltige-verbraucherpreise"
+      },
+      {
+       "name": "ad-hoc-news: DAX und Inflation",
+       "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-73-prozent-hoeher-inflation-gibt-rueckenwind/70573246"
+      }
+     ]
+    },
+    {
+     "titel": "EZB-Umfrage: Verbraucher erwarten 3,5 Prozent Inflation",
+     "unterzeile": "Vor der Zinssitzung am 17. Dezember",
+     "text": "In der EZB-Verbraucherumfrage ist die erwartete Inflation für die nächsten zwölf Monate auf 3,5 Prozent gestiegen, nach 3,1 Prozent im September. Am 17. Dezember tagt die EZB; Terminmärkte rechnen laut einem Finanzportal mit einer weiteren Zinserhöhung. Das ist eine Markterwartung und noch keine Entscheidung. Zahlen zur Euro-Inflation widersprechen sich in den Quellen, deshalb nennen wir sie hier nicht.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de: EZB-Verbraucherumfrage",
+       "url": "https://aktiencheck.de/artikel/ezb-verbraucherumfrage-inflationserwartung-springt-auf-35-prozent-rechtfertigt"
+      },
+      {
+       "name": "aktiencheck.de: Termine im Dezember",
+       "url": "https://aktiencheck.de/artikel/weihnachtsrally-2026-fed-ezb-eu-gipfel-welche-termine-entscheiden-im-dezember"
+      }
+     ]
+    },
+    {
+     "titel": "Gesundheit ab Januar: Zuzahlungen steigen",
+     "unterzeile": "Medikamente mindestens 7,50 Euro, Klinikaufenthalt 15 Euro pro Tag",
+     "text": "Laut Ratgeberportalen steigt die Zuzahlung für Medikamente ab Januar auf mindestens 7,50 Euro (bisher 5 Euro), die Zuzahlung pro Krankenhaustag von 10 auf 15 Euro. Der durchschnittliche Zusatzbeitrag der Krankenkassen soll laut Schätzerkreis rechnerisch bei 2,9 Prozent liegen. Einzelne Ratgeber nennen abweichende Werte. Prüf Details bei deiner Kasse, bevor du dich darauf verlässt.",
+     "quellen": [
+      {
+       "name": "buerger-geld.org: Änderungen Januar 2027",
+       "url": "https://www.buerger-geld.org/news/finanzen/aenderungen-im-januar-2027-mindestlohn-1460-euro-hoehere-zuzahlungen-und-was-fuer-rentner-und-familien-noch-offen-ist/"
+      },
+      {
+       "name": "ms-aktuell: Änderungen ab Januar 2027",
+       "url": "https://ms-aktuell.de/welt/aenderungen-januar-2027-04-12-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Mindestlohn steigt auf 14,60 Euro",
+     "unterzeile": "Stromsteuer-Senkung für alle noch unklar",
+     "text": "Der gesetzliche Mindestlohn soll ab Januar von 13,90 auf 14,60 Euro brutto pro Stunde steigen. Bei der Stromsteuer ist der Stand laut Ratgebern unklar: Einige melden eine Senkung für alle Haushalte auf das EU-Minimum, andere sagen, Beschlüsse fehlten noch. Wir behandeln das deshalb als offen.",
+     "quellen": [
+      {
+       "name": "news.de: Neue Gesetze ab 1.1.2027",
+       "url": "https://www.news.de/politik/860234851/neue-gesetze-ab-1-januar-2027-mit-gesetzesaenderungen-aktuell-das-aendert-sich-bei-mindestlohn-kindergeld-minijobs-deutschlandticket/1/"
+      },
+      {
+       "name": "Polarstern: Änderungen 2027",
+       "url": "https://www.polarstern-energie.de/magazin/artikel/was-sich-im-neuen-jahr-aendert/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Zahlen",
+    "punkte": [
+     "Inflation November: 2,6 % (Oktober: 2,8 %)",
+     "Energie: +9,6 % zum Vorjahr",
+     "EZB-Sitzung: 17. Dezember",
+     "Mindestlohn ab Januar: 14,60 €"
+    ],
+    "quellen": [
+     {
+      "name": "aktiencheck.de",
+      "url": "https://aktiencheck.de/artikel/inflation-deutschland-heute-10-dezember-2026-endgueltige-verbraucherpreise"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+   "artikel": [
+    {
+     "titel": "Pflegereform: Bundesrat entscheidet am 18. Dezember",
+     "unterzeile": "Einspruchsgesetz, Start zum 1. Januar angepeilt",
+     "text": "Der Bundestag hat das Pflegeneuordnungsgesetz am 11. Dezember mit 305 zu 269 Stimmen bei einer Enthaltung beschlossen. Am 18. Dezember, der letzten Sitzung des Jahres, befasst sich der Bundesrat damit. Es ist ein Einspruchsgesetz: Die Länder können den Vermittlungsausschuss anrufen, es aber nicht allein stoppen.\n\nLässt der Bundesrat es passieren, kann es noch im Dezember verkündet werden und zum 1. Januar 2027 gelten. Laut einer Übersicht steigt die Beitragsbemessungsgrenze 2027 um 300 Euro im Monat, der Zuschlag für Kinderlose von 0,6 auf 0,9 Punkte, die kostenlose Familienversicherung wird ab 2028 eingeschränkt.",
+     "quellen": [
+      {
+       "name": "investing.com/dpa-AFX: Bundestag beschließt Pflegereform",
+       "url": "https://de.investing.com/news/general-news/roundup-bundestag-beschliest-pflegereform-3808590"
+      },
+      {
+       "name": "juhi.de: Fahrplan durch Bundestag und Bundesrat",
+       "url": "https://www.juhi.de/blog/pflegereform-2027-wann-wird-entschieden"
+      }
+     ]
+    },
+    {
+     "titel": "Barmer: „Die Pflegereform verfehlt ihre Ziele“",
+     "unterzeile": "Eigenanteil im Heim 2035 bei rund 4.600 Euro (Preise 2026)",
+     "text": "Der Barmer-Pflegereport 2026 rechnet vor: Selbst mit der Reform steigt der durchschnittliche Eigenanteil im ersten Heimjahr bis 2035 auf annähernd 4.600 Euro im Monat in heutigen Preisen, in Preisen von 2035 wären es 5.300 Euro. Das ist ein Modell auf Basis des Kabinettsentwurfs, keine Prognose der Heime. Die Barmer fordert Steuerfinanzierung und dass die Länder Ausbildungs- und Investitionskosten übernehmen. Das Gesundheitsministerium hält dagegen, die Reform sichere die Zahlungsfähigkeit der Pflegeversicherung.",
+     "quellen": [
+      {
+       "name": "Barmer: Pflegereport 2026",
+       "url": "https://www.barmer.de/presse/infothek/studien-und-reporte/pflegereport/barmer-pflegereport-2026-1539120"
+      },
+      {
+       "name": "netz-trends.de: Barmer-Pflegereport",
+       "url": "https://www.netz-trends.de/pflegeheim-eigenanteil-barmer-pflegereport-dezember-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Grünen-Antrag: Heim-Eigenanteil doppelt so hoch wie Standardrente",
+     "unterzeile": "Länder sollen Investitionskosten tragen",
+     "text": "Laut Grünen-Antrag liegt der Eigenanteil im ersten Heimjahr im Juli 2026 bei 3.364 Euro im Monat, rund doppelt so viel wie eine Standardrente nach 45 Beitragsjahren. Er setzt sich zusammen aus 1.775 Euro Einrichtungseinheitlichem Eigenanteil, 1.068 Euro Unterkunft und Verpflegung und 521 Euro Investitionskosten. Würden die Länder die Investitionskosten komplett übernehmen, sänke die Belastung laut vdek um 649 Euro im Monat. Das Bundesgesundheitsministerium erwartet für 2027 eine Lücke von rund 8 Milliarden Euro in der Pflegeversicherung.",
+     "quellen": [
+      {
+       "name": "cash-online: Grünen-Antrag zum Eigenanteil",
+       "url": "https://www.cash-online.de/a/gruenen-antrag-pflegeheim-eigenanteil-rund-doppelt-so-hoch-wie-standardrente-733293/"
+      },
+      {
+       "name": "vdek: Eigenanteile Pflegeheim",
+       "url": "https://www.vdek.com/presse/pressemitteilungen/2026/eigenanteile-pflegeheim-auswertung/_jcr_content/par/download/file.res/vdek_pm_20260122_Eigenanteile_Pflege.pdf"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegekompetenzgesetz: Katalog muss bis Jahresende stehen",
+     "unterzeile": "Welche ärztlichen Leistungen Pflegefachpersonen übernehmen dürfen",
+     "text": "Bis zum 31. Dezember 2026 müssen Krankenkassen, Kassenärzte und Pflegeverbände vertraglich festlegen, welche ärztlichen Leistungen Pflegefachpersonen eigenverantwortlich erbringen dürfen. So steht es beim Portal pflege-deutschland.de zum Pflegekompetenzgesetz. Ob die Frist gehalten wird, ist offen.",
+     "quellen": [
+      {
+       "name": "pflege-deutschland.de: Pflegekompetenzgesetz",
+       "url": "https://www.pflege-deutschland.de/news/pflegeberufe/pflegekompetenzgesetz-bis-31-dezember-muss-feststehen-was-pflegefachpersonen-selbst"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+   "artikel": [
+    {
+     "titel": "Barmer-Report: Heimplätze wachsen kaum, Bedarf explodiert",
+     "unterzeile": "Pflegebedürftige +74,9 Prozent, Plätze nur +6,5 Prozent (2015 bis 2023)",
+     "text": "Zwischen 2015 und 2023 stieg die Zahl der Menschen mit Pflegegrad 2 bis 5 laut Barmer-Pflegereport um 74,9 Prozent, die der vollstationären Plätze aber nur um 6,5 Prozent. Der Heim-Eigenanteil stieg von 590 Euro (2017) auf 2.088 Euro (Mitte 2026) im Schnitt. 2023 waren 31,6 Prozent der Heimbewohner auf „Hilfe zur Pflege“ angewiesen; im Reformszenario sollen es bis 2035 laut Modell 41 Prozent werden.",
+     "quellen": [
+      {
+       "name": "netz-trends.de: Barmer-Pflegereport",
+       "url": "https://www.netz-trends.de/pflegeheim-eigenanteil-barmer-pflegereport-dezember-2026/"
+      },
+      {
+       "name": "Barmer: Pflegereport 2026",
+       "url": "https://www.barmer.de/presse/infothek/studien-und-reporte/pflegereport/barmer-pflegereport-2026-1539120"
+      }
+     ]
+    },
+    {
+     "titel": "PwC: Liquiditätsengpässe gefährden die Heimversorgung",
+     "unterzeile": "Studie vom Juni 2026",
+     "text": "Eine PwC-Studie vom Juni 2026 warnt, fehlende Liquidität in Pflegeheimen gefährde die Versorgung. Das ist ein Hintergrundbefund für den laufenden Reformstreit. Die vollständigen Zahlen stehen in der Studie selbst.",
+     "quellen": [
+      {
+       "name": "PwC: Fehlende Liquidität in Pflegeheimen",
+       "url": "https://www.pwc.de/de/pressemitteilungen/2026/fehlende-liquiditaet-in-pflegeheimen-gefaehrdet-die-versorgung.html"
+      }
+     ]
+    },
+    {
+     "titel": "Eigenanteil nach Bundesland: Bremen teuer, Sachsen-Anhalt günstig",
+     "unterzeile": "3.761 gegen 2.891 Euro im ersten Heimjahr",
+     "text": "Laut vdek-Auswertung vom Juli 2026 zahlen Heimbewohner im ersten Aufenthaltsjahr bundesweit durchschnittlich 3.364 Euro im Monat (Vorjahr: 3.108 Euro). Am teuersten ist Bremen mit 3.761 Euro, am günstigsten Sachsen-Anhalt mit 2.891 Euro. Haupttreiber sind laut vdek die gestiegenen Pflegepersonalkosten, also höhere Löhne in der Pflege.",
+     "quellen": [
+      {
+       "name": "cash-online: vdek-Analyse",
+       "url": "https://www.cash-online.de/a/vdek-analyse-eigenanteil-in-pflegeheimen-steigt-auf-3-364-euro-im-monat-722171/"
+      },
+      {
+       "name": "Pflegeheim-Kosten nach Bundesland",
+       "url": "https://www.heimkompass.de/ratgeber/pflegeheim-kosten-bundeslaender"
+      }
+     ]
+    },
+    {
+     "titel": "Tipp für Angehörige: Kosten genau aufschlüsseln lassen",
+     "unterzeile": "Leistungszuschläge nach § 43c SGB XI prüfen",
+     "text": "Der Barmer-Report empfiehlt Familien praktische Schritte: eine schriftliche, aufgeschlüsselte Kostenaufstellung vom Heim verlangen, die Leistungszuschläge nach § 43c SGB XI prüfen, kostenlose Pflegeberatung nutzen und früh das Sozialamt kontaktieren, wenn das Erspartes knapp wird.",
+     "quellen": [
+      {
+       "name": "netz-trends.de: Barmer-Pflegereport",
+       "url": "https://www.netz-trends.de/pflegeheim-eigenanteil-barmer-pflegereport-dezember-2026/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Pflege in Zahlen",
+    "punkte": [
+     "Eigenanteil Heim, 1. Jahr (Juli 2026): 3.364 €/Monat",
+     "Bremen 3.761 € / Sachsen-Anhalt 2.891 €",
+     "Pflegebedürftige 2015–2023: +74,9 %, Plätze: +6,5 %"
+    ],
+    "quellen": [
+     {
+      "name": "cash-online: vdek-Analyse",
+      "url": "https://www.cash-online.de/a/vdek-analyse-eigenanteil-in-pflegeheimen-steigt-auf-3-364-euro-im-monat-722171/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Gaming: Steam & PC",
+   "artikel": [
+    {
+     "titel": "Steam Winter Sale startet am 17. Dezember",
+     "unterzeile": "Bis 4. Januar 2027, Valve nennt keinen Steam-Deck-Rabatt",
+     "text": "Der Steam Winter Sale 2026 läuft laut Steamworks vom 17. Dezember (10 Uhr pazifischer Zeit) bis 4. Januar 2027. Die Steam Awards laufen laut einer Quelle parallel. Für das Steam Deck hat Valve bislang keinen Rabatt angekündigt: Das OLED-Modell kostet laut einem Preisbeobachter 789 Dollar (512 GB) und 949 Dollar (1 TB), nach der Preiserhöhung im Mai mehr als 40 Prozent über früher. Am 8. Dezember gab es keinen Rabatt auf irgendein Modell.\n\nTipp: Wunschliste pflegen und Preisverlauf checken, bevor du zuschlägst.",
+     "quellen": [
+      {
+       "name": "Steamworks: Winter Sale 2026",
+       "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"
+      },
+      {
+       "name": "steamhardwarestock: Steam Deck Preise",
+       "url": "https://steamhardwarestock.com/steam-deck-black-friday"
+      },
+      {
+       "name": "Outsider Gaming: Winter Sale",
+       "url": "https://outsidergaming.com/steam-winter-sale/"
+      }
+     ]
+    },
+    {
+     "titel": "Game Awards: BioShock-Remake, FF7 Revelation, Dead Rising",
+     "unterzeile": "Ankündigungen mit PC-Version",
+     "text": "Auf den Game Awards wurden unter anderem ein BioShock-Remake („early 2028“, u. a. PC), Final Fantasy VII Revelation (8. April 2027, u. a. PC) und Dead Rising Wreckoning (2028, PS5, Xbox Series, Steam, Switch 2) gezeigt. Für Resident Evil Requiem erscheint am 19. März das DLC „Echoes of Spencer“ auch für PC. Die Daten stammen aus Berichten von Game Informer und VGC.",
+     "quellen": [
+      {
+       "name": "Game Informer: Every Announcement",
+       "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock"
+      },
+      {
+       "name": "PlayStation LifeStyle: Game Awards 2026",
+       "url": "https://playstationlifestyle.net/2026/12/11/the-game-awards-2026-all-ps5-news-winners"
+      }
+     ]
+    },
+    {
+     "titel": "Steam Machine und Steam Frame: Speicherknappheit treibt Preise",
+     "unterzeile": "Machine ab 29. Juni, Frame ab 1.049 Euro",
+     "text": "Die Steam Machine kam am 29. Juni 2026 auf den Markt, der Preis liegt je nach Quelle bei rund 1.000 bis 1.049 Dollar. Die Speicherknappheit gilt als Hauptgrund. Das VR-Headset Steam Frame kostet laut ComputerBase in Deutschland ab 1.049 Euro (256 GB), 1.279 Euro mit 1 TB; verkauft wird über eine Warteschlange mit Losverfahren. Zum Starttermin im September widersprechen sich die Quellen.",
+     "quellen": [
+      {
+       "name": "ComputerBase: Steam Frame kaufen",
+       "url": "https://www.computerbase.de/artikel/gaming/steam-frame-kaufen-preise-losverfahren-gratisbeilage.99388/"
+      },
+      {
+       "name": "Wikipedia: Steam Machine",
+       "url": "https://en.wikipedia.org/wiki/Steam_Machine"
+      }
+     ]
+    },
+    {
+     "titel": "Rayman Legends Retold und Gratis-Spiel für Deck-Besitzer",
+     "unterzeile": "Jurassic World Evolution 2 noch bis 16. Dezember kostenlos",
+     "text": "Rayman Legends Retold ist seit dem 3. Dezember draußen; ein Ratgeber empfiehlt, auf Frameraten-Berichte für das Steam Deck zu warten. Jurassic World Evolution 2 ist laut derselben Quelle noch bis 16. Dezember gratis und Deck-Verified. Außerdem enthält die Dezember-Auswahl von Humble Choice neun Deck-taugliche Spiele für 15 Dollar.",
+     "quellen": [
+      {
+       "name": "Nerdzap: What to Play on Steam Deck",
+       "url": "https://nerdzap.com/news/what-to-play-steam-deck-december-2026/"
+      },
+      {
+       "name": "PC Guide: Humble Choice Dezember",
+       "url": "https://www.pcguide.com/news/humble-choice-december-2026-is-offering-9-steam-deck-friendly-games-worth-220-for-just-15/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Nintendo Switch 2 & Konsolen",
+   "artikel": [
+    {
+     "titel": "Switch 2 war US-Marktführer in der Black-Friday-Woche",
+     "unterzeile": "45 Prozent der Hardware-Verkäufe, PS5 auf Platz 2",
+     "text": "In der Black-Friday-Woche stellte die Switch 2 laut Push Square 45 Prozent der in den USA verkauften Konsolen, die PS5 kam auf 21 Prozent. Push Square führt das PS5-Ergebnis auf ausverkaufte Bestände zurück, wegen GTA 6 und knapper Bauteile. Anfang Dezember gab es vereinzelt Restocks, etwa der PS5 Pro bei Amazon. Das sind US-Zahlen und nicht auf Deutschland übertragbar.",
+     "quellen": [
+      {
+       "name": "Push Square: PS5 Stock Shortages",
+       "url": "https://www.pushsquare.com/news/2026/12/ps5-stock-shortages-kneecap-its-sales-on-black-friday"
+      },
+      {
+       "name": "TechRadar: PS5 stock live",
+       "url": "https://www.techradar.com/live/news/ps5-stock-live-2026-dec-07"
+      }
+     ]
+    },
+    {
+     "titel": "Switch-2-Bundle mit Sports Resort: Angebot bis 19. Dezember",
+     "unterzeile": "In den USA 530 Dollar, Ersparnis 30 Dollar",
+     "text": "Nintendo senkt vom 13. bis 19. Dezember den Preis des Bundles aus Switch 2 und Nintendo Switch Sports Resort; Nintendo Wire nennt 530 Dollar (30 Dollar Ersparnis), eine andere Quelle 499,99 Dollar. Die Preisangaben gelten für die USA. Ob und wie das in Deutschland läuft, steht in den Quellen nicht. Dazu kommt der eShop-Sale „Play the Hits“ vom 21. Dezember bis 3. Januar.",
+     "quellen": [
+      {
+       "name": "Nintendo Wire: Bundle-Rabatt",
+       "url": "https://nintendowire.com/news/2026/12/08/nintendo-to-discount-switch-2-nintendo-switch-sports-resort-bundle-for-one-week-starting-december-13-2026/"
+      },
+      {
+       "name": "Final Weapon: Holiday Deals",
+       "url": "https://finalweapon.net/2026/12/07/nintendo-holiday-2026-deals/"
+      }
+     ]
+    },
+    {
+     "titel": "Game Awards: Was für Switch 2 angekündigt wurde",
+     "unterzeile": "Dead Rising, KOTOR-Remake, Resident Evil Requiem DLC",
+     "text": "Laut Berichten zu den Game Awards erscheint Dead Rising Wreckoning 2028 auch für Switch 2. Das Star-Wars-KOTOR-Remake ist per Trailer für Xbox und Switch 2 bestätigt, und Final Fantasy VII Revelation soll am 8. April 2027 auch für Switch 2 kommen. „Echoes of Spencer“ für Resident Evil Requiem folgt am 19. März.",
+     "quellen": [
+      {
+       "name": "VGC / T3: Game Awards 2026",
+       "url": "https://www.t3.com/tech/gaming/the-3-biggest-announcements-during-the-game-awards-2026-the-new-games-you-cant-wait-to-play-on-ps5-xbox-series-x-s-pc-nintendo-switch-2-and-even-next-gen"
+      },
+      {
+       "name": "Game Informer",
+       "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock"
+      }
+     ]
+    },
+    {
+     "titel": "Dezember-Releases: Monster Hunter Wilds, Layton, Riders Republic",
+     "unterzeile": "Was seit Monatsbeginn für Switch 2 erschien",
+     "text": "Seit Dezember sind unter anderem Hela: of Mice & Magic (1.12.), Xenoblade Chronicles 3 Switch 2 Edition und Dragon Quest Monsters: The Withered World (3.12.), Monster Hunter Wilds (4.12.), Riders Republic Premium Edition und Professor Layton and the New World of Steam (9.12.) erschienen. Systemupdate 23.6.0 ist seit dem 9. Dezember verfügbar. Für die Zeit bis Weihnachten nennt Nintendos Liste keine weiteren Termine.",
+     "quellen": [
+      {
+       "name": "Nintendo: Upcoming Games December 2026",
+       "url": "https://www.nintendo.com/en-gb/News/2026/December/Upcoming-Games-December-2026-3255475.html"
+      },
+      {
+       "name": "OpenCritic: Updates Dezember 2026",
+       "url": "https://opencritic.com/news/41226/nintendo-switch-and-switch-2-just-got-brand-new-updates-for-december-2026"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Neue Spiele & Termine",
+    "punkte": [
+     "13.–19.12.: Switch 2 + Sports Resort im Angebot (US-Preis)",
+     "21.12.–3.1.: eShop-Sale „Play the Hits“",
+     "19.3.2027: RE Requiem DLC Echoes of Spencer",
+     "8.4.2027: Final Fantasy VII Revelation"
+    ],
+    "quellen": [
+     {
+      "name": "Nintendo Wire",
+      "url": "https://nintendowire.com/news/2026/12/08/nintendo-to-discount-switch-2-nintendo-switch-sports-resort-bundle-for-one-week-starting-december-13-2026/"
+     },
+     {
+      "name": "Game Informer",
+      "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Tech & Netz",
+   "artikel": [
+    {
+     "titel": "Patchday: Windows-11-Update scheitert teils mit 0x800f081f",
+     "unterzeile": "Mehr als 1.300 Lücken geschlossen, Fix fehlt noch",
+     "text": "Laut heise schließt Microsofts Dezember-Patchday mehr als 1.300 Sicherheitslücken. Auf manchen Windows-11-Versionen kann die Installation mit Fehlercode 0x800f081f scheitern, einen Fix gab es zuletzt nicht. Microsoft untersucht das. Außerdem hat Adobe 116 Lücken in ColdFusion, Acrobat und weiteren Produkten gestopft. Wenn das Update bei dir hängt: Neustart und erneut versuchen, sonst auf den Microsoft-Fix warten.",
+     "quellen": [
+      {
+       "name": "heise: Patchday",
+       "url": "https://www.heise.de/thema/Patchday"
+      },
+      {
+       "name": "heise security",
+       "url": "https://www.heise.de/security"
+      }
+     ]
+    },
+    {
+     "titel": "Palo Alto und Chrome: Angriffe laufen",
+     "unterzeile": "Firewalls nicht trivial angreifbar, Chrome 157 mit Zero-Day",
+     "text": "Angreifer nehmen laut heise Palo-Alto-Firewalls ins Visier, die Geräte lassen sich aber nicht ohne Weiteres angreifen. Bei Chrome 157 (3. November, 213 Sicherheitsprobleme, 7 kritisch) schloss ein Notfall-Update eine Zero-Day-Lücke mit bestehendem Exploit. Die Quellen widersprechen sich, ob schon beim Haupt-Release Angriffe bekannt waren. Chrome-Nutzer sollten über das Menü auf die neueste Version aktualisieren.",
+     "quellen": [
+      {
+       "name": "heise security",
+       "url": "https://www.heise.de/security"
+      },
+      {
+       "name": "Malwarebytes: Chrome 157",
+       "url": "https://www.malwarebytes.com/blog/bugs/2026/11/chrome-157-fixes-213-security-issues-including-7-critical-flaws"
+      }
+     ]
+    },
+    {
+     "titel": "Android 17 QPR2: App-Sperre und Betrugsschutz",
+     "unterzeile": "Neuerungen kommen zuerst auf Pixel-Handys",
+     "text": "Google verteilt seit dem 1. Dezember das Android-17-Update samt App-Sperre und Betrugsschutz. Laut Born City kommen die Datenschutzfunktionen nur über vollständige Hersteller-Updates, zuerst auf Pixel-Geräten. Dazu gehören auch Familienfunktionen mit KI-Unterstützung; Google sagt, Bildschirmzeitdaten von Kindern würden nicht für KI-Training genutzt.",
+     "quellen": [
+      {
+       "name": "Born City: Android 17 QPR2",
+       "url": "https://borncity.com/news/android-17-qpr2-app-sperre-und-betrugsschutz-ab-dezember/"
+      },
+      {
+       "name": "Born City: System-Updates Dezember",
+       "url": "https://borncity.com/news/google-system-updates-sieben-neuerungen-fuer-android-im-dezember-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Signal bremst KI-Assistenten von Apple und Google",
+     "unterzeile": "Mehr Schutz vor Mitlesen",
+     "text": "Signal hat laut Netzwoche Beschränkungen eingeführt, damit KI-Assistenten von Apple und Google Nachrichten nicht mitlesen können, darunter Limits bei Screenshots unter iOS 27 und Android. Signal fordert die großen Plattformen außerdem auf, offenzulegen, wie KI-Agenten auf Daten zugreifen und sie verarbeiten.",
+     "quellen": [
+      {
+       "name": "Netzwoche: Signal bremst KI-Assistenten",
+       "url": "https://www.netzwoche.ch/news/2026-11-25/signal-bremst-ki-assistenten-von-apple-und-google-aus"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Update-Sonntag",
+  "text": "Dritter Advent, draußen ungemütlich: Nimm dir 15 Minuten für Updates. Windows-Updates installieren (bei Fehler 0x800f081f erst Neustart), Chrome über das Menü aktualisieren und am Handy die neuesten Sicherheitsupdates ziehen. Das ist ein allgemeiner Tipp und keine Tatsachenbehauptung."
+ }
+}
