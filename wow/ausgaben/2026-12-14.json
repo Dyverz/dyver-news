@@ -1,0 +1,647 @@
+{
+  "gruss": "Guten Morgen, Forever-Spieler! Heute soll der Loot-Hotfix kommen, morgen die Wartung mit Heiler-Tuning – Zeit, die Raid-Beute noch eine Nacht zu behalten.",
+  "aufmacher": {
+    "rubrik": "Hotfixes & Patches",
+    "titel": "Heute Loot-Hotfix, morgen Heiler-Tuning: Diese Beute besser behalten",
+    "unterzeile": "Blizzard kündigt den Umbau der Raid-Drops an und bereitet Buffs für Paladin, Priest, Shaman und Warrior vor",
+    "text": "Für heute, Montag den 14. Dezember, hat Blizzard Hotfixes für die Raid-Beute angekündigt. Community-Manager Kaivax schrieb laut Blue Tracker: „Most raid drops will be reworked.“ Frühe Bosse sollen nützlichere Items droppen, bei späteren Bossen sollen die Item-Level moderat steigen. Konkrete Zahlen nennt Blizzard nicht; bis zum Hotfix empfiehlt Kaivax, Raid-Drops zu behalten.\n\nAm Dienstag, 15. Dezember, folgt mit der wöchentlichen Wartung die Klassen-Tuning-Runde für Paladin, Priest, Shaman und Warrior. Blizzard will die Änderungen laut MMOHuts im Hotfix-Eintrag bestätigen, sobald sie live sind. Stand dieser Ausgabe führt die offizielle Hotfix-Liste noch den Eintrag vom 11. Dezember als neuesten; ob der Loot-Hotfix schon eingespielt ist, steht dort nicht.",
+    "quellen": [
+      {
+        "name": "Classic WoW Forever: Blue Tracker",
+        "url": "https://classicwowforever.com/blue-tracker/"
+      },
+      {
+        "name": "MMOHuts: Class Tuning am 15. Dezember",
+        "url": "https://mmohuts.com/news/wow-forever-class-tuning-buffs-paladin-priest-shaman-and-warrior-on-december-15"
+      },
+      {
+        "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+        "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Hotfixes & Patches",
+      "artikel": [
+        {
+          "titel": "Heute Loot-Hotfix, morgen Heiler-Tuning: Zwei Eingriffe in 48 Stunden",
+          "unterzeile": "Blizzard kündigt Raid-Drops und Klassenänderungen an – live bestätigt ist noch nichts",
+          "text": "Für heute, Montag den 14. Dezember, hat Blizzard Hotfixes für die Raid-Beute angekündigt. Community-Manager Kaivax schrieb laut Blue Tracker: „Most raid drops will be reworked.“ Frühe Bosse sollen nützlichere Items droppen, bei späteren Bossen sollen die Item-Level moderat steigen. Konkrete Zahlen nennt Blizzard nicht; bis zum Hotfix empfiehlt Kaivax, Raid-Drops zu behalten.\n\nAm Dienstag, 15. Dezember, folgt mit der wöchentlichen Wartung die Klassen-Tuning-Runde für Paladin, Priest, Shaman und Warrior. Blizzard will die Änderungen laut MMOHuts im Hotfix-Eintrag bestätigen, sobald sie live sind. Stand dieser Ausgabe führt die offizielle Hotfix-Liste noch den Eintrag vom 11. Dezember als neuesten; ob der Loot-Hotfix schon eingespielt ist, steht dort nicht.",
+          "quellen": [
+            {
+              "name": "Classic WoW Forever: Blue Tracker",
+              "url": "https://classicwowforever.com/blue-tracker/"
+            },
+            {
+              "name": "MMOHuts: Class Tuning am 15. Dezember",
+              "url": "https://mmohuts.com/news/wow-forever-class-tuning-buffs-paladin-priest-shaman-and-warrior-on-december-15"
+            },
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Dienstag: Was in der Wartung kommt – und wann in Europa",
+          "unterzeile": "Datum für EU nur aus einer Quelle",
+          "text": "Die Klassenänderungen gehen laut Blue Tracker und MMOHuts mit der Wartung am 15. Dezember live, WOWF.IO nennt „Dec 15 PST“ als Termin. Eine Suchtreffer-Zusammenfassung nennt für Europa den 16. Dezember; das passt zum EU-Reset am Mittwoch, eine Blizzard-Bestätigung dafür fanden wir nicht. Betroffen sind Heal-Paladine, Priester-Heiler, Resto-Shamanen und alle drei Warrior-Bäume; Mage und Warlock sind laut Timesaver diesmal nicht dabei.",
+          "quellen": [
+            {
+              "name": "WOWF.IO: Class Tuning Incoming (Dec 15 PST)",
+              "url": "https://wowf.io/en/news/class-tuning-dec-15"
+            },
+            {
+              "name": "MMOHuts: Class Tuning am 15. Dezember",
+              "url": "https://mmohuts.com/news/wow-forever-class-tuning-buffs-paladin-priest-shaman-and-warrior-on-december-15"
+            },
+            {
+              "name": "Timesaver: Barrow Deeps – Dec 10 Nerfs, 3 Locked Bosses, Loot Buff Dec 14",
+              "url": "https://timesaver.gg/blog/wow-forever-barrow-deeps-raid-guide"
+            }
+          ]
+        },
+        {
+          "titel": "Hotfix vom 10. Dezember: Trash in den Raids macht 25 % weniger Nahkampfschaden",
+          "unterzeile": "Außerdem: Warsongs-Flaggen bringen 180 Ehre",
+          "text": "Laut Blue Tracker wurde am 10. Dezember der Trash in Barrow Deeps und Hyjal Summit entschärft: Er teilt 25 % weniger Nahkampfschaden aus, und viele Bosse verloren 10 bis 20 % Leben. Außerdem wurden Fehler bei Explosive Trap behoben, und Flaggen-Captures in Warsong Gulch geben jetzt 180 Ehre.",
+          "quellen": [
+            {
+              "name": "Classic WoW Forever: Blue Tracker",
+              "url": "https://classicwowforever.com/blue-tracker/"
+            },
+            {
+              "name": "wowforeverraid.com: Raid Nerfs",
+              "url": "https://wowforeverraid.com/raid-nerfs"
+            }
+          ]
+        },
+        {
+          "titel": "„The Wild King Must Die“ gibt aktuell keine Belohnung",
+          "unterzeile": "Fix soll nächste Woche kommen, Ausgleich für bereits Erledigte",
+          "text": "Blizzard räumte im Blue Tracker ein, dass die Quest „The Wild King Must Die“ derzeit keine Belohnungen vergibt. Ein Fix ist für die kommende Woche geplant; wer die Quest vorher abschließt, soll eine Entschädigung bekommen. Einen konkreten Termin nennt der Eintrag nicht.",
+          "quellen": [
+            {
+              "name": "Classic WoW Forever: Blue Tracker",
+              "url": "https://classicwowforever.com/blue-tracker/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Build & Eckdaten",
+        "punkte": [
+          "Build-Nummer: von Blizzard nicht genannt (Hotfix-Liste vom 11. Dezember ohne Build)",
+          "Mo 14.12.: Raid-Loot-Hotfix angekündigt, ohne Zahlenwerte",
+          "Di 15.12.: Wartung mit Tuning für Paladin, Priest, Shaman, Warrior (EU laut einer Quelle 16.12.)",
+          "Blizzard bestätigt Änderungen erst nach dem Livegang im Hotfix-Eintrag"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+            "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+          },
+          {
+            "name": "Classic WoW Forever: Blue Tracker",
+            "url": "https://classicwowforever.com/blue-tracker/"
+          },
+          {
+            "name": "MMOHuts: Class Tuning am 15. Dezember",
+            "url": "https://mmohuts.com/news/wow-forever-class-tuning-buffs-paladin-priest-shaman-and-warrior-on-december-15"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klassen & Balance",
+      "artikel": [
+        {
+          "titel": "Heiler-Tuning am Dienstag: Paladin, Priest und Shaman bekommen deutlich mehr",
+          "unterzeile": "Holy Shock verdoppelt, Penance verdoppelt, Riptide nur noch 8 Sekunden Cooldown",
+          "text": "Die Runde zielt laut MMOHuts auf Heiler, die im Gruppeninhalt auf Level 60 zurückgefallen sind. Holy Shock heilt in der Basis +100 % mehr, Penance ebenfalls +100 %. Beim Priest steigt bei Soul Warding der Mana-Rabatt auf Power Word: Shield von 15 % auf 60 %, Power Infusion wirkt immer auch auf den Priest selbst, und Power Word: Shield profitiert davon.\n\nBeim Resto-Shaman sinkt der Riptide-Cooldown von 12 auf 8 Sekunden, der Spell-Power-Anteil pro Tick steigt von 10 auf 20 %, und Riptide tickt direkt beim Auftragen. Der Chain-Heal-Bonus wächst von 25 auf 50 %, Mana Tide Totem gibt 25 % mehr Mana. Alle Zahlen stammen aus Blizzards Ankündigung in Zitaten der Drittseiten; live sind sie noch nicht.",
+          "quellen": [
+            {
+              "name": "Kami Labs: WoW Forever December 11 patch",
+              "url": "https://kami-labs.fr/en/wow-forever/patch-notes-11-decembre-soigneurs-flacons/"
+            },
+            {
+              "name": "MMOHuts: Class Tuning am 15. Dezember",
+              "url": "https://mmohuts.com/news/wow-forever-class-tuning-buffs-paladin-priest-shaman-and-warrior-on-december-15"
+            },
+            {
+              "name": "Classic WoW Forever: Blue Tracker",
+              "url": "https://classicwowforever.com/blue-tracker/"
+            }
+          ]
+        },
+        {
+          "titel": "Holy Paladin: Oath of Light von 345 auf 600",
+          "unterzeile": "Infusion of Light ohne Charges",
+          "text": "Oath of Light erhöht den Bonus von Holy Shock um 74 % (345 → 600 auf Max-Level) und den von Flash of Light um 100 % (175 → 350); der Talent-Effekt kostet kein Mana mehr. Infusion of Light verliert die Charges und verkürzt stattdessen für 15 Sekunden die Cast-Zeit von Holy Light um 1 Sekunde. Illumination erstattet 70 % statt 50 % der Basis-Manakosten, Light's Vigil kostet 20 % weniger Mana.",
+          "quellen": [
+            {
+              "name": "Kami Labs: WoW Forever December 11 patch",
+              "url": "https://kami-labs.fr/en/wow-forever/patch-notes-11-decembre-soigneurs-flacons/"
+            },
+            {
+              "name": "WOWF.IO: Class Tuning Incoming (Dec 15 PST)",
+              "url": "https://wowf.io/en/news/class-tuning-dec-15"
+            }
+          ]
+        },
+        {
+          "titel": "Warrior: Mortal Strike 150 %, Spearing Strike erzeugt Wut",
+          "unterzeile": "Fury-Enrage wird neu aufgebaut, Iron Will nur noch 3 Punkte",
+          "text": "Arms: Spearing Strike erzeugt 15 Rage statt sie zu kosten und macht Bonusschaden gegen Ziele mit physischen Absorbs wie Ice Barrier oder Power Word: Shield; Mortal Strike steigt von 100 % auf 150 % Waffenschaden. Fury: Enrage löst nach erlittenem Treffer mit 30 % Chance aus (2–10 % mehr physischer Schaden, je nach Rang) und nach einem kritischen Treffer gegen dich mit 100 % Chance (5–25 %), Dauer 12 Sekunden. Laut WOWF.IO überschreibt ein schwächeres Enrage ein stärkeres nicht, solange nicht weniger als 3 Sekunden fehlen. Protection: Iron Will wird zum 3-Punkte-Talent mit 5/10/15 % Fear- und Stun-Dauerreduktion.",
+          "quellen": [
+            {
+              "name": "Kami Labs: WoW Forever December 11 patch",
+              "url": "https://kami-labs.fr/en/wow-forever/patch-notes-11-decembre-soigneurs-flacons/"
+            },
+            {
+              "name": "WOWF.IO: Class Tuning Incoming (Dec 15 PST)",
+              "url": "https://wowf.io/en/news/class-tuning-dec-15"
+            },
+            {
+              "name": "Icy Veins: WoW Forever Class Tuning Incoming Next Reset",
+              "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-class-tuning-incoming-next-reset/"
+            }
+          ]
+        },
+        {
+          "titel": "Winter's Chill: Stille Änderung aus den Spieldaten",
+          "unterzeile": "Datamining, nicht in Blizzards Notes",
+          "text": "Kami Labs berichtet, in den Spieldaten sei zum Hotfix vom 11. Dezember eine weitere Änderung aufgetaucht, die in Blizzards offiziellen Notes fehlt: Frostbolts Proc-Chance auf Winter's Chill soll bei den schneller zu wirkenden Rängen niedriger sein. Das stammt aus Datamining und ist von Blizzard nicht bestätigt; bitte als vorläufig behandeln.",
+          "quellen": [
+            {
+              "name": "Kami Labs: WoW Forever December 11 patch",
+              "url": "https://kami-labs.fr/en/wow-forever/patch-notes-11-decembre-soigneurs-flacons/"
+            },
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Dungeons & Raids",
+      "artikel": [
+        {
+          "titel": "Barrow Deeps: Das Rennen steckt bei 5 von 8 Bossen fest",
+          "unterzeile": "Die letzten drei Bosse hängen am Reputations-Schlüssel und am Reset",
+          "text": "Laut WoW Forever Progress stehen die Spitzengilden bei 5 von 8 Bossen; Rename und „Hotted ATV Crash“ führen dort mit 5/8. Der Armory-Tracker listet für den kompletten Raid noch keinen Welt-Ersten. PC Games schreibt, der Fortschritt hänge an der Reputation und gehe frühestens mit dem nächsten Raid-Lockout weiter; die letzten drei Bosse leben also noch.\n\nEinzelne Boss-Erstkills gab es trotzdem: Asphalt holte Well of Sorrow, show face den Elder Tangleclaw. Die Tracker-Seiten sind teils einige Tage alt, der Stand kann sich seit der Recherche geändert haben.",
+          "quellen": [
+            {
+              "name": "WoW Forever Progress: Barrow Deeps",
+              "url": "https://wowforeverprogress.com/en/raids"
+            },
+            {
+              "name": "Armory WoW Forever: Barrow Deeps World First",
+              "url": "https://armorywowforever.com/world-first/raids/barrow-deeps"
+            },
+            {
+              "name": "PC Games: WoW Forever Race to World First",
+              "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Race-to-World-First-Progress-Raids-1562251/"
+            }
+          ]
+        },
+        {
+          "titel": "Drei Raids, drei Größen: Barrow Deeps 10, Hyjal 20, Onyxia 40",
+          "unterzeile": "Eckdaten laut Blizzard",
+          "text": "Blizzard beschreibt Barrow Deeps als 10-Spieler-Raid mit acht Bossen und Eingängen in Mount Hyjal, Winterspring und Blackmaw Hold. Hyjal Summit ist ein 20-Spieler-Raid mit 13 Bossen am Gipfel des Mount Hyjal, Onyxia's Lair ein 40-Spieler-Raid in Dustwallow Marsh. Für Onyxia braucht jeder das Drakefire Amulet im Inventar; es muss nicht angelegt sein.",
+          "quellen": [
+            {
+              "name": "Blizzard News: World of Warcraft: Forever Raids Now Live!",
+              "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live"
+            }
+          ]
+        },
+        {
+          "titel": "Onyxia fiel in 7:02 – aber Feuerresistenz bleibt Pflicht",
+          "unterzeile": "Lava Eruption machte im World-First-Kill rund 9 % des Schadens aus",
+          "text": "Laut WoW Forever Progress holte die EU-Gilde Hanterbart den ersten Kill von Onyxia in 7 Minuten und 2 Sekunden, gegen 23:09 UTC am 9. Dezember; ein anderer Guide nennt 23:12 UTC. Umbral Market rechnet vor, dass die Lava Eruption nach jedem Bellowing Roar im World-First-Kill etwa 9 % des Schadens ausmachte und damit einplanbar ist. Blizzard selbst rät nur allgemein, vorab Feuerresistenz aufzubauen.",
+          "quellen": [
+            {
+              "name": "WoW Forever Progress: Race",
+              "url": "https://wowforeverprogress.com/en/race"
+            },
+            {
+              "name": "Umbral Market: Onyxia Guide",
+              "url": "https://umbralmarket.com/forever/guides/onyxias-lair/onyxia"
+            },
+            {
+              "name": "WoW Forever Onyxia's Lair (wowforeverraid.com)",
+              "url": "https://wowforeverraid.com/onyxias-lair"
+            }
+          ]
+        },
+        {
+          "titel": "PC Games: Die Raids sind „nicht so casual-freundlich wie erwartet“",
+          "unterzeile": "Hyjal gilt als härtester Raid, Onyxia mit Pickup-Gruppen machbar",
+          "text": "PC Games fasst das erste Race to World First so zusammen: Onyxia sei etwas schwerer als im Original, Gruppen hätten sie aber teils im ersten Versuch besiegt. Hyjal Summit gilt als der härteste Raid; manche Spieler halten ihn für zu schwer. Frühe Bosse in Barrow Deeps seien nur mit guter Ausrüstung, genug Consumables und erfahrenen Spielern machbar. Der Autor erwartet, dass Bosse mit besserem Gear und Tuning-Patches leichter werden.",
+          "quellen": [
+            {
+              "name": "PC Games: WoW Forever Race to World First",
+              "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Race-to-World-First-Progress-Raids-1562251/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Reset-Zeiten",
+        "punkte": [
+          "Nordamerika/LatAm: Dienstag, 7:00 Uhr PST",
+          "Europa: Mittwoch, 5:00 Uhr (CET)",
+          "Korea: Donnerstag, 8:00 Uhr KST",
+          "Taiwan: Donnerstag, 7:00 Uhr CST"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard News: World of Warcraft: Forever Raids Now Live!",
+            "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Quests, Leveln & Gebiete",
+      "artikel": [
+        {
+          "titel": "Onyxia-Attunement: Alliance startet in den Burning Steppes, Horde in den Badlands",
+          "unterzeile": "Zehn bis zwölf Schritte bis zum Drakefire Amulet",
+          "text": "Laut Blizzard beginnt die Allianz-Kette in den Burning Steppes bei Helendis Riverhorn und umfasst rund zehn Schritte, darunter Blackrock Depths und Stormwind; sie endet mit einem Gang durch Upper Blackrock Spire. Die Horde startet in den Badlands bei Warlord Goretooth, hat etwa zwölf Schritte inklusive Lower Blackrock Spire, Thrall, Rexxar und mehreren Drachen-Quests und endet mit der Rückkehr zu Rexxar.",
+          "quellen": [
+            {
+              "name": "Blizzard News: World of Warcraft: Forever Raids Now Live!",
+              "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live"
+            },
+            {
+              "name": "Timesaver: Onyxia Attunement",
+              "url": "https://timesaver.gg/guides/wow-forever/onyxias-lair"
+            }
+          ]
+        },
+        {
+          "titel": "Drei Eingänge, ein Raid: So kommst du nach Barrow Deeps",
+          "unterzeile": "Mount Hyjal, Winterspring oder Blackmaw Hold",
+          "text": "Blizzard nennt drei Zugänge zu Barrow Deeps: Mount Hyjal, Winterspring und Blackmaw Hold. Zum Hotfix vom 11. Dezember wurden zwei Gegner vor dem Instanzportal in Winterspring entfernt.",
+          "quellen": [
+            {
+              "name": "Blizzard News: World of Warcraft: Forever Raids Now Live!",
+              "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live"
+            },
+            {
+              "name": "Kami Labs: WoW Forever December 11 patch",
+              "url": "https://kami-labs.fr/en/wow-forever/patch-notes-11-decembre-soigneurs-flacons/"
+            }
+          ]
+        },
+        {
+          "titel": "Winter Veil: Quest-Kette schon ab Level 1",
+          "unterzeile": "Level 10: 5 Gingerbread Cookies und 1 Ice Cold Milk",
+          "text": "Laut Zockify und weiteren Guides startet die Kette mit einem Level-1-Gespräch mit Greatfather Winter in Ironforge (Allianz) oder Orgrimmar (Horde). Auf Level 10 verlangt „Treats for Greatfather Winter“ 5 Gingerbread Cookies und eine Ice Cold Milk, auf Level 30 führt „Stolen Winter Veil Treats“ in die Alterac Mountains. Die Details stammen aus Client-Daten im Classic-Stil und wurden live noch nicht gesehen – Namen und Schritte können abweichen.",
+          "quellen": [
+            {
+              "name": "Zockify: WoW Forever Winter Veil",
+              "url": "https://www.zockify.com/forever/events/winter-veil/"
+            },
+            {
+              "name": "games.gg: Winter Veil 2026",
+              "url": "https://games.gg/world-of-warcraft/guides/world-of-warcraft-forever-winter-veil-2026-dates-quests-recipes/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Berufe, Gold & Auktionshaus",
+      "artikel": [
+        {
+          "titel": "Flask-Preise: Rund 25 bis 30 Gold, aber die Seiten widersprechen sich",
+          "unterzeile": "Nach dem Hotfix zeigen die Tracker unterschiedliche Werte",
+          "text": "Timesaver nennt für Flask of the Titans am 12. bis 14. Dezember 29 Gold 99 Silber auf EU-PvP-Horde und 25 Gold 89 Silber bis 29 Gold 99 Silber über alle acht Auktionshäuser. Flask of Supreme Power liegt dort bei 29 Gold 98 Silber (EU-PvP-Horde), eine andere Seite sah 23 Gold 99 Silber als niedrigstes Buyout in der EU-PvE-Allianz. Metammo nannte Ende November noch 18 bis 21 Gold pro Flask. Wer farmt oder kauft, sollte den Preis auf dem eigenen Server prüfen.",
+          "quellen": [
+            {
+              "name": "Timesaver: Flask of the Titans Preis",
+              "url": "https://timesaver.gg/wow-forever/auction-prices/13510-flask-of-the-titans"
+            },
+            {
+              "name": "Timesaver: Flask of Supreme Power Preis",
+              "url": "https://timesaver.gg/wow-forever/auction-prices/13512-flask-of-supreme-power"
+            },
+            {
+              "name": "Metammo: Raid Consumables Prices (Nov 2026)",
+              "url": "https://metammo.com/guides/wow-forever-raid-consumables-prices"
+            },
+            {
+              "name": "Umbral Market: Flask of Supreme Power",
+              "url": "https://umbralmarket.com/forever/item/13512-flask-of-supreme-power"
+            }
+          ]
+        },
+        {
+          "titel": "Selbst craften lohnt kaum: Supreme Power im Minus",
+          "unterzeile": "Rund 1 Gold 88 Silber Verlust pro Flask nach AH-Gebühr",
+          "text": "Eine Preisseite rechnet vor, dass sich das Craften von Flask of Supreme Power bei den aktuellen Preisen nach Abzug der Auktionshaus-Gebühr nicht lohnt: etwa 1 Gold 88 Silber Verlust pro Stück. Wegen des Hotfixes (weniger Kräuter pro Flask) kann sich das schnell ändern, wenn Kräuterpreise und Flask-Preise nachziehen.",
+          "quellen": [
+            {
+              "name": "Umbral Market: Flask of Supreme Power",
+              "url": "https://umbralmarket.com/forever/item/13512-flask-of-supreme-power"
+            },
+            {
+              "name": "Kami Labs: WoW Forever December 11 patch",
+              "url": "https://kami-labs.fr/en/wow-forever/patch-notes-11-decembre-soigneurs-flacons/"
+            }
+          ]
+        },
+        {
+          "titel": "Raid-Drops: Vor dem Loot-Hotfix nicht vendoren oder entzaubern",
+          "unterzeile": "Kaivax: Manches könnte danach deutlich begehrter sein",
+          "text": "Kaivax bat laut Blue Tracker darum, Raid-Drops zu behalten. Manche Items könnten nach dem Hotfix deutlich attraktiver sein. Für Gold-Planer heißt das: Wer jetzt entzaubert oder verkauft, riskiert, Items zu verscherbeln, die kurz darauf mehr wert sind. Zusätzlich gibt das Entzaubern selbst gecrafteter Raid-Items seit dem Hotfix vom 11. Dezember keine Malleable Essence of Nature mehr. Die Einschätzung zu den Marktfolgen ist unsere eigene, nicht belegt.",
+          "quellen": [
+            {
+              "name": "Classic WoW Forever: Blue Tracker",
+              "url": "https://classicwowforever.com/blue-tracker/"
+            },
+            {
+              "name": "Blizzard News: WoW: Forever Hotfixes – December 11, 2026",
+              "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Community: Rekorde, Gilden, Streamer, Server",
+      "artikel": [
+        {
+          "titel": "Twitch: 1.119.734 Zuschauer zum Launch – knapp unter dem Classic-Rekord",
+          "unterzeile": "Der Alltag liegt deutlich darunter",
+          "text": "Streams Charts meldet für den 4. November einen Peak von 1.119.734 gleichzeitigen Zuschauern in der WoW-Kategorie, den höchsten Wert seit dem Classic-Start im August 2019. Der Rekord von 1.132.957 bleibt damit rund 13.000 entfernt. Zum 1. Dezember lag der Sieben-Tage-Schnitt der Kategorie bei 81.800 Zuschauern; dort laufen Retail und Forever zusammen, der Wert zeigt Forever also nicht isoliert.",
+          "quellen": [
+            {
+              "name": "Streams Charts: WoW Forever Launch Viewership",
+              "url": "https://streamscharts.com/news/world-warcraft-forever-launch-viewership"
+            },
+            {
+              "name": "Kami Labs: WoW Forever record – no player count",
+              "url": "https://kami-labs.fr/en/wow-forever/record-lancement-wow-forever/"
+            }
+          ]
+        },
+        {
+          "titel": "Hyjal Summit: Vexillum vor Numen und Progress – danach über 20 Clears",
+          "unterzeile": "Sechs der 13 Boss-Erstkills gingen an Vexillum",
+          "text": "Wowhead und Warcraft Tavern berichten, die Horde-Gilde Vexillum habe Hyjal Summit auf EU-PvP-Servern als Erste komplett geräumt, rund 4 Stunden 21 Minuten nach Raid-Öffnung am 9. Dezember; The Wild King fiel als letzter Boss. Numen und Progress blieben bei 12 von 13. Vexillum hatte sechs Welt-Erstkills, Numen drei, Welcome Forever zwei. Laut Raider.IO hatten später über 20 Gilden den Raid komplett gecleart. Ein Beitrag merkt an, es gebe weder öffentliche Logs noch Stream-POVs des letzten Kills.",
+          "quellen": [
+            {
+              "name": "Wowhead: World First Hyjal Summit cleared by Vexillum",
+              "url": "https://www.wowhead.com/forever/news/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever-384174"
+            },
+            {
+              "name": "Warcraft Tavern: Vexillum Claims World First Hyjal Summit",
+              "url": "https://www.warcrafttavern.com/forever/news/vexillum-claims-world-first-hyjal-summit-in-wow-forever"
+            }
+          ]
+        },
+        {
+          "titel": "Hanterbart: Onyxia im ersten Versuch",
+          "unterzeile": "Pickup-Gruppen gelang der Kill teils ebenfalls schnell",
+          "text": "Die EU-Gilde Hanterbart gilt bei WoW Forever Progress als Welt-Erster auf Onyxia. PC Games schreibt, selbst Pickup-Gruppen hätten die Echse teils im ersten Anlauf besiegt, die für diese Version angepasst wurde und laut PC Games etwas schwerer ist.",
+          "quellen": [
+            {
+              "name": "WoW Forever Progress: Race",
+              "url": "https://wowforeverprogress.com/en/race"
+            },
+            {
+              "name": "PC Games: WoW Forever Race to World First",
+              "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Race-to-World-First-Progress-Raids-1562251/"
+            }
+          ]
+        },
+        {
+          "titel": "Barrow Deeps: Rename und Hotted ATV Crash gleichauf",
+          "unterzeile": "Keine Gilde bei 6/8",
+          "text": "WoW Forever Progress führt die Gilden Rename und Hotted ATV Crash mit je 5 von 8 Bossen an (Zeitstempel 03:32 und 04:01 im Tracker). Der Armory-Tracker sieht den Welt-Ersten des Raids noch offen. Die Seiten waren bei der Recherche teils einige Tage alt.",
+          "quellen": [
+            {
+              "name": "WoW Forever Progress: Barrow Deeps",
+              "url": "https://wowforeverprogress.com/en/raids"
+            },
+            {
+              "name": "Armory WoW Forever: Barrow Deeps World First",
+              "url": "https://armorywowforever.com/world-first/raids/barrow-deeps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Guides & Tipps",
+      "artikel": [
+        {
+          "titel": "Onyxia vorbereiten: Welche Feuerresistenz-Hilfen es gibt",
+          "unterzeile": "Amulett, Umhang, Tränke – eine Zielzahl nennt keiner offiziell",
+          "text": "Laut bald.gg gibt das Drakefire Amulet +15 Feuerresistenz, wenn man es trägt, der Onyxia Scale Cloak +16. Eine Greater Fire Protection Potion absorbiert laut wowforeverraid.com 1.950 bis 3.250 Feuerschaden. Ob Fire Resistance Aura und Totem den ganzen Raid abdecken, ist je nach Guide unterschiedlich: Eine Seite nennt +60 im Umkreis von 30 Metern, eine andere hält die Reichweite für Forever nicht für bestätigt. Eine offizielle Zielzahl nennt Blizzard nicht.",
+          "quellen": [
+            {
+              "name": "bald.gg: Onyxia's Lair Raid Guide",
+              "url": "https://bald.gg/wow-forever/blog/wow-forever-onyxias-lair-raid-guide"
+            },
+            {
+              "name": "WoW Forever Onyxia's Lair (wowforeverraid.com)",
+              "url": "https://wowforeverraid.com/onyxias-lair"
+            },
+            {
+              "name": "Timesaver: Onyxia Attunement",
+              "url": "https://timesaver.gg/guides/wow-forever/onyxias-lair"
+            }
+          ]
+        },
+        {
+          "titel": "Tipp für heute: Raid-Beute bis nach dem Hotfix aufheben",
+          "unterzeile": "So machst du vor der Wartung nichts falsch",
+          "text": "Packe Raid-Drops in Bank oder Taschen, statt sie zu vendoren oder zu entzaubern, bis der Loot-Hotfix und die Hotfix-Liste bestätigt sind. Das folgt Kaivax' Rat im Blue Tracker. Wer Platz braucht, räumt zuerst Trash-Loot und Consumables-Reste weg. Dies ist ein eigener Tipp ohne weitere Quelle als Blizzards Ankündigung.",
+          "quellen": [
+            {
+              "name": "Classic WoW Forever: Blue Tracker",
+              "url": "https://classicwowforever.com/blue-tracker/"
+            }
+          ]
+        },
+        {
+          "titel": "Winter Veil vorbereiten: Gingerbread Cookies und Milch",
+          "unterzeile": "Das Level-10-Quest-Material vorab besorgen",
+          "text": "Die Quest „Treats for Greatfather Winter“ verlangt laut Guides 5 Gingerbread Cookies und 1 Ice Cold Milk. Wer als Koch oder Händler vor dem Event einkauft, spart sich Wartezeit, wenn am 15. Dezember um 6:00 Uhr Realmzeit der Event beginnt. Der Starttermin stammt aus dem Client-Kalender, nicht aus einer Blizzard-Ankündigung.",
+          "quellen": [
+            {
+              "name": "Zockify: WoW Forever Winter Veil",
+              "url": "https://www.zockify.com/forever/events/winter-veil/"
+            },
+            {
+              "name": "Feast of Winter Veil in WoW Forever (foreverdb.net)",
+              "url": "https://foreverdb.net/events/feast-of-winter-veil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+      "artikel": [
+        {
+          "titel": "Kaivax: „We encourage raiders to hang onto raid drops“",
+          "unterzeile": "Blizzard kündigt den Loot-Umbau für Montag an",
+          "text": "Im Blue Tracker steht der Eintrag vom Freitag, 11. Dezember (17:35 PT): Die meisten Raid-Drops werden per Hotfix überarbeitet, erwartet am Montag, 14. Dezember. Kaivax bat die Spieler, die Beute zu behalten. Konkrete Itemwerte nannte Blizzard nicht.",
+          "quellen": [
+            {
+              "name": "Classic WoW Forever: Blue Tracker",
+              "url": "https://classicwowforever.com/blue-tracker/"
+            }
+          ]
+        },
+        {
+          "titel": "Raid-Boss-Tuning: „More manageable“",
+          "unterzeile": "Frühe und mittlere Bosse wurden entschärft",
+          "text": "Am 10. Dezember (15:20 PT) teilte Blizzard laut Blue Tracker mit, frühe und mittlere Raid-Bosse seien handhabbarer abgestimmt worden. Die Änderungen finden sich auch in den Hotfix-Notes, etwa 10 bis 20 % weniger Leben bei vielen Bossen.",
+          "quellen": [
+            {
+              "name": "Classic WoW Forever: Blue Tracker",
+              "url": "https://classicwowforever.com/blue-tracker/"
+            },
+            {
+              "name": "wowforeverraid.com: Raid Nerfs",
+              "url": "https://wowforeverraid.com/raid-nerfs"
+            }
+          ]
+        },
+        {
+          "titel": "Podcast Episode 10: Design Philosophy mit Greenfield, Mills und Zierhut",
+          "unterzeile": "Nächste Folge im Januar",
+          "text": "Laut Blizzards WoW Weekly diskutieren Josh Greenfield (Senior Game Designer), Nora Mills (Lead Software Engineer) und Kris Zierhut (Principal Game Designer) mit dem Host Countdown To Classic über Design-Philosophie. Die nächste Folge erscheint im Januar.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW Weekly (Forever-Raids, Podcast)",
+              "url": "https://news.blizzard.com/en-us/article/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly"
+            },
+            {
+              "name": "Blizzard News: Watch the WoW: Forever Podcast – Design Philosophy",
+              "url": "https://news.blizzard.com/en-us/article/24315649/watch-the-wow-forever-podcast-design-philosophy-and-more"
+            }
+          ]
+        },
+        {
+          "titel": "Kurzgeschichte „The Road to Eternity“",
+          "unterzeile": "Blackthorne am Mount Hyjal",
+          "text": "Die Geschichte folgt laut Blizzard dem charismatischen Anführer Blackthorne am Mount Hyjal, der seinen Anhängern Schicksal und ewiges Leben verspricht, und fragt nach dem „wahren Preis der Macht“ auf dem Weg zum Wild King. Es gibt eine Lesung und ein PDF.",
+          "quellen": [
+            {
+              "name": "Blizzard News: WoW Weekly (Forever-Raids, Podcast)",
+              "url": "https://news.blizzard.com/en-us/article/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Termine & Events",
+      "artikel": [
+        {
+          "titel": "Dienstag: Wartung mit Klassen-Tuning und Start des Feast of Winter Veil",
+          "unterzeile": "Alle Daten aus Client-Kalender und Ankündigungen",
+          "text": "Am 15. Dezember kommt die Wartung mit dem Tuning für Paladin, Priest, Shaman und Warrior. Am selben Tag beginnt laut mehreren Guides um 6:00 Uhr Realmzeit das Feast of Winter Veil, bis 2. Januar 2027. Die Event-Daten stammen aus dem Client-Kalender; eine ausdrückliche Blizzard-Ankündigung fanden wir nicht.",
+          "quellen": [
+            {
+              "name": "Zockify: WoW Forever Winter Veil",
+              "url": "https://www.zockify.com/forever/events/winter-veil/"
+            },
+            {
+              "name": "Feast of Winter Veil in WoW Forever (foreverdb.net)",
+              "url": "https://foreverdb.net/events/feast-of-winter-veil"
+            },
+            {
+              "name": "MMOHuts: Class Tuning am 15. Dezember",
+              "url": "https://mmohuts.com/news/wow-forever-class-tuning-buffs-paladin-priest-shaman-and-warrior-on-december-15"
+            }
+          ]
+        },
+        {
+          "titel": "Geschenke ab dem 25. Dezember",
+          "unterzeile": "Gift-Bäume bei Greatfather Winter",
+          "text": "Laut Zockify erscheinen ab dem 25. Dezember Geschenke unter den Bäumen neben Greatfather Winter in Ironforge und Orgrimmar. Winter Veil Roast und Eggnog öffnet man aus einem Gently Shaken Gift. Die Zahlen zu Quests und Items schwanken zwischen den Quellen (29 bis 32 Quests).",
+          "quellen": [
+            {
+              "name": "Zockify: WoW Forever Winter Veil",
+              "url": "https://www.zockify.com/forever/events/winter-veil/"
+            },
+            {
+              "name": "Feast of Winter Veil in WoW Forever (foreverdb.net)",
+              "url": "https://foreverdb.net/events/feast-of-winter-veil"
+            }
+          ]
+        },
+        {
+          "titel": "Darkmoon Faire: Mulgore-Runde vorbei, nächste in Elwynn Forest",
+          "unterzeile": "Termine aus dem Feiertagskalender",
+          "text": "Wowhead führt den Dezember-Jahrmarkt in Mulgore vom 7. bis 13. Dezember; MaxDPS nennt als Ende Montag, 14. Dezember, 4:00 Uhr Realmzeit. Der nächste soll im Januar im Elwynn Forest stehen (Wowhead: 4. bis 10. Januar, MaxDPS: 4. bis 11. Januar). Blizzard hat die Termine laut einem Aggregator nicht angekündigt.",
+          "quellen": [
+            {
+              "name": "Wowhead: Darkmoon Faire Event Overview",
+              "url": "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
+            },
+            {
+              "name": "MaxDPS: WoW Forever Darkmoon Faire",
+              "url": "https://maxdps.com/forever/darkmoon-faire"
+            }
+          ]
+        },
+        {
+          "titel": "Hardcore: Winter 2026/27, aber kein Datum",
+          "unterzeile": "Roadmap seit BlizzCon unverändert",
+          "text": "Hardcore steht laut Roadmap im Winter; Blizzard nennt keinen Termin. Frühjahr und Sommer 2027 sind für große Updates vorgesehen. Die Roadmap enthält den Hinweis, dass Inhalte und Termine sich ändern können.",
+          "quellen": [
+            {
+              "name": "WoW Forever Hardcore: Winter, no exact date",
+              "url": "https://wowforevertierlist.com/hardcore/release-date"
+            },
+            {
+              "name": "Gamingcy: WoW Forever Roadmap",
+              "url": "https://gamingcy.com/blog/wow-forever-roadmap"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "Mo 14.12.: Raid-Loot-Hotfix (angekündigt)",
+          "Di 15.12.: Wartung mit Klassen-Tuning (EU laut einer Quelle 16.12.), Start Feast of Winter Veil (Client-Kalender)",
+          "Mi 16.12., 5:00 Uhr: EU-Raid-Reset",
+          "25.12.: Geschenke unter den Winter-Veil-Bäumen",
+          "4.1.2027: nächster Darkmoon Faire (Elwynn Forest, laut Wowhead)"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard News: World of Warcraft: Forever Raids Now Live!",
+            "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live"
+          },
+          {
+            "name": "Zockify: WoW Forever Winter Veil",
+            "url": "https://www.zockify.com/forever/events/winter-veil/"
+          },
+          {
+            "name": "Wowhead: Darkmoon Faire Event Overview",
+            "url": "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
+          }
+        ]
+      }
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Pause vor dem Entzaubern",
+    "text": "Bevor du heute Raid-Drops entzauberst oder vendorst: warte die Hotfix-Liste ab. Blizzard rät selbst dazu. Und prüf deine Flask-Preise auf dem eigenen Server, bevor du farmst."
+  }
+}
