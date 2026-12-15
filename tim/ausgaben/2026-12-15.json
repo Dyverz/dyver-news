@@ -1,0 +1,593 @@
+{
+ "gruss": "Moin Tim, hier ist dein Tim-Kurier für Dienstag, den 15. Dezember. Heute: Bundesrat-Finale, Pflegereform im Detail und ein Patch-Marathon.",
+ "aufmacher": {
+  "rubrik": "Deutschland",
+  "titel": "Bundesrat-Finale am Freitag: Spritpreisbremse, Solarförderung, Pflegereform",
+  "unterzeile": "Was in der letzten Länderkammer-Sitzung des Jahres für dich wichtig wird",
+  "text": "Am Freitag, 18. Dezember, tagt der Bundesrat zum letzten Mal in diesem Jahr (9:30 Uhr, 1071. Sitzung). Neben dem Bundeshaushalt 2027 stehen ein Paket mit Spritpreisbremse und Ende der Bonpflicht ab 2028, die EEG-Novelle mit der Förderung für kleine Solaranlagen und die Pflegereform auf der Liste.\n\nBei der Spritpreisbremse soll der Bund per Verordnung Höchstpreise setzen können, die Länder dürfen regional abweichen. Der Wirtschaftsausschuss will wegen der Länder-Ausstiegsklausel den Vermittlungsausschuss anrufen. Kleine Solaranlagen bis 20 kW behalten bis 2030 ihre Förderung (7 ct/kWh in 2027/28).\n\nBei der Pflege gilt bis zur Verkündung das alte Recht. Laut Bundesrats-Übersicht steigt unter anderem der Beitrag für Kinderlose um 0,3 auf 4,5 Prozent. Mehr dazu auf den Seiten 4 und 6 bis 7.",
+  "quellen": [
+   {
+    "name": "Bundesrat: 1071. Sitzung am 18.12.2026",
+    "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Mülheim an der Ruhr",
+   "artikel": [
+    {
+     "titel": "Heißen: Fünf Leichtverletzte nach Crash am Frohnhauser Weg",
+     "unterzeile": "Zwei Kinder unter den Verletzten",
+     "text": "Am Sonntagmittag hat es in Heißen ordentlich gekracht: Gegen 13:30 Uhr stießen an der Kreuzung Frohnhauser Weg / Heinrich-Lemberg-Straße zwei Autos zusammen.\n\nLaut Polizei wurden fünf Menschen leicht verletzt, darunter zwei Kinder. Mehr Details zur Unfallursache nennt die Meldung nicht. Wenn du da öfter langkommst: An der Kreuzung lieber einmal mehr gucken.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Fünf Verletzte nach Unfall in Heißen",
+       "url": "https://radiomuelheim.de/artikel/muelheim-fuenf-verletzte-nach-unfall-in-heissen-2831899"
+      }
+     ]
+    },
+    {
+     "titel": "Ruhrbahn testet Bodycams in Bus und Bahn",
+     "unterzeile": "20 Kameras, ein Jahr Testlauf",
+     "text": "Die Ruhrbahn probiert ein Jahr lang Körperkameras aus. 20 kleine Kameras tragen künftig Fahrausweisprüfer, Servicekräfte und Sicherheitsleute. Ob das Ganze dauerhaft kommt, soll nach dem Test entschieden werden – so ist der Test jedenfalls angelegt.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Ruhrbahn testet Bodycams",
+       "url": "https://radiomuelheim.de/artikel/ruhrbahn-testet-bodycams-in-bus-und-bahn-2831785"
+      }
+     ]
+    },
+    {
+     "titel": "Wasserbahnhof auf der Schleuseninsel wird saniert",
+     "unterzeile": "Erste Bauphase läuft an",
+     "text": "Der Wasserbahnhof auf der Schleuseninsel gehört seit Mai 2026 der Mülheimer Stadtmarketing- und Tourismusgesellschaft (MST). Jetzt startet die Sanierung in der ersten Phase, meldet die Stadt. Die Insel ist im Sommer einer der beliebtesten Orte an der Ruhr – das Gebäude bekommt also dringend benötigte Aufmerksamkeit.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Sanierung des Wasserbahnhofs startet",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/sanierung-des-muelheimer-wasserbahnhofs-startet"
+      }
+     ]
+    },
+    {
+     "titel": "79.000 Euro vom Bund für die Orgel der Broicher Kirche",
+     "unterzeile": "Bundestagsabgeordneter Fiedler verkündet Förderung",
+     "text": "Für die Restaurierung der historischen Sauer-Orgel in der evangelischen Kirche in Broich gibt es Bundesmittel von 79.000 Euro. Das hat der Bundestagsabgeordnete Sebastian Fiedler mitgeteilt.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: 79.000 Euro für Orgel in Broicher Kirche",
+       "url": "https://radiomuelheim.de/artikel/muelheim-79000-euro-fuer-orgel-in-broicher-kirche-2830252"
+      }
+     ]
+    },
+    {
+     "titel": "Tierheim braucht Spenden zum Fest",
+     "unterzeile": "Geld, Futter, Gutscheine",
+     "text": "Das Mülheimer Tierheim bittet in der Weihnachtszeit um Geld-, Futter- und Gutscheinspenden von Tierbedarf-Händlern. Die Stadt zeigt in ihrer Reihe „Dein Rathaus-Reporter“, wie Geschenke den Tieren ein fröhliches Weihnachten ermöglichen.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Tierheim freut sich über Spenden",
+       "url": "https://radiomuelheim.de/artikel/muelheim-tierheim-freut-sich-ueber-spenden-2831959"
+      },
+      {
+       "name": "Stadt Mülheim: Dein Rathaus-Reporter",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/dein-rathaus-reporter/dein-rathaus-reporter-muelheimer-tierheim-ermoeglicht-auch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Mülheim & Ruhrgebiet",
+   "artikel": [
+    {
+     "titel": "Letzte Chance: Diese Weihnachtsmärkte machen bald zu",
+     "unterzeile": "Bottrop, Dortmund, Oberhausen am Sonntag Schluss",
+     "text": "Wer noch Glühwein im Revier will, sollte sich sputen. Laut Ruhr-Guide (Stand 11. Dezember) endet der Bottroper Weihnachtszauber am 20.12., ebenso der Oberhausener City Adventszauber am Altmarkt und „Weihnachten am Strand“ im Dortmunder Revierpark Wischlingen.\n\nBis zum 23.12. laufen noch der Internationale Weihnachtsmarkt in Essen, die Bochumer Weihnacht und der Markt in Recklinghausen. Länger geht es in Essen-Steele (bis 3.1.), in Castrop-Rauxel (bis 31.12.) und in Dortmund sowie Duisburg (bis 30.12.). Alle Angaben ohne Gewähr.",
+     "quellen": [
+      {
+       "name": "Ruhr-Guide: Weihnachtsmärkte im Ruhrgebiet 2026",
+       "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/weihnachtsmaerkte/weihnachtsmaerkte-im-ruhrgebiet-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Duisburg: Weihnachtsmarkt in der Arena feiert Premiere",
+     "unterzeile": "Gemeinsames Singen mit Gospelchor",
+     "text": "Am 12. Dezember gab es in der Duisburger Schauinsland-Reisen-Arena erstmals einen Weihnachtsmarkt mit gemeinsamem Singen, begleitet vom Gospelchor Leslie B. Harmonies.",
+     "quellen": [
+      {
+       "name": "Antenne NRW: Weihnachtsmarkt in der Arena",
+       "url": "https://antenne.nrw/nrw/weihnachtsmarkt-in-der-arena-so-lief-die-premiere-in-duisburg/"
+      }
+     ]
+    },
+    {
+     "titel": "Landtag NRW tagt am Donnerstag",
+     "unterzeile": "140. Sitzung, Aktuelle Stunde noch offen",
+     "text": "Der Landtag in Düsseldorf kommt am Donnerstag, 17. Dezember, um 10 Uhr zur 140. Sitzung zusammen. Die Tagesordnung sieht Lesungen mit Überweisungen an Ausschüsse vor. Das Thema der Aktuellen Stunde steht erst nach Ablauf der Beantragungsfrist am 14. Dezember fest.",
+     "quellen": [
+      {
+       "name": "Landtag NRW: Sitzungsmappe",
+       "url": "https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/esm/MME18-2002.pdf"
+      }
+     ]
+    },
+    {
+     "titel": "Bundesjugendorchester kommt in die Stadthalle",
+     "unterzeile": "Konzert am 15. Januar 2027",
+     "text": "Das Bundesjugendorchester spielt unter Markus Poschner am 15. Januar 2027 in der Mülheimer Stadthalle. Die Stadt weist auf Geschenkpakete für das und zwei weitere Konzerte hin – falls dir noch was fürs Fest fehlt.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Bundesjugendorchester zu Gast",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/politik/oberbuergermeister/aktuelles"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine in Mülheim",
+    "punkte": [
+     "Bis 23.12.: Mülheimer Weihnachtstreff",
+     "Fr 18.12.: 2. Mülheimer Rudelsingen (Mitsingkonzert)",
+     "Sa 19.12.: Ute Lemper (Nachholtermin, Ringlokschuppen laut Veranstalterseite)",
+     "Sa/So 19./20.12.: Broicher Schlossweihnacht",
+     "So 20.12.: Candlelight-Konzerte (Disney Love Songs, Sezen Aksu)",
+     "Di 22.12.: Der Nussknacker (Weihnachtsballett), Stadthalle"
+    ],
+    "quellen": [
+     {
+      "name": "Mein Mülheim: Veranstaltungen",
+      "url": "https://www.mein-muelheim.de/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Deutschland: Politik",
+   "artikel": [
+    {
+     "titel": "Letzte Sitzungswoche des Jahres im Bundestag",
+     "unterzeile": "Wohnrecht, digitale Gewalt, Reserven",
+     "text": "Im Bundestag steht diese Woche noch einiges an. Am Mittwoch (16.12.) stellen sich Arbeitsminister Alexander Schweitzer (SPD) und Agrarminister Alois Rainer (CSU) den Fragen der Abgeordneten. Am Donnerstag soll über den Regierungsentwurf des „Reservestärkungsgesetzes“ abgestimmt werden.\n\nAußerdem debattiert das Parlament erstmals über einen Antrag der Linken, ein Recht auf Wohnen ins Grundgesetz zu schreiben (17.12.). Am Freitag (18.12.) folgt die erste Lesung des Regierungsentwurfs zum zivil- und strafrechtlichen Schutz vor digitaler Gewalt.",
+     "quellen": [
+      {
+       "name": "mitmischen.de: Diese Woche im Bundestag (KW 51)",
+       "url": "https://mitmischen.de/parlament/diese-woche-im-bundestag-ueberblick/diese-woche-im-bundestag-kw-51-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Spritpreisbremse: Bund soll Höchstpreise setzen dürfen",
+     "unterzeile": "Bundesrat entscheidet Freitag, Streit um Länder-Ausstieg",
+     "text": "Im Paket mit dem Ende der Bonpflicht ab 2028 steckt eine Spritpreisbremse. Der Bund kann per Verordnung Höchstpreise für Kraftstoffe festlegen, die Länder dürfen regional abweichen. Verstöße kosten bis zu 100.000 Euro. Eine Verordnung gilt vier Monate und lässt sich jeweils um drei Monate verlängern, die Bremse läuft bis Ende 2027. Die 12-Uhr-Regel fällt weg.\n\nDer Wirtschaftsausschuss empfiehlt, den Vermittlungsausschuss wegen der Länder-Ausstiegsklausel und der Vollzugsaufteilung anzurufen, der Finanzausschuss empfiehlt Zustimmung.",
+     "quellen": [
+      {
+       "name": "Bundesrat: 1071. Sitzung am 18.12.2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      }
+     ]
+    },
+    {
+     "titel": "EEG-Novelle: Kleine Solaranlagen behalten Förderung bis 2030",
+     "unterzeile": "7 Cent für 2027/28, danach weniger",
+     "text": "Anlagen bis 20 Kilowatt behalten ihre Einspeisevergütung bis 2030: 7 ct/kWh in 2027 und 2028, 6,5 ct in 2029 und 6 ct in 2030. Danach geht es in die Marktvergütung. Anlagen zwischen 20 und 100 kW müssen die Einspeisung auf 50 Prozent kappen, ab 100 kW gibt es zweiseitige Differenzverträge. Die Ausschüsse empfehlen Zustimmung samt Entschließung für eine 20-Prozent-Südquote.",
+     "quellen": [
+      {
+       "name": "Bundesrat: 1071. Sitzung am 18.12.2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      }
+     ]
+    },
+    {
+     "titel": "Fahrschule: Begleitetes Fahren mit zwei Verwandten im Test",
+     "unterzeile": "Theorie ab 1. Januar 2027 selbst lernbar",
+     "text": "Die Fahrausbildung wird reformiert: Theorie und Sonderfahrten starten zum 1. Januar 2027, das meiste andere am 1. Juli 2027. Fünf Jahre lang sollen Lernende mit bis zu zwei Begleitern fahren dürfen, die seit sieben Jahren den Führerschein B haben. Simulatoren dürfen Sonderfahrten ergänzen, nicht ersetzen. Die Ausschüsse schlagen rund 100 Änderungen vor; der Innenausschuss will das begleitete Fahren streichen und den Start auf 2028 schieben.",
+     "quellen": [
+      {
+       "name": "Bundesrat: 1071. Sitzung am 18.12.2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      }
+     ]
+    },
+    {
+     "titel": "Pfefferpistolen: Hessen will Verbot für Privatleute",
+     "unterzeile": "Innenausschuss unterstützt",
+     "text": "Hessen schlägt eine Entschließung vor, die private Nutzung von Pfefferpistolen zu verbieten. Der Innenausschuss des Bundesrats unterstützt das.",
+     "quellen": [
+      {
+       "name": "Bundesrat: 1071. Sitzung am 18.12.2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+   "artikel": [
+    {
+     "titel": "EZB-Entscheidung am Donnerstag: Zinserhöhung erwartet",
+     "unterzeile": "Einlagenzins könnte von 2,50 auf 2,75 Prozent steigen",
+     "text": "Am Donnerstag, 17. Dezember, entscheidet die EZB um 14:15 Uhr über die Leitzinsen, um 14:45 Uhr spricht Christine Lagarde. Laut Reuters-Umfrage erwarten Ökonomen fast einhellig eine Anhebung des Einlagenzinses um 0,25 Punkte auf 2,75 Prozent. Die US-Notenbank Fed hat bereits am 9. Dezember erhöht; über die genaue Spanne widersprechen sich die Berichte.\n\nDer DAX schloss am Montag laut Berichten bei rund 25.358 Punkten – die Quellen weichen bei den genauen Ständen teils ab.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de: EZB-Zinsentscheid",
+       "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-letzte-anhebung-oder-erst-der-anfang-was-die-datenwoche-fuer"
+      },
+      {
+       "name": "aktiencheck.de: ZEW-Index, DAX bei 25.358",
+       "url": "https://aktiencheck.de/artikel/zew-index-dax-startet-mit-25358-punkten-in-die-konjunkturwoche-zew"
+      }
+     ]
+    },
+    {
+     "titel": "2027: Kindergeld 267 Euro, Minijob-Grenze 633 Euro",
+     "unterzeile": "Das ändert sich zum Jahreswechsel",
+     "text": "Familien bekommen ab Januar laut Übersichten 267 Euro Kindergeld pro Kind und Monat. Die Minijob-Verdienstgrenze steigt von 603 auf 633 Euro im Monat. Außerdem soll das neue Altersvorsorgedepot im Januar 2027 starten. Wichtig: Mehrere Punkte der Übersichten sind erst geplant, für manche fehlen noch Bundestag oder Bundesrat.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+       "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+      },
+      {
+       "name": "Regionalheute: Das ändert sich 2027",
+       "url": "https://regionalheute.de/mehr-geld-hoehere-kosten-neue-regeln-das-aendert-sich-2027-fuer-verbraucher-1797138002/"
+      }
+     ]
+    },
+    {
+     "titel": "Strompreis: Neukunden zahlen rund 34 bis 37 Cent",
+     "unterzeile": "Anbieterwechsel prüfen",
+     "text": "Je nach Vergleichsportal liegt der Neukundenpreis aktuell bei 33,4 bis 36,6 Cent pro kWh; ein Vergleich nennt für den 15. Dezember 33,9 Cent für Neukunden und 36,4 Cent im Schnitt für Bestandskunden. Die Zahlen unterscheiden sich je nach Berechnung. Fazit für dich: Vergleichen lohnt sich, besonders vor Preiserhöhungen zum 1. Januar.",
+     "quellen": [
+      {
+       "name": "Strom-Report: Aktuelle Strompreise 15.12.2026",
+       "url": "https://strom-report.com/strompreise/"
+      },
+      {
+       "name": "Rabot Energy: Strompreis Dezember 2026",
+       "url": "https://www.rabot.energy/magazin/strompreise/"
+      }
+     ]
+    },
+    {
+     "titel": "Diese Woche an der Börse und in der Konjunktur",
+     "unterzeile": "ZEW, ifo, GfK, EZB, Bank of Japan",
+     "text": "In KW 51 stehen ZEW-Index, Einkaufsmanagerindizes, ifo-Geschäftsklima und GfK-Konsumklima an, dazu die EZB am Donnerstag. Die Bank of Japan entscheidet am Freitag, 18. Dezember – das ist auch ein großer Verfallstermin für Derivate.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de: Wochenausblick KW 51",
+       "url": "https://aktiencheck.de/artikel/wochenausblick-kw-51-ezb-boe-boj-zew-ifo-oracle-und-micron-welche-termine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+   "artikel": [
+    {
+     "titel": "Pflegereform: Was auf Beitragszahler zukommt",
+     "unterzeile": "Bundesrat am Freitag, Bundestag hat am 11.12. beschlossen",
+     "text": "Das Pflegeneuordnungsgesetz hat den Bundestag am 11. Dezember passiert (305 Ja, 269 Nein, 1 Enthaltung). Laut Bundesrats-Übersicht steigt die Beitragsbemessungsgrenze um 300 auf 6.375 Euro, der Beitrag für Kinderlose um 0,3 auf 4,5 Prozent. Minijobber zahlen ab 2028 3,6 Prozent, und die beitragsfreie Familienversicherung wird ab 2028 eingeschränkt: Für andere Ehepartner kommt ein Zuschlag von 0,52 Prozent.\n\nBis zur Verkündung gilt das bisherige Recht. Der Gesundheitsausschuss des Bundesrats gibt keine Empfehlung zur Vermittlungsfrage ab, schlägt aber eine Entschließung zu einem „Pflegedeckel“ und zur privaten Pflegeversicherung vor.",
+     "quellen": [
+      {
+       "name": "Bundesrat: 1071. Sitzung am 18.12.2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      },
+      {
+       "name": "Pflege-Dschungel: Pflegereform 2027",
+       "url": "https://pflege-dschungel.de/pflegereform-2027/"
+      }
+     ]
+    },
+    {
+     "titel": "Verhinderungspflege wird gedeckelt",
+     "unterzeile": "1.100 bis 3.000 Euro je nach Pflegegrad",
+     "text": "Ab 2027 sinkt die Verhinderungspflege von bis zu 3.539 auf 1.100 bis 3.000 Euro im Jahr. Laut Arbeitsfassung vom 5. Dezember (nicht abschließend geprüft) sind es 1.100, 1.650, 2.375 und 3.000 Euro für die Pflegegrade 2 bis 5, für bis zu acht Wochen. Der Entlastungsbetrag soll als Quartalsbetrag bis zu 393 Euro ab Pflegegrad 2 laufen; nicht genutzte Beträge verfallen am Quartalsende.",
+     "quellen": [
+      {
+       "name": "Bundesrat: 1071. Sitzung am 18.12.2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      },
+      {
+       "name": "Pflege-Dschungel: Pflegereform 2027",
+       "url": "https://pflege-dschungel.de/pflegereform-2027/"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegegrad 1: Entlastungsbetrag bleibt bis Mitte 2028",
+     "unterzeile": "131 Euro für Bestandsfälle",
+     "text": "Wer Ende 2026 schon Pflegegrad 1 hat, behält den Entlastungsbetrag von 131 Euro monatlich im häuslichen Bereich bis Ende Juni 2028. Das steht in der Bundesrats-Übersicht zum Gesetz. Der Regierungsentwurf hatte ihn noch ganz gestrichen. Pflegegeld bleibt 2027 laut Arbeitsfassung unverändert (347, 599, 800 und 990 Euro für Pflegegrad 2 bis 5).",
+     "quellen": [
+      {
+       "name": "Bundesrat: 1071. Sitzung am 18.12.2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      },
+      {
+       "name": "Pflege-Dschungel: Pflegereform 2027",
+       "url": "https://pflege-dschungel.de/pflegereform-2027/"
+      }
+     ]
+    },
+    {
+     "titel": "Höhere Punktgrenzen für Pflegegrade geplant",
+     "unterzeile": "Bestehende Grade sollen geschützt sein",
+     "text": "Die Einstiegsschwellen steigen laut Arbeitsfassung: Pflegegrad 1 ab 15 statt 12,5 Punkten, Pflegegrad 2 ab 30 statt 27, Pflegegrad 3 ab 50 statt 47,5. Grad 4 und 5 bleiben bei 70 und 90. Wer schon einen Pflegegrad hat, soll ihn deswegen nicht verlieren. Achtung: Die Quelle nennt die Arbeitsfassung ausdrücklich nicht als abgestimmt.",
+     "quellen": [
+      {
+       "name": "Pflege-Dschungel: Pflegereform 2027",
+       "url": "https://pflege-dschungel.de/pflegereform-2027/"
+      }
+     ]
+    },
+    {
+     "titel": "Personalbemessung: Übergangsregel läuft Ende 2026 aus",
+     "unterzeile": "§ 113c SGB XI",
+     "text": "Seit Juli 2023 gilt für Pflegeheime das Personalbemessungsverfahren nach § 113c SGB XI. Eine Übergangsregelung für bestimmte Stellenanteile, die über die Mindestausstattung hinausgehen, endet laut Gesetzestext am 31. Dezember 2026.",
+     "quellen": [
+      {
+       "name": "§ 113c SGB XI",
+       "url": "https://www.sozialgesetzbuch-sgb.de/sgbxi/113c.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+   "artikel": [
+    {
+     "titel": "Pilotprojekt: Feste Bezugspflege gibt Zeit für die Bewohner",
+     "unterzeile": "Hochschule München und Diakonie testeten drei Jahre",
+     "text": "An der Hochschule München (Leitung Prof. Markus Witzmann) wurde mit der Diakonie München und Oberbayern erprobt, wie sich die Personalvorgaben von 2023 in der Praxis umsetzen lassen. In zwei evangelischen Pflegezentren bekam jede Bewohnerin und jeder Bewohner eine feste Bezugsperson, fachliche und organisatorische Verantwortung wurden getrennt, Aufgaben nach Qualifikation verteilt.\n\nErgebnis: Mit guter Unterstützung und stabilen Rahmenbedingungen hatten die Teams mehr Zeit für direkten Kontakt, klarere Zuständigkeiten und erfüllten die gesetzlichen Vorgaben systematischer. Das Team lieferte auch ein Umsetzungskonzept mit Stellenbeschreibungen und Qualifizierungsplänen.",
+     "quellen": [
+      {
+       "name": "Wissenschaftsjahr 2026: Pflegeorganisation kompetenzorientiert gestalten",
+       "url": "https://www.wissenschaftsjahr.de/2026/entdecken/meldungen/pflegeorganisation-kompetenzorientiert-gestalten"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegerat: Mehr Personal wirkt, wo es umgesetzt wurde",
+     "unterzeile": "Einordnung der PeBeM-Studie",
+     "text": "Der Abschlussbericht des PeBeM-Modellprojekts erschien im Dezember 2025 und wurde im Januar 2026 beim GKV-Spitzenverband vorgestellt. Der Deutsche Pflegerat betont laut Suchergebnis in seiner Einordnung vom April 2026, dass dort, wo höhere Personalausstattung umgesetzt wurde, positive Effekte beobachtet wurden. Der Volltext des PDFs war nicht auswertbar, daher nur diese Kernaussage.",
+     "quellen": [
+      {
+       "name": "Deutscher Pflegerat: Einordnung PeBeM (PDF)",
+       "url": "https://deutscher-pflegerat.de/download/2026-04-20_dpr_pp_einordnung_pebem.pdf"
+      }
+     ]
+    },
+    {
+     "titel": "Tipp für Angehörige: Pflegegrad noch 2026 beantragen",
+     "unterzeile": "Antragsdatum entscheidet nach bisherigem Stand",
+     "text": "Ratgeber empfehlen, einen Pflegegrad noch vor dem 31. Dezember 2026 zu beantragen, weil ab 2027 strengere Voraussetzungen für neue Einstufungen in die ersten drei Pflegegrade geplant sind. Nach dem Stand der Übergangsregel soll das Antragsdatum zählen. Die 25-Tage-Entscheidungsfrist der Kassen soll vom 1. Januar bis 30. April 2027 ausgesetzt werden – es kann also dauern. Ein schriftlicher Antrag oder eine Eingangsbestätigung hilft als Nachweis. Noch ist das Gesetz nicht vom Bundesrat bestätigt, Änderungen sind möglich.",
+     "quellen": [
+      {
+       "name": "inFranken: Pflegegrad noch 2026 beantragen",
+       "url": "https://www.infranken.de/ratgeber/karriere-geld/pflegereform-2027-pflegegrad-beantragen-pflegekasse-pflegeantrag-entlastungsbetrag-art-6416617"
+      }
+     ]
+    },
+    {
+     "titel": "Nachbarschaftshilfe: Anerkennung soll zu den Pflegekassen",
+     "unterzeile": "Richtlinien bis 1. Januar 2028",
+     "text": "Die Anerkennung einzelner Nachbarschaftshelfer soll laut Arbeitsfassung von den Ländern zu den Pflegekassen wandern; Richtlinien sollen bis 1. Januar 2028 vorliegen. Die Pflegebegleitung soll den Beratungsbesuch ab 1. Juli 2028 ersetzen. Auch das ist Stand der Arbeitsfassung, nicht abgestimmter Text.",
+     "quellen": [
+      {
+       "name": "Pflege-Dschungel: Pflegereform 2027",
+       "url": "https://pflege-dschungel.de/pflegereform-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Gaming: Steam & PC",
+   "artikel": [
+    {
+     "titel": "SteamOS 3.9.8 ist stabil: Bessere Frame-Pacing-Werte",
+     "unterzeile": "Update für das Steam Deck",
+     "text": "Valve hat SteamOS 3.9.8 in den stabilen Kanal geschoben. Es verbessert das Frame Pacing beim Framerate-Limiter mit und ohne VRR: Ein 30-FPS-Spiel mit 60-FPS-Limit auf einem 120-Hz-Display konnte bisher auf 24 FPS abrutschen, das soll nicht mehr passieren. Behoben wurden außerdem Hänger nach langen Sessions, ein Helligkeits-Bug aus 3.9.5, grüne Bilder bei Remote Play mit NVIDIA-GPUs und ein hängender Linksklick am Touchscreen. Update: Einstellungen, System, nach Updates suchen. Der Autor hat die Verbesserungen noch nicht gemessen.",
+     "quellen": [
+      {
+       "name": "GamingOnSteam: SteamOS 3.9.8 stable",
+       "url": "https://gamingonsteam.com/2026/12/10/steam-deck-news-steamos-3-9-8-stable-steam-machine-japan"
+      }
+     ]
+    },
+    {
+     "titel": "Steam Machine startet im Handel in Japan",
+     "unterzeile": "15 EDION-Märkte, Demo-Geräte vor Ort",
+     "text": "Seit dem 10. Dezember verkauft Valves japanischer Distributor KOMODO die Steam Machine in 15 EDION-Märkten, etwa in Namba, Kyoto, Hiroshima und Yokohama. Käufer können auch Demo-Geräte ausprobieren. Der Bestand variiert je Filiale. In den USA nennen Berichte 1.049 Dollar für die 512-GB-Version und 1.349 Dollar für die 2-TB-Version; zum Winter Sale hat Valve noch keine Hardware-Rabatte angekündigt.",
+     "quellen": [
+      {
+       "name": "GamingOnSteam: Steam Machine in Japan",
+       "url": "https://gamingonsteam.com/2026/12/10/steam-deck-news-steamos-3-9-8-stable-steam-machine-japan"
+      },
+      {
+       "name": "Gamescreed: SteamOS 3.9.8 und Steam Machine",
+       "url": "https://www.gamescreed.com/blogs/steamos-3-9-8-update-steam-machine-winter-sale"
+      }
+     ]
+    },
+    {
+     "titel": "Steam Deck OLED: Nach Preiserhöhung kein Winter-Rabatt in Sicht",
+     "unterzeile": "Speicherpreise als Grund",
+     "text": "Valve hat die Preise des Steam Deck OLED am 27. Mai 2026 von 549 auf 789 Dollar (512 GB) und von 649 auf 949 Dollar (1 TB) angehoben und mit steigenden Speicherkosten begründet. Zum Winter Sale (17. Dezember bis 4. Januar) wurde bislang kein Deck-Rabatt angekündigt, laut Bericht.",
+     "quellen": [
+      {
+       "name": "Gamescreed",
+       "url": "https://www.gamescreed.com/blogs/steamos-3-9-8-update-steam-machine-winter-sale"
+      },
+      {
+       "name": "PC Gamer: Steam sale dates",
+       "url": "https://www.pcgamer.com/steam-sale-dates/"
+      }
+     ]
+    },
+    {
+     "titel": "Neu auf Steam diese Woche",
+     "unterzeile": "Sandcastle, Sanitarium Enhanced und mehr",
+     "text": "Am 15. Dezember erscheinen laut Steam-Listen das Sandbox-Spiel Sandcastle, das Hidden-Object-Partyspiel Act Normal und das Remake Sanitarium Enhanced. Am 16.12. folgen Kaiju Princess: Super Survivor Showdown und Too Hot to Be True, am 18.12. startet Lich Lords im Early Access. Daten können sich verschieben.",
+     "quellen": [
+      {
+       "name": "Steam: Upcoming Releases",
+       "url": "https://store.steampowered.com/explore/upcoming/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Winter Sale",
+    "punkte": [
+     "Start Do 17.12., 10 Uhr PT (19 Uhr MEZ)",
+     "Ende 4.1.2027",
+     "Steam Awards: Finale Abstimmung startet mit dem Sale"
+    ],
+    "quellen": [
+     {
+      "name": "PC Gamer: Steam sale dates",
+      "url": "https://www.pcgamer.com/steam-sale-dates/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Nintendo Switch 2 & Konsolen",
+   "artikel": [
+    {
+     "titel": "Switch-2-Systemupdate 23.6.0 ist da",
+     "unterzeile": "Fehlerbehebungen und Stabilität",
+     "text": "Nintendo hat die Systemversion 23.6.0 für Switch 2 und Switch veröffentlicht. Laut Nintendos Support-Seite sind es Fehlerbehebungen und Stabilitätsverbesserungen; die Patch Notes sind mit „allgemeinen Anpassungen“ sehr vage. Das Release-Datum nennen Quellen unterschiedlich (9. oder 10. Dezember). Das November-Update brachte das Verschenken von eShop-Produkten.",
+     "quellen": [
+      {
+       "name": "Nintendo Everything: Update 23.6.0",
+       "url": "https://nintendoeverything.com/nintendo-switch-2-and-switch-update-23-6-0-out-now-patch-notes/"
+      },
+      {
+       "name": "Nintendo Support: System Update Information",
+       "url": "https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/System-Update-Information-for-Nintendo-Switch-2-2843738.html"
+      }
+     ]
+    },
+    {
+     "titel": "Game Awards: 32 Spiele für PlayStation, viele mit Termin",
+     "unterzeile": "Forza Horizon 6, Final Fantasy VII Revelation, God of War Laufey",
+     "text": "Sony hat die Game-Awards-Highlights für PS5 gebündelt: Forza-Horizon-6-Erweiterung am 26. Januar 2027, Until Dawn 2 am 28. Januar, Metro 2039 am 4. Februar, Final Fantasy VII Revelation am 8. April, Lords of the Fallen II am 29. April und God of War Laufey am 20. Mai. BioShock Memento Mori hat noch keinen Termin, das BioShock-Remake kommt laut Liste Anfang 2028.",
+     "quellen": [
+      {
+       "name": "PlayStation Blog: Game Awards 2026 Highlights",
+       "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
+      }
+     ]
+    },
+    {
+     "titel": "PS Plus im Dezember: Tales of the Shire folgt am 22.",
+     "unterzeile": "Sechs Spiele verlassen den Katalog",
+     "text": "Neu im Dezember-Katalog sind laut Berichten Astro Bot, Mass Effect Legendary Edition und Dynasty Warriors: Origins (15.12.), Tales of the Shire folgt am 22.12. Sony bestätigt, dass sechs Titel den Game Catalog verlassen, darunter Granblue Fantasy: Relink, Somerville und Fade to Silence. Bei der genauen Zahl der Neuzugänge weichen die Berichte ab.",
+     "quellen": [
+      {
+       "name": "NME: PS Plus December",
+       "url": "https://www.nme.com/news/gaming-news/ps-plus-games-december-essential-premium-extra-release-3977657"
+      },
+      {
+       "name": "Upcomer: Last chance PS Plus & Game Pass",
+       "url": "https://upcomer.com/last-chance-to-play-these-ps-plus-and-xbox-game-pass-games-before-they-leave/"
+      }
+     ]
+    },
+    {
+     "titel": "Switch 2: Rund 26 Millionen verkauft",
+     "unterzeile": "Stand 30. September",
+     "text": "Laut Wikipedia hat Nintendo bis zum 30. September 2026 etwa 26,35 Millionen Switch 2 abgesetzt. Neuere Zahlen für den Dezember wurden nicht gefunden.",
+     "quellen": [
+      {
+       "name": "Wikipedia: Nintendo Switch 2",
+       "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine & Neuerscheinungen",
+    "punkte": [
+     "15.12.: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins im PS-Plus-Katalog",
+     "22.12.: Tales of the Shire (PS Plus)",
+     "26.1.2027: Forza-Horizon-6-Erweiterung",
+     "28.1.2027: Until Dawn 2"
+    ],
+    "quellen": [
+     {
+      "name": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Tech & Netz",
+   "artikel": [
+    {
+     "titel": "Patch-Marathon: Apache, nginx, Citrix, SolarWinds",
+     "unterzeile": "Viele Updates am Montag",
+     "text": "heise meldet am 14. Dezember gleich vier Sicherheits-Updates: Apache und nginx stopfen Sicherheitslecks, Citrix schließt teils kritische Lücken in NetScaler und SecurAccess, und kritische Schadcodelücken bedrohen SolarWinds Web Help Desk. Die Details liegen hinter heises Bot-Schutz; entscheidend für Admins: Updates prüfen und einspielen.",
+     "quellen": [
+      {
+       "name": "heise security: Alerts",
+       "url": "https://www.heise.de/security/Alerts"
+      },
+      {
+       "name": "heise: Apache und nginx",
+       "url": "https://www.heise.de/news/Webserver-Apache-und-nginx-Updates-stopfen-Sicherheitslecks-11559982.html"
+      },
+      {
+       "name": "heise: Citrix",
+       "url": "https://www.heise.de/news/Citrix-stopft-Sicherheitsluecken-in-NetScaler-und-SecurAccess-11559480.html"
+      }
+     ]
+    },
+    {
+     "titel": "WordPress-Plug-in Popup Maker verteilte Backdoor",
+     "unterzeile": "Hinweis-Feed kompromittiert",
+     "text": "Laut heise-Schlagzeile vom 14. Dezember wurde der Hinweis-Feed des WordPress-Plug-ins Popup Maker kompromittiert und verteilte eine Backdoor. Wer das Plug-in nutzt, sollte die Meldung prüfen und die Seite kontrollieren.",
+     "quellen": [
+      {
+       "name": "heise: Popup Maker",
+       "url": "https://www.heise.de/news/WordPress-Plug-in-Popup-Maker-Hinweis-Feed-kompromittiert-Backdoor-verteilt-11559091.html"
+      }
+     ]
+    },
+    {
+     "titel": "Patchday: Microsoft schließt 1.329 Lücken",
+     "unterzeile": "Zwei werden ausgenutzt",
+     "text": "Beim Dezember-Patchday hat Microsoft 1.329 Schwachstellen geschlossen, 107 gelten als kritisch. Zwei sind laut Bericht aktiv ausgenutzt, darunter ein Rechteausweitungsfehler in Azure API Management (Kunden müssen betroffene Schlüssel selbst rotieren). Die IIS-Lücke „iis2bleed“ sollte laut SANS zuerst gepatcht werden.",
+     "quellen": [
+      {
+       "name": "All About Security: Patch Tuesday Dezember 2026",
+       "url": "https://www.all-about-security.de/patch-tuesday-dezember-2026-microsoft-schliesst-1-329-sicherheitsluecken/"
+      }
+     ]
+    },
+    {
+     "titel": "Arc-Browser wird am 22. Dezember eingestellt",
+     "unterzeile": "Firefox 161 bringt VPN-Regeln",
+     "text": "Die Browser Company stellt den Arc-Browser am 22. Dezember ein; Nutzer sollen zum KI-Browser Dia wechseln. Firefox 161 bringt laut heise ein überarbeitetes VPN mit Regeln für einzelne Websites und eine Schnellfunktion zum Löschen von Browserdaten.",
+     "quellen": [
+      {
+       "name": "heise: Browser",
+       "url": "https://www.heise.de/thema/Browser"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Updates vor den Feiertagen",
+  "text": "Bevor du über Weihnachten verreist oder abschaltest: Browser, Router, WordPress-Plug-ins und das Smartphone einmal auf Updates prüfen. Viele Angriffe laufen gerade über Lücken, für die es längst Patches gibt."
+ }
+}
