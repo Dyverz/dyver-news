@@ -1,0 +1,385 @@
+{
+  "gruss": "Moin Tim, hier ist dein Tim-Kurier für Mittwoch, den 16. Dezember. Heute: Berlin vor dem Jahresendspurt, der Landtag stimmt über den NRW-Haushalt ab, Steam-Sale in Sichtweite und eine Notfall-Lücke im Windows-Webserver.",
+  "aufmacher": {
+    "rubrik": "Deutschland",
+    "titel": "Endspurt in Berlin: Reservegesetz, Koalitionsfrieden und ein SPD-Neustart",
+    "unterzeile": "Was diese Woche im Bundestag ansteht und warum Merz die Koalition trotzdem nicht in Gefahr sieht",
+    "text": "Im Bundestag läuft die letzte Sitzungswoche des Jahres. Laut Bundestag berät das Plenum heute den Regierungsentwurf zur Stärkung des strafrechtlichen Schutzes des Gemeinwesens. Am Donnerstag, 17. Dezember, soll das Reservestärkungsgesetz zur Abstimmung kommen. Eine frühere Abstimmung am 10. Dezember war von der Tagesordnung abgesetzt worden. Auch beim Telekommunikationsgesetz (Glasfaser- und Mobilfunkausbau) ist für Donnerstag eine Abstimmung angekündigt. Die Termine können sich kurzfristig ändern, die Quellen sind hier nicht ganz einheitlich.\n\nParallel sortiert sich die SPD neu: Laut dpa-Meldungen ist Bärbel Bas zurückgetreten, Lars Klingbeil hat angekündigt, den Parteivorsitz abzugeben. Als wahrscheinliche neue Vorsitzende wird Manuela Schwesig genannt, wer sich die Doppelspitze mit ihr teilt, ist offen. Kanzler Friedrich Merz sagte am Rande des G20-Gipfels in Miami, er sehe die schwarz-rote Koalition dadurch nicht in Gefahr und habe keine Alternative zu ihr. Klingbeil sprach von einem guten Verhältnis zu Merz.\n\nFür Freitag steht dann der Bundesrat an (Haushalt 2027, Pflegereform, Spritpreisdeckel). Mehr dazu auf den Seiten 4 bis 6.",
+    "quellen": [
+      { "name": "Bundestag: Abstimmung über das Reservestärkungsgesetz", "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-reservestaerkungsgesetz-1244638" },
+      { "name": "news.de/dpa: Merz sieht Koalition nicht in Gefahr", "url": "https://www.news.de/politik/860275108/merz-sieht-koalition-nicht-in-gefahr-friedrich-merz-news-der-dpa-aktuell-zu-koalition-bundesregierung-partei-und-cdu/1/" },
+      { "name": "news.de/dpa: Klingbeil will das mit Merz „gemeinsam hinbekommen“", "url": "https://www.news.de/politik/860275234/klingbeil-will-das-mit-merz-gemeinsam-hinbekommen-friedrich-merz-news-der-dpa-aktuell-zu-bundesregierung-koalition-cdu-und-spd/1/" }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Zwei Messerangriffe in der Altstadt: Verdächtiger sitzt im Visier der Justiz",
+          "unterzeile": "Staatsanwaltschaft wirft dem 26-Jährigen versuchten Mord in zwei Fällen vor",
+          "text": "Nach den Angriffen am 9. und 10. Dezember in Mülheim hat die Polizei einen 26-jährigen Tatverdächtigen festgenommen. Die Mordkommission konnte ihn laut Berichten zweifelsfrei identifizieren. Betroffen waren ein 32-Jähriger, der in einem Supermarkt an der Eppinghofer Straße niedergestochen wurde, und ein 18-Jähriger an der Haltestelle Nordstraße.\n\nDie Staatsanwaltschaft Duisburg wirft dem Mann versuchten Mord in zwei Fällen vor. Beide Opfer sollen von hinten angegriffen worden sein und schweben nicht mehr in Lebensgefahr. Eine Verbindung zwischen den beiden Opfern gibt es laut den Berichten nicht. Der Mann sollte am 11. Dezember einem Haftrichter vorgeführt werden, das Ergebnis nennen die Quellen nicht.",
+          "quellen": [
+            { "name": "Wochenblatt-Reporter: Stichwaffen-Angriffe in Mülheim – Verdächtiger gefasst", "url": "https://www.wochenblatt-reporter.de/c-blaulicht/stichwaffen-angriffe-in-muelheim-verdaechtiger-gefasst_a969340" },
+            { "name": "Polizei Essen: Gemeinsame Pressemitteilung mit der Staatsanwaltschaft Duisburg", "url": "https://essen.polizei.nrw/presse/gemeinsame-pressemitteilung-der-staatsanwaltschaft-duisburg-und-der-polizei-essen-zwei-maenner-mit-stichwaffe-lebensgefaehrlich-verletzt-tatverdaechtiger-nach-festnahme-identifiziert" },
+            { "name": "Newsflash24: Tatverdächtiger nach Angriffen festgenommen", "url": "https://newsflash24.de/blaulicht/nordrhein-westfalen/muelheim-tatverdaechtiger-nach-angriffen-festgenommen" }
+          ]
+        },
+        {
+          "titel": "Falsche Polizisten: Warnung gilt weiter",
+          "unterzeile": "Polizei Essen/Mülheim meldet vermehrt Betrugsanrufe, vor allem bei Älteren",
+          "text": "Die Polizei Essen, die auch für Mülheim zuständig ist, warnt weiter vor betrügerischen Anrufen. Falsche Polizeibeamte versuchen dabei vor allem bei älteren Menschen, an deren Ersparnisse zu kommen. Eine erneute Warnung stammt vom 9. Dezember. Wenn du Eltern oder Großeltern hast, lohnt sich ein kurzes Gespräch: Die echte Polizei fragt nie am Telefon nach Geld oder Wertsachen.",
+          "quellen": [
+            { "name": "Radio Mülheim: Polizeimeldungen", "url": "https://www.radiomuelheim.de/nachrichten/polizemeldungen" },
+            { "name": "Presseportal: Blaulicht-Meldungen Mülheim an der Ruhr", "url": "https://www.presseportal.de/blaulicht/r/M%FClheim%20an%20der%20Ruhr" }
+          ]
+        },
+        {
+          "titel": "A40 und A3: Nachtbaustellen kommen in Wellen",
+          "unterzeile": "Rückblick auf die Sperrungen der ersten Dezemberwoche",
+          "text": "In der ersten Dezemberwoche gab es rund um Mülheim mehrere nächtliche Fahrstreifensperrungen: auf der A40 zwischen Dümpten und Styrum, bei Rechtsruhr sowie auf der A3 bei Linksruhr. Auf der August-Thyssen-Straße in Saarn gab es am 1. Dezember tagsüber Straßenbauarbeiten. Die Meldungen stammen aus dem Landesverkehrsnetz, aktuelle Sperrungen findest du in deiner Navi-App oder auf news.de. Die Beispiele zeigen: Nachtbaustellen auf der A40 sind im Winter keine Ausnahme.",
+          "quellen": [
+            { "name": "news.de: Baustelle auf der A40 nahe Rechtsruhr-Nord", "url": "https://www.news.de/auto/860232472/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-von-02-12-2026-bis-03-12-2026-einschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-rechtsruhr-nord-auf-a40/1/" },
+            { "name": "news.de: Tagesbaustelle August-Thyssen-Straße", "url": "https://www.news.de/auto/860226724/verkehrsmeldung-nw-muelheim-an-der-ruhr-zur-verkehrsstoerung-wegen-baustelle-am-01-12-2026-einschraenkungen-im-verkehr-nordrhein-westfalen-staugefahr-in-linksruhr-auf-august-thyssen-strasse/1/" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Landtag stimmt über den NRW-Haushalt 2027 ab",
+          "unterzeile": "Letzte reguläre Sitzung des Jahres: Mittwoch und Donnerstag in Düsseldorf",
+          "text": "Der Landtag NRW tagt am 16. und 17. Dezember zum letzten Mal in diesem Jahr. Schwerpunkt ist die dritte und abschließende Beratung des Haushaltsentwurfs 2027, der Ausgaben von 116,6 Milliarden Euro vorsieht. Am Mittwoch stehen außerdem geplante Verfassungsänderungen von CDU, SPD, Grünen und FDP auf der Tagesordnung. Das Ergebnis der Abstimmung lag bei Redaktionsschluss noch nicht vor.\n\nZum Vergleich: Der Haushalt 2026 mit rund 112 Milliarden Euro wurde im Dezember 2025 beschlossen.",
+          "quellen": [
+            { "name": "Landtag NRW: Wochenvorschau KW 51", "url": "https://www.landtag.nrw.de/home/aktuelles/meldungen-und-berichte/meldungen-berichte-und-informati/meldungen-und-berichte/2026/12/vorlage_wochenvorschau-x-kw-1.html" },
+            { "name": "Landtag NRW: Haushalt, Dritte Lesung 2025", "url": "https://www.landtag.nrw.de/home/aktuelles/meldungen-und-berichte/meldungen-berichte-und-informati/meldungen-und-berichte/2025/12/1712_haushalt_dritte-lesung.html" }
+          ]
+        },
+        {
+          "titel": "Essen-Schönebeck: Mordkommission ermittelt nach Wohnungsbrand",
+          "unterzeile": "In der Wohnung an der Aktienstraße wurde eine Leiche gefunden",
+          "text": "Nach einem Wohnungsbrand in Essen-Schönebeck ermittelt die Mordkommission. Die Feuerwehr fand bei den Löscharbeiten an der Aktienstraße eine Person, die später tot war. Laut Polizei deutet der Fund auf ein Tötungsdelikt hin. Die Meldung der Polizei Essen stammt vom 14. Dezember, Näheres zu Hintergründen nennen die Quellen bisher nicht.",
+          "quellen": [
+            { "name": "Presseportal: Polizei Essen", "url": "https://www.presseportal.de/blaulicht/nr/11562" },
+            { "name": "Radio Mülheim: Polizeimeldungen", "url": "https://www.radiomuelheim.de/nachrichten/polizemeldungen" }
+          ]
+        },
+        {
+          "titel": "Ringlokschuppen: Weihnachtsstück für Kinder am 19. Dezember",
+          "unterzeile": "„Conni kommt – weihnachtlich“ um 11 Uhr",
+          "text": "Der Ringlokschuppen Ruhr in Mülheim hat im Dezember vor allem Bühnenprogramm. Für Familien steht am 19. Dezember um 11 Uhr das Kinderstück „Conni kommt – weihnachtlich“ im Kalender. Wer sich lieber mit Weihnachtsmarkt-Glühwein aufwärmt: Der Mülheimer Weihnachtstreff läuft laut Stadt noch bis zum 23. Dezember, täglich 11 bis 20 Uhr. Termine ohne Gewähr, am besten vorher beim Veranstalter prüfen.",
+          "quellen": [
+            { "name": "Stadt Mülheim: Mülheimer Weihnachtsmärkte", "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie" },
+            { "name": "MVP: Veranstaltungen in Mülheim", "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/" }
+          ]
+        },
+        {
+          "titel": "Revier-Weihnachtsmärkte: Centro Oberhausen bis 23. Dezember",
+          "unterzeile": "Auch Herne, Bottrop und Dinslaken sind noch dabei",
+          "text": "Das Ruhrgebiet hat noch einiges an Weihnachtsmärkten zu bieten. Der Weihnachtsmarkt im Westfield Centro in Oberhausen läuft laut einer Übersicht bis zum 23. Dezember. Der „Phantastische Lichterweihnachtsmarkt“ findet wieder am Schloss Strünkede in Herne statt. Weitere Märkte listet der Ruhr-Guide, unter anderem in Bottrop, Dinslaken, Unna und Witten. Öffnungszeiten ändern sich je nach Markt, ein Blick auf die Seite des Veranstalters spart Umwege.",
+          "quellen": [
+            { "name": "Ruhr-Guide: Weihnachtsmärkte im Ruhrgebiet 2026", "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/weihnachtsmaerkte/weihnachtsmaerkte-im-ruhrgebiet-2026/" },
+            { "name": "Makerbude: Weihnachtsmärkte im Ruhrgebiet 2026", "url": "https://makerbude.com/weihnachtsmarkt/ruhrgebiet" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "Mi 16. und Do 17. Dez: Landtag NRW, 3. Lesung Haushalt 2027",
+          "Do 17. Dez, 14:15 Uhr: EZB-Zinsentscheidung",
+          "Fr 18. Dez, 9:30 Uhr: Bundesrat (1071. Sitzung)",
+          "Sa 19. Dez, 11 Uhr: „Conni kommt – weihnachtlich“, Ringlokschuppen",
+          "bis Mi 23. Dez: Mülheimer Weihnachtstreff, täglich 11 bis 20 Uhr",
+          "bis 23. Dez: Weihnachtsmarkt Westfield Centro Oberhausen"
+        ],
+        "quellen": [
+          { "name": "Stadt Mülheim: Weihnachtsmärkte", "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie" },
+          { "name": "Bundesrat: 1071. Sitzung", "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html" }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "Bundestag diese Woche: Strafrecht, Reserve und Glasfaser",
+          "unterzeile": "Heute Strafrechtsverschärfung, am Donnerstag Abstimmungen",
+          "text": "Heute, am Mittwoch, berät der Bundestag den Regierungsentwurf zur Änderung des Strafgesetzbuchs, der das Gemeinwesen strafrechtlich besser schützen soll. Die Bundesregierung sieht laut ihrer Gegenäußerung keinen Änderungsbedarf.\n\nAm Donnerstag stehen Abstimmungen an: Das Reservestärkungsgesetz (Drucksache 21/8407) soll es ermöglichen, Reservistinnen und Reservisten künftig auch verpflichtend zum Dienst heranzuziehen. Auch eine Änderung des Telekommunikationsgesetzes für schnelleren Glasfaser- und Mobilfunkausbau ist für Donnerstag angekündigt. Die Quellen sind beim Reservegesetz nicht ganz einheitlich, ein früherer Termin war abgesetzt worden. Aktuelle Tagesordnung auf bundestag.de prüfen.",
+          "quellen": [
+            { "name": "Bundestag: Abstimmung über das Reservestärkungsgesetz", "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-reservestaerkungsgesetz-1244638" },
+            { "name": "Bundestag: Plenum", "url": "https://www.bundestag.de/parlament/plenum" },
+            { "name": "Bundestag: Schub für Ausbau von Glasfaser- und Mobilfunknetzen", "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1222186" }
+          ]
+        },
+        {
+          "titel": "SPD-Spitze: Bas tritt zurück, Klingbeil gibt den Vorsitz ab",
+          "unterzeile": "Schwesig gilt als wahrscheinliche neue Vorsitzende",
+          "text": "Die SPD bekommt eine neue Führung. Laut dpa ist Bärbel Bas zurückgetreten, Lars Klingbeil hat seinen Rückzug vom Parteivorsitz angekündigt. Als neue Vorsitzende wird Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig allgemein erwartet. Offen ist, wer die Doppelspitze komplettiert. Finanzminister Klingbeil nannte sein Verhältnis zu Merz gut und will weiter konstruktiv regieren.",
+          "quellen": [
+            { "name": "news.de/dpa: Merz sieht Koalition nicht in Gefahr", "url": "https://www.news.de/politik/860275108/merz-sieht-koalition-nicht-in-gefahr-friedrich-merz-news-der-dpa-aktuell-zu-koalition-bundesregierung-partei-und-cdu/1/" },
+            { "name": "news.de/dpa: Klingbeil will das mit Merz „gemeinsam hinbekommen“", "url": "https://www.news.de/politik/860275234/klingbeil-will-das-mit-merz-gemeinsam-hinbekommen-friedrich-merz-news-der-dpa-aktuell-zu-bundesregierung-koalition-cdu-und-spd/1/" }
+          ]
+        },
+        {
+          "titel": "Rückblick: Das hat der Bundestag in der Vorwoche beschlossen",
+          "unterzeile": "EEG-Novelle, Netzpaket, Spritpreisdeckel",
+          "text": "Am 9. Dezember stellte sich Kanzler Merz der Regierungsbefragung. Einen Tag später beschloss der Bundestag mehrere energiepolitische Gesetze, darunter die EEG-Novelle und das Netzpaket. Am 11. Dezember folgte der Spritpreisdeckel, laut Kabinettsseite mit Höchstpreisen ab Januar 2027. Auch die geplante Abschaffung der Bonpflicht ab 2028 steht auf der Regierungsliste. Am Freitag ist der Bundesrat am Zug.",
+          "quellen": [
+            { "name": "Bundesregierung: Regierungsbefragung im Dezember 2026", "url": "https://www.bundesregierung.de/breg-de/aktuelles/regierungsbefragung-bk-2464438" },
+            { "name": "Bundesregierung: Kabinettssitzungen", "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinettssitzungen" },
+            { "name": "Bundestag: Textarchiv 2026", "url": "https://www.bundestag.de/dokumente/textarchiv/2026" }
+          ]
+        },
+        {
+          "titel": "Rentenpaket: Kabinett wohl erst 2027",
+          "unterzeile": "Laut Handelsblatt-Themenseite verschiebt die Koalition die Reform",
+          "text": "Auf der Themenseite des Handelsblatts steht die Meldung, dass die Koalition das Rentenpaket verschiebt und erst im nächsten Jahr ins Kabinett bringen will. Die Seite ist in den Ergebnissen nicht genau datiert, also nimm das als Hinweis, nicht als letzten Stand. Details zum Inhalt nennen die Quellen nicht.",
+          "quellen": [
+            { "name": "Handelsblatt: Friedrich Merz", "url": "https://www.handelsblatt.com/themen/friedrich-merz" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Inflation im November bei 2,6 Prozent bestätigt",
+          "unterzeile": "Energie bleibt teuer, Strom ist günstiger als vor einem Jahr",
+          "text": "Das Statistische Bundesamt hat die Inflationsrate für November auf 2,6 Prozent bestätigt, nach 2,8 Prozent im Oktober. Die Kernrate ohne Energie und Lebensmittel lag bei 2,2 Prozent. Energie war 9,6 Prozent teurer als vor einem Jahr, Heizöl sogar 68,8 Prozent. Strom war dagegen günstiger als im Vorjahr. Die vorläufigen Dezemberzahlen sollen am 5. Januar 2027 kommen.",
+          "quellen": [
+            { "name": "headtopics: Inflationsrate sinkt auf 2,6 Prozent", "url": "https://de.headtopics.com/news/inflationsrate-sinkt-auf-2-6-prozent-energie-bleibt-9-6-90667760" },
+            { "name": "aktiencheck: Inflation Deutschland, endgültige Verbraucherpreise", "url": "https://aktiencheck.de/artikel/inflation-deutschland-heute-10-dezember-2026-endgueltige-verbraucherpreise" }
+          ]
+        },
+        {
+          "titel": "EZB entscheidet morgen: Alle Volkswirte erwarten höhere Zinsen",
+          "unterzeile": "Einlagensatz soll von 2,50 auf 2,75 Prozent steigen",
+          "text": "Morgen um 14:15 Uhr gibt die EZB ihre Zinsentscheidung bekannt, die Pressekonferenz folgt um 14:45 Uhr. In einer Reuters-Umfrage rechnen alle befragten Ökonomen mit einer Anhebung um 25 Basispunkte, also von 2,50 auf 2,75 Prozent. Spannend wird vor allem der Ausblick, denn es ist offen, ob das die letzte Erhöhung ist. Der DAX schloss am Montag bei rund 25.358 Punkten und lag am Dienstag knapp über 25.100.",
+          "quellen": [
+            { "name": "aktiencheck: Alle Volkswirte erwarten +25 Basispunkte", "url": "https://aktiencheck.de/artikel/ezb-zinserhoehung-alle-volkswirte-erwarten-am-donnerstag-25-basispunkte-wird-es" },
+            { "name": "aktiencheck: Letzte Anhebung oder erst der Anfang?", "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-letzte-anhebung-oder-erst-der-anfang-was-die-datenwoche-fuer" }
+          ]
+        },
+        {
+          "titel": "Haushaltsbegleitgesetz: Plastiksteuer fällt weg, Alkohol wird teurer",
+          "unterzeile": "Stromsteuer-Entlastung kommt eventuell erst mit der Jahresabrechnung",
+          "text": "Das Haushaltsbegleitgesetz 2027 enthält die Senkung der Stromsteuer auf das EU-Minimum, rechnerisch rund 2,3 Cent je Kilowattstunde brutto. Weil viele Versorger die Entlastung erst mit der Verbrauchsabrechnung weitergeben, kann es dauern, bis du es auf der Rechnung siehst. Die Alkoholsteuer steigt zum Jahreswechsel, laut einer Quelle um rund 20 Prozent. Die ursprünglich ab Juli 2027 geplante Plastiksteuer hat die Koalition fallengelassen. Die Zuckergetränkesteuer folgt erst 2028. Der Bundesrat berät das Paket am Freitag.",
+          "quellen": [
+            { "name": "Das Parlament: Das steht im Haushaltsbegleitgesetz 2027", "url": "https://www.das-parlament.de/wirtschaft/haushalt/das-steht-im-haushaltsbegleitgesetz-2027" },
+            { "name": "rundschau.de: Zucker, Spirituosen, Strom", "url": "https://rundschau.de/news/zucker-spirituosen-strom-bundestag-beschliesst-aenderungen-fuer-2027/" },
+            { "name": "retail-news: Bundeshaushalt 2027 beschlossen", "url": "https://retail-news.de/bundeshaushalt-2027-zuckersteuer-stromsteuer/" }
+          ]
+        },
+        {
+          "titel": "Paket-SMS: Nicht auf 3,99 Euro Nachgebühr hereinfallen",
+          "unterzeile": "Weihnachtszeit ist Hochsaison für Phishing",
+          "text": "Verbraucherschützer warnen vor gefälschten Zustell-Benachrichtigungen. In einer aktuellen Masche sollen Opfer angeblich 3,99 Euro für eine erneute Zustellung zahlen und dabei Kreditkartendaten eingeben. Die Verbraucherzentrale rät generell, nie auf Links in solchen SMS zu klicken. Prüfe Sendungen lieber direkt in der App oder auf der Website des Paketdienstes.",
+          "quellen": [
+            { "name": "Verbraucherschutzforum Berlin: Paketgebühren von 3,99 Euro", "url": "https://verbraucherschutzforum.berlin/2026-12-05/weihnachtsgeschenke-unterwegs-betrueger-wollen-mit-angeblichen-paketgebuehren-von-399-euro-kreditkartendaten-erbeuten-452197/" },
+            { "name": "Verbraucherzentrale: Paketdienst-SMS – Vorsicht, Abzocke", "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/paketdienstsms-vorsicht-abzocke-58988" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Pflegereform: 305 zu 269 im Bundestag, am Freitag entscheidet der Bundesrat",
+          "unterzeile": "Was das Pflegeneuordnungsgesetz bringt und was noch offen ist",
+          "text": "Der Bundestag hat das Pflegeneuordnungsgesetz (PNOG) am 11. Dezember beschlossen, mit 305 Ja- zu 269 Nein-Stimmen bei einer Enthaltung. Der zweite Durchgang im Bundesrat ist für den 18. Dezember vorgesehen, Inkrafttreten soll es zum 1. Januar 2027. Bis dahin gilt das bisherige Recht.\n\nZu den Eckpunkten zählt der höhere Zuschlag für Kinderlose, der von 0,6 auf 0,9 Prozentpunkte steigt (insgesamt 4,5 statt 4,2 Prozent), ohne Arbeitgeberanteil. Der allgemeine Beitragssatz soll laut Gesundheitsministerium bei 3,6 Prozent bleiben. Außerdem sollen Arbeitgeber von Minijobbern erstmals beitragspflichtig werden. Der DGB kritisiert den Kinderlosen-Zuschlag. Die Details stammen großteils aus Ratgeberseiten, verbindlich ist erst der Gesetzestext.",
+          "quellen": [
+            { "name": "brutto-zu-netto.de: Pflegereform beschlossen", "url": "https://brutto-zu-netto.de/nachrichten/pflegereform-beschlossen.html" },
+            { "name": "Aroundhome: Pflegereform beschlossen", "url": "https://www.aroundhome.de/neuigkeiten/pflegereform-beschlossen-diese-aenderungen-treffen-familien-2027/" },
+            { "name": "Bundesrat: 1071. Sitzung", "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html" }
+          ]
+        },
+        {
+          "titel": "Was die Länder zum Pflegegesetz schon im November forderten",
+          "unterzeile": "Hilfe zur Pflege, Pflegegrad 1 und das Überbrückungsbudget",
+          "text": "Der Bundesrat hatte am 20. November eine umfangreiche Stellungnahme zum PNOG beschlossen. Die Länder kritisierten die Finanzierung und wollten, dass sich der Bund an den Mehrkosten der Kommunen in der Hilfe zur Pflege beteiligt. Außerdem sollte der Bestand bei Pflegegrad 1 geschützt und ein höheres Überbrückungsbudget (mindestens 2.900 Euro) geprüft werden. Ob sich davon etwas im Beschluss wiederfindet, zeigt sich am Freitag.",
+          "quellen": [
+            { "name": "kma-online: Bundesrat fordert Änderungen am Pflegeneuordnungsgesetz", "url": "https://www.kma-online.de/aktuelles/pflege/detail/bundesrat-fordert-aenderungen-am-pflegeneuordnungsgesetz-56562" },
+            { "name": "pflege-dschungel: Was der Bundesrat bei TOP 34 beschlossen hat", "url": "https://pflege-dschungel.de/pnog-bundesrat-20-november-2026/" }
+          ]
+        },
+        {
+          "titel": "Pflegegeld bleibt 2027 gleich",
+          "unterzeile": "Erhöhung frühestens 2028",
+          "text": "Das monatliche Pflegegeld bleibt zum Jahreswechsel unverändert. Eine Quelle nennt für Pflegegrad 2 weiter 347 Euro und für Pflegegrad 3 weiter 599 Euro. Eine Erhöhung um neun Euro für die Pflegegrade 2 bis 5 ist laut einer Quelle erst ab dem 1. Januar 2028 geplant. Die Quellen sind bei Details nicht einheitlich, prüf Beträge am besten bei deiner Pflegekasse.",
+          "quellen": [
+            { "name": "Stuttgarter Zeitung: Pflegegeld – das ändert sich ab Januar 2027", "url": "https://www.stuttgarter-zeitung.de/wissen/pflegegeld-das-aendert-sich-ab-januar-2027-79861499.html" },
+            { "name": "ms-aktuell: Pflegegeld 2027 bleibt unverändert", "url": "https://ms-aktuell.de/welt/pflegegeld-2027-15-12-2026" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "Destatis: Pflegeheime nutzen nur 93 Prozent des refinanzierbaren Personals",
+          "unterzeile": "Ost-West-Gefälle und viel zu wenige Assistenzkräfte mit Ausbildung",
+          "text": "Laut Statistischem Bundesamt erreichten Pflegeheime 2023 im Schnitt nur 93 Prozent der Personalmenge, die über die Pflegesätze refinanzierbar wäre. Im Westen waren es 95 Prozent, im Osten inklusive Berlin 88 Prozent. Bei Assistenzkräften mit mindestens einjähriger Ausbildung lag der Wert bei nur 57 Prozent, das sind rund 24.945 Vollzeitstellen. Dafür gab es rund 17.585 Vollzeitstellen mehr an Hilfskräften ohne Ausbildung als refinanzierbar. Thüringen lag bei 86 Prozent, Bayern bei 104 Prozent.",
+          "quellen": [
+            { "name": "Destatis: Personalausstattung in Pflegeheimen", "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_419_23.html" },
+            { "name": "Altenpflege: Pflegeheime nutzen nur 93 % des refinanzierbaren Personals", "url": "https://www.altenpflege-online.net/pflegeheime-nutzen-nur-93-des-refinanzierbaren-personals-das-sollten-pdls-pruefen/" }
+          ]
+        },
+        {
+          "titel": "Pflegebudget: Kliniken wachsen, Heime hinken hinterher",
+          "unterzeile": "WIdO-Studie zeigt Personalentwicklung seit Einführung",
+          "text": "Eine Studie des WIdO zum Pflegebudget zeigt: In den Krankenhäusern ist das Pflegepersonal gewachsen, in der Altenpflege dagegen kaum. Im Schnitt stieg das Personal in der Altenpflege seit Einführung nur um 0,8 Prozent, während es vorher in den Heimen um 2,6 Prozent pro Jahr gewachsen war. Das Ergebnis stützt die Sorge, dass Krankenhäuser Pflegekräfte aus Heimen abziehen.",
+          "quellen": [
+            { "name": "Altenheim: Mehr Personal in Kliniken, Heime haben das Nachsehen", "url": "https://www.altenheim.net/studie-mehr-personal-in-kliniken-heime-haben-das-nachsehen/" },
+            { "name": "Journal MED: Pflegebudget – Mehr Klinikpersonal, weniger in Heimen", "url": "https://www.journalmed.de/news/gesundheitspolitik/studie-zum-pflegebudget-krankenhaeuser-profitieren-altenheime-verlieren-pflegekraefte" }
+          ]
+        },
+        {
+          "titel": "Pflegegrad beantragen: Was für den Stichtag spricht",
+          "unterzeile": "Maßgeblich ist laut Ratgebern das Recht am Tag des Antrags",
+          "text": "Wer überlegt, einen Pflegegrad zu beantragen, sollte den Jahreswechsel im Blick haben. Laut Ratgebern gilt für die Einstufung das Recht zum Zeitpunkt des Antrags. Geplant sind höhere Punktgrenzen ab 2027 (Pflegegrad 1 ab 15 statt 12,5, Pflegegrad 2 ab 30 statt 27, Pflegegrad 3 ab 50 statt 47,5). Anträge, die bis 31. Dezember bei der Pflegekasse eingehen, sollen nach altem Recht beurteilt werden. Eine Quelle nennt außerdem eine ausgesetzte 25-Arbeitstage-Frist vom 1. Januar bis 30. April 2027. Alles ohne Gewähr, im Zweifel Pflegekasse oder Pflegestützpunkt fragen.",
+          "quellen": [
+            { "name": "anwalt.de: Pflegegrad 2027 – Lohnt sich der Antrag noch vor Silvester?", "url": "https://www.anwalt.de/rechtstipps/pflegegrad-2027-lohnt-sich-der-antrag-noch-vor-silvester-ja-wegen-eines-stichtags-293865.html" },
+            { "name": "biallo: Pflegegrad noch 2026 beantragen", "url": "https://www.biallo.de/soziales/news/pflegegrad-noch-2026-beantragen/" }
+          ]
+        },
+        {
+          "titel": "Studie sucht Stimmen: Was passiert nach dem Pflege-Examen?",
+          "unterzeile": "Fokusgruppen im Dezember und Januar",
+          "text": "Eine Studie will wissen, wie es für Pflegekräfte nach dem Examen weitergeht. Dafür werden Fokusgruppen mit Menschen aus der Pflegepraxis gesucht, die im Dezember 2026 und Januar 2027 stattfinden sollen. Interessierte können sich über die Ausschreibung auf altenpflege-online.net informieren.",
+          "quellen": [
+            { "name": "Altenpflege: Was passiert nach dem Examen?", "url": "https://www.altenpflege-online.net/was-passiert-nach-dem-examen-studie-sucht-stimmen-aus-der-pflegepraxis/" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "Winter Sale startet morgen um 19 Uhr, dazu die 10. Steam Awards",
+          "unterzeile": "Neu: Hall of Fame für die Spiele des Jahres der vergangenen Jahre",
+          "text": "Der Steam Winter Sale beginnt am Donnerstag, 17. Dezember, um 10 Uhr Pazifikzeit, in Deutschland also 19 Uhr, und läuft bis Montag, 4. Januar 2027. Parallel öffnet die Abstimmung zu den Steam Awards, die zum zehnten Mal stattfinden. Neu ist eine Hall-of-Fame-Kategorie, in der frühere Game-of-the-Year-Gewinner um den Titel „bestes Spiel des Jahrzehnts“ antreten. Die Abstimmung läuft bis zum 2. Januar, danach sollen die Gewinner sofort verkündet werden.\n\nEin Tipp: Pack deine Wunschliste vorher auf Vordermann, dann siehst du die Rabatte gleich.",
+          "quellen": [
+            { "name": "pcgaming.io: Steam Winter Sale 2026", "url": "https://pcgaming.io/en-us/blog/steam-winter-sale-2026-dates" },
+            { "name": "PlayToEarn: Steam Winter Sale 2026 Starts December 17", "url": "https://playtoearn.com/news/steam-winter-sale-2026-starts-december-17-dates-start-time-steam-awards-hall-of-fame-and-epic-s-free-mystery-games" },
+            { "name": "GamerHeadlines: Steam Winter Sale 2026", "url": "https://gamerheadlines.com/steam-winter-sale-2026-dates-start-time/" }
+          ]
+        },
+        {
+          "titel": "SteamOS: 3.9.9 Beta und 3.10.2 Preview",
+          "unterzeile": "Fix für Victrix-Controller, Verbesserungen für die Steam Machine",
+          "text": "Valve hat am 14. Dezember zwei neue SteamOS-Builds veröffentlicht. SteamOS 3.9.9 Beta behebt eine Regression aus 3.9.8, die bestimmte Victrix-Xbox-Controller betraf. Die Preview 3.10.2 soll unter anderem ein langes Herunterfahren bei manchen Steam-Machine-Setups beheben, außerdem einen Fehler in der Auflösungsliste im Game Mode. Verbessert wurde die HDMI-ARC/eARC-Kompatibilität der Steam Machine. Die stabile Version bleibt vorerst 3.9.8 mit besserem Frame-Timing bei Framerate-Limiter und VRR.",
+          "quellen": [
+            { "name": "Steam News: SteamOS 3.10.2 Preview", "url": "https://store.steampowered.com/news/app/1675200/view/687524885344290651" },
+            { "name": "Steam News: SteamOS 3.9.9 Beta", "url": "https://store.steampowered.com/news/app/1675200/view/687524885344290693" },
+            { "name": "Steam News: SteamOS 3.9.8", "url": "https://store.steampowered.com/news/app/1675200/view/687524796634759350" }
+          ]
+        },
+        {
+          "titel": "Neu auf Steam: Kaiju Princess, Hardpack Rally und mehr",
+          "unterzeile": "Kleine Releases vor dem Sale",
+          "text": "Rund um den 16. Dezember erscheinen laut Release-Listen unter anderem das Bullet-Heaven-Roguelite „Kaiju Princess: Super Survivor Showdown“, die Visual Novel „Sakura no Uta“ und das Arcade-Rennspiel „Hardpack Rally“. Für den 18. Dezember ist „Lich Lords“ (Souls-like) im Early Access angekündigt. Die Termine der Listen widersprechen sich teilweise, prüf sie auf der Steam-Seite des Spiels.",
+          "quellen": [
+            { "name": "GameGrin: Top 15 New Steam Games This Week", "url": "https://www.gamegrin.com/news/top-15-new-steam-games-this-week-14th-of-november-to-the-20th-of-december-2026" },
+            { "name": "Gamesensor: Steam release calendar December 2026", "url": "https://gamesensor.info/releases/2026/12" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Switch 2 im Dezember: Von Xenoblade bis Professor Layton",
+          "unterzeile": "Die großen Titel sind schon da, diese Woche wird es ruhiger",
+          "text": "Die großen Switch-2-Releases des Dezembers sind größtenteils durch: Xenoblade Chronicles 3 Switch 2 Edition erschien am 3. Dezember, Monster Hunter Wilds am 4. Dezember und Professor Layton und die Neue Welt des Dampfes am 9. und 10. Dezember. Für diese Woche nennen Listen kleinere Titel wie „Stardust: Wish of Witch“ (14.12.), „Commandos: Origins Deluxe Edition“ und „Yooka-Laylee and the Impossible Lair: Definitive Edition“ (jeweils 15.12.). Die Quellen sind uneinheitlich, im eShop prüfen.",
+          "quellen": [
+            { "name": "Nintendo: Diese Spiele erscheinen im Dezember 2026", "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Diese-Spiele-erscheinen-im-Dezember-2026--3255475.html" },
+            { "name": "ntower: Diese Spiele erscheinen im Dezember 2026", "url": "https://www.ntower.de/news/100364-nintendo-switch-2-diese-spiele-erscheinen-im-dezember-2026/" },
+            { "name": "Notebookcheck: Monster Hunter Wilds and Layton lead Switch 2’s December lineup", "url": "https://www.notebookcheck.net/Monster-Hunter-Wilds-and-Layton-lead-Switch-2-s-December-lineup.1464175.0.html" }
+          ]
+        },
+        {
+          "titel": "Game Pass im Dezember: Outer Worlds 2, Outlast Trials und Luna Abyss",
+          "unterzeile": "Ein Überblick über die Neuzugänge des Monats",
+          "text": "Der Xbox Game Pass hat im Dezember unter anderem The Outlast Trials (1. Dezember), The Outer Worlds 2 (2. Dezember, mit Game Pass Premium), FreeStyle Football 2 und The Grinch 2: Saving Christmas (8. Dezember) bekommen. Am 15. Dezember kam Luna Abyss dazu. Bei Schedule I und Echo Generation 2 widersprechen sich die Listen bei den Terminen. Einige Quellen nennen außerdem 13 Spiele, die den Dienst verlassen.",
+          "quellen": [
+            { "name": "hardware-journal: Xbox Game Pass im Dezember 2026", "url": "https://www.hardware-journal.de/news/gaming/7919-xbox-game-pass-im-dezember-2026-diese-neuen-spiele-kommen-ins-abo" },
+            { "name": "monrose: Xbox Game Pass Dezember 2026", "url": "https://monrose.de/2026/12/04/xbox-game-pass-im-dezember-2026-alle-neuen-spiele-und-abgaenge/" }
+          ]
+        },
+        {
+          "titel": "Professor Layton: Level-5 lockert Streaming-Richtlinien",
+          "unterzeile": "Mehr Freiheit für Streamer und Let’s Player",
+          "text": "Der Entwickler Level-5 hat die Streaming-Richtlinien für „Professor Layton und die Neue Welt des Dampfes“ gelockert. Laut der Meldung von Keyforsteam sollen Streamer damit mehr Freiheit beim Zeigen des Spiels bekommen. Wenn du das Spiel streamen willst, lies die aktuellen Richtlinien des Publishers selbst nach.",
+          "quellen": [
+            { "name": "Keyforsteam: Professor Layton – Streaming-Richtlinien gelockert", "url": "https://keyforsteam.de/professor-layton-streaming-richtlinien-gelockert-news-k" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Neue Spiele der Woche",
+        "punkte": [
+          "Mo 14.12.: Stardust: Wish of Witch (Switch 2)",
+          "Di 15.12.: Commandos: Origins Deluxe Edition, Yooka-Laylee and the Impossible Lair: Definitive Edition (Switch 2, laut Listen)",
+          "Di 15.12.: Luna Abyss (Game Pass)",
+          "Termine laut Listen unterschiedlich, im eShop prüfen"
+        ],
+        "quellen": [
+          { "name": "ntower: Spiele im Dezember 2026", "url": "https://www.ntower.de/news/100364-nintendo-switch-2-diese-spiele-erscheinen-im-dezember-2026/" },
+          { "name": "theclick.gg: Upcoming Switch 2 Games December 2026", "url": "https://www.theclick.gg/upcoming-nintendo-switch-2-games-december-2026/" }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "IIS-Lücke: Notfall-Update für aktiv ausgenutzte Schwachstelle",
+          "unterzeile": "Microsoft liefert KB5143579 außer der Reihe",
+          "text": "Microsoft hat am 10. Dezember ein außerplanmäßiges Update (KB5143579) veröffentlicht, das eine aktiv ausgenutzte Lücke im Webserver IIS schließt (CVE-2026-105519). Laut Borncity ist darin das .NET-Update gegen die als NemesIIS bezeichnete Lücke nicht enthalten, für die es seit dem 9. Dezember einen Patch gibt. Der Analysedienst GreyNoise registriert laut Vision-ML bereits Angriffe. Admins sollten beide Updates einspielen. Weitere Alarmmeldungen gibt es laut heise für Ivanti, Palo Alto, Citrix NetScaler und SolarWinds.",
+          "quellen": [
+            { "name": "Borncity: Windows 11 – Notfall-Patch schließt aktiv ausgenutzte IIS-Lücke", "url": "https://borncity.com/news/windows-11-notfall-patch-schliesst-aktiv-ausgenutzte-iis-luecke/" },
+            { "name": "Vision-ML: IIS-Sicherheitslücke – Was Windows-Server jetzt brauchen", "url": "https://vision-ml.de/wissen/iis-sicherheitsluecke-windows-server/" },
+            { "name": "heise security: Alerts", "url": "https://www.heise.de/security/Alerts" }
+          ]
+        },
+        {
+          "titel": "Android-Patchday: Mindestens Patch-Level 2026-12-01",
+          "unterzeile": "Nur Stand 2026-12-05 enthält auch die Hersteller-Fixes",
+          "text": "Der Dezember-Patchday für Android betrifft laut heise Geräte mit Android 14 bis 17. Empfohlen wird mindestens der Patch-Level 2026-12-01. Nur der Level 2026-12-05 enthält zusätzlich Korrekturen für Komponenten von Arm, Imagination und Qualcomm. Prüfen kannst du das in den Systemeinstellungen unter „Sicherheitsupdate“.",
+          "quellen": [
+            { "name": "heise: Android patch day – Critical flaw allows attacks via paired devices", "url": "https://www.heise.de/en/news/Android-patch-day-Critical-flaw-allows-attacks-via-paired-devices-11552681.html" }
+          ]
+        },
+        {
+          "titel": "KI-Agenten auf dem Handy: Signal schließt Screenshots aus",
+          "unterzeile": "Datenschützer warnen vor Mitlesen durch Assistenten",
+          "text": "Datenschützer warnen laut heise, dass autonome KI-Agenten in Betriebssystemen Schutzmechanismen von Apps umgehen und mitlesen könnten. Signal reagiert: Unter iOS 27 sperrt der Messenger Screenshots, auf Android wird bei erkanntem KI-Zugriff der Bildschirmschutz aktiviert. Laut ComputerBase bleibt der Schutz auf Android lückenhaft. Beide Berichte sind einige Wochen alt, das Thema bleibt aber aktuell.",
+          "quellen": [
+            { "name": "heise: KI-Agenten im Betriebssystem – Datenschützer schlagen Alarm", "url": "https://www.heise.de/news/KI-Agenten-im-Betriebssystem-Datenschuetzer-schlagen-Alarm-wegen-Ueberwachung-11541373.html" },
+            { "name": "ComputerBase: Signal gegen KI", "url": "https://www.computerbase.de/news/apps/signal-gegen-ki-siri-und-gemini-sollen-chats-nicht-mitlesen.100446/" }
+          ]
+        },
+        {
+          "titel": "Chrome 159: 273 Sicherheitslücken geschlossen",
+          "unterzeile": "Dazu KI-gestützter Phishing-Schutz",
+          "text": "Google hat laut newscode.de mit Chrome 159 insgesamt 273 Sicherheitslücken geschlossen und einen KI-gestützten Phishing-Schutz ergänzt. Das Update gilt für Windows, macOS, Linux und mobile Systeme. Wenn dein Browser nicht von selbst aktualisiert, hilft ein Neustart von Chrome.",
+          "quellen": [
+            { "name": "newscode: Google Chrome 159 ist da", "url": "https://www.newscode.de/google-chrome-159-ist-da-mega-update-schliesst-273-sicherheitsluecken-und-bringt-ki-betrugsschutz/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Fünf Minuten für Updates",
+    "text": "Bevor der Steam-Sale morgen Abend losgeht: Nimm dir kurz fünf Minuten für Updates. Schau in den Einstellungen deines Handys nach dem Sicherheitsupdate, starte den Browser einmal neu und prüf, ob Windows offene Updates hat. Und wenn dir eine SMS mit Paket-Link und Nachgebühr begegnet: nicht anklicken, sondern direkt in der App des Paketdienstes nachschauen."
+  }
+}
