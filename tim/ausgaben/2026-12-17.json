@@ -1,0 +1,726 @@
+{
+ "gruss": "Guten Morgen, Tim! Heute ist ein vollgepackter Donnerstag: Die EZB entscheidet über die Zinsen, am Abend startet der Steam-Sale und morgen tagt der Bundesrat. Hier ist dein Kurier.",
+ "aufmacher": {
+  "rubrik": "Der Tag im Überblick",
+  "titel": "Donnerstag mit drei Terminen: EZB um 14:15, Steam-Sale um 19 Uhr, Bundesrat-Finale morgen",
+  "unterzeile": "Zinserhöhung erwartet, Winter Sale und Awards, 67 Punkte in der Länderkammer",
+  "text": "Um 14:15 Uhr verkündet die EZB ihre Zinsentscheidung. Volkswirte rechnen einhellig mit einer Anhebung um 0,25 Prozentpunkte, der Einlagensatz stiege auf 2,75 Prozent. Es wäre die dritte Erhöhung dieses Jahres.\n\nAm Abend, um 19 Uhr, startet der Steam Winter Sale, dazu öffnet die Abstimmung für die 10. Steam Awards mit einer neuen Hall-of-Fame-Kategorie. Die Rabatte hat Valve vorab nicht verraten.\n\nMorgen folgt der Bundesrat mit 67 Tagesordnungspunkten: Haushalt 2027, erste Stufe der Pflegereform, Spritpreisbremse, Wohngeld, EEG und Geheimdienstreform. Bei der Spritpreisbremse könnte der Wirtschaftsausschuss den Vermittlungsausschuss anrufen. Im Bundestag steht in der letzten Sitzungswoche des Jahres noch das Reservestärkungsgesetz zur Abstimmung. Und in Mülheim sorgen Beitragsbescheide für neun Straßen vor Weihnachten für Ärger, auch wenn niemand zunächst zahlen muss.",
+  "quellen": [
+   {
+    "name": "aktiencheck.de: EZB-Zinsentscheid",
+    "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-morgen-leitzins-17-dezember-2026-was-kommt"
+   },
+   {
+    "name": "The Loadout: Steam Winter Sale",
+    "url": "https://theloadout.com/steam-winter-sale-2026-dates-hall-of-fame"
+   },
+   {
+    "name": "Bundesrat: Ausblick auf die Plenarsitzung am 18. Dezember 2026",
+    "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+   },
+   {
+    "name": "Radio Mülheim: Bescheide für neun Straßen",
+    "url": "https://www.radiomuelheim.de/artikel/muelheim-bescheide-fuer-neun-strassen-zahlung-ausgesetzt-2828412"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Mülheim an der Ruhr",
+   "artikel": [
+    {
+     "titel": "Rechnung vor Weihnachten: Beitragsbescheide für neun Straßen, bezahlen musst du erstmal nichts",
+     "unterzeile": "Stadt droht Verjährung zum Jahresende, Land entscheidet über Förderung",
+     "text": "Hausbesitzer an neun Mülheimer Straßen haben Bescheide für Straßen- und Kanalbau im Briefkasten. Betroffen sind laut Radio Mülheim unter anderem Holzstraße, Hölderlinstraße, Karlsruher Straße, Laubecks Weg, Lönsweg, Saarner Straße, Schmalbeekstraße, Weiherstraße und Zehntweg. Zahlen müssen die Eigentümer zunächst nichts, sagt die Stadt.\n\nDer Grund: Bei einem Teil der Maßnahmen droht zum Jahresende die Verjährung, deshalb setzt die Stadt die Beiträge vorsorglich fest. Ob das Land NRW die Kosten von insgesamt 740.000 Euro übernimmt, ist noch offen. Zahlt das Land, nimmt die Stadt die Bescheide zurück.\n\nDie Beiträge gelten nur für Maßnahmen, die bis einschließlich 2023 beschlossen wurden, denn seit 2024 dürfen in NRW keine solchen Beiträge mehr erhoben werden. Die Förderung hängt laut Stadt an einer Reihenfolge-Regel: Der Baubeschluss durfte erst nach einem Straßen- und Wegekonzept fallen, was bei den zuletzt gebauten Kanälen nicht der Fall war.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Bescheide für neun Straßen, Zahlung ausgesetzt",
+       "url": "https://www.radiomuelheim.de/artikel/muelheim-bescheide-fuer-neun-strassen-zahlung-ausgesetzt-2828412"
+      },
+      {
+       "name": "WAZ via Bundle: Hausbesitzer an neun Mülheimer Straßen erhalten Rechnung",
+       "url": "https://www.bundle.app/de/nachrichten/bose-uberraschung-zu-weihnachten-hausbesitzer-an-neun-mulheimer-straen-erhalten-rechnung-F57DB0C8-710A-516A-89BA-47631CCACDF5"
+      }
+     ]
+    },
+    {
+     "titel": "Ruhrbahn: An Silvester zwei Stunden Pause",
+     "unterzeile": "Zwischen 23 und 1 Uhr fährt nichts, danach der NachtExpress",
+     "text": "Wer an Silvester mit Bus und Bahn unterwegs sein will: Die Ruhrbahn legt in Essen und Mülheim eine zweistündige Betriebspause ein. Zwischen 23 und 1 Uhr ruht der Verkehr. Danach fahren die NachtExpress-Linien zunächst halbstündlich. Plan also lieber vorher, wie du nach Mitternacht nach Hause kommst.",
+     "quellen": [
+      {
+       "name": "netz-trends.de: Ruhrbahn an Silvester: Zwei Stunden Betriebspause",
+       "url": "https://www.netz-trends.de/ruhrbahn-silvester-betriebspause-dezember-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Beleuchtete Laufstrecke nach Saarn wohl vom Tisch, Styrum wird geprüft",
+     "unterzeile": "Alternative hat laut WAZ an zwei Stellen Probleme",
+     "text": "Die geplante beleuchtete Laufstrecke nach Saarn wird laut einer WAZ-Meldung wohl nicht mehr umgesetzt. Als Alternative prüft die Stadt Styrum, dort gibt es aber an zwei Stellen Probleme. Mehr als diese Eckdaten steht in der Übersicht nicht, Details findest du im WAZ-Artikel.",
+     "quellen": [
+      {
+       "name": "meinestadt.de: Aktuelles aus Mülheim an der Ruhr (verweist auf WAZ)",
+       "url": "https://aktuell.meinestadt.de/muelheim-an-der-ruhr"
+      }
+     ]
+    },
+    {
+     "titel": "Schlossweihnacht zum letzten Mal, Hallenhockey und U19-DM",
+     "unterzeile": "Wochenende und Sport in Kürze",
+     "text": "Die Schlossweihnacht findet ein letztes Mal statt, die WAZ gibt dazu Veranstaltungstipps fürs Wochenende. Im Sport hat Marie Fein bei der U19-DM in Mülheim zusammen mit Juna Bartsch den Damen-Doppeltitel geholt, auch Linus Emmerich war erfolgreich. Am Mittwochabend ab 20 Uhr spielte der Krefelder HTC beim Uhlenhorst Mülheim in der Hallenhockey-Bundesliga, es war das letzte Spiel des Jahres. Ein Ergebnis nennt die Quelle nicht.",
+     "quellen": [
+      {
+       "name": "meinestadt.de: Aktuelles aus Mülheim an der Ruhr (verweist auf WAZ, NRZ, WZ)",
+       "url": "https://aktuell.meinestadt.de/muelheim-an-der-ruhr"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kurz gemeldet",
+    "punkte": [
+     "Der Finanzbildungsbus FLiP2Go der Sparkassen hält erstmals in Mülheim, an der Gesamtschule Saarn.",
+     "Eine Mülheimer Schule bietet Reanimationsunterricht an (WDR).",
+     "Das Hutgeschäft Herkendell besteht seit 1903, der 85-jährige Inhaber pendelt täglich aus Köln (WAZ).",
+     "Die Band The New spielt ein Weihnachtskonzert mit Special für ZZ-Top-Schlagzeuger Frank Beard (WAZ)."
+    ],
+    "quellen": [
+     {
+      "name": "meinestadt.de: Aktuelles aus Mülheim an der Ruhr",
+      "url": "https://aktuell.meinestadt.de/muelheim-an-der-ruhr"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Mülheim & Ruhrgebiet",
+   "artikel": [
+    {
+     "titel": "NRW-Landtag beschließt Rekordhaushalt für 2027",
+     "unterzeile": "116,7 Milliarden Euro, Schwerpunkt Bildung, Sicherheit und Infrastruktur",
+     "text": "Der Landtag hat am Mittwoch, 16. Dezember, den Haushalt für 2027 verabschiedet, mit den Stimmen von CDU und Grünen. Die Landesregierung plant Ausgaben von 116,7 Milliarden Euro, das sind 4,4 Milliarden mehr als im laufenden Jahr.\n\nFür Kinder, Bildung und Jugend sind über 45,6 Milliarden Euro vorgesehen, die Kommunen bekommen laut Finanzministerium rund 44,8 Milliarden Euro. Auch die Städte im Revier, Mülheim eingeschlossen, hängen an diesen Zuweisungen. Neu aufnehmen will das Land laut einem Bericht bis zu 4,7 Milliarden Euro.",
+     "quellen": [
+      {
+       "name": "Finanzverwaltung NRW: Haushalt 2027 verabschiedet",
+       "url": "https://www.finanzverwaltung.nrw.de/uebersicht-rubrik-aktuelles-und-presse/pressemitteilungen/haushalt-2027-verabschiedet-klare"
+      },
+      {
+       "name": "ANTENNE NRW: 116,7 Milliarden Euro, der neue NRW-Haushalt",
+       "url": "https://antenne.nrw/nrw/1167-milliarden-euro-das-steckt-im-neuen-nrw-haushalt/"
+      },
+      {
+       "name": "Lippische Landes-Zeitung: NRW-Landtag verabschiedet Rekordhaushalt für 2027",
+       "url": "https://www.lz.de/ueberregional/nrw/24486708_NRW-Landtag-verabschiedet-Rekordhaushalt-fuer-2027.html"
+      }
+     ]
+    },
+    {
+     "titel": "eRegionale 2033 geht ins nördliche Ruhrgebiet",
+     "unterzeile": "Bündnis EmscherLippePLUS bekommt den Zuschlag, Fördergeld ab 2027",
+     "text": "Das Land hat das nördliche Ruhrgebiet zur Ausrichterregion der eRegionale 2033 gemacht, einem NRW-Strukturförderprogramm, bei dem das „e“ für „experimentell“ steht. Zum Bündnis gehören laut Ministerin Scharrenbach der Kreis Recklinghausen, Bottrop, Gelsenkirchen, Herne sowie Oberhausen und Essen mit angrenzenden Stadtteilen. Mülheim wird in den Berichten nicht genannt. Fördergeld soll schon ab 2027 fließen, das Bergische Städtedreieck ging leer aus. Bald sollen eine Website, eine Hotline und erste Schnellstartprojekte starten.",
+     "quellen": [
+      {
+       "name": "ANTENNE NRW: Ruhrgebiet räumt ab: eRegionale 2033 gewonnen",
+       "url": "https://antenne.nrw/nrw/ruhrgebiet-raeumt-ab-noerdliche-region-holt-sich-die-eregionale-2033"
+      },
+      {
+       "name": "Ministerium für Heimat, Kommunales, Bau und Digitalisierung NRW: eREGIONALE 2033",
+       "url": "https://www.mhkbd.nrw/presse-und-medien/pressemitteilungen/ministerin-ina-scharrenbach-eregionale-2033-emscher-lippe-region-wird-experimentierraum-fuer-regionale-zukunftspolitik"
+      },
+      {
+       "name": "Bottroper Zeitung: Große Chance für Bottrop und die Region",
+       "url": "https://bottroper-zeitung.de/grosse-chance-fuer-bottrop-und-die-region/"
+      }
+     ]
+    },
+    {
+     "titel": "Essen-Schönebeck: Tatverdächtiger nach Wohnungsbrand in U-Haft",
+     "unterzeile": "Mordkommission hatte nach dem Feuer vom 12. Dezember ermittelt",
+     "text": "Nach dem Wohnungsbrand in Essen-Schönebeck, der als Tötungsdelikt untersucht wird, sitzt ein Tatverdächtiger in Untersuchungshaft. Laut Polizei Essen ist es ein 38-Jähriger, der in einem Kleingartengebiet von einem Spezialeinsatzkommando festgenommen wurde. Die Polizei hat dazu eine Folgemeldung veröffentlicht. Zu den Hintergründen der Tat nennt die Quelle in der Übersicht nichts.",
+     "quellen": [
+      {
+       "name": "Polizei Essen via Presseportal: Mordkommission ermittelt nach Wohnungsbrand, 1. Folgemeldung",
+       "url": "https://www.presseportal.de/blaulicht/pm/11562/6409880"
+      }
+     ]
+    },
+    {
+     "titel": "Weihnachtsmärkte am Wochenende: Wo noch Glühwein geht",
+     "unterzeile": "Duisburg bis 30. Dezember, Essen und Bochum bis 23. Dezember",
+     "text": "Das Wochenende vor Weihnachten ist die letzte große Gelegenheit. Der Duisburger Weihnachtsmarkt läuft vom 12. November bis 30. Dezember, der Internationale Weihnachtsmarkt in Essen bis 23. Dezember, die Bochumer Weihnacht ebenfalls bis 23. Dezember. In Oberhausen läuft der City-Adventszauber auf dem Altmarkt noch bis 20. Dezember, der Markt im Westfield Centro bis 23. Dezember. Öffnungszeiten prüfst du am besten vorher auf den Seiten der Veranstalter.",
+     "quellen": [
+      {
+       "name": "Ruhr Guide: Weihnachtsmärkte im Ruhrgebiet 2026",
+       "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/weihnachtsmaerkte/weihnachtsmaerkte-im-ruhrgebiet-2026/"
+      },
+      {
+       "name": "IHK zu Essen: Weihnachtsmärkte 2026",
+       "url": "https://www.ihk.de/meo/produktmarken/branchen/aktuelles/weihnachtsmaerkte-7222108"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine der Woche",
+    "punkte": [
+     "Do 17. und Fr 18. Dez.: Adventsmarkt im Bochumer Eventcenter",
+     "Bis So 20. Dez.: City-Adventszauber, Altmarkt Oberhausen",
+     "Bis Mi 23. Dez.: Internationaler Weihnachtsmarkt Essen, Bochumer Weihnacht, Weihnachtsmarkt im Centro Oberhausen",
+     "Bis Mi 30. Dez.: Weihnachtsmarkt Duisburg"
+    ],
+    "quellen": [
+     {
+      "name": "Ruhr Guide: Weihnachtsmärkte im Ruhrgebiet 2026",
+      "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/weihnachtsmaerkte/weihnachtsmaerkte-im-ruhrgebiet-2026/"
+     },
+     {
+      "name": "alle-weihnachtsmaerkte.de: Ruhrgebiet",
+      "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/ruhrgebiet/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Deutschland: Politik",
+   "artikel": [
+    {
+     "titel": "Bundesrat-Marathon am Freitag: 67 Punkte, vom Haushalt bis zur Geheimdienstreform",
+     "unterzeile": "Die Länderkammer entscheidet über die letzten großen Gesetze des Jahres",
+     "text": "Am Freitag, 18. Dezember, tagt der Bundesrat zum letzten Mal in diesem Jahr, auf der Tagesordnung stehen 67 Punkte. Zur abschließenden Entscheidung stehen unter anderem der Bundeshaushalt 2027 und das Haushaltsbegleitgesetz. Der Haushalt sieht Ausgaben von rund 556 Milliarden Euro vor, die Neuverschuldung inklusive Sondervermögen liegt bei rund 210 Milliarden Euro. Der Finanzausschuss empfiehlt, ihn passieren zu lassen.\n\nDazu kommen die erste Stufe der Pflegereform, Spritpreisbremse und Bonpflicht-Änderung, die Wohngeld-Reform und die EEG-Novelle. Bei der Spritpreisbremse will der Wirtschaftsausschuss den Vermittlungsausschuss anrufen, der Finanzausschuss empfiehlt dagegen Zustimmung. Es kann am Freitag also noch spannend werden.",
+     "quellen": [
+      {
+       "name": "Bundesrat: Ausblick auf die Plenarsitzung am 18. Dezember 2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      }
+     ]
+    },
+    {
+     "titel": "Geheimdienste, K.-o.-Tropfen, Organspende: Das steht noch im Bundesrat an",
+     "unterzeile": "Mehr Befugnisse für BND und Verfassungsschutz, härtere Strafen, neue Spenderregel",
+     "text": "Die Reform der Nachrichtendienste gibt BND und Inlandsgeheimdienst mehr Befugnisse, darunter längere Datenspeicherung, KI-Einsatz und biometrischen Abgleich. Dazu kommt ein neues unabhängiges Kontrollgremium. Der Innenausschuss empfiehlt, das Gesetz passieren zu lassen.\n\nBei K.-o.-Tropfen gilt künftig bei Sexualdelikten und Raub mit solchen Mitteln eine Mindeststrafe von fünf Jahren. Die Widerspruchslösung bei der Organspende soll zum 1. Januar 2030 in Kraft treten, der Gesundheitsausschuss empfiehlt Zustimmung.",
+     "quellen": [
+      {
+       "name": "Bundesrat: Ausblick auf die Plenarsitzung am 18. Dezember 2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      }
+     ]
+    },
+    {
+     "titel": "Letzte Bundestagswoche des Jahres: Reservisten, digitale Gewalt, EU-Indien",
+     "unterzeile": "Reservestärkungsgesetz steht zur Abstimmung",
+     "text": "Der Bundestag hat diese Woche (16. bis 18. Dezember) seine letzte Sitzungswoche des Jahres. Abgestimmt wird über das Reservestärkungsgesetz, das Reservisten auch außerhalb von Spannungs- und Verteidigungsfall für weitere Dienste heranziehbar machen soll. Der Bundestag hatte die Abstimmung vom 10. Dezember abgesetzt, die Quellen nennen jetzt Donnerstag oder Freitag. Außerdem steht der Regierungsentwurf gegen digitale Gewalt in erster Lesung auf dem Plan, mit neuen Straftatbeständen für sexualisierte Deepfakes, bis zu zwei Jahre Haft. Eine Aktuelle Stunde von Union und SPD dreht sich um das EU-Indien-Abkommen.",
+     "quellen": [
+      {
+       "name": "mitmischen.de: Sitzungswochenvorschau KW 51",
+       "url": "https://www.mitmischen.de/parlament/diese-woche-im-bundestag-ueberblick/diese-woche-im-bundestag-kw-51-2026"
+      },
+      {
+       "name": "Bundestag: Abstimmung über das Reservestärkungsgesetz",
+       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-reservestaerkungsgesetz-1244638"
+      },
+      {
+       "name": "Bundestag (hib): Bundesregierung will Schutz vor digitaler Gewalt stärken",
+       "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1244984"
+      }
+     ]
+    },
+    {
+     "titel": "Rente im Bundestag: Linke will Abstimmung über Altersgrenze und Altersteilzeit",
+     "unterzeile": "Drei Anträge am Freitag, Mehrheit ist nicht in Sicht",
+     "text": "Am Freitag stimmt der Bundestag nach einstündiger Debatte über drei Anträge der Linken ab: zur Regelaltersgrenze, zur abschlagsfreien Rente nach langer Versicherungszeit und zur Altersteilzeit. Zum Ausgang liegt noch nichts vor. Das Rentenpaket der Regierung selbst ist laut Berichten auf 2027 verschoben, das Kabinett soll sich erst im neuen Jahr damit befassen.",
+     "quellen": [
+      {
+       "name": "mitmischen.de: Sitzungswochenvorschau KW 51",
+       "url": "https://www.mitmischen.de/parlament/diese-woche-im-bundestag-ueberblick/diese-woche-im-bundestag-kw-51-2026"
+      },
+      {
+       "name": "aktiencheck.de: Reformstau der Koalition: Rente erst 2027",
+       "url": "https://aktiencheck.de/artikel/reformstau-der-koalition-rente-erst-2027-steuerreform-offen-was-bedeutet-das"
+      }
+     ]
+    },
+    {
+     "titel": "Zehn Länder wollen AfD-Arbeitsgruppe, Vorstoß gegen Pfefferspray-Pistolen",
+     "unterzeile": "Länderanträge im Bundesrat",
+     "text": "Zehn Länder schlagen im Bundesrat eine Bund-Länder-Arbeitsgruppe vor, die rechtliche Möglichkeiten im Umgang mit der AfD prüfen soll. Ergebnisse sollen bis zum 1. November 2027 vorliegen. Außerdem steht ein Antrag auf ein Verbot von Pfefferspray-Pistolen für Privatleute auf der Liste. Ob die Anträge eine Mehrheit finden, entscheidet sich am Freitag.",
+     "quellen": [
+      {
+       "name": "Bundesrat: Ausblick auf die Plenarsitzung am 18. Dezember 2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Die Woche im Bundestag",
+    "punkte": [
+     "Do: Aktuelle Stunde zum EU-Indien-Abkommen, Debatte 20 Jahre UN-Behindertenrechtskonvention",
+     "Do/Fr: Reservestärkungsgesetz, digitale Gewalt (erste Lesung)",
+     "Fr: Aktuelle Stunde der Linken zu „Bezahlbare Festtage“, Rentenanträge",
+     "Fr: Bundesrat mit 67 Tagesordnungspunkten"
+    ],
+    "quellen": [
+     {
+      "name": "mitmischen.de: Sitzungswochenvorschau KW 51",
+      "url": "https://www.mitmischen.de/parlament/diese-woche-im-bundestag-ueberblick/diese-woche-im-bundestag-kw-51-2026"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+   "artikel": [
+    {
+     "titel": "EZB entscheidet heute: Dritte Zinserhöhung des Jahres erwartet",
+     "unterzeile": "Ergebnis um 14:15 Uhr, Lagarde um 14:45 Uhr",
+     "text": "Heute fällt die EZB-Zinsentscheidung, das Ergebnis kommt um 14:15 Uhr, die Pressekonferenz mit Christine Lagarde startet um 14:45 Uhr. Volkswirte erwarten laut Umfragen einhellig eine Anhebung um 0,25 Prozentpunkte, der Einlagensatz stiege von 2,50 auf 2,75 Prozent. Es wäre die dritte Erhöhung 2026.\n\nFür dich heißt das: Tagesgeld und Festgeld dürften etwas mehr abwerfen, Baukredite eher teurer werden. Nicht alle Beobachter halten es für sicher, dass es die letzte Erhöhung ist. Ein Ökonom der Deutschen Bank hält Dezember für den wahrscheinlichen Schlusspunkt.",
+     "quellen": [
+      {
+       "name": "aktiencheck.de: EZB-Zinsentscheid morgen: Leitzins steigt",
+       "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-morgen-leitzins-17-dezember-2026-was-kommt"
+      },
+      {
+       "name": "cash-online.de: Ökonomen erwarten dritte Zinserhöhung 2026",
+       "url": "https://www.cash-online.de/a/ezb-zinsentscheid-oekonomen-erwarten-dritte-zinserhoehung-2026-733470/"
+      },
+      {
+       "name": "LBBW: Termine im Dezember 2026",
+       "url": "https://www.lbbw.de/artikel/maerkte-verstehen/termine-dezember-2026_antz7oxdg2_d.html"
+      }
+     ]
+    },
+    {
+     "titel": "Arbeitsmarkt im November: 2,936 Millionen Arbeitslose",
+     "unterzeile": "Saisonbereinigt plus 9.000, Quote 6,2 Prozent",
+     "text": "Die Bundesagentur für Arbeit zählte im November 2,936 Millionen Arbeitslose, rund 19.000 weniger als im Oktober, aber 51.000 mehr als vor einem Jahr. Saisonbereinigt stieg die Zahl um 9.000. Die Quote lag bei 6,2 Prozent. Der BA-Vorstand Daniel Terzenbach sagte, die leichte konjunkturelle Erholung führe am Arbeitsmarkt noch zu keiner Belebung. Gemeldet waren 646.000 offene Stellen.",
+     "quellen": [
+      {
+       "name": "Mittelstand Café: Arbeitsmarkt im November 2026 (BA-Presseinfo)",
+       "url": "https://www.mittelstandcafe.de/arbeitsmarkt-im-november-2026-schwache-entwicklung-setzt-sich-fort-ba-presseinfo-nr-47-2289381.html"
+      },
+      {
+       "name": "aktiencheck.de: 2,936 Millionen Arbeitslose im November",
+       "url": "https://aktiencheck.de/artikel/arbeitsmarkt-2936-millionen-arbeitslose-im-november-saisonbereinigt-plus-9000"
+      }
+     ]
+    },
+    {
+     "titel": "Spritpreisbremse und Bonpflicht: Länder könnten das Gesetz noch aufhalten",
+     "unterzeile": "Bundesrat entscheidet am Freitag",
+     "text": "Der Bundestag hat die Spritpreisbremse beschlossen, angehängt an das Kassengesetz. Der Bund kann damit per Verordnung Höchstpreise für Sprit festlegen, begrenzt bis Ende 2027, Bußgelder bis 100.000 Euro sind möglich. Die 12-Uhr-Regel für Preiserhöhungen an Tankstellen soll am 1. Januar 2027 wegfallen. Außerdem soll die Bonpflicht ab 2028 entfallen.\n\nIm Bundesrat will der Wirtschaftsausschuss den Vermittlungsausschuss anrufen, weil Länder keine eigenen Preise setzen sollen und nur Bundesbehörden vollziehen sollen. Der Finanzausschuss empfiehlt Zustimmung.",
+     "quellen": [
+      {
+       "name": "retail-news.de: Bundestag beschließt Spritpreisbremse und kippt die 12-Uhr-Tankregel",
+       "url": "https://retail-news.de/bundestag-spritpreisbremse-12-uhr-regel/"
+      },
+      {
+       "name": "Bundesrat: Ausblick auf die Plenarsitzung am 18. Dezember 2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      }
+     ]
+    },
+    {
+     "titel": "Haushaltsbegleitgesetz: Stromsteuer runter, Zuckersteuer ab 2028",
+     "unterzeile": "Was sich nach dem Bundesrat ändern würde",
+     "text": "Wenn der Bundesrat zustimmt, sinkt die Stromsteuer ab 1. Januar 2027 auf den EU-Mindestsatz, zunächst für ein Jahr. Eine Zuckersteuer auf Softdrinks von 25, 30 oder 35 Cent pro Liter, je nach Zuckergehalt, kommt am 1. Januar 2028. Branntwein und Likörweine werden um 20 Prozent teurer. Der Bundeszuschuss zur Rente wird 2027 um 3 Milliarden Euro gekürzt, die Ausschüsse kritisieren das ebenso wie die Zuckersteuer.",
+     "quellen": [
+      {
+       "name": "Bundesrat: Ausblick auf die Plenarsitzung am 18. Dezember 2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      }
+     ]
+    },
+    {
+     "titel": "2027 im Überblick: Mindestlohn 14,60 Euro, Altersvorsorgedepot, Homöopathie",
+     "unterzeile": "Verbraucherzentralen listen die Neuerungen",
+     "text": "Zum 1. Januar steigt der Mindestlohn von 13,90 auf 14,60 Euro. Das Altersvorsorgedepot löst die Riester-Rente für neue Verträge ab, bestehende Verträge bleiben. Gesetzliche Krankenkassen dürfen laut Verbraucherzentrale keine Homöopathie mehr bezahlen. Die staatliche EUDI-Wallet „d-you“ soll als freiwillige App starten. Einige Vorhaben sind noch nicht endgültig beschlossen, prüf also im Zweifel die Hinweise der Verbraucherzentralen.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale: Neue Gesetze 2027",
+       "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+      },
+      {
+       "name": "Verbraucherzentrale NRW: Änderungen 2027",
+       "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Heute und morgen",
+    "punkte": [
+     "Do 14:15 Uhr: EZB-Zinsentscheid, 14:45 Uhr Pressekonferenz",
+     "Fr: Bundesrat entscheidet über Spritpreisbremse, Wohngeld, Haushaltsbegleitgesetz",
+     "1. Jan.: Mindestlohn 14,60 Euro"
+    ],
+    "quellen": [
+     {
+      "name": "LBBW: Termine im Dezember 2026",
+      "url": "https://www.lbbw.de/artikel/maerkte-verstehen/termine-dezember-2026_antz7oxdg2_d.html"
+     },
+     {
+      "name": "Bundesrat: Ausblick auf die Plenarsitzung am 18. Dezember 2026",
+      "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+   "artikel": [
+    {
+     "titel": "Pflegereform im Bundesrat: Länder-Ausschuss fordert Deckel für Heim-Eigenanteile",
+     "unterzeile": "Erste Stufe: höhere Beiträge, Beiträge für Kinderlose und Minijobber, engere Familienversicherung ab 2028",
+     "text": "Am Freitag steht die erste Stufe der Pflegereform auf der Tagesordnung des Bundesrats. Sie bringt eine höhere Beitragsbemessungsgrenze und höhere Sätze, Beiträge auch für Kinderlose und Minijobber sowie eine engere beitragsfreie Familienversicherung ab 2028. Der Gesundheitsausschuss gibt keine Empfehlung ab, schlägt aber eine Entschließung vor, die eine Begrenzung der Eigenanteile im Pflegeheim fordert.\n\nDer Bundestag hatte das Gesetz am 11. Dezember mit 305 zu 269 Stimmen beschlossen. Die meisten Regeln sollen ab 1. Januar gelten, eine größere Reform ist fürs kommende Jahr geplant.",
+     "quellen": [
+      {
+       "name": "Bundesrat: Ausblick auf die Plenarsitzung am 18. Dezember 2026",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      },
+      {
+       "name": "t-online: Pflegereform 2027, Bundestag beschließt erste Stufe",
+       "url": "https://www.t-online.de/nachrichten/deutschland/id_101572660/pflegereform-2027-bundestag-beschliesst-erste-stufe-der-neuregelung.html"
+      }
+     ]
+    },
+    {
+     "titel": "Barmer-Pflegereport: Reform verfehlt ihre Ziele, Eigenanteil steigt weiter",
+     "unterzeile": "Bis 2035 knapp 4.600 Euro im Monat, in heutigen Preisen",
+     "text": "Laut Barmer-Pflegereport 2026 reicht die Pflegereform nicht aus. Selbst wenn die jährlichen Steigerungen der Pflegesätze um zwei Prozentpunkte niedriger ausfallen als im letzten Jahrzehnt, läge der durchschnittliche Eigenanteil im ersten Heimjahr 2035 bei knapp 4.600 Euro im Monat in Preisen von 2026, nominal rund 5.300 Euro. Die Ausgangswerte unterscheiden sich je nach Messung, weil Berichte unterschiedliche Bestandteile mitrechnen. Der Anteil der Heimbewohner auf Sozialhilfe könnte von rund 37 auf 41 Prozent steigen.",
+     "quellen": [
+      {
+       "name": "Barmer: Die Pflegereform verfehlt ihre Ziele",
+       "url": "https://www.barmer.de/presse/infothek/studien-und-reporte/pflegereport/barmer-pflegereport-2026-1539120"
+      },
+      {
+       "name": "netz-trends.de: Pflegeheim-Eigenanteil, Barmer erwartet 2035 knapp 4.600 Euro",
+       "url": "https://www.netz-trends.de/pflegeheim-eigenanteil-barmer-pflegereport-dezember-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegekompetenzgesetz: Bis 31. Dezember muss der Leistungskatalog stehen",
+     "unterzeile": "Was Pflegefachpersonen künftig selbst dürfen",
+     "text": "Das Pflegekompetenzgesetz (BEEP) gilt in wesentlichen Teilen seit 1. Januar 2026. Bis zum 31. Dezember 2026 müssen Kassen, Kassenärzte und Pflegeverbände in einem Vertrag nach § 73d SGB V festlegen, welche ärztlichen Leistungen Pflegefachpersonen eigenverantwortlich erbringen dürfen. Die Frist läuft also in zwei Wochen ab.",
+     "quellen": [
+      {
+       "name": "pflege-deutschland.de: Pflegekompetenzgesetz, Katalog bis 31. Dezember fällig",
+       "url": "https://www.pflege-deutschland.de/news/pflegeberufe/pflegekompetenzgesetz-bis-31-dezember-muss-feststehen-was-pflegefachpersonen-selbst"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegefachassistenz: Neue bundesweite Ausbildung startet am 1. Januar 2027",
+     "unterzeile": "Löst 27 Landesregelungen ab",
+     "text": "Zum 1. Januar 2027 beginnt die bundeseinheitliche Pflegefachassistenz-Ausbildung und ersetzt die 27 Länderregeln für Pflegehilfe und Pflegeassistenz. Sie dauert in Vollzeit in der Regel 18 Monate, Teilzeit ist möglich, Vorerfahrung kann sie verkürzen. Pflicht sind Einsätze in stationärer und ambulanter Langzeitpflege und im Akutbereich. Nach dem Regierungsentwurf reicht in der Regel ein Hauptschulabschluss. Wer nach altem Landesrecht anfängt oder fertig wird, behält seine Qualifikation. Ein Anbieter nennt abweichend März 2027, die Regierung den 1. Januar.",
+     "quellen": [
+      {
+       "name": "Bundesregierung: Neues Pflegefachassistenzgesetz",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/pflegefachassistenzgesetz-2374930"
+      },
+      {
+       "name": "pflege-deutschland.de: Pflegefachassistenz startet am 1. Januar 2027",
+       "url": "https://www.pflege-deutschland.de/news/pflegeberufe/pflegefachassistenz-neue-bundesweite-ausbildung-startet-am-1-januar-2027/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Fristen",
+    "punkte": [
+     "Fr 18. Dez.: Bundesrat zur Pflegereform",
+     "31. Dez.: Frist für den Leistungskatalog der Pflegefachpersonen",
+     "1. Jan. 2027: Start der Pflegefachassistenz-Ausbildung, Pflegereform, erste Regeln"
+    ],
+    "quellen": [
+     {
+      "name": "Bundesrat: Ausblick auf die Plenarsitzung am 18. Dezember 2026",
+      "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+   "artikel": [
+    {
+     "titel": "Destatis: Bei den Assistenzkräften klafft die größte Lücke",
+     "unterzeile": "Nur 57 Prozent des refinanzierbaren Assistenzpersonals vorhanden",
+     "text": "Die Pflegeheime nutzten 2023 bundesweit 93 Prozent des maximal refinanzierbaren Pflegepersonals, so Destatis. Die größte Lücke ist bei Assistenzkräften: Dort liegen die Heime bei 57 Prozent, es fehlen rund 24.945 Vollzeitstellen. Bei Fachkräften sind es 92 Prozent. Dafür liegen Hilfskräfte ohne Pflegeausbildung bei 122 Prozent. Bayern erreicht 104 Prozent, Thüringen nur 86 Prozent, der Westen insgesamt 95, der Osten 88 Prozent. Die Zahlen gelten für die enge Definition des Personals, bei der weiten sieht das Bild etwas besser aus.",
+     "quellen": [
+      {
+       "name": "Destatis: Pressemitteilung Nr. 419 vom Dezember 2026",
+       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_419_23.html"
+      }
+     ]
+    },
+    {
+     "titel": "NRW: 193.788 Beschäftigte in 3.334 Pflegeheimen",
+     "unterzeile": "Plus 4,7 Prozent gegenüber der Vorerhebung",
+     "text": "In NRW arbeiteten laut IT.NRW zuletzt 193.788 Beschäftigte in 3.334 Pflegeheimen. Das sind 4,7 Prozent mehr als bei der Vorerhebung. Mehr Köpfe heißen aber nicht automatisch mehr Zeit am Bett, das hängt von Teilzeit und Personalschlüssel ab.",
+     "quellen": [
+      {
+       "name": "nachrichten-heute.net: Pflegepersonal in NRW gestiegen",
+       "url": "https://www.nachrichten-heute.net/1809537-pflegepersonal-in-nrw-gestiegen.html"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegerat: 65 Prozent der Altenpflegekräfte kommen nur mit großer Anstrengung durch",
+     "unterzeile": "Belastung bleibt hoch",
+     "text": "Laut Zahlen des Deutschen Pflegerats sagen 65 Prozent der Altenpflegerinnen und -pfleger, sie schafften ihre Arbeit mit dem vorhandenen Personal nur unter großen Anstrengungen. Bei Krankenpflegekräften sind es 74 Prozent. Eine AOK-Analyse nennt fast 19 Prozent aller Krankheitstage in der ambulanten Pflege als psychisch bedingt, vor allem wegen langer Schichten und dauerhaftem Personalmangel.",
+     "quellen": [
+      {
+       "name": "Deutscher Pflegerat: Pflegeprofession 2026, Zahlen und Fakten",
+       "url": "https://deutscher-pflegerat.de/dpt26/DPT26_Pflege-in-Zahlen-und-Fakten.pdf"
+      },
+      {
+       "name": "ad-hoc-news.de: Pflegekräfte, psychische Belastung erreicht Krisenniveau",
+       "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/pflegekraefte-psychische-belastung-erreicht-krisenniveau/68503696"
+      }
+     ]
+    },
+    {
+     "titel": "Barmer: 115.000 Vollzeitstellen zusätzlich laut Personalbemessung",
+     "unterzeile": "Versorgungssicherheit unter Druck",
+     "text": "Im Barmer-Pflegereport 2026 steht, dass eine Studie zur Personalbemessung einen zusätzlichen Bedarf von 115.000 Vollzeitstellen ermittelt hat. Die durchschnittlichen pflegebedingten Kosten im Heim sind zwischen 2017 und 2026 von 2.002 auf 3.625 Euro im Monat gestiegen. Der Report warnt vor einer wachsenden Lücke bei der Versorgungssicherheit.",
+     "quellen": [
+      {
+       "name": "Bibliomed Pflege: Barmer-Pflegereport 2026",
+       "url": "https://www.bibliomed-pflege.de/news/barmer-pflegereport-2026-pflegebedarf-versorgungssicherheit"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Zahlen",
+    "punkte": [
+     "93 %: Ausschöpfung des refinanzierbaren Pflegepersonals in Heimen (2023)",
+     "57 %: bei Assistenzkräften",
+     "65 %: Altenpflegekräfte, die nur unter großer Anstrengung durchkommen",
+     "115.000: zusätzlicher Vollzeitbedarf laut Personalbemessungsstudie"
+    ],
+    "quellen": [
+     {
+      "name": "Destatis",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_419_23.html"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Gaming: Steam & PC",
+   "artikel": [
+    {
+     "titel": "Winter Sale startet heute Abend, dazu die 10. Steam Awards mit Hall of Fame",
+     "unterzeile": "Laufzeit bis 4. Januar, Abstimmung bis 2. Januar",
+     "text": "Der Steam Winter Sale beginnt heute, Donnerstag, 17. Dezember, um 19 Uhr deutscher Zeit und läuft bis 4. Januar 2027. Parallel öffnet die Abstimmung für die 10. Steam Awards, mit einer neuen Hall-of-Fame-Kategorie für das beste Spiel der vergangenen zehn Jahre. Abgestimmt wird laut Berichten bis zum 2. Januar, in 14 Kategorien gibt es je fünf Finalisten.\n\nDie konkreten Rabatte hat Valve vorab nicht genannt, Listen mit angeblichen Angeboten sind Spekulation. Eine Quelle nennt einen anderen Start (18. Dezember früh, Ende 5. Januar). Das ist wohl nur die Zeitzonen-Umrechnung. Schau um 19 Uhr in den Store.",
+     "quellen": [
+      {
+       "name": "The Loadout: Steam Winter Sale starts December 17, new Hall of Fame award",
+       "url": "https://theloadout.com/steam-winter-sale-2026-dates-hall-of-fame"
+      },
+      {
+       "name": "Gamefragger: Winter Sale 2026, Start, Ende und Steam Awards",
+       "url": "https://gamefragger.com/other/steam-winter-sale-2026-start-time-end-date-and-how-the-10th-anniversary-steam-awards-vote-works-a30332"
+      },
+      {
+       "name": "gg.deals: Steam Winter Sale 2026 is this week",
+       "url": "https://gg.deals/gaming-news/steam-winter-sale-2026-is-getting-closer-get-ready-for-valves-annual-christmas-sale/"
+      }
+     ]
+    },
+    {
+     "titel": "Steam Machine: 512-GB-Modell ohne Warteliste, 2 TB bleibt knapp",
+     "unterzeile": "Valve will sich im Januar zu Nachschub und Preisen äußern",
+     "text": "Die Steam Machine mit 512 GB gibt es direkt bei Steam ohne Reservierung, solange der Vorrat reicht. Die 2-TB-Variante bleibt knapp: Valve hat die Warteliste am 19. November geschlossen, weil nicht genug Geräte für alle Wartenden zu produzieren sind. Einladungen gingen an bestehende Reservierer. Details zu Nachschub und Preisen will Valve im Januar 2027 nennen.",
+     "quellen": [
+      {
+       "name": "ComputerBase: Steam Machine 512 GB ohne Warteliste verfügbar",
+       "url": "https://www.computerbase.de/news/gaming/steam-machine-512-gb-modell-nun-frei-verfuegbar-2-tb-warteliste-geschlossen.100424/"
+      },
+      {
+       "name": "heise: Valve schließt Warteliste für Steam Machine mit 2 TByte",
+       "url": "https://www.heise.de/news/Zu-wenige-Geraete-Valve-schliesst-Warteliste-fuer-Steam-Machine-mit-2-TByte-11532015.html"
+      }
+     ]
+    },
+    {
+     "titel": "Steam Replay 2026 ist online",
+     "unterzeile": "Dein Spielejahr auf einen Blick",
+     "text": "Pünktlich zum Jahresende ist Steam Replay 2026 live. Die Übersicht zeigt dir, was du übers Jahr gespielt hast. Perfekt, um vor dem Sale zu sehen, welche Spiele noch ungespielt im Backlog liegen.",
+     "quellen": [
+      {
+       "name": "GamingOnLinux: Steam Replay 2026 is live",
+       "url": "https://www.gamingonlinux.com/2026/12/steam-replay-2026-is-live-giving-you-a-yearly-overview-of-your-gaming/"
+      }
+     ]
+    },
+    {
+     "titel": "Dezember-Updates: Nioh-3-DLC, Lich Lords und neue Steam-Spiele",
+     "unterzeile": "Was heute und in den nächsten Tagen erscheint",
+     "text": "Laut PC Gamer erscheint am 17. Dezember das DLC „Bloody Insurrection“ für Nioh 3 auf Steam. Für den 18. Dezember ist Lich Lords gelistet. Laut GameGrin kamen am 16. Dezember unter anderem Kaiju Princess: Super Survivor Showdown und Too Hot to Be True. Termine auf Steam können sich noch verschieben, die Listen der Quellen sind außerdem nicht vollständig.",
+     "quellen": [
+      {
+       "name": "PC Gamer: PC game release dates December 2026",
+       "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/"
+      },
+      {
+       "name": "GameGrin: Top 15 New Steam Games This Week",
+       "url": "https://gamegrin.com/news/top-15-new-steam-games-this-week-14th-of-november-to-the-20th-of-december-2026"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Steam in Zahlen",
+    "punkte": [
+     "17. Dez., 19 Uhr: Winter Sale startet",
+     "2. Jan.: Abstimmung Steam Awards endet",
+     "4. Jan. 2027: Sale endet",
+     "14 Awards-Kategorien, je fünf Finalisten"
+    ],
+    "quellen": [
+     {
+      "name": "Gamefragger",
+      "url": "https://gamefragger.com/other/steam-winter-sale-2026-start-time-end-date-and-how-the-10th-anniversary-steam-awards-vote-works-a30332"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Nintendo Switch 2 & Konsolen",
+   "artikel": [
+    {
+     "titel": "Gerücht: Nintendo hat einen eigenen KI-Upscaler für Switch 2",
+     "unterzeile": "Datamining deutet auf „NDSR“ in First-Party-Spielen hin",
+     "text": "Nach einer Datamining-Analyse, über die TechSpot berichtet, hat Nintendo einen eigenen KI-Upscaler namens NDSR für seine eigenen Switch-2-Spiele gebaut. Nintendo selbst hat sich nicht geäußert, das Ganze ist also nicht bestätigt. Der Fund passt zur Idee, Spiele auf kleinerer Auflösung zu rendern und hochzurechnen. Nimm es als Gerücht.",
+     "quellen": [
+      {
+       "name": "TechSpot: Nintendo quietly built its own AI upscaler for the Switch 2",
+       "url": "https://www.techspot.com/news/114930-nintendo-quietly-built-own-ai-upscaler-switch-2.html"
+      }
+     ]
+    },
+    {
+     "titel": "Minecraft: Gratis-Upgrade auf Switch 2 nur bis 31. Januar",
+     "unterzeile": "Gilt für digitale Switch-1-Käufer",
+     "text": "Wer Minecraft digital auf der ersten Switch gekauft hat, bekommt die Switch-2-Standard-Edition bis zum 31. Januar 2027 kostenlos. Besitzer der Cartridge-Version gehen leer aus. Wenn du es noch willst, heb dir den Termin auf.",
+     "quellen": [
+      {
+       "name": "Happy Gamer: Minecraft's Free Switch 2 Upgrade Ends January 31",
+       "url": "https://happygamer.com/minecraft-switch-2-upgrade-free-few-weeks-198010"
+      }
+     ]
+    },
+    {
+     "titel": "Europas eShop im November: Ocarina of Time vorn",
+     "unterzeile": "Danach Switch Sports Resort und Minecraft",
+     "text": "Nintendo hat die Top-14-Liste der meistverkauften eShop-Spiele in Europa für November veröffentlicht. Angeführt wird sie laut Nintendo Everything von Zelda: Ocarina of Time, gefolgt von Nintendo Switch Sports Resort und Minecraft. Die Liste gilt für Switch 2 und Switch zusammen.",
+     "quellen": [
+      {
+       "name": "Nintendo Everything: Europe's top 14 best-selling eShop games for November 2026",
+       "url": "https://nintendoeverything.com/nintendo-reveals-europes-top-14-best-selling-eshop-games-across-switch-2-and-switch-for-november-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Game Pass kommt mit ersten Januar-Titeln, PS Plus Essential bis 4. Januar",
+     "unterzeile": "Konsolen-Abos im Überblick",
+     "text": "Für Januar 2027 sind laut Vorabberichten unter anderem Armatus (7. Januar), Stranger Than Heaven (15. Januar) und Witchbrook (28. Januar) für Game Pass Ultimate und PC Game Pass angekündigt. Die offizielle Liste steht noch aus, Termine können sich ändern. Bei PS Plus Essential sind im Dezember Tony Hawk's Pro Skater 3+4 und Dragon Ball Xenoverse 2 für PS5 und PS4 sowie Amnesia: The Bunker für PS4 bis 4. Januar 2027 abrufbar. Extra und Premium haben im Dezember unter anderem Astro Bot bekommen.",
+     "quellen": [
+      {
+       "name": "xboxygen: Xbox Game Pass January 2027, first games",
+       "url": "https://www.xboxygen.com/en/News-en/378695-xbox-game-pass-january-2027-first-games"
+      },
+      {
+       "name": "gg.deals: Game Pass in January 2027",
+       "url": "https://gg.deals/subscription-news/game-pass-in-january-2027"
+      },
+      {
+       "name": "connect.de: PS Plus Gratis-Spiele Dezember 2026",
+       "url": "https://www.connect.de/ratgeber/playstation-plus-spiele-gratis-liste-neu-3205356.html"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Neue Spiele der Woche",
+    "punkte": [
+     "Do 17. Dez.: Nekozamurai (Console Archives, Switch 2, nur japanisch)",
+     "Fr 18. Dez.: Ravenswatch",
+     "Commandos: Origins erschien am 15. Dez.",
+     "Termine laut Quellen, Abweichungen möglich"
+    ],
+    "quellen": [
+     {
+      "name": "Nintendo Everything: Nekozamurai",
+      "url": "https://nintendoeverything.com/nekozamurai-is-this-weeks-console-archives-game-on-nintendo-switch-2"
+     },
+     {
+      "name": "DLCompare: Video Game Releases Woche 51",
+      "url": "https://dlcompare.com/gaming-news/this-week-s-video-game-releases-december-2026-week-51"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Tech & Netz",
+   "artikel": [
+    {
+     "titel": "BSI warnt vor Weihnachtsbetrug: Fake-Pakete und gekaperte WhatsApp-Konten",
+     "unterzeile": "Seit November läuft eine neue Welle",
+     "text": "Das BSI warnt vor mehr Phishing in der Vorweihnachtszeit. Betrüger geben sich als Paketdienst, Onlinehändler oder Zahlungsanbieter aus, manchmal unterscheidet sich die Fake-Adresse nur um einen Buchstaben. Dazu kommen Weihnachtsgrüße, digitale Geschenkkarten und Gewinnbenachrichtigungen als Köder. Der Rat: Keine Links oder Anhänge öffnen, den Sendungsstatus direkt in der App oder auf der Seite des Paketdienstes prüfen.\n\nAußerdem berichtet das BSI seit Anfang November von einer Welle, bei der Kriminelle WhatsApp-Konten übernehmen und von den Kontakten Geld verlangen.",
+     "quellen": [
+      {
+       "name": "BSI: Newsletter Einfach Cybersicher vom 02.12.2026",
+       "url": "https://www.bsi.bund.de/DE/Service-Navi/Abonnements/Newsletter/Buerger-CERT-Abos/Newsletter-Einfach-Cybersicher/Einfach_Cybersicher_261202/Einfach-cybersicher_02-12-2026_node.html"
+      }
+     ]
+    },
+    {
+     "titel": "Offene WLAN-Hotspots auf Weihnachtsmärkten: BSI und Verbraucherschützer warnen",
+     "unterzeile": "Fake-Hotspots möglich",
+     "text": "Auf Weihnachtsmärkten und in Einkaufszentren lauern laut WinFuture gefälschte Hotspots. BSI und Verbraucherschützer raten, in offenen WLANs keine Passwörter oder Bankdaten einzugeben. Nutze lieber mobile Daten für sensible Dinge.",
+     "quellen": [
+      {
+       "name": "WinFuture: Offene Hotspots, BSI warnt vor WLAN auf Weihnachtsmärkten",
+       "url": "https://winfuture.de/news,163103.html"
+      }
+     ]
+    },
+    {
+     "titel": "iOS 27.3: Neue Health-App, Siri-KI und Safari mit Global Privacy Control",
+     "unterzeile": "Update ist raus",
+     "text": "Apple hat iOS 27.3 veröffentlicht. Laut Apfeltalk bringt es eine überarbeitete Health-App, neue KI-Funktionen für Siri und ein überarbeitetes Safari. Safari unterstützt jetzt Global Privacy Control und signalisiert Websites, dass deine Daten nicht verkauft oder weitergegeben werden sollen.",
+     "quellen": [
+      {
+       "name": "Apfeltalk: Der Tag vom Dienstag, 15. Dezember 2026",
+       "url": "https://www.apfeltalk.de/magazin/news/apfeltalk-der-tag-vom-dienstag-15-dezember-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Android Dezember-Update: 85 Lücken geschlossen, Betrugserkennung wächst",
+     "unterzeile": "Auch Gemini-Chatbot für Family Link",
+     "text": "Googles Dezember-Update für Android schließt 85 Schwachstellen und erweitert Schutzfunktionen, so SecurityWeek. Die Erkennung von Fake-Anrufen und Betrug wird auf weitere Länder ausgeweitet. Mit „Ask Family Link“ bekommt die Family-Link-App einen Gemini-Chatbot für Eltern, Bildschirmzeit-Daten sollen laut Bericht nicht fürs KI-Training genutzt werden. Einige Funktionen gibt es nur für bestimmte Geräte oder Länder.",
+     "quellen": [
+      {
+       "name": "SecurityWeek: Android's December 2026 updates",
+       "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
+      },
+      {
+       "name": "Born City: Google System Updates, sieben Neuerungen für Android im Dezember 2026",
+       "url": "https://borncity.com/news/google-system-updates-sieben-neuerungen-fuer-android-im-dezember-2026/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Auf Phishing reingefallen? Sperr-Notruf 116 116",
+  "text": "Hast du auf einer Phishing-Seite Daten eingegeben, ändere sofort die Zugangsdaten und informiere deine Bank oder deinen Zahlungsanbieter. Das BSI verweist außerdem auf den Sperr-Notruf 116 116. Gerade vor Weihnachten sind gefälschte Paketmeldungen häufig, schau den Sendungsstatus lieber direkt in der App des Paketdienstes nach."
+ }
+}
