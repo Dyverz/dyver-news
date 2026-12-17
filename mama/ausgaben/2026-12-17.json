@@ -1,0 +1,574 @@
+{
+  "gruss": "Guten Morgen, liebe Mama! Heute ist Donnerstag, der 17. Dezember. Zieh dir etwas Warmes an und mach dir einen schönen Kaffee. Hier sind die Nachrichten für dich.",
+  "aufmacher": {
+    "rubrik": "Wetter",
+    "titel": "Weiße Weihnachten? Eher nicht",
+    "unterzeile": "Der Wetterdienst sieht kaum Schnee in Sicht",
+    "text": "Viele wünschen sich Schnee zu Weihnachten. Doch das wird wohl nichts. Der Deutsche Wetterdienst sieht in Deutschland nur wenig Chancen auf eine weiße Weihnacht. Eine Meteorologin sagt: Schnee sei nicht in Sicht.\n\nDas Wetter bleibt eher mild und grau. In manchen Meldungen ist von bis zu 13 Grad die Rede. Auch Regen ist möglich. Kälter soll es erst in der nächsten Woche werden.\n\nAber noch ist nichts sicher. Eine verlässliche Vorhersage gibt es erst drei bis vier Tage vor Heiligabend. Und: Als weiße Weihnacht gilt nur, wenn an allen drei Feiertagen mindestens ein Zentimeter Schnee liegt.",
+    "quellen": [
+      {
+        "name": "Schwarzwälder Bote",
+        "url": "https://www.schwarzwaelder-bote.de/panorama/weisse-weihnachten-2026-dwd-gibt-erste-schneeprognose-ab-79865596.html"
+      },
+      {
+        "name": "ad-hoc-news",
+        "url": "https://www.ad-hoc-news.de/unterhaltung/kultur/weisse-weihnachten-dwd-sieht-in-deutschland-wenig-chancen-auf-schnee/70678528"
+      },
+      {
+        "name": "Heidelberg24",
+        "url": "https://www.heidelberg24.de/wetter/weisse-weihnachten-2026-chancen-laut-daten-dwd-deutschland-94640279.html"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "45 Millionen Euro für bezahlbare Wohnungen",
+          "unterzeile": "Die Stadt zieht Bilanz für dieses Jahr",
+          "text": "Die Stadt Mülheim hat Bilanz gezogen. In diesem Jahr kamen rund 45 Millionen Euro vom Land. Das Geld ist für bezahlbares Wohnen gedacht.\n\nDamit wurden neue Wohnungen gebaut, alte saniert und auch Wohnungskäufe unterstützt. Die Stadt nennt auch eine Zahl: 130 neue Mietwohnungen sind dabei entstanden.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        },
+        {
+          "titel": "Müllabfuhr zu Weihnachten und Neujahr",
+          "unterzeile": "Die Abholung verschiebt sich",
+          "text": "Rund um die Feiertage kommt die Müllabfuhr zu anderen Zeiten. Die Stadt meldet: Die Abholung wird an den Weihnachtstagen und zu Neujahr verschoben. Die Tonnen werden dabei früher geleert.\n\nTipp: Stell die Tonne rechtzeitig raus. Die genauen Tage findest du auf der Seite der Stadt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        },
+        {
+          "titel": "Pläne für die Stadt: Du kannst mitreden",
+          "unterzeile": "Beteiligung zur Bauplanung bis 20. Januar",
+          "text": "Die Stadt plant neue Bauvorhaben. Dazu darf jeder seine Meinung sagen. Mehrere solcher Beteiligungen laufen vom 16. Dezember bis zum 20. Januar.\n\nDu kannst dir die Pläne ansehen und etwas dazu sagen. Wo genau, steht in der Meldung der Stadt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Der Weihnachts-Treff hat noch bis zum 23. Dezember offen",
+          "unterzeile": "Jeden Tag von 11 bis 20 Uhr",
+          "text": "Der Mülheimer Weihnachts-Treff läuft noch ein paar Tage. Er ist noch bis zum 23. Dezember geöffnet. Täglich kannst du von 11 bis 20 Uhr vorbeischauen. Der Eintritt kostet nichts.\n\nBei einer Tasse Glühwein lässt sich gut plaudern. Vielleicht gehst du am Nachmittag, wenn es noch hell ist.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            },
+            {
+              "name": "Deutsche Weihnachtsmärkte",
+              "url": "https://www.deutsche-weihnachtsmaerkte.de/weihnachtsmarkt/muelheimer-weihnachts-treff-muelheim-an-der-ruhr-1398"
+            }
+          ]
+        },
+        {
+          "titel": "Gemeinsam singen in der Stadthalle",
+          "unterzeile": "Vorweihnachtliches Mitsingkonzert am Freitag",
+          "text": "Am Freitag, 18. Dezember, lädt das „Mülheimer Rudelsingen“ in die Stadthalle ein. Es ist ein vorweihnachtliches Mitsingkonzert. Das heißt: Alle singen mit.\n\nDu musst nicht schön singen können. Es geht um die Freude am gemeinsamen Singen.",
+          "quellen": [
+            {
+              "name": "Stadthalle Mülheim: Termine",
+              "url": "https://www.stadthalle-muelheim.de/veranstaltung-besuchen/veranstaltungskalender"
+            }
+          ]
+        },
+        {
+          "titel": "Weihnachtsklassiker bei Kerzenschein",
+          "unterzeile": "Candlelight-Konzert am Samstag",
+          "text": "Am Samstag, 19. Dezember, gibt es in der Stadthalle ein Konzert bei Kerzenlicht. Im Kammermusiksaal spielt ein Streichquartett Weihnachtsklassiker. Das Konzert dauert etwa eine Stunde.\n\nDas passt gut zur Jahreszeit und ist ein ruhiger Abend.",
+          "quellen": [
+            {
+              "name": "Stadthalle Mülheim: Termine",
+              "url": "https://www.stadthalle-muelheim.de/veranstaltung-besuchen/veranstaltungskalender"
+            },
+            {
+              "name": "Oazis: Candlelight Weihnachtsklassiker",
+              "url": "https://oazis.app/en/venue/stadthalle-mulheim-an-der-ruhr"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Bis 23. Dezember, täglich 11 bis 20 Uhr: Weihnachts-Treff",
+          "Fr, 18. Dezember: Mitsingkonzert in der Stadthalle",
+          "Sa, 19. Dezember: Candlelight-Konzert im Kammermusiksaal; laut Kalender auch der Nachholtermin von Ute Lemper",
+          "Bis 21. Dezember: „Conni kommt – weihnachtlich“ im Ringlokschuppen",
+          "Nussknacker-Ballett: Quellen nennen den 20. oder den 22. Dezember. Bitte vorher an der Kasse nachfragen: 0208 455420"
+        ],
+        "quellen": [
+          {
+            "name": "Stadthalle Mülheim: Termine",
+            "url": "https://www.stadthalle-muelheim.de/veranstaltung-besuchen/veranstaltungskalender"
+          },
+          {
+            "name": "Miro Live: Nussknacker 22.12.",
+            "url": "https://miro-live.de/nussknacker-muelheim-22-12-2026"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Der Führerschein ist jetzt auf dem Handy",
+          "unterzeile": "Neu: der digitale Führerschein",
+          "text": "Seit Mittwoch gibt es den Führerschein auch auf dem Smartphone. Verkehrsminister Steffen Bilger und Digitalminister Karsten Wildberger haben den Start in Berlin vorgestellt. Man braucht dafür die „i-Kfz-App“.\n\nDer Minister sagt: Bei einer Polizeikontrolle wird er anerkannt. Du brauchst einen Personalausweis mit eingeschalteter Online-Funktion und ein Handy mit NFC. Ein Foto ist noch nicht dabei. Im Ausland gilt er noch nicht.\n\nDu musst nichts ändern. Den Führerschein aus Plastik darfst du weiter nutzen.",
+          "quellen": [
+            {
+              "name": "Bundesverkehrsministerium",
+              "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/119-i-kfz-app-bundesregierung-startet-digitalen-fuehrerschein.html"
+            },
+            {
+              "name": "t-online",
+              "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101579030/digitaler-fuehrerschein-startet-auf-dem-smartphone-das-benoetigt-man-dafuer.html"
+            }
+          ]
+        },
+        {
+          "titel": "Die große Rentenreform kommt erst im neuen Jahr",
+          "unterzeile": "Das Kabinett entscheidet erst 2027",
+          "text": "Die Regierung wollte die Rentenreform noch vor Weihnachten beschließen. Das klappt nicht. Die Entscheidung im Kabinett kommt erst im Jahr 2027.\n\nDie Parteien streiten noch über einzelne Punkte, zum Beispiel über die Rente mit 63. Das Rentenniveau bleibt bis 2031 bei 48 Prozent. Die neue Kapitalrente soll am 1. Januar 2028 starten.\n\nFür dich heißt das: Bis dahin ändert sich nichts.",
+          "quellen": [
+            {
+              "name": "Epoch Times",
+              "url": "https://www.epochtimes.de/politik/deutschland/rentenreform-verschoben-kein-kabinettsbeschluss-mehr-vor-weihnachten-a5683976.html"
+            },
+            {
+              "name": "cash-online",
+              "url": "https://www.cash-online.de/a/warum-die-grosse-rentenreform-erst-2027-ins-kabinett-kommt-732825/"
+            }
+          ]
+        },
+        {
+          "titel": "Ukraine und Russland tauschen Gefangene",
+          "unterzeile": "Zu Weihnachten sollen die Waffen schweigen",
+          "text": "Die Ukraine und Russland haben einen großen Gefangenenaustausch begonnen. Es könnte der größte seit Kriegsbeginn sein. Beide Seiten gaben am Dienstag je 500 Gefangene frei, am Mittwoch je 502.\n\nAußerdem wurden drei Waffenruhen vereinbart: zu Weihnachten, zum orthodoxen Weihnachten und zu Neujahr. Ein Durchbruch bei den Friedensgesprächen ist aber laut der Nachrichtenagentur dpa nicht in Sicht.",
+          "quellen": [
+            {
+              "name": "Handelsblatt (dpa)",
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-gefangenenaustausch-und-weihnachtsruhe-naht-das-kriegsende/100278152.html"
+            },
+            {
+              "name": "Schwäbische (dpa)",
+              "url": "https://www.schwaebische.de/politik/gefangenenaustausch-und-weihnachtsruhe-naht-das-kriegsende-5089394"
+            }
+          ]
+        },
+        {
+          "titel": "Zehn Jahre nach dem Anschlag am Breitscheidplatz",
+          "unterzeile": "Berlin erinnert am Samstagabend",
+          "text": "Am 19. Dezember jährt sich der Anschlag auf den Weihnachtsmarkt in Berlin zum zehnten Mal. Es gibt eine Andacht in der Gedächtniskirche und eine Gedenkstunde. Auch Bundespräsident Frank-Walter Steinmeier wird erwartet.\n\nUm 20:02 Uhr, zur Zeit des Anschlags, läuten die Glocken. Die Feier wird auch im Internet gezeigt.",
+          "quellen": [
+            {
+              "name": "Land Berlin",
+              "url": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1749420.php"
+            },
+            {
+              "name": "Erzbistum Berlin",
+              "url": "https://www.erzbistumberlin.de/medien/schlaglichter/schlaglicht/news-title/der-anschlag-auf-den-breitscheidplatz-jaehrt-sich-zum-zehnten-mal/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "650 Weihnachtsbäume in einem Haus",
+          "unterzeile": "Ein Ehepaar aus Rinteln stellt einen Rekord auf",
+          "text": "Susanne und Thomas Jeromin aus Rinteln in Niedersachsen haben ihr Haus mit 650 geschmückten Weihnachtsbäumen gefüllt. Das Rekord-Institut für Deutschland hat den Rekord bestätigt.\n\nIm Vorjahr waren es 29 Bäume weniger. Der Aufbau begann schon im Juni und dauerte bis Ende November. Das ist viel Arbeit für ein bisschen Weihnachtszauber.",
+          "quellen": [
+            {
+              "name": "Rekord-Institut für Deutschland",
+              "url": "https://rekord-institut.org/in-rinteln-weihnachtet-es-sehr/"
+            },
+            {
+              "name": "Hasepost",
+              "url": "https://hasepost.de/650-weihnachtsbaeume-ehepaar-bricht-eigenen-weltrekord-784855/"
+            }
+          ]
+        },
+        {
+          "titel": "Fast eine Million Lichter in Österreich",
+          "unterzeile": "Neuer Rekord in Bad Tatzmannsdorf",
+          "text": "Ein Anwesen in Bad Tatzmannsdorf in Österreich leuchtet besonders hell. Dort funkeln 901.485 Weihnachtslichter. Das ist ein neuer Rekord. Der alte lag bei 745.994 Lichtern.",
+          "quellen": [
+            {
+              "name": "Rekord-Institut für Deutschland",
+              "url": "https://rekord-institut.org/videoclip-meiste-weihnachtsbaeume/"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Lippenbär-Baby im Zoo Leipzig",
+          "unterzeile": "Mama Lina kümmert sich liebevoll",
+          "text": "Im Zoo Leipzig gibt es Nachwuchs bei den Lippenbären. Die Bärenmama Lina zieht ihr Junges in der Lippenbärenschlucht groß. Es ist seit Ende Oktober auf der Welt.\n\nDer Tierarzt hat es untersucht. Alles sieht gut aus. Für Mutter und Kind gibt es einen geschützten Rückzugsort.",
+          "quellen": [
+            {
+              "name": "Stadt Leipzig",
+              "url": "https://www.leipzig.de/newsarchiv/news/nachwuchs-bei-den-lippenbaeren-im-zoo-leipzig"
+            }
+          ]
+        },
+        {
+          "titel": "Das Koala-Baby zeigt sich",
+          "unterzeile": "Wilhelma in Stuttgart",
+          "text": "In der Wilhelma in Stuttgart ist im Frühjahr ein Koala-Baby geboren worden. Jetzt kommt es zum ersten Mal aus dem Beutel seiner Mutter. Die Besucher können es sehen.",
+          "quellen": [
+            {
+              "name": "Stuttgarter Zeitung",
+              "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/terra-australis-im-stuttgarter-zoo-nachwuchs-in-der-wilhelma-koala-baby-zeigt-sich-den-besuchern-79818555.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Der letzte Spieltag vor der Winterpause",
+          "unterzeile": "Von Freitag bis Sonntag wird noch einmal gespielt",
+          "text": "Dieses Wochenende ist der letzte Spieltag in diesem Jahr. Danach ist Winterpause.\n\nAm Freitagabend um 20:30 Uhr spielt Bayern München gegen Werder Bremen. Am Samstag gibt es fünf Spiele, das letzte um 18:30 Uhr: Leipzig gegen Dortmund. Am Sonntag folgen drei Spiele. Die Zeiten stehen im Kasten.",
+          "quellen": [
+            {
+              "name": "DFB-Datencenter: Spieltag 14",
+              "url": "https://datencenter.dfb.de/de/competitions/bundesliga/seasons/2026-2027/matchday/14"
+            },
+            {
+              "name": "anstosszeiten.de: 14. Spieltag",
+              "url": "https://anstosszeiten.de/bundesliga/spieltag-14/"
+            }
+          ]
+        },
+        {
+          "titel": "Sonntag: Schalke gegen Gladbach",
+          "unterzeile": "Das Spiel am Abend",
+          "text": "Am Sonntag um 19:30 Uhr ist der FC Schalke 04 gegen Borussia Mönchengladbach der Abschluss des Spieltags. Schon um 15:30 Uhr spielt Freiburg gegen Stuttgart. Um 17:30 Uhr trifft Union Berlin auf Hoffenheim.",
+          "quellen": [
+            {
+              "name": "DFB-Datencenter: Spieltag 14",
+              "url": "https://datencenter.dfb.de/de/competitions/bundesliga/seasons/2026-2027/matchday/14"
+            },
+            {
+              "name": "anstosszeiten.de: 14. Spieltag",
+              "url": "https://anstosszeiten.de/bundesliga/spieltag-14/"
+            }
+          ]
+        },
+        {
+          "titel": "Samstag: Elversberg gegen den HSV",
+          "unterzeile": "Spiel im Tabellenkeller",
+          "text": "Am Samstag um 15:30 Uhr spielt Elversberg gegen den Hamburger SV. Beide Mannschaften stehen unten in der Tabelle. Eine Tippseite rechnet mit einem knappen Sieg für Elversberg. Das ist nur eine Vermutung, keine Tatsache.",
+          "quellen": [
+            {
+              "name": "DFB-Datencenter: Spieltag 14",
+              "url": "https://datencenter.dfb.de/de/competitions/bundesliga/seasons/2026-2027/matchday/14"
+            },
+            {
+              "name": "Bundesliga-Tipp-Prognose (Tipps, keine Fakten)",
+              "url": "https://bundesliga-tipp-prognose.de/bundesliga_1/2026_2027/14/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Tabelle nach 13 Spieltagen",
+        "punkte": [
+          "1. Dortmund: 30 Punkte",
+          "2. Leverkusen: 28 Punkte",
+          "3. Freiburg: 27 Punkte",
+          "4. Bayern München: 26 Punkte",
+          "5. Leipzig: 22 Punkte"
+        ],
+        "quellen": [
+          {
+            "name": "DFB-Datencenter",
+            "url": "https://datencenter.dfb.de/de/competitions/bundesliga/seasons/2026-2027/matchday/current"
+          },
+          {
+            "name": "ergebnisse1.de: Tabelle",
+            "url": "https://ergebnisse1.de/bundesliga/tabelle"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten",
+      "artikel": [
+        {
+          "titel": "Handball-Frauen spielen am Freitag um den Finaleinzug",
+          "unterzeile": "Halbfinale gegen Ungarn um 17:45 Uhr",
+          "text": "Die deutschen Handball-Frauen stehen im Halbfinale der Europameisterschaft. Am Freitag, 18. Dezember, spielen sie um 17:45 Uhr gegen Ungarn. Danach spielen Norwegen und Frankreich um 20:30 Uhr im anderen Halbfinale.\n\nFür die Deutschen ist es das erste Halbfinale bei einer EM seit 18 Jahren. Wer gewinnt, spielt um den Titel.",
+          "quellen": [
+            {
+              "name": "Sportschau: Halbfinale",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ro314483/halbfinale/spiele-und-ergebnisse"
+            },
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-kroatien-deutschland-halbfinal-einzug-tore-ergebnis-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "So kamen die Frauen ins Halbfinale",
+          "unterzeile": "38:20 gegen Kroatien, 31:29 gegen die Niederlande",
+          "text": "Gegen Kroatien gewannen die deutschen Frauen mit 38:20. Das war der Sprung ins Halbfinale. Danach schlugen sie die Niederlande mit 31:29 und wurden Gruppenerste. Ein schöner Lauf für das Team.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-kroatien-deutschland-halbfinal-einzug-tore-ergebnis-100.html"
+            },
+            {
+              "name": "Sportschau",
+              "url": "https://www.sportschau.de/handball/frauen-em/halbfinale-perfekt-deutschland-fliegt-weiter-durch-die-handball-em,spielbericht-kroatien-deutschland-106.html"
+            }
+          ]
+        },
+        {
+          "titel": "Biathlon: Julia Kink läuft auf Platz fünf",
+          "unterzeile": "Bestes Weltcup-Ergebnis der 22-Jährigen",
+          "text": "Beim Biathlon-Weltcup in Frankreich wurde die deutsche Läuferin Julia Kink im Sprint Fünfte. Das ist ihr bestes Ergebnis im Weltcup. Sie schoss nur einmal daneben. Marlene Fichtner wurde fehlerfrei 22. Bei den Männern lief Philipp Nawrath auf Platz zehn.",
+          "quellen": [
+            {
+              "name": "Wikipedia: Biathlon-Weltcup Le Grand-Bornand 2026/27",
+              "url": "https://de.wikipedia.org/wiki/Biathlon-Weltcup_in_Le_Grand-Bornand_2026/27"
+            }
+          ]
+        },
+        {
+          "titel": "Skispringen in der Schweiz",
+          "unterzeile": "Weltcup in Engelberg am Wochenende",
+          "text": "Am Wochenende springen die Skispringer in Engelberg in der Schweiz. Die Quellen nennen den Samstag und den Sonntag. Die Springen sind in der ARD zu sehen. Es ist die letzte Station vor der Vierschanzentournee, die am 29. Dezember in Oberstdorf beginnt.",
+          "quellen": [
+            {
+              "name": "Skispringen.com",
+              "url": "https://www.skispringen.com/event/weltcup-engelberg-2026-maenner/"
+            },
+            {
+              "name": "news.de",
+              "url": "https://www.news.de/sport/859936822/skispringen-weltcup-der-herren-saison-2026-27-alle-termine-stationen-vierschanzentournee-nordische-ski-wm-engelberg/1/"
+            }
+          ]
+        },
+        {
+          "titel": "Revierderby in der 3. Liga",
+          "unterzeile": "Essen schlägt Duisburg mit 2:1",
+          "text": "Rot-Weiss Essen hat das Derby gegen den MSV Duisburg mit 2:1 gewonnen. Es war am Samstag, 12. Dezember, vor 19.300 Zuschauern. Duisburg spielt am Samstag um 14 Uhr gegen Alemannia Aachen.",
+          "quellen": [
+            {
+              "name": "news.de: Spielbericht",
+              "url": "https://www.news.de/sport/860266381/rot-weiss-essen-vs-msv-duisburg-am-12-12-2026-in-der-3-liga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"
+            },
+            {
+              "name": "Rot-Weiss Essen",
+              "url": "https://www.rot-weiss-essen.de/schedule/rot-weiss-essen-msv-duisburg-4/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Die Helene Fischer Show im ZDF",
+          "unterzeile": "Am ersten Weihnachtstag um 20:15 Uhr",
+          "text": "Am Freitag, 25. Dezember, gibt es um 20:15 Uhr im ZDF die „Helene Fischer Show“. Mehrere Quellen nennen diesen Termin. Wer als Gast kommt, ist noch unklar: Die Seiten nennen ganz verschiedene Namen. Lass dich also überraschen.",
+          "quellen": [
+            {
+              "name": "Schlagerprofis",
+              "url": "https://schlagerprofis.de/helene-fischer-show-2026-pressetext-gaeste/"
+            },
+            {
+              "name": "web.de",
+              "url": "https://web.de/magazine/unterhaltung/tv-shows/tv-weihnachtsshows-2026-musikstars-sorgen-festtagsstimmung-42992628"
+            }
+          ]
+        },
+        {
+          "titel": "Silvester mit dem Schlagerbooom",
+          "unterzeile": "Florian Silbereisen im Ersten",
+          "text": "Zum Jahreswechsel gibt es am 31. Dezember im Ersten den „Silvester-Schlagerbooom“. Das meldet ein Schlagerportal. Das ist der richtige Abend für alle, die gerne Schlager hören.",
+          "quellen": [
+            {
+              "name": "Schlagerpuls",
+              "url": "https://www.schlagerpuls.com/news/schlager-shows-im-dezember-2026-im-ueberblick-helene-fischer-show-andy-borg-silvester-schlagerbooom-uvm/"
+            }
+          ]
+        },
+        {
+          "titel": "Tom Kaulitz hat die Grippe",
+          "unterzeile": "Der Podcast fällt aus",
+          "text": "Tom Kaulitz liegt mit Grippe im Bett. Er kann kaum sprechen. Darum fällt der Podcast mit seinem Bruder Bill zum ersten Mal aus. Bill will sich nicht anstecken. Gute Besserung!",
+          "quellen": [
+            {
+              "name": "ZDFheute: Promi-News",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "Vorweihnachtsessen beim König",
+          "unterzeile": "William und Kate kommen ohne die Kinder",
+          "text": "König Charles hat zum traditionellen Essen vor Weihnachten in den Buckingham-Palast geladen. Prinz William und Kate sind gekommen, aber ohne ihre drei Kinder.\n\nPrinz Harry und Meghan waren nicht dabei. Sie feiern Weihnachten zu Hause in Kalifornien.",
+          "quellen": [
+            {
+              "name": "Hello!",
+              "url": "https://www.hellomagazine.com/royalty/941239/prince-william-kate-middleton-king-charles-pre-christmas-lunch-2026/"
+            },
+            {
+              "name": "Yahoo",
+              "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-kate-middleton-lead-144350919.html"
+            }
+          ]
+        },
+        {
+          "titel": "So feiert die Königsfamilie Weihnachten",
+          "unterzeile": "Heiligabend in Sandringham",
+          "text": "Die Royals feiern auf Schloss Sandringham. An Heiligabend wird der Baum geschmückt und es gibt ein festes Abendessen. Bescherung ist schon am 24. Dezember, wie bei uns. Am 25. Dezember gehen sie in die Kirche. Um 15 Uhr britischer Zeit spricht der König im Fernsehen zum Volk. Das Essen: Truthahn, Rosenkohl und Pudding. Wer genau kommt, ist noch nicht sicher.",
+          "quellen": [
+            {
+              "name": "Brisant",
+              "url": "https://www.brisant.de/royals/britisches-koenigshaus/2026-koenig-charles-kate-william-harry-weihnachten-familie,royal-family-weihnachten-programm-124.html"
+            }
+          ]
+        },
+        {
+          "titel": "Weihnachtsgottesdienst in der Westminster Abbey",
+          "unterzeile": "William, Kate und die Kinder waren dabei",
+          "text": "Am 11. Dezember kamen Prinz William, Kate und ihre Kinder zum Gottesdienst „Together at Christmas“ in die Westminster Abbey in London.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Promi-News",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "George Clooney beim Papst",
+          "unterzeile": "Weihnachtskonzert im Vatikan",
+          "text": "Am 11. Dezember empfing Papst Leo XIV. mehrere Künstler zu einem Weihnachtskonzert im Vatikan. Mit dabei war auch der Schauspieler George Clooney.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Promi-News",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend (Do, 17. Dezember)",
+        "punkte": [
+          "19:15 Uhr, phoenix: Sebastian Ströbel – Meine Alpen",
+          "19:45 Uhr, Das Erste: Wir singen! vor acht",
+          "20:15 Uhr, Vox: Santa Clause – Eine schöne Bescherung",
+          "20:15 Uhr, ARTE: Comer See (Doku)",
+          "20:15 Uhr, rbb: Pelle, der Eroberer",
+          "Zeiten können sich ändern."
+        ],
+        "quellen": [
+          {
+            "name": "kino-zeit.de: TV-Tipps",
+            "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-donnerstag-den-17-12-2026"
+          },
+          {
+            "name": "spielfilm.de: Doku-Tipps",
+            "url": "https://www.spielfilm.de/news/103988/tv-doku-tipps"
+          },
+          {
+            "name": "spielfilm.de: Kultur-Tipps",
+            "url": "https://www.spielfilm.de/news/103991/tv-kultur-tipps"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Mehr Erkältungen in Deutschland",
+          "unterzeile": "Das Robert Koch-Institut meldet einen hohen Stand",
+          "text": "Viele Menschen sind gerade krank. Das Robert Koch-Institut sieht zum ersten Mal in diesem Winter einen hohen Stand bei Atemwegserkrankungen. Auch Grippe und Corona nehmen zu.\n\nEine Expertin rät: Jetzt ist ein guter Zeitpunkt für die Grippeimpfung. Das zeigt, wie wichtig Vorsorge ist.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/wissen/erkaeltung-grippe-welle-rki-108.html"
+            }
+          ]
+        },
+        {
+          "titel": "Krank? Dann bleib lieber zu Hause",
+          "unterzeile": "So schützt du dich und andere",
+          "text": "Wer Husten oder Schnupfen hat, sollte drei bis fünf Tage daheim bleiben, bis es deutlich besser ist. Das rät das Robert Koch-Institut.\n\nGut ist auch: Hände gründlich waschen und in die Armbeuge husten. Man kann übrigens nicht allein an den Beschwerden sehen, ob es Grippe, Corona oder Erkältung ist. Bei hohem Fieber kann ein Arztbesuch sinnvoll sein.",
+          "quellen": [
+            {
+              "name": "Robert Koch-Institut",
+              "url": "https://www.rki.de/SharedDocs/FAQs/DE/ARE-Surveillance/ARE_gesamt.html"
+            },
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/wissen/erkaeltung-grippe-welle-rki-108.html"
+            }
+          ]
+        },
+        {
+          "titel": "Richtig lüften und heizen",
+          "unterzeile": "Stoßlüften statt Fenster auf Kipp",
+          "text": "Die Verbraucherzentralen raten: Heize Wohn- und Schlafräume tagsüber auf mindestens 16 bis 18 Grad. Lüfte kurz und kräftig, statt das Fenster lange zu kippen. Feuchte Luft nach dem Duschen oder Kochen solltest du schnell hinauslassen.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale",
+              "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizen-und-lueften-so-gehts-richtig-10426"
+            }
+          ]
+        },
+        {
+          "titel": "Strom sparen beim Plätzchenbacken",
+          "unterzeile": "Der Ofen darf die Restwärme abgeben",
+          "text": "Beim Backen kannst du Strom sparen. Nimm für Plätzchen und Braten die Umluft. Die Restwärme im Ofen kannst du noch zum Fertigbacken nutzen. Weihnachtsbeleuchtung mit LED spart ebenfalls Strom.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Nachhaltige Weihnachten",
+              "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/nachhaltigkeit/nachhaltige-weihnachten-20-tipps-vom-baum-bis-zum-weihnachtsessen-89847"
+            },
+            {
+              "name": "Abendzeitung München",
+              "url": "https://www.abendzeitung-muenchen.de/panorama/ratgeber/haushalt/so-wird-weihnachten-nicht-zur-stromfalle-art-1025180"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Der Stern im Küchenfenster",
+    "text": "In einem kleinen Haus am Stadtrand wohnte die alte Frau Lenz. Jedes Jahr im Dezember holte sie ihren Papierstern vom Dachboden. Der Stern war schon etwas schief und hatte einen Fleck von früheren Weihnachtsfesten. Frau Lenz hängte ihn ins Küchenfenster und machte eine kleine Lampe an. Am ersten Abend blieb ein Kind auf dem Heimweg stehen und schaute hinauf. Am zweiten Abend waren es zwei Kinder. Bald kam jeden Tag jemand vorbei, um den Stern zu sehen. Frau Lenz bemerkte es und stellte einen Teller mit Plätzchen vor die Tür. Dazu legte sie einen Zettel: „Nehmt euch ruhig eins.“ Am Heiligabend lagen auf der Fensterbank viele kleine Zeichnungen. Es waren Sterne, Tannen und ein Schneemann. Frau Lenz las jede Karte und lächelte. Sie klebte alle Bilder rund um das Fenster. Als es dunkel wurde, strahlte das ganze Fenster. Frau Lenz sagte leise: „Ein kleines Licht reicht manchmal für ganz viele Herzen.“"
+  }
+}
