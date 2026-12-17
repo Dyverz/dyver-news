@@ -1,0 +1,670 @@
+{
+ "gruss": "Guten Morgen, Forever-Gemeinde! Blizzard kündigt die nächste Raid-Nerf-Runde an, und der Hardcore-Starttermin steht.",
+ "aufmacher": {
+  "rubrik": "Hotfixes & Raids",
+  "titel": "Fast jeder Boss wird noch einmal leichter – nur Umbrinoth bleibt, wie er ist",
+  "unterzeile": "Blizzard kündigt in Hyjal Summit und Barrow Deeps weitere Kürzungen an; Hardcore startet am 4. Februar",
+  "text": "Blizzard hat im US-Forum eine zweite Welle von Raid-Anpassungen angekündigt: In Hyjal Summit und Barrow Deeps sollen fast alle Encounter spürbar weniger Leben und Schaden bekommen. Der Start-Schwierigkeitsgrad habe das Ziel bei Herausforderung und Zugänglichkeit verfehlt. Prozentzahlen gibt es noch nicht, und die Quellen nennen als Starttermin den 16. oder 17. Dezember. Der geheime Boss Umbrinoth bleibt ausgenommen.\n\nZu den Consumables heißt es nur, gezielte Änderungen würden diskutiert; Details sollen im Januar im Podcast kommen. Nebenbei ist die 22-Slot-Tasche Big Bauble Bag als Belohnung für den Wild King verfügbar, und PvP-Gear soll auf Itemlevel 68/70 steigen.\n\nUnd für alle, die auf Hardcore warten: Der Start ist am 4. Februar um 23:00 GMT, das Ruleset ist im Abo enthalten und auf dem PTR schon testbar.",
+  "quellen": [
+   {
+    "name": "Blizzard-Forum: Additional Raid Adjustments – December 16",
+    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302"
+   },
+   {
+    "name": "Wowhead: Blizzard Acknowledges Consumable Issue",
+    "url": "https://www.wowhead.com/forever/news/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every-384256"
+   },
+   {
+    "name": "Blizzard: Hardcore Ruleset Goes Live 4 February",
+    "url": "https://news.blizzard.com/en-gb/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-4-february"
+   },
+   {
+    "name": "Wowhead: New 22 Slot Bag Available",
+    "url": "https://www.wowhead.com/forever/news/new-22-slot-bag-available-in-wow-forever-384267"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Zweite Raid-Welle: Blizzard kündigt weniger Leben und Schaden für fast jeden Boss an",
+     "unterzeile": "Hyjal Summit und Barrow Deeps bekommen nach der ersten Runde noch einmal deutliche Kürzungen",
+     "text": "Blizzard-Community-Manager Kaivax hat im US-Forum angekündigt, dass in Hyjal Summit und Barrow Deeps fast jeder Encounter weitere deutliche Reduktionen bei Leben und Schaden bekommt. Als Begründung nennt Blizzard laut Berichten, der Start-Schwierigkeitsgrad habe das Ziel bei Herausforderung und Zugänglichkeit verfehlt. Wowhead zitiert „impactful reductions“ für fast alle Bosskämpfe.\n\nDer neue geheime Boss Umbrinoth bleibt ausdrücklich unangetastet: Er soll eine optionale Herausforderung sein. Konkrete Prozentzahlen hat Blizzard bislang nicht veröffentlicht.\n\nBeim Zeitpunkt widersprechen sich die Quellen: Wythic nennt den 16. Dezember, Game Rant den 17. Dezember, WOWF.IO einen Zeitpunkt später am 16. Dezember (12 Uhr PST). Prüf nach der Wartung die Patch Notes, bevor du Cooldown-Pläne änderst.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: Additional Raid Adjustments – December 16",
+       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302"
+      },
+      {
+       "name": "Wowhead: Blizzard Acknowledges Consumable Issue",
+       "url": "https://www.wowhead.com/forever/news/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every-384256"
+      },
+      {
+       "name": "Wythic: Additional Raid Adjustments, 16. Dezember",
+       "url": "https://wythic.com/en/wow-forever/news/notice-20261216"
+      },
+      {
+       "name": "WOWF.IO: Additional Raid Adjustments",
+       "url": "https://wowf.io/en/news/raid-adjustments-dec-16"
+      },
+      {
+       "name": "Game Rant: Raids werden leichter",
+       "url": "https://gamerant.com/world-of-warcraft-wow-forever-raid-nerfs-consumable-price-reduction-buffs/"
+      }
+     ]
+    },
+    {
+     "titel": "Neues Gold-Ziel im Raid: Big Bauble Bag mit 22 Slots",
+     "unterzeile": "Wer „The Wild King Must Die“ abschließt, bekommt die bislang größte Tasche",
+     "text": "Nach den jüngsten Hotfixes gibt es in Forever eine Tasche mit 22 Plätzen: die Big Bauble Bag. Laut Wowhead ist sie die Belohnung für die Quest „The Wild King Must Die“, für die der 13. Boss von Hyjal Summit besiegt werden muss. Die Tasche ist einzigartig und beim Aufheben gebunden. Wer die Quest schon vorher abgeschlossen hat, holt sie nach: Wowhead nennt den Lost-and-Found-Händler in Booty Bay, ZockiFy den NPC Rix Xizzix – die Quellen unterscheiden sich hier. Ein Hinweis aus den Notizen: Taschen werden nicht mehr automatisch in freie Taschenplätze ausgerüstet, du musst sie selbst hineinziehen.",
+     "quellen": [
+      {
+       "name": "Wowhead: New 22 Slot Bag Available",
+       "url": "https://www.wowhead.com/forever/news/new-22-slot-bag-available-in-wow-forever-384267"
+      },
+      {
+       "name": "ZockiFy: WoW Forever Bags",
+       "url": "https://www.zockify.com/forever/bags/"
+      }
+     ]
+    },
+    {
+     "titel": "PvP-Gear: Konkrete Item-Level-Zahlen",
+     "unterzeile": "Epische PvP-Rüstung soll auf Itemlevel 68 steigen, Brust und Beine auf 70",
+     "text": "Nach den Raid-Buffs zieht Blizzard das PvP-Gear nach. Laut Berichten über Kaivax' Forenpost sollen epische PvP-Rüstungsteile auf Itemlevel 68 steigen, epische Brust- und Beinteile auf 70. Die Waffen von Rang 14 werden ebenfalls auf Itemlevel 68 angehoben, ihre Werte verschieben sich etwas Richtung Ausdauer. PC Games nannte den 16. Dezember als Starttermin; ob und in welchem Umfang die Änderungen live sind, solltest du in den offiziellen Hotfix-Notizen prüfen.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: PvP Gear also needs to get buffed (Kaivax)",
+       "url": "https://eu.forums.blizzard.com/en/wow/t/pvp-gear-also-needs-to-get-buffed-accordingly/650468/66"
+      },
+      {
+       "name": "Warcraft Tavern: PvP Gear Will Be Buffed",
+       "url": "https://www.warcrafttavern.com/forever/news/pvp-gear-will-be-buffed-in-wow-forever"
+      },
+      {
+       "name": "PC Games: PvP-Gear wird gebufft",
+       "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-PvP-gear-buff-1562610/"
+      }
+     ]
+    },
+    {
+     "titel": "Quests ab Level 48 geben jetzt Gold",
+     "unterzeile": "Weitere Punkte aus den Hotfixes vom 15. Dezember",
+     "text": "MeinMMO fasst die Hotfixes vom 15. Dezember so zusammen: Die meisten Quests ab Level 48 geben zusätzlich Gold. Die Weltbuffs Warchief's Blessing, Might of Stormwind und Rallying Cry of the Dragonslayer wirken nun in allen Hauptstädten. Außerdem wurde ein Fehler behoben, der zum Verlust von Makros, UI-Einstellungen oder Keybinds führen konnte; Blizzard prüft, ob bereits verlorene Einstellungen wiederherstellbar sind.",
+     "quellen": [
+      {
+       "name": "MeinMMO: Hotfixes vom 16. Dezember 2026",
+       "url": "https://mein-mmo.de/en/wow-forever-hotfixes-from-december-16-2026-make-weak-healers-stronger-and-raids-easier-patch-notes,1600496/"
+      },
+      {
+       "name": "Blizzard: WoW: Forever Hotfixes (15. Dezember 2026)",
+       "url": "http://worldofwarcraft.blizzard.com/en-us/news/24315281"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Stand der Patches",
+    "punkte": [
+     "Live-Build-Nummer: in Blizzards Notizen nicht genannt",
+     "PTR 1.60.2: Client-Build 1.60.2.71347 laut Fan-Datamine (inoffiziell)",
+     "Raid-Nerfs Runde 2: angekündigt für 16./17.12., Zahlen offen",
+     "PvP-Gear-Buff: Itemlevel 68/70, Termin laut Berichten 16.12.",
+     "Umbrinoth: ausdrücklich von Nerfs ausgenommen"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard-Forum: Additional Raid Adjustments – December 16",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302"
+     },
+     {
+      "name": "ForeverDB: PTR 1.60.2 Datamine (Fan-Seite)",
+      "url": "https://foreverdb.net/article/wow-forever-ptr-1-60-2-datamine"
+     },
+     {
+      "name": "Blizzard-Forum: PvP Gear also needs to get buffed (Kaivax)",
+      "url": "https://eu.forums.blizzard.com/en/wow/t/pvp-gear-also-needs-to-get-buffed-accordingly/650468/66"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "PTR 1.60.2: Sunder Armor ohne eigenen Debuff – laut Datamine",
+     "unterzeile": "Fan-Seiten werten den PTR-Client aus, offiziell bestätigt ist das nicht",
+     "text": "Auf dem PTR für Patch 1.60.2 soll Sunder Armor keinen eigenen Debuff mehr haben, berichtet die Fan-Seite ForeverDB aus dem Datamining des Clients. Die Seite listet außerdem Hardcore-Inhalte wie Achievements und Titel, die der Live-Client noch nicht hat. Das ist Datamining: Blizzard hat dazu noch keine Patch Notes veröffentlicht, und Änderungen können sich bis zum Release ändern oder ganz entfallen.\n\nBlizzard selbst schreibt in den Development Notes nur, dass mehr Details zum Patch bald folgen. Behandle die Berichte daher als Gerücht, nicht als Ankündigung.",
+     "quellen": [
+      {
+       "name": "ForeverDB: PTR 1.60.2 Datamine (Fan-Seite)",
+       "url": "https://foreverdb.net/article/wow-forever-ptr-1-60-2-datamine"
+      },
+      {
+       "name": "Blizzard-Forum: PTR Patch 1.60.2 Development Notes",
+       "url": "https://eu.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/651768"
+      }
+     ]
+    },
+    {
+     "titel": "Kleingedrucktes im Heiler-Tuning: Power Infusion, Illumination, Light's Vigil",
+     "unterzeile": "Mehr als die großen Zahlen: Diese Details stehen in den Notizen",
+     "text": "Beim Priest wirkt Power Infusion jetzt immer auf den Priester selbst und sein Ziel, und Power Word: Shield profitiert davon. Beim Paladin erstattet Illumination 70 % der Basis-Manakosten (vorher 50 %), Light's Vigil kostet 20 % weniger Mana und der Bonus von Flash of Light hat sich von 175 auf 350 verdoppelt. Der Shaman bekommt bei Purification kürzere Casts von Healing Wave und Chain Heal (0,1 bis 0,5 Sekunden) und 25 % mehr Mana von Mana Tide Totem.",
+     "quellen": [
+      {
+       "name": "MeinMMO: Hotfixes vom 16. Dezember 2026",
+       "url": "https://mein-mmo.de/en/wow-forever-hotfixes-from-december-16-2026-make-weak-healers-stronger-and-raids-easier-patch-notes,1600496/"
+      },
+      {
+       "name": "Blizzard: WoW: Forever Hotfixes (15. Dezember 2026)",
+       "url": "http://worldofwarcraft.blizzard.com/en-us/news/24315281"
+      }
+     ]
+    },
+    {
+     "titel": "Warrior: Enrage-Zahlen und Iron Will im Detail",
+     "unterzeile": "Fury bekommt zwei neue Procs, Protection verliert Talentpunkte",
+     "text": "Fury-Enrage hat neue Auslöser: Mit 30 % Chance nach jedem erlittenen Treffer gibt es 2–10 % Bonus-Physical-Schaden, nach einem erlittenen kritischen Treffer mit 100 % Chance 5–25 %. Die Dauer beträgt 12 Sekunden. Arms bekommt Spearing Strike als Rage-Quelle (15 Rage statt Kosten, Cooldown 15 statt 20 Sekunden) und Mortal Strike mit 150 % Waffenschaden statt 100 %. Bei Protection ist Iron Will jetzt ein 3-Punkte-Talent mit 5/10/15 % kürzerer Fear- und Stun-Dauer, vorher waren es 5 Punkte für 3–15 %.",
+     "quellen": [
+      {
+       "name": "MeinMMO: Hotfixes vom 16. Dezember 2026",
+       "url": "https://mein-mmo.de/en/wow-forever-hotfixes-from-december-16-2026-make-weak-healers-stronger-and-raids-easier-patch-notes,1600496/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Umbrinoth: Ice Bear holt laut Berichten das Welt-Erste, Ripbozo folgt",
+     "unterzeile": "Der geheime neunte Boss von Barrow Deeps ist gefallen – und bleibt ungenerft",
+     "text": "Umbrinoth, der versteckte Boss in Barrow Deeps, wird durch das Wiederbeleben von Sonya Darkhallow nach ihrem Tod freigeschaltet und zählt nicht zu den acht Bossen des Raid-Erfolgs. Laut Hotspawn und einem Video-Bericht hat die Gilde Ice Bear ihn als Erste gelegt, nach 16 Pulls am 15. Dezember. Die Warcraft-Logs-Seite führt ripbozo auf Rang 2.\n\nBlizzard hat angekündigt, Umbrinoth in der nächsten Nerf-Runde auszulassen: Er sei als optionale Herausforderung gedacht. Der Kampf war vor dem Kill ein Enrage-Test – in einem Log zeigte der Boss einen Enrage bei 23 % Restleben nach 8:34 Minuten.",
+     "quellen": [
+      {
+       "name": "Hotspawn: Barrow Deeps Secret Boss Umbrinoth",
+       "url": "https://www.hotspawn.com/world-of-warcraft/news/barrow-deeps-secret-boss-umbrinoth-wow-forever"
+      },
+      {
+       "name": "Warcraft Logs: Race to World First",
+       "url": "https://forever.warcraftlogs.com/zone/race/3003/encounter/3491"
+      },
+      {
+       "name": "Wowhead: Hidden Ninth Boss in Barrow Deeps",
+       "url": "https://www.wowhead.com/forever/news/hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever-384247"
+      },
+      {
+       "name": "Wowhead: Ice Bear Claims World First 22/22",
+       "url": "https://www.wowhead.com/forever/news/ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever-384244"
+      }
+     ]
+    },
+    {
+     "titel": "Wild King: Über 90 % der Pulls enden im Wipe",
+     "unterzeile": "Zahlen zum härtesten Boss von Hyjal Summit – die Zählungen weichen ab",
+     "text": "Laut Talents Forever enden rund 91 % der Pulls am Wild King im Wipe, ein typischer Kill dauert etwa 7:58 Minuten, der schnellste liegt bei 5:55. Die Zahl der Gilden mit Kill weichen je nach Seite ab: WoW Forever Raid zählte am 14. Dezember 31 Gilden, Talents Forever nannte für den 15. Dezember 48. Das Welt-Erste hatte Vexillum am 10. Dezember um 03:23 UTC, etwa viereinhalb Stunden nach Raid-Öffnung.",
+     "quellen": [
+      {
+       "name": "Talents Forever: The Wild King Guide",
+       "url": "https://talentsforever.com/raids/hyjal-summit/the-wild-king"
+      },
+      {
+       "name": "WoW Forever Raid: Hyjal Summit",
+       "url": "https://wowforeverraid.com/hyjal-summit"
+      },
+      {
+       "name": "Wowhead: Vexillum clears Hyjal Summit",
+       "url": "https://www.wowhead.com/forever/news/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever-384174"
+      }
+     ]
+    },
+    {
+     "titel": "Die drei Raids im Überblick",
+     "unterzeile": "Barrow Deeps, Hyjal Summit und Onyxia – Größe und Bosse",
+     "text": "Seit dem 9. Dezember sind in Forever drei Raids offen. Barrow Deeps ist ein 10-Spieler-Raid mit acht Bossen im Erfolg, Hyjal Summit ein 20-Spieler-Raid mit 13 Bossen, und Onyxia's Lair bleibt der 40-Spieler-Raid. Barrow Deeps und Hyjal Summit brauchen keine Attunement, für Onyxia brauchst du das Drakefire Amulet. Zusammen mit dem versteckten Umbrinoth ergibt das die 22 Bosse, die Ice Bear als Erste komplett gelegt hat.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Raid Overview",
+       "url": "https://news.blizzard.com/en-us/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement"
+      },
+      {
+       "name": "Blizzard: WoW Forever Raids Now Live",
+       "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live"
+      },
+      {
+       "name": "Wowhead: Ice Bear Claims World First 22/22",
+       "url": "https://www.wowhead.com/forever/news/ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever-384244"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Winter Veil: Gingerbread, Greench und Metzen – die Quest-Kette im Überblick",
+     "unterzeile": "Von Level 10 bis 40 – und Geschenke ab dem 25. Dezember",
+     "text": "Das Feast of Winter Veil läuft noch bis zum 2. Januar. Die Einstiegsquest ab Level 10 verlangt fünf Gingerbread Cookies und eine Milch für Greatfather Winter. Ab Level 30 wartet der Abominable Greench in den Alterac Mountains: Laut Guides ist er ein Level-36-Elite, die Belohnung ist ein Geschenk mit einem von sechs zufälligen Berufs-Rezepten. Metzen the Reindeer folgt ab Level 40. Die Geschenke unter den Bäumen in Ironforge und Orgrimmar gibt es erst ab dem 25. Dezember.\n\nBei Details wie dem genauen Ort von Metzen unterscheiden sich die Guides. Lies im Zweifel den Questtext im Spiel.",
+     "quellen": [
+      {
+       "name": "Wowhead: Feast of Winter Veil",
+       "url": "https://www.wowhead.com/guide/world-events/holidays/feast-of-winter-veil"
+      },
+      {
+       "name": "Lore Forever: Winter Veil Guide",
+       "url": "https://loreforeverwow.com/guides/wow-forever-feast-of-winter-veil-guide"
+      },
+      {
+       "name": "Sportskeeda: Winter Veil Guide",
+       "url": "https://www.sportskeeda.com/mmo/wow-forever-winter-veil-guide-all-quests-gifts"
+      }
+     ]
+    },
+    {
+     "titel": "Rallying Cry of the Dragonslayer: Alle sechs Hauptstädte?",
+     "unterzeile": "Die Quellen sind sich beim Turn-in nicht einig",
+     "text": "Der Weltbuff Rallying Cry of the Dragonslayer wirkt seit dem Hotfix vom 9. Dezember laut Timesaver in allen sechs Hauptstädten: Stormwind, Ironforge, Darnassus, Orgrimmar, Undercity und Thunder Bluff. games.gg schreibt dagegen, der Kopf von Onyxia werde weiterhin nur in Stormwind und Orgrimmar abgegeben, die übrigen vier Hauptstädte erhielten nur den Buff. Wowhead nennt den Buff „fantastisch“ zum Leveln. Er wirkt nicht in Raids, aber in Dungeons und der offenen Welt.",
+     "quellen": [
+      {
+       "name": "Timesaver: World Buffs in allen 6 Hauptstädten",
+       "url": "https://timesaver.gg/blog/wow-forever-world-buffs-capitals"
+      },
+      {
+       "name": "games.gg: World Buffs Capital Locations",
+       "url": "https://games.gg/world-of-warcraft/guides/world-of-warcraft-forever-world-buffs-capital-locations/"
+      },
+      {
+       "name": "Wowhead: Rallying Cry ist fantastisch zum Leveln",
+       "url": "https://wowhead.com/forever/news/rallying-cry-of-the-dragonslayer-world-buff-is-fantastic-for-leveling-in-forever-384221"
+      }
+     ]
+    },
+    {
+     "titel": "Hardcore-Leveln: Leash, 24-Stunden-Sperre, kaum XP für Überlevelte",
+     "unterzeile": "Die Regeln, die Gruppen im Hardcore-Ruleset ausbremsen",
+     "text": "Im Hardcore-Ruleset setzen sich die meisten Gegner zurück, wenn sie ihr Gebiet verlassen. Dungeons haben für Charaktere unter Level 60 mindestens eine 24-Stunden-Sperre, und Level-60-Spieler dürfen nicht mit niedrigeren Charakteren hinein. Überlevelte Spieler bringen Gruppen nur noch triviale Erfahrung. Das soll Powerleveln verhindern. Paladine dürfen ihren Hearthstone nicht unter Blessing of Protection, Divine Protection oder Divine Shield nutzen.",
+     "quellen": [
+      {
+       "name": "Blizzard: Hardcore Ruleset Goes Live 4 February",
+       "url": "https://news.blizzard.com/en-gb/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-4-february"
+      },
+      {
+       "name": "Warcraft Tavern: Hardcore arrives February 4",
+       "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules"
+      }
+     ]
+    },
+    {
+     "titel": "Gold für Quests ab Level 48",
+     "unterzeile": "Auch Gold-Belohnungen für Quests im Endgame-Leveln",
+     "text": "Die Hotfixes vom 15. Dezember geben bei den meisten Quests ab Level 48 zusätzlich Gold. Das bestätigt MeinMMO unter Berufung auf die Notizen. Blizzards Hotfix-Liste vom 15. Dezember ist die Primärquelle, die genauen Beträge pro Quest stehen in der Zusammenfassung nicht.",
+     "quellen": [
+      {
+       "name": "MeinMMO: Hotfixes vom 16. Dezember 2026",
+       "url": "https://mein-mmo.de/en/wow-forever-hotfixes-from-december-16-2026-make-weak-healers-stronger-and-raids-easier-patch-notes,1600496/"
+      },
+      {
+       "name": "Blizzard: WoW: Forever Hotfixes (15. Dezember 2026)",
+       "url": "http://worldofwarcraft.blizzard.com/en-us/news/24315281"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "Consumables: Günstigere Flasks, weitere Änderungen noch in Diskussion",
+     "unterzeile": "Was seit dem 11. Dezember gilt – und was Blizzard noch prüft",
+     "text": "Seit dem 11. Dezember kostet eine Flask of the Titans laut Wowhead-Zusammenfassung nur noch 20 statt 30 Gromsblood und 6 statt 10 Stonescale Oil. Alle Stat-Elixiere mit 30 Minuten Dauer halten jetzt 1 Stunde. Zusätzlich hat Blizzard laut Berichten zum 16. Dezember erklärt, Änderungen bei Verfügbarkeit von Consumables und Crafting-Materialien würden diskutiert, weitere Infos soll der Podcast im Januar bringen. Beschlossen ist dazu nichts.",
+     "quellen": [
+      {
+       "name": "Classic WoW Forever: Consumable-Anpassungen (11. Dezember)",
+       "url": "https://classicwowforever.com/news/wow-forever-adjustments-to-consumables-are-now-live-december-11/"
+      },
+      {
+       "name": "Wowhead: Greenfield kündigt günstigere Consumables an",
+       "url": "https://www.wowhead.com/forever/news/josh-greenfield-announces-significantly-reduction-to-consumable-cost-coming-in-384199"
+      },
+      {
+       "name": "Game Rant: Raids werden leichter",
+       "url": "https://gamerant.com/world-of-warcraft-wow-forever-raid-nerfs-consumable-price-reduction-buffs/"
+      }
+     ]
+    },
+    {
+     "titel": "Winter Veil als Gold-Chance: Verkaufen bis etwa 19. Dezember",
+     "unterzeile": "Ein Guide rät, den Preisanstieg früh zu nutzen – Vorsicht, kommerzielle Seite",
+     "text": "Ein Guide von GamingHero rät, Winter-Veil-Zutaten vor dem 15. Dezember zu kaufen und zwischen dem 15. und etwa 19. Dezember zu verkaufen. Small Eggs sind der Engpass, weil viele am ersten Tag lieber auf der Auktion kaufen als Eier zu farmen. Wichtig: Das Auktionshaus behält 5 % jedes Verkaufs, kleine Preisanstiege können also zum Verlust werden. GamingHero verkauft selbst Gold – nimm die Tipps als eine Meinung und prüfe die Preise auf deinem Realm.",
+     "quellen": [
+      {
+       "name": "GamingHero: Winter Veil Gold Guide (kommerzielle Seite)",
+       "url": "https://gaminghero.io/wow-forever-winter-veil-guide/"
+      },
+      {
+       "name": "WoW Forever Exchange: Winter Veil Guide",
+       "url": "https://wowforeverexchange.com/guides/winter-veil"
+      }
+     ]
+    },
+    {
+     "titel": "Tailoring und Leatherworking: Winter-Outfits sind BoE",
+     "unterzeile": "Auch wer keinen Beruf hat, kann sie auf der Auktion kaufen",
+     "text": "Die drei gefertigten Winter-Veil-Outfitteile sind laut WoW Handbook Bind on Equip. Nicht-Crafter können fertige Sets deshalb bei Schneidern oder Lederern oder im Auktionshaus kaufen. Die sechs klassischen Rezepte aus den Greench-Geschenken kann man laut Berichten ebenfalls unverbunden auf der Auktion finden.",
+     "quellen": [
+      {
+       "name": "WoW Handbook: Winter Veil",
+       "url": "https://wowhandbook.com/news/wow-forever-winter-veil-guide/"
+      },
+      {
+       "name": "GamingHero: Winter Veil Gold Guide (kommerzielle Seite)",
+       "url": "https://gaminghero.io/wow-forever-winter-veil-guide/"
+      }
+     ]
+    },
+    {
+     "titel": "Hardcore Self-Found: Kein Auktionshaus, keine Trades, keine Mail",
+     "unterzeile": "Ab 4. Februar eine Gold-Wirtschaft ohne Handel",
+     "text": "Im Self-Found-Modus, den du bei der Charaktererstellung wählst, sind Mail mit anderen Spielern, das Auktionshaus und jeglicher Handel (Items und Verzauberungen) blockiert. Du kannst ihn bei einem Apprentice Watcher in Ironforge, Darnassus, Orgrimmar oder Undercity abschalten, aber nie wieder aktivieren. Belohnung: Wer mit Self-Found Level 60 erreicht, bekommt den Titel „the Lone Survivor“.",
+     "quellen": [
+      {
+       "name": "Blizzard: Hardcore Ruleset Goes Live 4 February",
+       "url": "https://news.blizzard.com/en-gb/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-4-february"
+      },
+      {
+       "name": "Warcraft Tavern: Hardcore arrives February 4",
+       "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Twitch-Zahlen: Von 1,12 Millionen zum Alltag",
+     "unterzeile": "Startrekord und aktuelle Schätzungen im Vergleich",
+     "text": "Streams Charts maß am Launch-Tag, dem 4. November 2026, einen Twitch-Peak von 1.119.734 Zuschauern, den zweithöchsten WoW-Wert der Geschichte nach dem Classic-Launch 2019. MMOStats schätzt für den 15. Dezember rund 25.454 Live-Zuschauer in 970 Streams, mit einem Peak von 160.284 am 9. Dezember, dem Tag der Raid-Öffnung. Dazu ein Minus von 27 % im Monatsvergleich. MMOStats kennzeichnet die Zahlen als modelliert und mit geringer Verlässlichkeit.",
+     "quellen": [
+      {
+       "name": "Streams Charts: 1,12 Mio. Peak-Zuschauer",
+       "url": "https://streamscharts.com/news/world-warcraft-forever-launch-viewership"
+      },
+      {
+       "name": "MMOStats: WoW Forever Player Count & Stats (modellierte Schätzung)",
+       "url": "https://mmostats.com/game/world-of-warcraft-forever"
+      }
+     ]
+    },
+    {
+     "titel": "2.163 Gilden auf Chillhowl: Wie breit die Raid-Szene ist",
+     "unterzeile": "Die Progress-Seite zeigt die Spitze – und die Masse",
+     "text": "WoW Forever Progress listet auf Chillhowl, einem der Barrow-Deeps-Bosse, 2.163 Gilden. Beim Boss Well of Sorrow führt die Seite 25 Gilden in den Top-Rängen auf, den ersten EU-Kill meldete Asphalt am 9. Dezember. Die Zahl zeigt nur, wie viele Gilden den Boss gesehen oder gelegt haben, nicht, wie viele den Raid abgeschlossen haben.",
+     "quellen": [
+      {
+       "name": "WoW Forever Progress: Barrow Deeps",
+       "url": "https://wowforeverprogress.com/en/raids/barrow-deeps"
+      },
+      {
+       "name": "WoW Forever Progress: Well of Sorrow",
+       "url": "https://wowforeverprogress.com/en/raids/barrow-deeps/well-of-sorrow"
+      }
+     ]
+    },
+    {
+     "titel": "Duelle bis zum Tod: /makgora kommt mit Hardcore",
+     "unterzeile": "Ab Level 19 – beide müssen „I Agree“ tippen",
+     "text": "Im Hardcore-Ruleset kannst du per Rechtsklick auf das Porträt oder mit /makgora ein Duell auf Leben und Tod starten. Beide Spieler müssen nach einer Warnung „I Agree“ eingeben, beide müssen mindestens Level 19 sein und höchstens 5 Level auseinanderliegen. Der Sieger bekommt einen „String of Ears“-Buff. Absichtliches Töten anderer Spieler oder Zonen-Störung kann laut Blizzard zur dauerhaften Kontosperre führen.",
+     "quellen": [
+      {
+       "name": "Blizzard: Hardcore Ruleset Goes Live 4 February",
+       "url": "https://news.blizzard.com/en-gb/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-4-february"
+      },
+      {
+       "name": "Warcraft Tavern: Hardcore arrives February 4",
+       "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Wild King heilen: Dreamfall ist der Check",
+     "unterzeile": "Pre-Heal, Nature Protection und Mana für Wild Form sparen",
+     "text": "Laut Guides ist Dreamfall ab etwa 85 % Boss-Leben der Healing-Check des Kampfs: Es trifft alle etwa alle 2 Sekunden und macht je nach Guide 65 bis 70 % des gesamten Schadens aus. Pre-Healen, Nature-Protection-Tränke und Nature Resistance helfen. Dispel die Spider-Gift-Stacks (Malignancy) schnell und plane Magic-Dispels für Dreadful Screech ein. Dire Laceration (Tank-Bleed) halbiert laut Guides die erhaltene Heilung – Tank-Swap einplanen.\n\nIn Wild Form bei etwa 45 % laufen Healern die Mana-Reserven aus. Dreamfall wurde am 15. Dezember nochmals um 15 % gesenkt, achte darauf, dass Guide-Zahlen älter sein können.",
+     "quellen": [
+      {
+       "name": "Talents Forever: The Wild King Guide",
+       "url": "https://talentsforever.com/raids/hyjal-summit/the-wild-king"
+      },
+      {
+       "name": "forg.gg: The Wild King Guide",
+       "url": "https://forg.gg/en/forever/raids/hyjal-summit/the-wild-king"
+      },
+      {
+       "name": "Timesaver: Hyjal Summit Guide (Dec 15 + Dec 16)",
+       "url": "https://timesaver.gg/blog/wow-forever-hyjal-summit-raid-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Onyxia-Attunement: Amulett in die Taschen, nicht auf die Bank",
+     "unterzeile": "Drakefire Amulet – die häufigsten Fehler vor dem Raid",
+     "text": "Für Onyxia's Lair muss jeder Raider sein eigenes Drakefire Amulet im Inventar haben; ausgerüstet muss es nicht sein, und es ist nicht accountweit. Die Kette läuft für die Allianz über Dragonkin Menace in den Burning Steppes und endet mit Drakkisath in der Upper Blackrock Spire, bei der Horde mit Rexxar. Die Quellen weichen bei Questnamen ab, prüf den Questtext im Spiel. Die Resistenz gegen Feuer sollte vor der Raid-Nacht stehen.",
+     "quellen": [
+      {
+       "name": "Icy Veins: Onyxia Attunement",
+       "url": "https://www.icy-veins.com/wow-forever/onyxia-attunement"
+      },
+      {
+       "name": "games.gg: Onyxia Attunement",
+       "url": "https://games.gg/world-of-warcraft/guides/world-of-warcraft-forever-onyxia-attunement-drakefire-amulet/"
+      }
+     ]
+    },
+    {
+     "titel": "So startest du Hardcore: Battle.net, Game Version, neuer Charakter",
+     "unterzeile": "Kurzanleitung für den 4. Februar",
+     "text": "Aktualisiere Battle.net, wähle World of Warcraft: Forever, öffne die Game-Version-Option und installiere. Wähle dann das Hardcore Ruleset und erstelle einen neuen Charakter. Hardcore ist mit einem aktiven WoW-Abo enthalten, eine zusätzliche Zahlung ist nicht nötig. Ausprobieren kannst du es schon vorher auf dem PTR.",
+     "quellen": [
+      {
+       "name": "Blizzard: Hardcore Ruleset Goes Live 4 February",
+       "url": "https://news.blizzard.com/en-gb/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-4-february"
+      },
+      {
+       "name": "Blizzard-Forum: PTR Patch 1.60.2 Development Notes",
+       "url": "https://eu.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/651768"
+      }
+     ]
+    },
+    {
+     "titel": "Gingerbread Cookies: Das brauchst du für die Winter-Veil-Einstiegsquest",
+     "unterzeile": "Cooking 1 reicht",
+     "text": "Für die Quest bei Greatfather Winter brauchst du fünf Gingerbread Cookies und eine Milch. Gebacken werden die Cookies mit Cooking 1, fünf Small Eggs und fünf Holiday Spices. Spice und Rezept gibt es bei den Smokywood-Pastures-Händlern neben Greatfather Winter. Ob die Milch „Ice Cold Milk“ oder „Glass of Milk“ heißt, ist in den Guides nicht einheitlich.",
+     "quellen": [
+      {
+       "name": "Sportskeeda: Winter Veil Guide",
+       "url": "https://www.sportskeeda.com/mmo/wow-forever-winter-veil-guide-all-quests-gifts"
+      },
+      {
+       "name": "Lore Forever: Winter Veil Guide",
+       "url": "https://loreforeverwow.com/guides/wow-forever-feast-of-winter-veil-guide"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Greenfield: Niedrige Consumable-Kosten sind Teil der Vision",
+     "unterzeile": "Entwickler wollte keine 300-Gold-Raidnächte",
+     "text": "Josh „Aggrend“ Greenfield hat am 11. Dezember angekündigt, dass ein weiterer Hotfix die Ressourcenkosten vieler Tränke, Elixiere und Flasks deutlich senkt. Auf eine Nachfrage antwortete er, zur Vision für die Wirtschaft gehöre, die Kosten für Consumables niedrig zu halten – er verwies auf die Arbeit dafür in Season of Discovery. Laut Wowhead war er überrascht von Berichten, Spieler gäben 300 Gold oder mehr an einem Abend aus. Zahlen nannte er nicht.\n\nBlizzard hat am 16. Dezember laut Berichten erklärt, gezielte Anpassungen bei Consumables und Materialien würden noch diskutiert.",
+     "quellen": [
+      {
+       "name": "Wowhead: Greenfield kündigt günstigere Consumables an",
+       "url": "https://www.wowhead.com/forever/news/josh-greenfield-announces-significantly-reduction-to-consumable-cost-coming-in-384199"
+      },
+      {
+       "name": "Josh Greenfield auf X",
+       "url": "https://x.com/AggrendWoW/status/2131497809107177888"
+      },
+      {
+       "name": "Icy Veins: Consumable Economy Changing",
+       "url": "https://www.icy-veins.com/wow-forever/news/consumable-economy-changing-in-future-forever-hotfix/"
+      },
+      {
+       "name": "Game Rant: Raids werden leichter",
+       "url": "https://gamerant.com/world-of-warcraft-wow-forever-raid-nerfs-consumable-price-reduction-buffs/"
+      }
+     ]
+    },
+    {
+     "titel": "Hardcore: Blizzard nennt Start, Regeln und Preis",
+     "unterzeile": "4. Februar, 23:00 GMT – im Abo enthalten",
+     "text": "Das Hardcore Ruleset startet am 4. Februar um 23:00 GMT (in Deutschland entspricht das 0:00 Uhr am 5. Februar). Tod ist dauerhaft; Corpse-Runs, Reincarnation und Soulstone funktionieren nicht. Gestorbene Charaktere können per Transfer in ein anderes Ruleset wechseln, auch PvP, aber nicht zurück. Battlegrounds und Battlemaster sind deaktiviert, PvP-Flag per /pvp. Beim Start gibt es 12 Legacy-Punkte aus Hardcore-only-Achievements.",
+     "quellen": [
+      {
+       "name": "Blizzard: Hardcore Ruleset Goes Live 4 February",
+       "url": "https://news.blizzard.com/en-gb/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-4-february"
+      },
+      {
+       "name": "Wowhead: Hardcore Ruleset Goes Live February 4th",
+       "url": "https://www.wowhead.com/forever/news/world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4th-384264"
+      },
+      {
+       "name": "Warcraft Tavern: Hardcore arrives February 4",
+       "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules"
+      }
+     ]
+    },
+    {
+     "titel": "PTR 1.60.2: Hardcore zum Testen, Server jederzeit offline",
+     "unterzeile": "Development Notes von Kaivax sind noch knapp",
+     "text": "Blizzard hat in den Development Notes zu Patch 1.60.2 bestätigt, dass das Hardcore Ruleset auf dem PTR zum ersten Test bereitsteht. Der PTR kann jederzeit ohne Vorwarnung offline gehen. Mehr Details zum Patch-Inhalt kündigt Blizzard „sehr bald“ an. Wowhead meldet, dass der PTR inzwischen im Battle.net-Launcher steht.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: PTR Patch 1.60.2 Development Notes",
+       "url": "https://eu.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/651768"
+      },
+      {
+       "name": "Wowhead: PTR im Battle.net-Launcher",
+       "url": "https://www.wowhead.com/forever/news/wow-forever-ptr-added-to-battle-net-launcher-384019"
+      }
+     ]
+    },
+    {
+     "titel": "Podcast: Design-Philosophy-Folge, Infrastruktur-Folge angedeutet",
+     "unterzeile": "Auch nach der Beta soll der Podcast weitergehen",
+     "text": "Die jüngste im Warcraft Wiki gelistete Episode ist „Design Philosophy“ vom 10. Dezember, davor „Get Ready for Raiding“ am 3. Dezember. Aggrend hat laut Warcraft Wiki angedeutet, dass sich eine künftige Episode um Server-Infrastruktur drehen wird. Icy Veins berichtet, Blizzard wolle den Podcast nach der Beta fortsetzen. Laut Forenpost zu den Raid-Anpassungen soll es im Januar Neuigkeiten zu Consumables im Podcast geben.",
+     "quellen": [
+      {
+       "name": "Warcraft Wiki: WoW: Forever Podcast",
+       "url": "https://warcraft.wiki.gg/wiki/WoW:_Forever_Podcast"
+      },
+      {
+       "name": "Icy Veins: Podcast geht nach der Beta weiter",
+       "url": "https://www.icy-veins.com/wow-forever/news/the-wow-forever-podcast-will-continue-after-beta/"
+      },
+      {
+       "name": "Blizzard-Forum: Additional Raid Adjustments – December 16",
+       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Hardcore startet am 4. Februar um 23:00 GMT",
+     "unterzeile": "In Deutschland ist es dann schon der 5. Februar",
+     "text": "Der offizielle Starttermin für das Hardcore Ruleset steht: 4. Februar, 23:00 GMT, nach deutscher Zeit 0:00 Uhr am 5. Februar. Bis dahin kannst du das Ruleset auf dem PTR testen. Im vorigen Stand der Roadmap hieß es nur „Winter“, ohne konkretes Datum; jetzt gibt es eines.\n\nDer Zugang ist im WoW-Abo enthalten.",
+     "quellen": [
+      {
+       "name": "Blizzard: Hardcore Ruleset Goes Live 4 February",
+       "url": "https://news.blizzard.com/en-gb/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-4-february"
+      },
+      {
+       "name": "Wowhead: Hardcore Ruleset Goes Live February 4th",
+       "url": "https://www.wowhead.com/forever/news/world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4th-384264"
+      }
+     ]
+    },
+    {
+     "titel": "Feast of Winter Veil bis 2. Januar",
+     "unterzeile": "Geschenke ab dem 25. Dezember",
+     "text": "Feast of Winter Veil läuft vom 15. Dezember 2026 bis 2. Januar 2027. Die Geschenke unter den Bäumen in Ironforge und Orgrimmar erscheinen ab dem 25. Dezember. Gingerbread-Quest ab Level 10, Greench ab Level 30.",
+     "quellen": [
+      {
+       "name": "Wowhead: Feast of Winter Veil",
+       "url": "https://www.wowhead.com/guide/world-events/holidays/feast-of-winter-veil"
+      },
+      {
+       "name": "Lore Forever: Winter Veil Guide",
+       "url": "https://loreforeverwow.com/guides/wow-forever-feast-of-winter-veil-guide"
+      }
+     ]
+    },
+    {
+     "titel": "PTR 1.60.2 ist offen",
+     "unterzeile": "Test ohne Enddatum",
+     "text": "Der PTR für Patch 1.60.2 steht im Battle.net-Launcher bereit. Blizzard nennt kein Enddatum und warnt, dass die Server jederzeit offline gehen können. Zum Inhalt gibt es nur den Hinweis auf das Hardcore Ruleset; mehr will Blizzard bald veröffentlichen.",
+     "quellen": [
+      {
+       "name": "Wowhead: PTR im Battle.net-Launcher",
+       "url": "https://www.wowhead.com/forever/news/wow-forever-ptr-added-to-battle-net-launcher-384019"
+      },
+      {
+       "name": "Blizzard-Forum: PTR Patch 1.60.2 Development Notes",
+       "url": "https://eu.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/651768"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine",
+    "punkte": [
+     "Bis 2.1.: Feast of Winter Veil",
+     "25.12.: Geschenke unter den Bäumen (Ironforge, Orgrimmar)",
+     "Januar: Podcast zu Consumables laut Blizzard-Forenpost",
+     "4.2., 23:00 GMT: Hardcore Ruleset startet",
+     "PTR 1.60.2: offen, ohne Enddatum"
+    ],
+    "quellen": [
+     {
+      "name": "Wowhead: Feast of Winter Veil",
+      "url": "https://www.wowhead.com/guide/world-events/holidays/feast-of-winter-veil"
+     },
+     {
+      "name": "Blizzard: Hardcore Ruleset Goes Live 4 February",
+      "url": "https://news.blizzard.com/en-gb/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-4-february"
+     },
+     {
+      "name": "Blizzard-Forum: Additional Raid Adjustments – December 16",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302"
+     },
+     {
+      "name": "Blizzard-Forum: PTR Patch 1.60.2 Development Notes",
+      "url": "https://eu.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/651768"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages",
+  "text": "Warte mit großen Consumable-Einkäufen für Hyjal und Barrow Deeps, bis die neue Nerf-Runde live ist: Die Boss-Zahlen ändern sich, und der Bedarf an Flasks und Tränken vermutlich ebenfalls. Eigener Tipp, ohne Faktenbehauptung."
+ }
+}
