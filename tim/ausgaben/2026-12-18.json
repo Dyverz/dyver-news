@@ -1,0 +1,720 @@
+{
+ "gruss": "Guten Morgen, Tim! Freitag, 18. Dezember: Heute tagt der Bundesrat zum letzten Mal in diesem Jahr, der Winter Sale läuft und die EZB hat die Zinsen erhöht. Hier ist dein Kurier.",
+ "aufmacher": {
+  "rubrik": "Der Tag im Überblick",
+  "titel": "Bundesrat-Finale, Reserve-Gesetz durch und die EZB dreht an der Zinsschraube",
+  "unterzeile": "Heute Pflegereform und Spritpreisbremse in der Länderkammer, gestern Zinserhöhung und Bundestags-Beschluss",
+  "text": "Heute tagt der Bundesrat zum letzten Mal in diesem Jahr. Auf der Tagesordnung stehen unter anderem die erste Stufe der Pflegereform und die Spritpreisbremse. Beim Spritpreisdeckel empfiehlt der Wirtschaftsausschuss, den Vermittlungsausschuss anzurufen, der Finanzausschuss rät zur Zustimmung. Ergebnisse lagen bei Redaktionsschluss noch nicht vor.\n\nGestern hat der Bundestag das Reservestärkungsgesetz beschlossen: Reservisten können künftig auch ohne ihre Zustimmung einberufen werden, die Linke kündigt eine rechtliche Überprüfung an. Die EZB hob die Zinsen wie erwartet um 0,25 Punkte an, der Einlagensatz liegt jetzt bei 2,75 Prozent.\n\nVor Ort in Mülheim geht es ums neue Hallenbad in Heißen, dessen Betreiber gewechselt wird, und um einen neuen Verdacht nach den Messerangriffen in Eppinghofen. Und wenn du abends zockst: Der Steam Winter Sale läuft bis zum 4. Januar.",
+  "quellen": [
+   {
+    "name": "Bundesrat: Ausblick auf die Plenarsitzung am 18. Dezember 2026",
+    "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+   },
+   {
+    "name": "Augen geradeaus!: Bundestag billigt Reservestärkungsgesetz",
+    "url": "https://augengeradeaus.net/2026/12/bundestag-billigt-reservestaerkungsgesetz-ende-der-doppelten-freiwilligkeit/"
+   },
+   {
+    "name": "Finanzblatt: EZB erhöht Leitzins",
+    "url": "https://www.finanzblatt.de/ezb-zinsentscheid-dezember-2026/"
+   },
+   {
+    "name": "Radio Mülheim: Neues Bad, neuer Betreiber",
+    "url": "https://www.radiomuelheim.de/artikel/muelheim-neues-bad-neuer-betreiber-2833886"
+   },
+   {
+    "name": "PC Gamer: Steam Winter Sale 2026",
+    "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Mülheim an der Ruhr",
+   "artikel": [
+    {
+     "titel": "Neues Bad in Heißen bekommt einen neuen Betreiber",
+     "unterzeile": "Stadt lehnt bisherigen Betreiber des Friedrich-Wennmann-Bads ab, Kosten sind das Hauptkriterium",
+     "text": "Das neue Hallenbad in Heißen bekommt einen neuen Betreiber. Wie die Stadt mitteilt, wurde der bisherige Betreiber des Friedrich-Wennmann-Bads, die SWiMH, abgelehnt. Ausschlaggebend war vor allem der Preis, aber auch die Betriebskonzepte zählten stark, besonders die Pläne für Personal und Reinigung.\n\nDer neue Betreiber sollte in der Ratssitzung am 17. Dezember benannt werden, das Ergebnis lag in den Quellen noch nicht vor. Für dich als Schwimmer wichtig: Die SWiMH betreibt weiterhin das Hallenbad Süd, das Nordbad und das Rembergbad.\n\nZum Rembergbad passt eine kleine Entwarnung: Das Hallenbad der Rembergschule ist wieder offen, nachdem bei einer Nachkontrolle am 11. Dezember keine Pharaoameisen mehr gefunden wurden.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Neues Bad, neuer Betreiber",
+       "url": "https://www.radiomuelheim.de/artikel/muelheim-neues-bad-neuer-betreiber-2833886"
+      },
+      {
+       "name": "Radio Mülheim: Hallenbad der Rembergschule wieder offen",
+       "url": "https://www.radiomuelheim.de/artikel/muelheim-hallenbad-der-rembergschule-wieder-offen-2834098"
+      }
+     ]
+    },
+    {
+     "titel": "Messerangriffe in Eppinghofen: Festgenommener soll auch Mädchen angegriffen haben",
+     "unterzeile": "Polizei sieht Hinweise auf eine weitere Tat vom 5. Dezember",
+     "text": "Nach den beiden Messerangriffen vom 9. und 10. Dezember in Eppinghofen, bei denen zwei Männer lebensgefährlich verletzt wurden, gibt es Hinweise auf eine weitere Tat. Am 5. Dezember soll ein Unbekannter am Radschnellweg zwei 17-jährige Mädchen mit Reizgas angegriffen und eines davon in den Nacken geschlagen haben. Die Polizei hält den am 10. Dezember festgenommenen Mann wegen einer übereinstimmenden Personenbeschreibung und weiterer Ermittlungsergebnisse für den Täter. Die Staatsanwaltschaft Duisburg wertet die Messerangriffe als versuchten Mord. Zeugen vom 5. Dezember melden sich bei der Polizei Essen unter 0201/8290.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Messerattacke, Hinweise auf weitere Tat",
+       "url": "https://www.radiomuelheim.de/artikel/messerattacke-in-muelheim-hinweise-auf-weitere-tat-2835898"
+      }
+     ]
+    },
+    {
+     "titel": "Heizen in Mülheim: In zehn Jahren fast 47 Prozent teurer",
+     "unterzeile": "Pestel-Institut: 1,64 Euro pro Quadratmeter und Monat",
+     "text": "Die Heizkosten in einfachen Mülheimer Wohnungen sind in zehn Jahren um 46,8 Prozent gestiegen. Das zeigt eine Analyse des Pestel-Instituts im Auftrag des Bundesverbands Deutscher Baustoff-Fachhandel (BDB). Heizen kostet jetzt 1,64 Euro pro Quadratmeter und Monat, 52 Cent mehr als vor zehn Jahren. Bei 60 Quadratmetern sind das rund 31 Euro im Monat extra. Die Kaltmiete stieg im gleichen Zeitraum von 5,16 auf 6,86 Euro pro Quadratmeter (+32,9 Prozent). Der BDB fordert eine Prämie von 5.000 Euro pro Wohnung für Sanierungen, die den Heizverbrauch um mindestens 20 Prozent senken. Das ist die Forderung eines Interessenverbands.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Heizen in zehn Jahren fast 47 Prozent teurer",
+       "url": "https://www.radiomuelheim.de/artikel/muelheim-heizen-in-zehn-jahren-fast-47-prozent-teurer-2835185"
+      }
+     ]
+    },
+    {
+     "titel": "Ruhrbahn: Fahrplanwechsel am 7. Januar, Linie 136 fährt bis Duisburg",
+     "unterzeile": "Mehr Digital-Ticketing mit eezy.nrw",
+     "text": "Zum 7. Januar 2027 ändert die Ruhrbahn im Rahmen von „Metropolnetz 2027PLUS“ die Fahrpläne in Mülheim. Die Buslinie 136 wird verlängert und verbindet dann Mülheim, Oberhausen und Duisburg: vorbei am Oberhausener Hauptbahnhof bis zum St. Johannes-Klinikum in Duisburg. Auch Strecken am HafenCenter, einzelne Haltestellen und das Nachtnetz ändern sich, die NE10 fährt direkter und soll Anschlüsse an der Stadtmitte verbessern. Beim Ticket setzt die Ruhrbahn stärker auf die App eezy.nrw, die den Preis per Ein- und Auschecken berechnet. Ab Mitte Januar hilft das KundenCenter dabei persönlich.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Fahrplanwechsel bringt neue Verbindung",
+       "url": "https://www.radiomuelheim.de/artikel/ruhrbahn-fahrplanwechsel-bringt-neue-verbindung-2835055"
+      }
+     ]
+    },
+    {
+     "titel": "Ruhrbahn testet ein Jahr lang Bodycams",
+     "unterzeile": "20 Kameras bei Kontrolleuren und Sicherheitskräften",
+     "text": "Die Ruhrbahn testet ein Jahr lang 20 Körperkameras, die Ticketprüfer, Service- und Sicherheitskräfte in Bussen und Bahnen tragen. Die Kameras laufen nicht dauerhaft, sondern werden erst bei drohendem Streit eingeschaltet, wobei das Gegenüber sein eigenes Bild sieht. Reicht das nicht, beginnt die Aufnahme nach einer lauten Ansage, ein Aufkleber weist darauf hin. Laut einer Umfrage des Verbands Deutscher Verkehrsunternehmen befürworten 77 Prozent der Fahrgäste Videoüberwachung im Nahverkehr.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Ruhrbahn testet Bodycams",
+       "url": "https://www.radiomuelheim.de/artikel/ruhrbahn-testet-bodycams-in-bus-und-bahn-2831785"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kurz gemeldet",
+    "punkte": [
+     "A3 zwischen Breitscheid und Oberhausen: Elektronische Schilder steuern jetzt den Verkehr (seit 16.12.)",
+     "Bundespolizei zeigt mehr Präsenz am Hauptbahnhof Mülheim wegen des Reiseverkehrs vor Weihnachten",
+     "Camera Obscura im MüGa-Park: Winterpause von Sa 19.12. bis Di 12.01.",
+     "Ruhrbahn fährt in den Ferien (23.12. bis 7.1.) in Mülheim und Essen seltener"
+    ],
+    "quellen": [
+     {
+      "name": "Radio Mülheim: A3 Verkehrssteuerung",
+      "url": "https://www.radiomuelheim.de/artikel/a3-neue-verkehrssteuerung-zwischen-breitscheid-und-2835306"
+     },
+     {
+      "name": "Radio Mülheim: Bundespolizei am Hauptbahnhof",
+      "url": "https://www.radiomuelheim.de/artikel/bundespolizei-verstaerkt-praesenz-am-hauptbahnhof-muelheim-2835155"
+     },
+     {
+      "name": "Radio Mülheim: Camera Obscura",
+      "url": "https://www.radiomuelheim.de/artikel/muelheim-camera-obscura-macht-winterpause-2831967"
+     },
+     {
+      "name": "Radio Mülheim: Ruhrbahn in den Ferien",
+      "url": "https://www.radiomuelheim.de/artikel/muelheim-ruhrbahn-faehrt-in-den-ferien-seltener-2834127"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Mülheim & Ruhrgebiet",
+   "artikel": [
+    {
+     "titel": "Schloss Broich: Mittelalter-Weihnacht geht ins letzte Wochenende",
+     "unterzeile": "Samstag 13 bis 22 Uhr, Sonntag 11 bis 20 Uhr",
+     "text": "Der mittelalterliche Weihnachtsmarkt am Schloss Broich war an drei Adventswochenenden geöffnet, am 5./6., 12./13. und 19./20. Dezember. Dieses Wochenende ist also die letzte Chance: samstags von 13 bis 22 Uhr, sonntags von 11 bis 20 Uhr. Der Eintritt kostet für Erwachsene 10 Euro, für Kinder bis 14 Jahre 6 Euro.\n\nDie Angaben stammen aus der Ankündigung von Radio Mülheim, schau vor dem Besuch noch mal beim Veranstalter nach.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Mittelalter-Weihnacht öffnet an Schloss Broich",
+       "url": "https://www.radiomuelheim.de/artikel/muelheim-mittelalter-weihnacht-oeffnet-an-schloss-broich-2823119"
+      }
+     ]
+    },
+    {
+     "titel": "Weihnachtsmärkte im Revier: Wer wie lange offen hat",
+     "unterzeile": "Oberhausen schließt am Sonntag, Essen hält bis 23. Dezember durch",
+     "text": "Laut Veranstaltungslisten läuft der Internationale Weihnachtsmarkt in Essen noch bis 23. Dezember, der Markt in der Duisburger Innenstadt bis 30. Dezember. In Oberhausen ist die City Weihnacht noch bis zum 20. Dezember geöffnet, am Westfield CentrO gibt es zusätzlich einen Markt. In Bottrop endet der Weihnachtsmarkt am 19. und 20. Dezember mit dem „Abglühen“. Die Listen sind unterschiedlich aktuell, im Zweifel auf den Seiten der Städte gegenprüfen.",
+     "quellen": [
+      {
+       "name": "Ruhr-Guide: Weihnachtsmärkte im Ruhrgebiet 2026",
+       "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/weihnachtsmaerkte/weihnachtsmaerkte-im-ruhrgebiet-2026/"
+      },
+      {
+       "name": "Was geht App: Duisburg am 19.12.",
+       "url": "https://www.wasgehtapp.de/?city=Duisburg&date=2026-12-19"
+      }
+     ]
+    },
+    {
+     "titel": "Konzerte und Theater: Candlelight in Essen, Scrooge und La Bohème in Duisburg",
+     "unterzeile": "Ein Wochenende voller Weihnachts-Programm",
+     "text": "In der Essener Philharmonie gibt es am 19. Dezember ein Candlelight-Konzert mit Weihnachtsklassikern, gespielt von einem Streichquartett. Im Theater Duisburg läuft im Foyer „Scrooge – Eine Weihnachtsgeschichte“ vom 19. bis 27. Dezember, außerdem startet dort am 20. Dezember Puccinis „La Bohème“ (bis 17. Januar). Das Theater Oberhausen zeigt am 20. Dezember um 17 Uhr „Es frohlocke überall“. Angaben laut Veranstaltungslisten.",
+     "quellen": [
+      {
+       "name": "Veranstaltungen in Duisburg (MVP)",
+       "url": "https://www.mvp.de/duisburg/veranstaltungen/"
+      },
+      {
+       "name": "Theater Oberhausen: Es frohlocke überall",
+       "url": "https://theater-oberhausen.de/event/es-frohlocke-ueberall-20-12-2026-1700/"
+      }
+     ]
+    },
+    {
+     "titel": "Biathlon auf Schalke: Die World Team Challenge ist am 30. Dezember",
+     "unterzeile": "Veltins-Arena, laut Radio Mülheim das „weltgrößte Biathlon-Spektakel“",
+     "text": "Am 30. Dezember findet die bett1.de Biathlon World Team Challenge in der Veltins-Arena in Gelsenkirchen statt. Radio Mülheim kündigt sie als größtes Biathlon-Spektakel der Welt an. Wer hin will, sollte Tickets und Anreise früh planen. Genaue Zeiten stehen in der verwendeten Quelle nicht.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Aktionen",
+       "url": "https://www.radiomuelheim.de/unterhaltung/aktionen.html"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine der Woche",
+    "punkte": [
+     "Fr 18.12.: Finanzbus der Sparkasse an der Gesamtschule Saarn",
+     "Sa 19.12. und So 20.12.: Mittelalter-Weihnacht, Schloss Broich",
+     "Sa 19.12.: Candlelight-Konzert, Philharmonie Essen",
+     "So 20.12., 17 Uhr: „Es frohlocke überall“, Theater Oberhausen",
+     "Wetter laut dpa: grau und nass in NRW, am Donnerstag 7 bis 10 Grad",
+     "Mi 30.12.: Biathlon World Team Challenge, Veltins-Arena"
+    ],
+    "quellen": [
+     {
+      "name": "Radio Mülheim: Finanzbus",
+      "url": "https://www.radiomuelheim.de/artikel/muelheim-finanzbus-haelt-an-der-gesamtschule-saarn-2834091"
+     },
+     {
+      "name": "Supertipp: Graues Dezemberwetter in NRW",
+      "url": "https://supertipp-online.de/nachrichten/nrw/graues-dezemberwetter-in-nordrhein-westfalen-id623691"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Deutschland: Politik",
+   "artikel": [
+    {
+     "titel": "Bundestag beschließt Reservestärkungsgesetz: Reservisten können auch ohne ihre Zustimmung einberufen werden",
+     "unterzeile": "Schwarz-Rot dafür, Linke will klagen",
+     "text": "Der Bundestag hat am späten Donnerstagabend das Reservestärkungsgesetz beschlossen. Union und SPD stimmten dafür, AfD und Linke dagegen, die Grünen enthielten sich. Kern ist das Ende der „doppelten Freiwilligkeit“: Bisher mussten Reservist und Arbeitgeber zustimmen. Künftig können frühere Soldaten auch im Frieden ohne ihr Einverständnis einberufen werden, gestaffelt nach der bisherigen Dienstzeit und mit Altersgrenze. Zunächst geht es vor allem um frühere Wehrübungen.\n\nDas Ziel: Die Reserve soll auf 200.000 wachsen, die aktive Truppe bis Mitte der 2030er auf 260.000. Änderungen im Arbeitsplatzschutz und bei der Verdienstausfall-Erstattung sollen den Reservedienst für Arbeitgeber und Reservisten attraktiver machen. Laut dpa-Berichten sind je nach Vordienstzeit Übungen von 3 bis 12 Wochen im Jahr vorgesehen.\n\nDie Linke hält das Gesetz für verfassungswidrig und kündigte eine Überprüfung an. Offen ist, ob Nachteile im Job drohen und ob so weite Pflichten außerhalb von Krisen rechtlich zulässig sind. Das könnten am Ende Gerichte klären.",
+     "quellen": [
+      {
+       "name": "Augen geradeaus!: Bundestag billigt Reservestärkungsgesetz",
+       "url": "https://augengeradeaus.net/2026/12/bundestag-billigt-reservestaerkungsgesetz-ende-der-doppelten-freiwilligkeit/"
+      },
+      {
+       "name": "Bundestag: Abstimmung über das Reservestärkungsgesetz",
+       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-reservestaerkungsgesetz-1244638"
+      }
+     ]
+    },
+    {
+     "titel": "Musterung verweigern kostet künftig Bußgeld, Auslands-Genehmigung wird gekippt",
+     "unterzeile": "Zwei Nebenänderungen im Reservegesetz",
+     "text": "Im selben Gesetz steckt eine Änderung für junge Männer: Wer die Musterung verweigert, muss mit einem Bußgeld rechnen. CSU-Verteidigungspolitiker Thomas Erndl erwartet eine Summe im mittleren dreistelligen Bereich. Die polizeiliche Vorführung zur Musterung gibt es nur noch im Spannungs- oder Verteidigungsfall. Außerdem gilt die Pflicht für Männer ab 17, vor einem Auslandsaufenthalt von mehr als drei Monaten die Bundeswehr zu fragen, nur noch im Spannungs- oder Verteidigungsfall. Das korrigiert einen Erlass des Ministeriums, den der Wissenschaftliche Dienst des Bundestags für wohl rechtswidrig hielt.",
+     "quellen": [
+      {
+       "name": "Augen geradeaus!: Bundestag billigt Reservestärkungsgesetz",
+       "url": "https://augengeradeaus.net/2026/12/bundestag-billigt-reservestaerkungsgesetz-ende-der-doppelten-freiwilligkeit/"
+      }
+     ]
+    },
+    {
+     "titel": "Rückblick: Organspende, EEG und Baugesetzbuch im Bundestag",
+     "unterzeile": "Was in den beiden letzten Sitzungswochen beschlossen wurde",
+     "text": "Am 10. Dezember beschloss der Bundestag mehrere Energiegesetze, darunter die EEG-Novelle und das Netzpaket. Außerdem wurde das Bauleitplanverfahren gestrafft, und Wohnungsbau gilt künftig als überragendes öffentliches Interesse. Bei der Organspende stimmten 254 Abgeordnete für die Widerspruchslösung, 212 dagegen, 14 enthielten sich. Am 11. Dezember folgten die Pflegereform, ein Gesetz zu Registrierkassen mit Preisdeckel für Benzin und Diesel sowie die Wohngeld-Reform. Die Zahlen stammen vom Politikcheck-Portal, das Sitzungen auswertet.",
+     "quellen": [
+      {
+       "name": "Politikcheck Deutschland: Sitzung 116",
+       "url": "https://www.politikcheck-deutschland.de/blog/sitzungen/sitzung-21-116"
+      },
+      {
+       "name": "Das Parlament: Sitzungswoche",
+       "url": "https://www.das-parlament.de/inland/bundestag/sitzungswochenvorschau-kw51"
+      }
+     ]
+    },
+    {
+     "titel": "Koalition zieht Bilanz: Mehr als 150 Gesetze in diesem Jahr",
+     "unterzeile": "Auch der Streit um die EEG-Reform wurde beigelegt",
+     "text": "Die Fraktionen von CDU/CSU und SPD sprechen von mehr als 150 gemeinsam beschlossenen Gesetzen in 2026. Das ist die Bilanz der Union selbst, also mit Vorsicht zu lesen. Zwischendurch knirschte es: Bei der EEG-Reform kritisierte die SPD das CDU-geführte Wirtschaftsministerium scharf, am Ende einigte man sich laut Börsen-Zeitung auf einen Kompromiss bei den Energiegesetzen.",
+     "quellen": [
+      {
+       "name": "CDU/CSU-Fraktion: Positive Bilanz",
+       "url": "https://www.cducsu.de/aktuelles/positive-bilanz-koalition-verabschiedet-2026-mehr-als-150-gesetze"
+      },
+      {
+       "name": "Börsen-Zeitung: Koalition ringt sich zu Einigung bei Energiegesetzen durch",
+       "url": "https://www.boersen-zeitung.de/konjunktur-politik/koalition-ringt-sich-zu-einigung-bei-energiegesetzen-durch"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Heute im Bundesrat",
+    "punkte": [
+     "Letzte Sitzung des Jahres, Tagesordnung mit rund 66 bis 67 Punkten (Quellen nennen unterschiedliche Zahlen)",
+     "Spritpreisbremse: Wirtschaftsausschuss empfiehlt Vermittlungsausschuss, Finanzausschuss Zustimmung",
+     "Erste Stufe der Pflegereform steht auf der Tagesordnung",
+     "Ergebnisse standen beim Redaktionsschluss noch nicht fest"
+    ],
+    "quellen": [
+     {
+      "name": "Bundesrat: Ausblick auf die Plenarsitzung",
+      "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+     },
+     {
+      "name": "Aktiencheck: Spritpreisbremse, Bundesrat entscheidet am Freitag",
+      "url": "https://aktiencheck.de/artikel/spritpreisbremse-bundesrat-entscheidet-am-freitag-ueber-den-tankstellen-deckel"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+   "artikel": [
+    {
+     "titel": "EZB erhöht die Zinsen: Einlagensatz jetzt 2,75 Prozent",
+     "unterzeile": "Dritte Erhöhung in diesem Jahr, Inflationsprognose für 2027 steigt",
+     "text": "Wie erwartet hat die EZB am Donnerstag die Leitzinsen um 0,25 Prozentpunkte angehoben. Der Einlagensatz steigt von 2,50 auf 2,75 Prozent, der Hauptrefinanzierungssatz auf 2,90 und der Spitzenrefinanzierungssatz auf 3,15 Prozent. Die neuen Sätze gelten ab dem 23. Dezember. Alle 73 Ökonomen einer Reuters-Umfrage hatten diesen Schritt vorhergesagt.\n\nEs ist die dritte Anhebung des Jahres nach Juni und September, im Oktober blieben die Zinsen unverändert. Die EZB hob ihre Inflationsprognose für 2027 auf 3,1 Prozent an (laut Aktiencheck-Liveticker). Für Sparer heißt das etwas mehr Zinsen, für Kreditnehmer teurere Darlehen.",
+     "quellen": [
+      {
+       "name": "Finanzblatt: EZB erhöht Leitzins auf 2,75 %",
+       "url": "https://www.finanzblatt.de/ezb-zinsentscheid-dezember-2026/"
+      },
+      {
+       "name": "Die Privatbank: EZB erhöht Einlagensatz",
+       "url": "https://www.die-privatbank.de/artikel/ezb-erhoeht-einlagensatz-auf-2-75-prozent"
+      },
+      {
+       "name": "Aktiencheck: EZB-Zinsentscheid Ergebnis",
+       "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-dezember-2026-ergebnis"
+      }
+     ]
+    },
+    {
+     "titel": "ifo-Index steigt auf 90,7 Punkte, aber der Ausblick ist trüb",
+     "unterzeile": "Achter Anstieg in Folge, Händler klagen über schleppendes Weihnachtsgeschäft",
+     "text": "Das ifo-Geschäftsklima ist im Dezember von 90,6 auf 90,7 Punkte gestiegen, der achte Anstieg in Folge. Die Unternehmen bewerten ihre aktuelle Lage besser, die Erwartungen für das erste Halbjahr 2027 fielen dagegen pessimistischer aus. Im Dienstleistungssektor hellte sich die Stimmung auf, in Handel und Industrie verschlechterte sie sich. Der Einzelhandel meldet ein schleppendes Weihnachtsgeschäft. Für 2027 rechnet ifo mit 1,1 Prozent Wachstum und 3,3 Prozent Inflation. Ob es der höchste Stand seit Mai oder Frühjahr 2023 ist, handhaben die Quellen unterschiedlich.",
+     "quellen": [
+      {
+       "name": "netz-trends: ifo-Geschäftsklima Dezember 2026",
+       "url": "https://www.netz-trends.de/ifo-geschaeftsklima-dezember-2026/"
+      },
+      {
+       "name": "Aktiencheck: ifo 90,7 Punkte",
+       "url": "https://aktiencheck.de/artikel/ifo-geschaeftsklima-dezember-2026-90-7-punkte-erholung-2027"
+      }
+     ]
+    },
+    {
+     "titel": "2027 im Portemonnaie: Strom billiger, Umlagen und Zuzahlungen teurer",
+     "unterzeile": "Verbraucherzentrale NRW listet die Änderungen",
+     "text": "Bei der Stromsteuer ist laut Verbraucherzentrale NRW eine Senkung von 2,05 auf 0,1 Cent netto pro kWh geplant, das spart etwa 46 Euro bei 2.000 kWh im Jahr. Dagegen steigen die Stromumlagen um 23 Prozent auf 4,31 Cent pro kWh brutto, und die Stromnetzentgelte in NRW im Schnitt um 1,4 Prozent. Die Gasnetzentgelte in NRW steigen um 3 Prozent. Beim Heizungstausch sinkt der Klimageschwindigkeitsbonus ab Februar von 16 auf 12 Prozent und ab August auf 8 Prozent. Vieles ist noch Plan und nicht endgültig beschlossen.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale NRW: Änderungen 2027",
+       "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+      }
+     ]
+    },
+    {
+     "titel": "Gesundheit und Altersvorsorge 2027: Das ändert sich",
+     "unterzeile": "Zuzahlungen, Zahnersatz, Riester",
+     "text": "Die Zuzahlung für Medikamente steigt laut Verbraucherzentrale NRW: Mindestbetrag von 5 auf 7,50 Euro, Höchstbetrag von 10 auf 15 Euro. Bei Krankenhaus und Kur sind es 15 statt 10 Euro pro Tag. Der Festzuschuss für Zahnersatz sinkt bei fünf Jahren Bonusheft von 70 auf 60 Prozent. Das Kinderkrankengeld sinkt auf 10 Arbeitstage pro Kind und Elternteil. Neue Riester-Verträge gibt es ab dem 1. Januar nicht mehr, dafür kommen neue Altersvorsorgeverträge mit Förderung und die Frühstartrente mit 10 Euro im Monat für Kinder der Jahrgänge 2020 und 2021. Einiges davon ist noch geplant.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale NRW: Änderungen 2027",
+       "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Zahlen zum Jahreswechsel",
+    "punkte": [
+     "Deutschlandticket ab 1.1.: 66,80 statt 63 Euro",
+     "Mindestlohn: 14,60 statt 13,90 Euro",
+     "Kindergeld: 267 Euro (+8 Euro)",
+     "Minijob-Grenze: 633 Euro (bisher 603)",
+     "Grundfreibetrag 2027: 12.564 Euro"
+    ],
+    "quellen": [
+     {
+      "name": "Verbraucherzentrale NRW: Änderungen 2027",
+      "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+   "artikel": [
+    {
+     "titel": "Pflegereform im Bundestag beschlossen: Das steht drin",
+     "unterzeile": "305 zu 269 Stimmen, Bundesrat entscheidet heute abschließend",
+     "text": "Der Bundestag hat das Pflegeneuordnungsgesetz (PNOG) am 11. Dezember mit 305 Ja- zu 269 Nein-Stimmen bei einer Enthaltung beschlossen. Heute ist der Bundesrat dran. Das Pflegegeld steigt ab Januar 2028 um neun Euro monatlich, betroffen sind die Pflegegrade 2 bis 5. Wer ab 2027 neu in Pflegegrad 1 eingestuft wird, bekommt den Entlastungsbetrag nicht mehr, wer schon vor dem 1. Januar 2027 einen Pflegegrad hat, behält ihn.\n\nDie Hürden für einen Pflegegrad werden angehoben, Bestandsfälle haben Bestandsschutz und werden nicht allein wegen der neuen Regeln herabgestuft. Für Verhinderungs- und Kurzzeitpflege nennt die Bundesregierung ab Pflegegrad 2 einen gemeinsamen Jahresbetrag von 3.539 Euro. Der Gesundheitsausschuss hatte die geänderte Fassung am 9. Dezember gebilligt, nachdem sich die Koalition Anfang Dezember auf Nachbesserungen geeinigt hatte.",
+     "quellen": [
+      {
+       "name": "journalmed: Bundestag beschließt Pflegeneuordnungsgesetz",
+       "url": "https://www.journalmed.de/news/gesundheitspolitik/bundestag-beschliesst-pflegeneuordnungsgesetz"
+      },
+      {
+       "name": "Bundesregierung: Pflegeneuordnungsgesetz",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/pflegeneuordnungsgesetz-2454862"
+      },
+      {
+       "name": "reha-recht.de: Nachbesserungen gebilligt",
+       "url": "https://www.reha-recht.de/infothek/beitrag/artikel/nachbesserungen-zum-pflegeneuordnungsgesetz-gebilligt"
+      }
+     ]
+    },
+    {
+     "titel": "VdK: Schlimmste Kürzungen verhindert, aber Hürden bleiben",
+     "unterzeile": "Kritik an Zugang zum Pflegegrad und an der Verhinderungspflege",
+     "text": "Der Sozialverband VdK wertet es als Erfolg, dass die Kürzungen gegenüber dem ersten Entwurf weniger gravierend ausfielen. Kritisiert werden vor allem die höheren Hürden beim Zugang zu einem Pflegegrad. Für Pflegegrad 2 nennt der VdK für Verhinderungspflege nur 1.100 Euro im Jahr, weniger als ein Drittel des bisherigen Betrags. Die Bundesregierung nennt dagegen einen gemeinsamen Jahresbetrag von 3.539 Euro, hier widersprechen sich also die Angaben. Der VdK Bayern spricht von deutlichen Verschlechterungen für die Angehörigenpflege. Sorge macht dem VdK, dass die Regeln nach den für Anfang 2027 erwarteten Vorschlägen der Pflegestrukturkommission erneut geändert werden könnten.",
+     "quellen": [
+      {
+       "name": "VdK: PNOG im Bundestag beschlossen",
+       "url": "https://www.vdk.de/aktuelles/aktuelle-meldungen/artikel/pnog-im-bundestag-beschlossen-schlimmste-einschnitte-wurden-verhindert/"
+      },
+      {
+       "name": "junge Welt: VdK kritisiert Pflegeneuordnungsgesetz",
+       "url": "https://www.jungewelt.de/artikel/535239.deutliche-verschlechterungen-sozialverband-vdk-kritisiert-pflegeneuordnungsgesetz.html"
+      }
+     ]
+    },
+    {
+     "titel": "Bundesrat und Länder: Streit ums Geld bei der Pflege-Digitalisierung",
+     "unterzeile": "Länder wollen 25 Prozent Eigenanteil nicht zahlen",
+     "text": "Beim ersten Durchgang am 20. November wollte der Bundesrat die Länder nicht an der Digitalisierungsförderung in der Pflege beteiligen. Es geht um einen Länderanteil von 400 Millionen Euro (25 Prozent). Außerdem sollte der geplante Start der Förderung im Juli 2027 auf einen späteren Zeitpunkt geprüft werden. Die zweite Befassung steht heute als Punkt 50 der 1071. Sitzung an. Ein bindender Deckel für Heim-Eigenanteile ist im Gesetz nicht enthalten, die Frage soll die Pflegestrukturkommission prüfen. Quellen sind hier teils Ratgeberseiten.",
+     "quellen": [
+      {
+       "name": "Dr. Web: Bundesrat will Länder bei Digitalisierung der Pflege nicht mitzahlen lassen",
+       "url": "https://www.drweb.de/pflegereform-laenderanteil-digitalfoerderung-bundesrat/"
+      },
+      {
+       "name": "Pflege-Dschungel: Pflegereform 2027",
+       "url": "https://pflege-dschungel.de/pflegereform-2027/"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegeversicherung 2027: Kinderlosenzuschlag und höhere Beitragsgrenze",
+     "unterzeile": "Was Beschäftigte merken",
+     "text": "Laut Verbraucherzentrale NRW steigt der Kinderlosenzuschlag zur Pflegeversicherung von 0,6 auf 0,9 Prozent. Die Beitragsbemessungsgrenze für Kranken- und Pflegeversicherung liegt 2027 bei 6.375 Euro im Monat (bisher 5.812,50 Euro). Wer über den Grenzen verdient, zahlt rund 102 Euro mehr im Monat. Das Pflegegeld bleibt voraussichtlich bis 2028 unverändert. Der allgemeine Beitragssatz soll laut einer Ratgeberseite bei 3,6 Prozent bleiben, Angaben dazu sind uneinheitlich.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale NRW: Änderungen 2027",
+       "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+      },
+      {
+       "name": "Pflegeweide: Pflegereform 2027",
+       "url": "https://pflegeweide.de/pflegereform/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+   "artikel": [
+    {
+     "titel": "Destatis: 6,4 Millionen Pflegebedürftige, 13 Prozent mehr als 2023",
+     "unterzeile": "Neue Pflegestatistik zum Jahresende 2025",
+     "text": "Zum Jahresende 2025 waren in Deutschland rund 6,4 Millionen Menschen pflegebedürftig, teilte das Statistische Bundesamt am Donnerstag mit. Das sind 740.000 oder 13 Prozent mehr als im Dezember 2023. Die Pflegestatistik wird alle zwei Jahre erhoben.\n\nFast neun von zehn Pflegebedürftigen werden zu Hause versorgt. Die Zahl wächst also vor allem im ambulanten Bereich, während Pflegeheime kaum Zuwachs sehen. Die Ergebnisse zu Heimen und Diensten gibt es in der Datenbank GENESIS-Online.",
+     "quellen": [
+      {
+       "name": "Destatis: 6,4 Millionen Pflegebedürftige zum Jahresende 2025",
+       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_444_224.html"
+      },
+      {
+       "name": "fuldainfo: Zahl der Pflegebedürftigen deutlich gestiegen",
+       "url": "https://www.fuldainfo.de/zahl-der-pflegebeduerftigen-deutlich-gestiegen/"
+      }
+     ]
+    },
+    {
+     "titel": "Heime wachsen kaum: 808.000 Menschen vollstationär versorgt",
+     "unterzeile": "Pflegegeld-Empfänger machen den größten Block aus",
+     "text": "In Pflegeheimen wurden Ende 2025 rund 808.000 Pflegebedürftige vollstationär versorgt, ein Achtel (13 Prozent) aller Pflegebedürftigen. Gegenüber 2023 ist das ein Plus von nur 1,1 Prozent (8.600). Den größten Teil bilden die 3,7 Millionen Menschen mit Pflegegrad 2 bis 5, die ausschließlich Pflegegeld erhalten und überwiegend von Angehörigen gepflegt werden. Für Angehörige heißt das: Die Last liegt weiter vor allem zu Hause.",
+     "quellen": [
+      {
+       "name": "Destatis: 6,4 Millionen Pflegebedürftige zum Jahresende 2025",
+       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_444_224.html"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegekräfte häufiger körperlich und psychisch belastet als andere Berufe",
+     "unterzeile": "BIBB/BAuA-Auswertung (August 2026)",
+     "text": "Eine Auswertung von BIBB und BAuA, die auf über 19.000 Beschäftigten aus anderen Berufen als Vergleich aufbaut, kommt zu dem Ergebnis: Pflegekräfte berichten häufiger über körperliche und psychische Belastungen und Beschwerden. Die Meldung ist von Mitte August, also nicht ganz neu, aber für den Alltag in der Altenpflege weiterhin relevant. Details zu einzelnen Werten stehen im verlinkten Bericht.",
+     "quellen": [
+      {
+       "name": "Bibliomed Pflege: BIBB/BAuA, Pflegekräfte häufiger belastet",
+       "url": "https://www.bibliomed-pflege.de/news/bibb-baua-pflegekraefte-haeufiger-koerperlich-und-psychisch-belastet"
+      }
+     ]
+    },
+    {
+     "titel": "Vier von zehn in der Wohlfahrtspflege erleben Anfeindungen",
+     "unterzeile": "Studie des DRK, Juni 2026",
+     "text": "Laut einer Studie des Deutschen Roten Kreuzes erleben vier von zehn Beschäftigten in der Wohlfahrtspflege Anfeindungen, auch Pflegekräfte sind betroffen. Die Meldung stammt vom Juni 2026 und wird hier als Hintergrund aufgegriffen, weil Gewalt und Übergriffe zu den Arbeitsbedingungen in der Pflege gehören. Wer betroffen ist, sollte Vorfälle dokumentieren und der Leitung melden.",
+     "quellen": [
+      {
+       "name": "Altenheim: Vier von zehn Beschäftigten in der Wohlfahrtspflege erleben Anfeindungen",
+       "url": "https://www.altenheim.net/vier-von-zehn-beschaeftigten-in-der-wohlfahrtspflege-erleben-anfeindungen/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Zahlen",
+    "punkte": [
+     "6,4 Millionen Pflegebedürftige (Ende 2025)",
+     "808.000 in Pflegeheimen vollstationär",
+     "3,7 Millionen mit Pflegegrad 2 bis 5 nur mit Pflegegeld",
+     "Altenpflege-Fachkraft im TVöD-P: laut Ratgebern rund 3.510 bis 4.305 Euro brutto (Vollzeit, je nach Stufe)"
+    ],
+    "quellen": [
+     {
+      "name": "Destatis: Pflegebedürftige 2025",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_444_224.html"
+     },
+     {
+      "name": "oeffentlicher-dienst.de: Altenpfleger Gehalt 2026",
+      "url": "https://oeffentlicher-dienst.de/wissen/altenpfleger-gehalt/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Gaming: Steam & PC",
+   "artikel": [
+    {
+     "titel": "Winter Sale läuft: Bis 4. Januar, Awards-Voting bis 2. Januar",
+     "unterzeile": "Kingdom Come: Deliverance II und Cyberpunk 2077 mit 70 Prozent Rabatt",
+     "text": "Der Steam Winter Sale läuft seit gestern Abend und endet am 4. Januar 2027 um 10 Uhr Pacific, also um 19 Uhr deutscher Zeit. Die Abstimmung für die 10. Steam Awards läuft bis zum 2. Januar, Valve will die Gewinner sofort verkünden. Dazu gibt es die neue Hall-of-Fame-Kategorie, in der frühere Spiele des Jahres um den Titel bestes Spiel des Jahrzehnts konkurrieren. Abstimmen darf nur, wer keinen „limitierten“ Account hat.\n\nZu den Angeboten laut US-Bestenlisten (Preise in US-Dollar, in Euro weichen sie ab): Kingdom Come: Deliverance II und Cyberpunk 2077 je 17,99 Dollar (minus 70 Prozent), Pragmata 39,59 Dollar (minus 34 Prozent), Blasphemous 2,49 Dollar (minus 90 Prozent). Preise bitte im Steam-Store prüfen.",
+     "quellen": [
+      {
+       "name": "PC Gamer: Steam Winter Sale 2026",
+       "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/"
+      },
+      {
+       "name": "Steamworks: Winter Sale 2026",
+       "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"
+      },
+      {
+       "name": "Destructoid: Best Steam Winter Sale 2026 deals",
+       "url": "https://www.destructoid.com/best-steam-winter-sale-2026-deals-to-buy/"
+      }
+     ]
+    },
+    {
+     "titel": "Steam-Client-Update: Offline-Modus im Big Picture und Post-Quantum-Verschlüsselung",
+     "unterzeile": "Auch für das Steam Deck",
+     "text": "Valve hat am 16. Dezember ein Update für den Steam-Client veröffentlicht. Der Offline-Modus lässt sich jetzt auch im Big-Picture-Modus nutzen, selbst ohne Internetverbindung, die Beschränkung wurde auf dem Steam Deck und am PC entfernt. Außerdem unterstützt Steam für dauerhafte Client-Verbindungen jetzt ML-KEM-Schlüsselaustausch, also Post-Quantum-Verschlüsselung. Berichtet wird auch ein Fix für ein Problem bei der Spielaufnahme unter Windows.",
+     "quellen": [
+      {
+       "name": "Windows Report: Steam December 2026 update",
+       "url": "https://windowsreport.com/steam-december-2026-update-brings-offline-achievements-post-quantum-security-and-fixes-windows-game-recording-issue"
+      }
+     ]
+    },
+    {
+     "titel": "SteamOS 3.9.8 für alle, 3.9.9 Beta und 3.10.2 Preview folgen",
+     "unterzeile": "Fix für grünen Bildschirm bei Remote Play mit NVIDIA",
+     "text": "SteamOS 3.9.8 ist für alle Nutzer erschienen, unter anderem mit einem Fix für einen grünen Bildschirm bei Steam Remote Play auf NVIDIA-Grafikkarten. Am 14. Dezember folgten die Beta 3.9.9 und die Preview 3.10.2. In den Notizen der Preview stehen laut Berichten kürzere Shutdown-Zeiten auf der Steam Machine und bessere WLAN-Leistung für die Steam Frame.",
+     "quellen": [
+      {
+       "name": "Steam News: SteamOS 3.9.8",
+       "url": "https://store.steampowered.com/news/app/1675200/view/687524796634759350"
+      },
+      {
+       "name": "Steam Deck News",
+       "url": "https://www.steamdeck.com/en/news"
+      }
+     ]
+    },
+    {
+     "titel": "Neu auf dem Steam Deck: Phantom Blade Zero verifiziert, s&box jetzt gratis",
+     "unterzeile": "Steam Deck HQ mit den Highlights der Woche",
+     "text": "Laut Steam Deck HQ haben Phantom Blade Zero und STAGE TOUR den Status „Verified“ oder „Playable“ bekommen. Furnish Master erhält Controller-Support samt Verified-Siegel. Und das Sandbox-Spiel s&box ist jetzt Free-to-play und hat einen neuen Sandbox-Modus bekommen.",
+     "quellen": [
+      {
+       "name": "Steam Deck HQ: Verified/Playable Highlights",
+       "url": "https://steamdeckhq.com/news/steam-deck-verified-highlights-12-7-26-12-13-26"
+      },
+      {
+       "name": "Steam Deck HQ",
+       "url": "https://steamdeckhq.com/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Sale-Daten",
+    "punkte": [
+     "Winter Sale: bis 4.1.2027, 19 Uhr MEZ",
+     "Steam Awards: Abstimmung bis 2.1., 19 Uhr MEZ",
+     "Steam Machine 512 GB laut Valve ohne Warteliste (Stand 15.12.)"
+    ],
+    "quellen": [
+     {
+      "name": "Steam News: Steam Machine Reservation Update",
+      "url": "https://store.steampowered.com/news/group/45479024/view/687522235410285038"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Nintendo Switch 2 & Konsolen",
+   "artikel": [
+    {
+     "titel": "Ruhige Switch-2-Woche: Yooka-Laylee mit Switch 2 Edition, Ridge Racer 2, Stardust",
+     "unterzeile": "Dazu ein Update für Stellar Blade und Gratis-Upgrade für Caves of Qud",
+     "text": "Nintendo World Report spricht von einer ruhigen Woche mit zwei erwähnenswerten Releases: Yooka-Laylee and the Impossible Lair bekommt eine native Switch-2-Edition, ohne Upgrade-Paket, und Stardust: Wish of Witch erscheint für die Switch 2. Laut Nintendo Life ist Ridge Racer 2 ab dem 17. Dezember auf Switch und Switch 2 spielbar.\n\nZusätzlich gibt es für die Switch-2-Version von Stellar Blade das Update 1.0.4, und Caves of Qud bekommt ein kostenloses Upgrade für die Switch 2. Release-Termine solltest du vor dem Kauf im eShop prüfen, die Quellen weichen teils ab.",
+     "quellen": [
+      {
+       "name": "Nintendo World Report: Nintendo Downloads 17. Dezember",
+       "url": "http://www.nintendoworldreport.com/news/78732/nintendo-downloads-december-17-2026"
+      },
+      {
+       "name": "Nintendo Life: Diese Woche im eShop",
+       "url": "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december"
+      }
+     ]
+    },
+    {
+     "titel": "Switch-2-Firmware 23.6.0 ist da",
+     "unterzeile": "Nintendo nennt kaum Details",
+     "text": "Seit dem 9. Dezember gibt es die Firmware 23.6.0 für die Switch 2. Nintendo hat dazu nur knappe Patch-Notes veröffentlicht, ohne konkrete Änderungen zu nennen. Das Update davor im November brachte das Verschenken von eShop-Produkten und Text-to-Speech für Portugiesisch. Außerdem fand iFixit bei der neuesten Switch-2-Revision nur eine mittelmäßige Reparierbarkeit.",
+     "quellen": [
+      {
+       "name": "OpenCritic: Switch and Switch 2 Updates Dezember 2026",
+       "url": "https://opencritic.com/news/41226/nintendo-switch-and-switch-2-just-got-brand-new-updates-for-december-2026"
+      },
+      {
+       "name": "GameRant: Switch and Switch 2 Updates",
+       "url": "https://gamerant.com/nintendo-switch-switch-2-updates-december-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "PS Plus: Sechs Spiele verlassen am 19. Januar den Katalog",
+     "unterzeile": "Darunter Resident Evil Village und Like a Dragon: Infinite Wealth",
+     "text": "Sony hat sechs Titel genannt, die am 19. Januar 2027 aus PS Plus Extra und Premium fallen: Resident Evil Village, Like a Dragon: Infinite Wealth, Tin Hearts, No More Heroes 3, Tails Noir und Omega Quintet. Die Liste stammt aus dem japanischen Store und gilt laut GamePro meist auch für den Westen. Die neuen Spiele für Januar sind noch nicht angekündigt. Die PS-Plus-Essential-Spiele will Sony laut GamePro am 30. Dezember zeigen (Angabe bitte beim Original prüfen).",
+     "quellen": [
+      {
+       "name": "GamePro: PS Plus Abgänge Januar 2027",
+       "url": "https://www.gamepro.de/artikel/ps-plus-abgaenge-januar-2027,3465192.html"
+      },
+      {
+       "name": "Play3: PS Plus Extra und Premium Abgänge",
+       "url": "https://www.play3.de/2026/12/15/ps-plus-extra-und-premium-diese-spiele-verlassen-im-januar-2027-den-katalog/"
+      }
+     ]
+    },
+    {
+     "titel": "Gerücht-Check: „It Takes Another Two“ für die Switch 2",
+     "unterzeile": "Nachfolger von „It Takes Two“ laut Nintendo Everything angekündigt",
+     "text": "Nintendo Everything berichtet, dass „It Takes Another Two“, der Nachfolger von „It Takes Two“, für die Nintendo Switch 2 angekündigt wurde. Mehr Details, etwa ein Termin, nennt die Zusammenfassung nicht. Schau dafür auf die offiziellen Kanäle des Entwicklers.",
+     "quellen": [
+      {
+       "name": "Nintendo Everything: Japanische Releases 17. Dezember",
+       "url": "https://nintendoeverything.com/japanese-nintendo-switch-2-and-switch-releases-for-december-17-2026/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Neue Spiele der Woche (Switch 2)",
+    "punkte": [
+     "Yooka-Laylee and the Impossible Lair, Switch 2 Edition",
+     "Stardust: Wish of Witch",
+     "Ridge Racer 2 (Switch und Switch 2), ab 17.12.",
+     "Commandos: Origins Deluxe Edition (15.12., laut GamePro)"
+    ],
+    "quellen": [
+     {
+      "name": "Nintendo World Report",
+      "url": "http://www.nintendoworldreport.com/news/78732/nintendo-downloads-december-17-2026"
+     },
+     {
+      "name": "GamePro: Switch-2-Spiele 2026",
+      "url": "https://www.gamepro.de/artikel/nintendo-switch-2-spiele-2026,3434629.html"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Tech & Netz",
+   "artikel": [
+    {
+     "titel": "Telekom übersetzt Telefonate live und kostenlos",
+     "unterzeile": "Der Magenta AI Assistant kann 17 Sprachen",
+     "text": "Die Telekom hat ihren KI-Assistenten im Mobilfunknetz freigeschaltet, der Telefonate live in 17 Sprachen übersetzt. Laut Golem startete der kostenlose Rollout am Dienstag (15. Dezember). Giga weist darauf hin, dass der Gesprächspartner der Aktivierung zustimmen muss. Laut heise braucht man einen Telekom-Mobilfunktarif, Congstar wird nicht unterstützt. Es funktioniert angeblich auch mit älteren Handys.",
+     "quellen": [
+      {
+       "name": "Golem: Magenta AI Assistant",
+       "url": "https://golem.de/news/magenta-ai-assistant-telekom-uebersetzt-telefonate-kostenlos-live-sogar-mit-alten-handys-2612-216326.html"
+      },
+      {
+       "name": "Giga: Telekom startet neue Funktion für alle",
+       "url": "https://giga.de/tech/genial-und-gruselig-telekom-startet-neue-funktion-fuer-alle--01M9TK3XWJDJM9VBSB81FWW50D"
+      }
+     ]
+    },
+    {
+     "titel": "Google macht Smart Home einheitlich: Nest-App und Assistant laufen aus",
+     "unterzeile": "Am Ende bleibt die Home-App mit Gemini",
+     "text": "Laut heise konsolidiert Google sein Smart-Home-Angebot. Die Nest-App und der Google Assistant für diese Produkte werden eingestellt, übrig bleibt die Home-App mit Gemini als KI-Sprachassistent. Wenn du Nest-Geräte hast, lohnt der Blick in die Home-App. Genaue Termine stehen in der verwendeten Zusammenfassung nicht.",
+     "quellen": [
+      {
+       "name": "heise: Google konsolidiert Smart Home",
+       "url": "https://www.heise.de/news/Montag-Internetprobleme-der-Berliner-Polizei-Google-konsolidiert-Smart-Home-11533930.html"
+      }
+     ]
+    },
+    {
+     "titel": "Patchday-Nachlese: Exchange-Zero-Day bleibt zunächst ungepatcht",
+     "unterzeile": "Dezember-Updates schließen über 1.300 Lücken, aber nicht diese eine",
+     "text": "Microsofts Dezember-Patchday schloss laut SecurityWeek rund 1.300 Sicherheitslücken, aber nicht den ausgenutzten Exchange-Server-Zero-Day CVE-2026-145693 (CVSS 9.3). Die Zahlen schwanken je nach Quelle stark, Computerworld nennt 1.513 CVEs. Wer Exchange selbst betreibt, sollte die Hinweise von Microsoft verfolgen und Gegenmaßnahmen prüfen. Für Privatleute ist das Thema eher indirekt relevant.",
+     "quellen": [
+      {
+       "name": "SecurityWeek: Microsoft December patches",
+       "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+      },
+      {
+       "name": "Computerworld: December 2026 Patch Tuesday",
+       "url": "https://www.computerworld.com/article/4260390/december-2026-patch-tuesday-1513-cves-1-exploited-1-on-cisas-list.html"
+      }
+     ]
+    },
+    {
+     "titel": "Edge: Chromium-Lücken in V8 und ANGLE",
+     "unterzeile": "ANGLE-Fehler erreicht 9,6",
+     "text": "Laut Born City hat Microsoft Chromium-Korrekturen für eine V8-Lücke (CVE-2026-148085) und eine ANGLE-Lücke unter Windows (CVE-2026-148077) übernommen. Der ANGLE-Fehler erreicht einen kritischen Wert von 9,6. In welchen Edge-Versionen die Fixes genau stecken, war der Quelle nicht eindeutig zu entnehmen. Edge-Updates lassen sich unter „Über Microsoft Edge“ anstoßen.",
+     "quellen": [
+      {
+       "name": "Born City: Edge-Sicherheitslücken, ANGLE 9,6",
+       "url": "https://borncity.com/news/edge-sicherheitsluecken-angle-fehler-erreicht-kritischen-wert-von-96/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Vor dem Sale-Kauf kurz durchatmen",
+  "text": "Im Winter Sale locken viele Rabatte. Ein kleiner Trick: Leg dir eine Wunschliste an, sortiere nach Spielen, die du wirklich in den nächsten Wochen anfassen würdest, und schlaf eine Nacht drüber. Der Sale läuft bis zum 4. Januar, du verpasst nichts."
+ }
+}
