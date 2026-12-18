@@ -1,0 +1,627 @@
+{
+ "gruss": "Guten Morgen, Abenteurer! Am Freitag, dem 18. Dezember, gibt es frische Hotfix-Notes, mehr Kräuter und ein paar Ordnungsrufe aus Blizzards Büro.",
+ "aufmacher": {
+  "rubrik": "Hotfixes & Patches",
+  "titel": "Doppelt so viele Kräuter pro Node – und ein Black Lotus als Bonus",
+  "unterzeile": "Der Hotfix vom 17. Dezember dreht an Herbalism, Mana-Tränken und Kochrezepten",
+  "text": "Blizzard hat in der neuesten Hotfix-Runde die durchschnittliche Zahl der Kräuter pro Node um 100 % erhöht. Hochstufige Kräuter wie Gromsblood, Dreamfoil oder Black Lotus bringen mit 1–3 % Chance zusätzlich einen Bonus-Black-Lotus. Seltene, zonenspezifische und Quest-Ressourcen sind ausgenommen.\n\nDazu droppen Gegner, die Essen oder Tränke tragen, nun doppelt so oft Mana-Tränke, aber etwas seltener Essen, und acht Kochrezepte sind nicht mehr Bind-on-Pickup und kosten beim Händler 5 Silber. Die Raid-Seite: Blizzard stellte klar, dass der Wild King 40 % weniger Leben hat, nicht 60 % – das war ein Tippfehler in den Notes vom Vortag.",
+  "quellen": [
+   {
+    "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+   },
+   {
+    "name": "Blue Tracker: Hotfixes 17. Dezember",
+    "url": "https://www.bluetracker.gg/wow/topic/us-en/24315281-wow-forever-hotfixes-december-17-2026/"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Hotfix vom 17. Dezember: Doppelt so viele Kräuter pro Node",
+     "unterzeile": "Herbalism-Buff, mehr Mana-Tränke und ein Wild-King-Tippfehler",
+     "text": "Blizzard hat am 17. Dezember eine neue Hotfix-Runde eingetragen. Die größte Änderung für Sammler: Die durchschnittliche Zahl der Kräuter pro Node steigt um 100 %. Ausgenommen sind seltene, zonenspezifische und Quest-Ressourcen. Hochstufige Kräuter wie Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage und Marefoil haben außerdem eine Chance von 1 bis 3 %, zusätzlich einen Black Lotus zu liefern.\n\nAuch das Loot der Gegner wurde angefasst: Wer Gegner tötet, die Essen, Mana- oder Heiltränke droppen, bekommt jetzt doppelt so oft Manatränke, dafür etwas seltener Essen. Dazu kommen Korrekturen in Barrow Deeps und Hyjal Summit sowie mehrere Winter-Veil-Fixes. Eine Build-Nummer nennen die Notes nicht.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      },
+      {
+       "name": "Blue Tracker: Hotfixes 17. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/us-en/24315281-wow-forever-hotfixes-december-17-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Wild King: Minus 40 % Leben statt Minus 60 %",
+     "unterzeile": "Blizzard korrigiert die eigenen Notes vom 16. Dezember",
+     "text": "Die Notes vom 16. Dezember nannten für den Wild King eine Lebensreduktion von 60 %. Laut Blizzard war das ein Tippfehler: Die Reduktion beträgt 40 %. Die übrigen Änderungen am Boss (u. a. Nahkampfschaden minus 30 %, Dreamfall-Schaden minus 60 %) bleiben bestehen. Bei Nythus nahm Blizzard die Änderung an Crushing Brambles vom Vortag wieder zurück.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal Summit: Resets und ein neuer Start für Elder Minderel",
+     "unterzeile": "Council of Thorns und Anara Chillwind setzen sich zurück",
+     "text": "In Hyjal Summit beginnt der Kampf gegen Elder Minderel jetzt schon, wenn du den Bären Ala'ro heilst. Der Council of Thorns setzt sich zurück, wenn man die Emerald Antechamber verlässt, und Anara Chillwind resettet, wenn man ihren Kampfbereich verlässt. So lassen sich festgehängte Pulls sauberer beenden.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Barrow Deeps: Teleport vom Winterspring-Eingang und Legacy-Credit",
+     "unterzeile": "Fallen Warden bringt Geister zum Hyjal-Eingang",
+     "text": "Wer als Geist am Winterspring-Eingang von Barrow Deeps steht, kann mit einem Fallen Warden sprechen und wird zum Eingang in Mount Hyjal teleportiert. Außerdem wurde der fehlende Credit für „Conqueror of the Deeps“ beim Töten von Del'lynar Songwood und Sonya Darkhallow repariert. Betroffene erhalten Credit für frühere Clears. Der erwartete Legacy Point kommt aber erst mit dem nächsten erfolgreichen Clear.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Mounts, Items und eine Quest",
+     "unterzeile": "Venomhide Ravasaur ohne Raptor Riding",
+     "text": "Der Venomhide Ravasaur braucht kein Raptor Riding mehr, genau wie der Winterspring Frostsaber, und hat 3 Sekunden Castzeit. Darkmoon Card: Heroism hat seinen Bonus nicht mehr dauerhaft in Städten und Festungen aktiv. Archmage Xylem bietet die Quest „Craftsman's Writ: Potion of Demonslaying“ nicht mehr an, sie soll vom Writ selbst kommen.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Hotfix 17. Dezember auf einen Blick",
+    "punkte": [
+     "Build-Nummer: in den Notes nicht genannt",
+     "Herbalism: +100 % Kräuter pro Node",
+     "Hochstufige Kräuter: 1–3 % Bonus-Black-Lotus",
+     "Wild King: Health −40 % (60 % war Tippfehler)",
+     "Hyjal: Resets bei Council of Thorns und Anara",
+     "Barrow Deeps: Teleport vom Winterspring-Eingang",
+     "Ravasaur: kein Raptor Riding mehr nötig"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Arcane Mage und Warlock: Kleine, aber feine Fixes",
+     "unterzeile": "Arcane Wrath profitiert von Eureka! und Arcane Subtlety",
+     "text": "Beim Arcane Mage profitiert Arcane Wrath jetzt vom Gnomen-Racial Eureka! und vom Talent Arcane Subtlety. Auch Counterspell nutzt Arcane Subtlety. Beim Warlock wird der Channel von Rain of Fire nicht mehr von Haste beeinflusst.\n\nBereits am 16. Dezember korrigierte Blizzard den Fury Warrior: Enrage gab nicht den richtigen Schadensbonus, wenn der Warrior von einem kritischen Treffer getroffen wurde. Das ist jetzt behoben.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      },
+      {
+       "name": "Blue Tracker: Hotfixes 17. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/us-en/24315281-wow-forever-hotfixes-december-17-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Tier-Listen: Subtlety Rogue allein auf S",
+     "unterzeile": "Stand 14. Dezember – die Listen sind sich uneins",
+     "text": "Eine Tier-Liste vom 14. Dezember führt Subtlety Rogue als einzige S-Tier-DPS-Spec. Survival Hunter rutscht dort von S auf A, Fire Mage, Arcane Mage und Demonology Warlock von A auf B. Conquest Capped sah Survival Hunter dagegen auch nach dem Hunter-Nerf vom 4. Dezember noch als stärkste Spec und betont, dass keine Simulation die Assassination-Rogue-Änderungen schon enthält. Die Listen beruhen auf frühen Raid-Daten und Simulationen und sind keine offizielle Wertung.",
+     "quellen": [
+      {
+       "name": "Gamingcy: WoW Forever DPS Tier List",
+       "url": "https://gamingcy.com/blog/wow-forever-dps-tier-list"
+      },
+      {
+       "name": "Conquest Capped: WoW Forever DPS Tier List",
+       "url": "https://conquestcapped.com/guides/wow-forever/dps-tier-list/"
+      }
+     ]
+    },
+    {
+     "titel": "Datamine: Skyborne-Druiden bekommen eigene Formen",
+     "unterzeile": "Fan-Seite: Bär, Katze, Moonkin und Vogel in mehreren Farben",
+     "text": "Datamining der PTR-Dateien (1.60.2) zeigt laut foreverdb.net Skyborne-Druidenformen. Bären-, Katzen- und Vogelform haben je vier Farbvarianten, vom Moonkin wurde nur eine gefunden. Wowhead nennt die Vogelform Travel Form. Das ist Datamining einer Fan-Seite, Blizzard hat dazu keine Patch Notes veröffentlicht, und alles kann sich noch ändern.",
+     "quellen": [
+      {
+       "name": "foreverdb.net: PTR 1.60.2 Datamine (Fan-Seite)",
+       "url": "https://foreverdb.net/article/wow-forever-ptr-1-60-2-datamine"
+      }
+     ]
+    },
+    {
+     "titel": "Rückblick: Das Class Tuning vom 7. Dezember",
+     "unterzeile": "Rogue-Buffs, Paladin-Threat, Shaman-Anpassungen",
+     "text": "Zur Einordnung der aktuellen Lage: Mit dem Tuning vom 7. Dezember bekam der Rogue unter anderem +11 % auf Eviscerate und +35 % auf Deadly Poison. Der Paladin erhielt für Righteous Fury einen Threat-Bonus von 80 % (vorher 33 %), Seal of Fury, Judgement of Fury und Holy Shield wurden um rund 18 % abgeschwächt. Beim Shadow Priest steigt Shadow Weaving auf 3 % pro Stack. Der Elemental Shaman bekommt für Lightning Mastery nur noch 2 Minuten Cooldown.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: Hotfixes (Eintrag vom 7. Dezember)",
+       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/20"
+      },
+      {
+       "name": "Warcraft Tavern: Hunter Nerfs, Rogue Buffs (Class Tuning 4./7. Dezember)",
+       "url": "https://warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Raid-Nerfs im Detail: Fast jeder Gegner in Barrow Deeps und Hyjal Summit geschwächt",
+     "unterzeile": "Die Notes vom 16. Dezember als Übersicht",
+     "text": "Mit dem Hotfix vom 16. Dezember haben alle Gegner außerhalb der Boss-Encounter in beiden Raids 15 % weniger Leben und 10 % weniger Nahkampfschaden. Dazu kommen Einzel-Anpassungen an fast allen Bossen. In Hyjal Summit sinkt etwa das Leben des Ancient of Decay um 35 %, das der Sylvestris-Encounter-Gegner um je 30 %. Onyxia verliert 33 % Leben.\n\nBeim Council of Thorns wurde unter anderem das Boss-Leben um 15 % gesenkt, Mass Insect Swarm trifft nur noch 5 statt 10 Ziele. Anara Chillwinds Lunar Mark trifft 3 statt 6 Ziele. Die Wild-King-Zahl wurde am 17. Dezember von 60 auf 40 % Health korrigiert.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Barrow Deeps: Ravus & Darlissa und die Endbosse",
+     "unterzeile": "Mehr Zeit beim Well of Sorrow, weniger Schaden beim Rest",
+     "text": "Ravus und Darlissa verlieren 40 % Leben und Nahkampfschaden, Ravish macht 35 % weniger Schaden. Beim Well of Sorrow steigt der Enrage-Timer um 60 Sekunden. Del'lynar Songwood hat 20 % weniger Leben, Runic Tempest macht 33 % weniger Schaden und pulst 1,5 Sekunden später. Sonya Darkhallow verliert 20 % Leben, Deepening Shadows macht 50 % weniger Schaden.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Barrow Deeps im Überblick",
+     "unterzeile": "10 Spieler, 9 Encounter, Brooch of the Wardens",
+     "text": "Barrow Deeps ist ein Raid für 10 Spieler mit wöchentlichem Lockout und neun Encountern, zuletzt mit dem Geheimboss Umbrinoth. Eingänge liegen in Mount Hyjal, bei den Ruins of Kel'Theril in Winterspring und per Portal in Blackmaw Hold. Es gibt keine Attunement-Questreihe, aber die letzten vier Bosse stehen hinter einer Tür, die die Brooch of the Wardens braucht. Die Fragmente droppen die ersten fünf Bosse, außerdem braucht man Ruf bei den Watchers. „Conqueror of the Deeps“ gibt 1 Legacy Point für die ersten acht Bosse.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Barrow Deeps Raid Guide",
+       "url": "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal Summit: 20 Spieler, 13 Bosse",
+     "unterzeile": "Bandalar braucht zwei Tanks und 4–5 Heiler",
+     "text": "Laut Warcraft-Tavern-Guide ist Hyjal Summit ein 20-Spieler-Raid mit 13 Bossen, die Reihenfolge ist frei wählbar. Bei Bandalar empfiehlt der Guide zwei Tanks (einen für den Boss, einen für die Adds) und 4–5 Heiler. Elder Minderel ist anfangs unverwundbar, während du den Bären Ala'ro heilst. Mehrere Guides weisen darauf hin, dass ihre Boss-Taktiken noch in Arbeit sind.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Hyjal Summit Raid Guide",
+       "url": "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
+      }
+     ]
+    },
+    {
+     "titel": "Umbrinoth: Wer war zuerst? Die Quellen widersprechen sich",
+     "unterzeile": "Ice Bear oder POLAR – und Ripbozo immer knapp dahinter",
+     "text": "Der Geheimboss Umbrinoth in Barrow Deeps wurde entdeckt, die Guild ice bear (US) gilt in mehreren Berichten als erste, die ihn legte. Warcraft Tavern berichtet dagegen, die Allianz-Guild POLAR (US-PvP) habe Barrow Deeps als erste komplett inklusive Umbrinoth gecleart und auch Sonya Darkhallow zuerst besiegt. Beide Berichte nennen ripbozo (Horde, US-PvP) als Verfolger. Wer was genau zuerst geschafft hat, ist nicht eindeutig; die Rennseite von Warcraft Logs führt die Details.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: POLAR holt World First Barrow Deeps",
+       "url": "https://www.warcrafttavern.com/forever/news/polar-claims-world-first-barrow-deeps-in-wow-forever"
+      },
+      {
+       "name": "Wowhead: Hidden Ninth Boss Discovered in Barrow Deeps",
+       "url": "https://www.wowhead.com/forever/news/hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever-384247"
+      },
+      {
+       "name": "Warcraft Logs: Race to World First (Beitrag auf X)",
+       "url": "https://x.com/WarcraftLogs/status/2133004163579855201"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Raids in Zahlen",
+    "punkte": [
+     "Barrow Deeps: 10 Spieler, 9 Encounter, wöchentlicher Lockout",
+     "Hyjal Summit: 20 Spieler, 13 Bosse",
+     "Non-Encounter-Gegner: −15 % Leben, −10 % Nahkampfschaden",
+     "Onyxia: −33 % Leben",
+     "Wild King: −40 % Leben (korrigiert)"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+     },
+     {
+      "name": "Warcraft Tavern: Barrow Deeps Raid Guide",
+      "url": "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
+     },
+     {
+      "name": "Warcraft Tavern: Hyjal Summit Raid Guide",
+      "url": "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Feast of Winter Veil: Welche Quest bei welchem Level",
+     "unterzeile": "Von „Greatfather Winter is Here!“ bis Metzen the Reindeer",
+     "text": "Das Event läuft vom 15. Dezember bis 2. Januar, Questgeber sitzen in Ironforge und Orgrimmar. Die Quests sind mit Level 60 markiert, du kannst sie aber früher machen. Ab Level 10 gibt es „Greatfather Winter is Here!“ und „Treats for Greatfather Winter“ (5 Gingerbread Cookies und 1 Ice Cold Milk für ein Smokywood Pastures Gift Pack). Mit Level 30 beginnt die Kette „Stolen Winter Veil Treats“ in den Alterac Mountains, bei der du The Abominable Greench (Level 36, Elite) tötest. Mit Level 40 folgt „Metzen the Reindeer“ in Searing Gorge oder Tanaris.\n\nVom 25. Dezember bis 2. Januar kannst du unter dem Baum in den Hauptstädten Geschenke öffnen; die Stufen verlangen Level 1, 10, 20 und 40.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Feast of Winter Veil",
+       "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+      }
+     ]
+    },
+    {
+     "titel": "„In Dreams“ in Western Plaguelands: Weniger Frust beim Abgeben",
+     "unterzeile": "Taelan und Tirion verschwinden jetzt zuverlässig",
+     "text": "Hotfix vom 16. Dezember: Taelan despawnt nach Abschluss sofort, Tirion nach etwa einer Minute. Ist Tirion in den Western Plaguelands nicht da, kannst du die Quest in den Eastern Plaguelands bei ihm abgeben, und sein Kartenmarker zeigt zuverlässig, wo das Event endet. Story und Schwierigkeit bleiben unverändert.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Burning Steppes und Badlands: Quest-Fixes",
+     "unterzeile": "Drops für alle in der Gruppe, mehr Buzzards",
+     "text": "In den Burning Steppes droppt die Black Dragonflight Molt für „A Taste of Flame“ jetzt für alle Gruppenmitglieder vom Frenzied Black Drake. Im Badlands zeigt „Badlands Reagent Run“ mehr Buzzard-Fundorte an, außerdem spawnen mehr Buzzards in der Zone. Beide Änderungen stammen aus dem Hotfix-Eintrag vom 7. Dezember.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: Hotfixes (Eintrag vom 7. Dezember)",
+       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/20"
+      }
+     ]
+    },
+    {
+     "titel": "Kleinigkeit zum Craftsman's Writ",
+     "unterzeile": "Quest-Angebot und Schneider-Muster",
+     "text": "Archmage Xylem bietet „Craftsman's Writ: Potion of Demonslaying“ nicht mehr an. Außerdem verlangt das Muster Pants of Conviction beim Einlösen eines Seal of Armorsmithing nun die abgeschlossene Quest „Friendly Advice“.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "Herbalismus wird deutlich lukrativer",
+     "unterzeile": "Doppelte Ausbeute und Chance auf Bonus-Black-Lotus",
+     "text": "Mit dem Hotfix vom 17. Dezember steigt die durchschnittliche Zahl der Kräuter pro Node um 100 %. Für Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage und Marefoil gibt es zusätzlich 1–3 % Chance auf einen extra Black Lotus. Zu erwarten ist mehr Angebot auf dem Auktionshaus; wie sich die Preise tatsächlich entwickeln, ist offen.\n\nSeltene, zonenspezifische und Quest-Ressourcen sind von der Verdopplung ausgenommen.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Mana-Tränke, Kochrezepte und BoP-Änderungen",
+     "unterzeile": "Gegner droppen mehr Manatränke, weniger Essen",
+     "text": "Gegner, die Essen, Mana- oder Heiltränke droppen, lassen jetzt doppelt so oft Manatränke fallen, dafür etwas seltener Essen. Acht Kochrezepte (u. a. Soaring Pamplona, Bat Hachee, Swiftstrike Steak, Clam Linguine) verkaufen sich für 5 Silber und sind nicht mehr Bind-on-Pickup. Formula: Enchant Bracer - Agility ist ebenfalls nicht mehr BoP.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Black Lotus: 50-Gold-Obergrenze durch den Black-Market-Händler",
+     "unterzeile": "Mister Graphed in Powderfuse Port als Preisdeckel",
+     "text": "Laut kami-labs verkauft ein Händler des Black Market in Powderfuse Port Black Lotus zu festen 50 Gold ohne Kaufgrenze. Das wirkt als Preisdeckel, weil Spieler selten mehr im Auktionshaus zahlen. Aktuelle Auktionshaus-Preise für Dezember konnten wir nicht verlässlich belegen, prüfe sie auf deinem Server.",
+     "quellen": [
+      {
+       "name": "kami-labs: WoW Forever Black Market",
+       "url": "https://kami-labs.fr/en/wow-forever/marche-noir-wow-forever-riverglades/"
+      }
+     ]
+    },
+    {
+     "titel": "Heimlicher Preissturz bei sechs Dungeon-Komponenten",
+     "unterzeile": "Vendor-Preis auf ein Fünftel gesenkt",
+     "text": "Blizzard hat laut kami-labs am 7. Dezember den Händlerpreis von sechs Crafting-Komponenten aus Level-60-Dungeons auf ein Fünftel gesenkt, ohne es in den Hotfix-Notes zu erwähnen. Der Auktionshaus-Preis einer Komponente fiel von rund 2g 67s auf 54s.",
+     "quellen": [
+      {
+       "name": "kami-labs: Six components at 50s",
+       "url": "https://kami-labs.fr/en/wow-forever/patch-cache-wow-forever-composants-prix-marchand/"
+      }
+     ]
+    },
+    {
+     "titel": "Winter-Veil-Händler: Muster und Rezepte",
+     "unterzeile": "Seasonal Fare und Food & Drink",
+     "text": "In jeder großen Stadt außer Darnassus gibt es zwei Event-Händler. „Seasonal Fare“ verkauft u. a. Snowballs, Holiday Spices, Candy Cane, die Rezepte für Gingerbread Cookie und Egg Nog sowie die Muster Winter Boots und Green Winter Clothes. Betroffen sind Alchemie, Schmiedekunst, Kochen, Verzauberkunst, Ingenieurskunst, Lederverarbeitung und Schneiderei.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Feast of Winter Veil",
+       "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Preis-Check",
+    "punkte": [
+     "Black Lotus beim Händler: 50 Gold (laut kami-labs)",
+     "Hotfix 17.12.: doppelte Kräuter pro Node",
+     "Cooking-Rezepte jetzt 5 Silber, nicht BoP"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+     },
+     {
+      "name": "kami-labs: WoW Forever Black Market",
+      "url": "https://kami-labs.fr/en/wow-forever/marche-noir-wow-forever-riverglades/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "15 Millionen Charaktere – aber wie viele spielen wirklich?",
+     "unterzeile": "Raider.IO: Nur 4,8 % der Charaktere sind Level 60",
+     "text": "Blizzard nennt laut kami-labs 15.160.147 insgesamt erstellte Charaktere (Stand Bilder vom 18. November) und hat keine Spieler- oder Abozahl veröffentlicht. Raider.IO zählt 8.413.021 Charaktere ab Level 10, davon sind 4,8 % Level 60 (rund 400.000 gerechnet), die mittlere Stufe liegt bei 22. Die Fraktionen verteilen sich 50,8 % Allianz zu 49,2 % Horde. Stand der Zahlen: 1. Dezember.",
+     "quellen": [
+      {
+       "name": "kami-labs: WoW Forever at Four Weeks",
+       "url": "https://kami-labs.fr/en/wow-forever/quatre-semaines-wow-forever-chiffres/"
+      }
+     ]
+    },
+    {
+     "titel": "POLAR: Allianz-Guild mit dem Barrow-Deeps-Sieg",
+     "unterzeile": "Fünfter bei Hyjal, erste bei Sonya Darkhallow",
+     "text": "Laut Warcraft Tavern war POLAR, eine Allianz-Guild auf US-PvP, die erste, die Barrow Deeps komplett clearte. Beim Hyjal-Rennen eine Woche zuvor hatte sie Platz 5 erreicht. Die Horde-Guild ripbozo folgte knapp. Andere Berichte nennen ice bear als Ersten bei Umbrinoth, die Quellen weichen hier also ab.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: POLAR holt World First Barrow Deeps",
+       "url": "https://www.warcrafttavern.com/forever/news/polar-claims-world-first-barrow-deeps-in-wow-forever"
+      }
+     ]
+    },
+    {
+     "titel": "Twitch: Rückgang verlangsamt sich",
+     "unterzeile": "−12,3 % Watch-Hours zur Vorwoche",
+     "text": "Der Twitch-Peak am Launchtag (4. November) lag bei 1.119.734 Zuschauern. Im 7-Tage-Schnitt zum 1. Dezember waren es 81,8k, die Stunden sanken um 12,3 % zur Vorwoche. Zuschauer sind keine Spieler. Ein Forenthread über „1 % Spieler weniger pro Tag“ liefert keine Messmethode und ist daher nur eine Behauptung.",
+     "quellen": [
+      {
+       "name": "kami-labs: WoW Forever at Four Weeks",
+       "url": "https://kami-labs.fr/en/wow-forever/quatre-semaines-wow-forever-chiffres/"
+      }
+     ]
+    },
+    {
+     "titel": "Blizzard meldet DDoS-Attacke",
+     "unterzeile": "16. Dezember: Auch WoW Forever betroffen",
+     "text": "Wowhead berichtete am 16. Dezember über eine DDoS-Attacke auf Blizzard. Zu Umfang und Dauer nennt der Teaser keine Details; Blizzard-Statements waren auf der Seite nicht einsehbar.",
+     "quellen": [
+      {
+       "name": "Wowhead: Blizzard Under DDoS Attack - December 16th",
+       "url": "https://www.wowhead.com/news/blizzard-under-ddos-attack-december-16th-384266"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Barrow Deeps: Gruppe zusammenstellen",
+     "unterzeile": "2 Tanks, 2–3 Heiler, 5–6 DDs",
+     "text": "Der Warcraft-Tavern-Guide empfiehlt für die 10 Spieler 2 Tanks, 2–3 Heiler und 5–6 Damage Dealer. Mische Klassen und Specs, damit Buffs, Debuffs und Utility abgedeckt sind. Plane die Ruf-Grind bei den Watchers früh ein, denn die Brooch of the Wardens sperrt die letzten vier Bosse.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Barrow Deeps Raid Guide",
+       "url": "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
+      }
+     ]
+    },
+    {
+     "titel": "Die ersten fünf Bosse von Barrow Deeps",
+     "unterzeile": "Vierter Boss gilt als schwerster",
+     "text": "Eine Guild-Übersicht bei kami-labs nennt den Eröffnungsboss den einfachsten, mit drei Mechaniken, und den vierten Boss den schwersten. Für den Tank sei der erste Kampf ein Rennen gegen die Zeit. Geh für den Raid über Winterspring hinein, um gut ausgerüstet anzukommen.",
+     "quellen": [
+      {
+       "name": "kami-labs: Barrow Deeps, die ersten 5 Bosse",
+       "url": "https://kami-labs.fr/en/wow-forever/profondeurs-des-saisons-wow-forever-guide-5-boss/"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal Summit: Bandalar und Minderel vorbereiten",
+     "unterzeile": "Zwei Tanks, Heilen vor dem Kampf",
+     "text": "Bei Bandalar brauchst du zwei Tanks und viele Heiler. Bei Elder Minderel startet seit dem Hotfix der Kampf, sobald du Ala'ro heilst: Bring also vor dem Pull alle Buffs und Mana mit. Beim Council of Thorns löst das Verlassen der Emerald Antechamber einen Reset aus.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Hyjal Summit Raid Guide",
+       "url": "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
+      },
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Winter Veil: Hüte, Küsse und Kostüme",
+     "unterzeile": "Edwin VanCleef und Archmage Arugal",
+     "text": "Die Green Winter Hat droppt am besten von Edwin VanCleef (Deadmines), die Red Winter Hat von Archmage Arugal (Shadowfang Keep). Seit dem Hotfix sind beide Hüte kosmetisch, also für alle Klassen tragbar. Winter Revelers in den Gasthäusern geben dir mit /kiss einmal pro Stunde Fresh Holly oder Mistletoe. Die PX-238-Winter-Wondervolt-Maschinen geben 30 Minuten Gnomenkostüm.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Feast of Winter Veil",
+       "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+      },
+      {
+       "name": "Blizzard: WoW Forever Hotfixes (offiziell)",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Tipps",
+    "punkte": [
+     "Brooch of the Wardens früh planen",
+     "Gingerbread Cookies: Small Egg + Holiday Spices",
+     "Winter Revelers: /kiss einmal pro Stunde"
+    ],
+    "quellen": [
+     {
+      "name": "Warcraft Tavern: Barrow Deeps Raid Guide",
+      "url": "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
+     },
+     {
+      "name": "Warcraft Tavern: Feast of Winter Veil",
+      "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Hardcore: Das Kleingedruckte",
+     "unterzeile": "Transfer, PvP-Flag und Paladin-Sonderregel",
+     "text": "Neben den Eckdaten (Start 4. Februar) hat das Hardcore-Regelwerk Details: Tote Charaktere können per Hardcore Character Transfer in ein anderes Regelwerk wechseln, aber nie zurück. Corpse Runs und Wiederbelebungen wie Reincarnation oder Soulstone funktionieren nicht. Battlegrounds sind deaktiviert, PvP muss mit /pvp aktiviert werden. Paladine können ihren Hearthstone nicht unter Blessing of Protection, Divine Protection oder Divine Shield nutzen.\n\nDie Legacy: Hardcore-only Legacy Points (12 zum Start) sind außerhalb von Hardcore nicht nutzbar, die Titel „the Undying“ und „the Lone Survivor“ (Self-Found) wirst du aber auf nicht-Hardcore-Charaktere mitnehmen.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Hardcore ab 4. Februar",
+       "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules"
+      }
+     ]
+    },
+    {
+     "titel": "Über 350 Items in Raids und Endgame aufgewertet",
+     "unterzeile": "Wowhead meldet Buffs für Onyxia, Barrow Deeps, Hyjal Summit",
+     "text": "Wowhead berichtet, dass Blizzard über 350 Items aus Raids und Endgame aufgewertet hat. Die Teaser-Seite nennt keine Einzelheiten zu den konkreten Items, die URL verweist auf Onyxia, Barrow Deeps und Hyjal Summit.",
+     "quellen": [
+      {
+       "name": "Wowhead: Over 350 Items Buffed",
+       "url": "https://www.wowhead.com/forever/news/over-350-items-buffed-from-onyxia-barrow-deeps-hyjal-summit-in-wow-forever-384226"
+      }
+     ]
+    },
+    {
+     "titel": "Datamine: Hardcore-Legacy und neue Items",
+     "unterzeile": "Fan-Seite, nicht bestätigt",
+     "text": "Datamining der PTR 1.60.2 deutet laut foreverdb.net auf eine Hardcore-Legacy hin, die mit Level 10 des ersten Hardcore-Charakters freigeschaltet wird: zwei Titel und 12 Achievements zu je 1 Legacy Point. Außerdem gefunden: das Purple Skeletal Horse (Level 60, 200 Gold), eine 40-Slot-Reagenztasche und Quel'Serrar. Die Seite weist selbst auf einen wahrscheinlichen Fehler bei „Death to the Overseer“ hin.",
+     "quellen": [
+      {
+       "name": "foreverdb.net: PTR 1.60.2 Datamine (Fan-Seite)",
+       "url": "https://foreverdb.net/article/wow-forever-ptr-1-60-2-datamine"
+      }
+     ]
+    },
+    {
+     "titel": "PTR 1.60.2: Server kann jederzeit offline gehen",
+     "unterzeile": "Kaivax: Hardcore ist zum ersten Test aktiv",
+     "text": "Community Manager Kaivax schrieb in den PTR-Development-Notes vom 16. Dezember, dass das Hardcore-Regelwerk auf dem PTR für erste Tests aktiviert ist. Der PTR kann jederzeit und ohne Vorwarnung offline gehen. Ein Live-Termin für 1.60.2 ist laut Berichten nicht bestätigt.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: PTR 1.60.2 Development Notes",
+       "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136/1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Feast of Winter Veil bis 2. Januar",
+     "unterzeile": "Geschenke ab 25. Dezember",
+     "text": "Das Winter-Event läuft vom 15. Dezember bis 2. Januar. Vom 25. Dezember bis 2. Januar kannst du die fünf Geschenke unter dem Baum in Ironforge und Orgrimmar öffnen. Je nach Level (1, 10, 20, 40) gibt es bessere Inhalte, z. B. das Ticking Present, in dem die Mechanical Greench stecken kann.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Feast of Winter Veil",
+       "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+      }
+     ]
+    },
+    {
+     "titel": "Hardcore startet am 4. Februar",
+     "unterzeile": "23:00 GMT, also nach Mitternacht in Deutschland",
+     "text": "Das Hardcore-Regelwerk startet am 4. Februar 2027 um 3 Uhr nachmittags PST (23:00 GMT), weltweit gleichzeitig und ohne Zusatzkosten zum Abo. In Deutschland ist das bereits 0:00 Uhr in der Nacht auf den 5. Februar.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Hardcore ab 4. Februar",
+       "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules"
+      }
+     ]
+    },
+    {
+     "titel": "PTR 1.60.2 offen – Tests jederzeit möglich",
+     "unterzeile": "Hardcore zum Ausprobieren",
+     "text": "Der PTR ist per Battle.net-Launcher erreichbar, Hardcore ist für erste Tests aktiv. Blizzard kann den Server aber jederzeit offline nehmen.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: PTR 1.60.2 Development Notes",
+       "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136/1"
+      }
+     ]
+    },
+    {
+     "titel": "Barrow Deeps: Wöchentlicher Lockout",
+     "unterzeile": "Reset-Planung für Raid-Gilden",
+     "text": "Barrow Deeps hat laut Guide einen wöchentlichen Lockout. Wer die Brooch of the Wardens für die letzten vier Bosse braucht, sollte Fragment-Läufe und Ruf-Grind in die Wochenplanung einbauen.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Barrow Deeps Raid Guide",
+       "url": "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine",
+    "punkte": [
+     "Bis 2. Januar: Feast of Winter Veil",
+     "25. Dezember – 2. Januar: Geschenke unter dem Baum",
+     "4. Februar 2027, 23:00 GMT: Hardcore startet"
+    ],
+    "quellen": [
+     {
+      "name": "Warcraft Tavern: Feast of Winter Veil",
+      "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+     },
+     {
+      "name": "Warcraft Tavern: Hardcore ab 4. Februar",
+      "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages",
+  "text": "Bevor du nach dem Kräuter-Hotfix losfarmst: Schau dir kurz die Preise auf deinem Server an, und verkauf nicht alles sofort. Wenn viele Spieler gleichzeitig mehr Kräuter anbieten, kann der Preis rutschen. Ein Teil der Ernte lässt sich außerdem für eigene Tränke aufheben."
+ }
+}
