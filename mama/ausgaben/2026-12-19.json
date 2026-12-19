@@ -1,0 +1,623 @@
+{
+ "gruss": "Guten Morgen, liebe Mama! Heute ist Samstag, der 19. Dezember. Morgen brennt die vierte Kerze am Adventskranz. Mach es dir gemütlich, hier sind deine Nachrichten.",
+ "aufmacher": {
+  "rubrik": "Sport",
+  "titel": "Die Handball-Frauen stehen im Europameister-Finale",
+  "unterzeile": "Zum ersten Mal seit 1994 spielt Deutschland wieder um den Titel. Morgen um 18 Uhr geht es gegen Frankreich.",
+  "text": "Die deutschen Handball-Frauen haben es geschafft. Im Halbfinale der Europameisterschaft in Kattowitz in Polen schlugen sie am Freitag Ungarn mit 29:25. Zur Pause hatten sie schon mit 16:13 vorn gelegen. Es ist das erste EM-Finale für Deutschland seit 32 Jahren.\n\nIm Finale wartet Frankreich. Die Französinnen setzten sich im zweiten Halbfinale gegen Titelverteidiger Norwegen durch. Es stand 33:32 nach Verlängerung.\n\nDas Finale ist morgen, am Sonntag, um 18 Uhr. Du kannst es im Fernsehen bei ZDF oder ARD sehen. Es gibt auch einen Livestream bei Joyn.",
+  "quellen": [
+   {
+    "name": "ZDFheute: DHB-Frauen nach Sieg gegen Ungarn im EM-Endspiel",
+    "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-halbfinale-deutschland-ungarn-100.html"
+   },
+   {
+    "name": "ran: DHB-Frauen stürmen ins Finale",
+    "url": "https://ran.joyn.de/sports/handball/em-frauen/handball-em2026-dhb-frauen-stuermen-ins-finale-ungarn-chancenlos-auf-deutschland-wartet-ein-schwerer-gegner-233270"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Aus Mülheim",
+   "artikel": [
+    {
+     "titel": "Heizen ist in zehn Jahren fast die Hälfte teurer geworden",
+     "unterzeile": "Eine neue Untersuchung hat die Zahlen für Mülheim berechnet",
+     "text": "Das Heizen kostet in Mülheim deutlich mehr als vor zehn Jahren. In einfachen Wohnungen sind die Heizkosten um 46,8 Prozent gestiegen. Das hat das Pestel-Institut ausgerechnet.\n\nHeute zahlt man 1,64 Euro pro Quadratmeter und Monat. Das sind 52 Cent mehr als früher. Bei einer Wohnung mit 60 Quadratmetern macht das rund 31 Euro mehr im Monat. Auch die Kaltmiete ist gestiegen, und zwar um 32,9 Prozent.\n\nDie Untersuchung machte der Bundesverband Deutscher Baustoff-Fachhandel in Auftrag. Er fordert mehr Hilfe für Hausbesitzer, die ihr Haus besser dämmen. Die Studie sagt: Besonders schwer haben es Menschen mit wenig Geld, die keine staatliche Hilfe bekommen.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Heizen in zehn Jahren fast 47 Prozent teurer",
+       "url": "https://www.radiomuelheim.de/artikel/muelheim-heizen-in-zehn-jahren-fast-47-prozent-teurer-2835185"
+      }
+     ]
+    },
+    {
+     "titel": "Mehr Polizei am Hauptbahnhof",
+     "unterzeile": "Vor Weihnachten sind viele Menschen mit der Bahn unterwegs",
+     "text": "Die Bundespolizei zeigt seit dem 17. Dezember mehr Präsenz am Mülheimer Hauptbahnhof. Der Grund: Vor Weihnachten reisen besonders viele Menschen. Die Reisenden sollen sich sicherer fühlen. Auch mögliche Straftaten sollen früh verhindert werden. Mehr Beamte sind auch an den Bahnhöfen in Dortmund, Essen, Recklinghausen und Bochum im Einsatz.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Bundespolizei verstärkt Präsenz am Hauptbahnhof",
+       "url": "https://www.radiomuelheim.de/artikel/bundespolizei-verstaerkt-praesenz-am-hauptbahnhof-muelheim-2835155"
+      }
+     ]
+    },
+    {
+     "titel": "In den Ferien fahren weniger Busse und Bahnen",
+     "unterzeile": "Vom 23. Dezember bis zum 7. Januar",
+     "text": "In den Weihnachtsferien fährt die Ruhrbahn in Mülheim und Essen etwas seltener. Das gilt nur von Montag bis Freitag. Die Linie 102 fährt morgens zwischen 6.45 und 10 Uhr alle 15 Minuten statt alle 10 Minuten. Die zusätzlichen E-Wagen für Schüler fallen weg. Nur E11 und E52 fahren weiter. Plane etwas mehr Zeit ein.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Ruhrbahn fährt in den Ferien seltener",
+       "url": "https://www.radiomuelheim.de/artikel/muelheim-ruhrbahn-faehrt-in-den-ferien-seltener-2834127"
+      }
+     ]
+    },
+    {
+     "titel": "Neue Busverbindung nach Duisburg",
+     "unterzeile": "Ab dem 7. Januar ändert sich der Fahrplan",
+     "text": "Zum 7. Januar gibt es einen neuen Fahrplan bei der Ruhrbahn. Die Buslinie 136 fährt dann weiter als bisher. Sie verbindet Mülheim, Oberhausen und Duisburg. Bisher endete sie am Hauptbahnhof Oberhausen. Künftig fährt sie über den Landschaftspark Duisburg-Nord bis zum St. Johannes-Klinikum in Duisburg. Auch einige Nachtbusse bekommen neue Wege. Wer Hilfe mit der Handy-Fahrkarte braucht, kann ab Mitte Januar ins KundenCenter der Ruhrbahn kommen.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Ruhrbahn-Fahrplanwechsel bringt neue Verbindung",
+       "url": "https://www.radiomuelheim.de/artikel/ruhrbahn-fahrplanwechsel-bringt-neue-verbindung-2835055"
+      }
+     ]
+    },
+    {
+     "titel": "Das Hallenbad der Rembergschule ist wieder offen",
+     "unterzeile": "Die Ameisen sind weg",
+     "text": "Gute Nachricht für alle, die gern schwimmen: Das Hallenbad der Rembergschule ist wieder geöffnet. Dort waren Pharaoameisen aufgetaucht. Eine Fachfirma hat sie mit Köder bekämpft. Bei der Kontrolle am 11. Dezember wurden keine Tiere mehr gefunden. In den Weihnachtsferien wird die Schule noch einmal gründlich behandelt, damit die Ameisen nicht zurückkommen.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Hallenbad der Rembergschule wieder offen",
+       "url": "https://www.radiomuelheim.de/artikel/muelheim-hallenbad-der-rembergschule-wieder-offen-2834098"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Mülheim erleben",
+   "artikel": [
+    {
+     "titel": "Heute und morgen: Die Schlossweihnacht",
+     "unterzeile": "Das letzte Mal in diesem Jahr auf Schloss Broich",
+     "text": "Heute und morgen findet die Broicher Schlossweihnacht zum dritten und letzten Mal statt. Der Markt ist im Hof von Schloss Broich und auf der Wiese im Park.\n\nEs gibt Gaukler und Narren, Märchen für Kinder und Erwachsene und Musik von fahrenden Spielleuten. Auch das Krippenspiel gehört dazu. An den Ständen gibt es Gebackenes, Geräuchertes und deftiges Essen.\n\nSamstag ist von 13 bis 22 Uhr geöffnet, Sonntag von 11 bis 20 Uhr. Erwachsene zahlen 10 Euro, Kinder 6 Euro. Die Familienkarte für zwei Erwachsene und bis zu drei Kinder kostet 29 Euro.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Broicher Schlossweihnacht geht in die letzte Runde",
+       "url": "https://www.radiomuelheim.de/artikel/muelheim-broicher-schlossweihnacht-geht-in-die-letzte-runde-2836478"
+      }
+     ]
+    },
+    {
+     "titel": "Die Camera Obscura macht Winterpause",
+     "unterzeile": "Ab heute bis zum 12. Januar geschlossen",
+     "text": "Die Camera Obscura im MüGa-Park ist von heute bis zum 12. Januar geschlossen. Am 13. Januar öffnet sie wieder. Danach ist sie von Mittwoch bis Sonntag von 10 bis 17 Uhr offen. Noch bis zum 31. Januar gibt es dort eine Ausstellung mit Arbeiten von Schülerinnen und Schülern.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Camera Obscura macht Winterpause",
+       "url": "https://www.radiomuelheim.de/artikel/muelheim-camera-obscura-macht-winterpause-2831967"
+      }
+     ]
+    },
+    {
+     "titel": "Drei Mülheimer Gruppen bekommen den Heimat-Preis",
+     "unterzeile": "Eine Auszeichnung vom Land NRW",
+     "text": "Drei Organisationen aus Mülheim haben den Heimat-Preis 2026 des Landes Nordrhein-Westfalen erhalten. Mit dem Preis wird Einsatz für das Miteinander vor Ort gewürdigt. Die Stadt hat die Auszeichnung am 17. Dezember bekannt gemacht. Wer die drei Gruppen sind, steht in der Meldung der Stadt.",
+     "quellen": [
+      {
+       "name": "Stadt Mülheim: Heimat-Preis 2026 an drei Mülheimer Organisationen",
+       "url": "https://cms.muelheim-ruhr.de/rathaus/politik/repraesentation-der-stadt/veranstaltungen-und-empfaenge/heimat-preis-2026-an-drei"
+      }
+     ]
+    },
+    {
+     "titel": "Das Tierheim braucht Geld und Futter",
+     "unterzeile": "109 Tiere suchen ein Zuhause",
+     "text": "Im Mülheimer Tierheim leben im Moment 109 Tiere. Alle suchen ein neues Zuhause. Das Tierheim freut sich über Geld und über Futter. Gutscheine von Futtergeschäften helfen besonders, zum Beispiel für Tiere mit Allergien. Sachspenden kann das Tierheim nicht annehmen, weil der Platz fehlt. Wer etwas abgeben möchte, ruft vorher an: 0208 / 372 211. Das Tierheim ist in der Horbeckstraße 35. Eine Tierbescherung gibt es in diesem Jahr nicht.",
+     "quellen": [
+      {
+       "name": "Radio Mülheim: Tierheim freut sich über Spenden",
+       "url": "https://www.radiomuelheim.de/artikel/muelheim-tierheim-freut-sich-ueber-spenden-2831959"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Termine",
+    "punkte": [
+     "Sa 19.12., 13–22 Uhr, und So 20.12., 11–20 Uhr: Broicher Schlossweihnacht",
+     "Noch bis 23.12.: Weihnachtstreff an der Schloßstraße",
+     "19.12. bis 12.1.: Camera Obscura geschlossen",
+     "15.1.2027: Bundesjugendorchester in der Stadthalle"
+    ],
+    "quellen": [
+     {
+      "name": "Radio Mülheim: Schlossweihnacht",
+      "url": "https://www.radiomuelheim.de/artikel/muelheim-broicher-schlossweihnacht-geht-in-die-letzte-runde-2836478"
+     },
+     {
+      "name": "Messeninfo: Weihnachtstreff Mülheim",
+      "url": "https://www.messeninfo.de/Weihnachtstreff-M8690/Muelheim-an-der-Ruhr.html"
+     },
+     {
+      "name": "Stadt Mülheim: Bundesjugendorchester",
+      "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/das-bundesjugendorchester-zu-gast-in-der-stadthalle"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Deutschland",
+   "artikel": [
+    {
+     "titel": "Internet-Firmen sollen Daten drei Monate speichern",
+     "unterzeile": "Der Bundestag hat ein neues Gesetz beschlossen",
+     "text": "Der Bundestag hat ein neues Gesetz beschlossen. Firmen, die den Internetzugang anbieten, müssen künftig drei Monate lang speichern, welche Internet-Adresse zu welchem Anschluss gehörte. Eine Internet-Adresse ist wie eine Hausnummer für deinen Computer oder dein Handy.\n\nDie Polizei soll damit Straftaten im Netz leichter aufklären, zum Beispiel Betrug. Nur die Firmen speichern die Daten, nicht die Behörden. Die Polizei darf nur nachfragen, wenn es den Verdacht auf eine bestimmte Straftat gibt.\n\nDafür stimmten Union und SPD. Grüne, Linke und AfD waren dagegen. Der Datenschutzbeauftragte des Bundes hält die Regel für übertrieben. Wann das Gesetz gilt, steht noch nicht fest.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Bundestag beschließt Speicherpflicht für IP-Adressen",
+       "url": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "2027: Mehr Mindestlohn und mehr Kindergeld",
+     "unterzeile": "Was sich zum Jahreswechsel ändern soll",
+     "text": "Zum 1. Januar 2027 soll sich einiges ändern. Der Mindestlohn steigt auf 14,60 Euro pro Stunde. Die Grenze für Minijobs steigt auf 633 Euro im Monat. Das Kindergeld wird um 8 Euro höher: 267 Euro pro Kind und Monat.\n\nDas Deutschlandticket wird teurer. Es kostet dann 66,80 Euro im Monat statt 63 Euro. Die Verbraucherzentralen sagen: Einiges davon ist noch nicht endgültig beschlossen.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale: Neue Gesetze 2027",
+       "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+      }
+     ]
+    },
+    {
+     "titel": "Strom: Eine Steuer sinkt, andere Kosten steigen",
+     "unterzeile": "Das soll 2027 für die Stromrechnung gelten",
+     "text": "Die Stromsteuer soll 2027 deutlich sinken, von 2,05 auf 0,1 Cent pro Kilowattstunde. Ein Zwei-Personen-Haushalt mit 2.000 Kilowattstunden spart so etwa 46 Euro im Jahr. Dafür steigen die Umlagen um 23 Prozent. Bei 3.000 Kilowattstunden Verbrauch kostet das rund 24 Euro mehr im Jahr. Unter dem Strich bleibt für viele also nur wenig übrig. Viele Pläne stehen noch unter Vorbehalt.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale: Neue Gesetze 2027",
+       "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+      }
+     ]
+    },
+    {
+     "titel": "Beim Arzt und im Krankenhaus wird mehr zugezahlt",
+     "unterzeile": "Das ist für 2027 geplant",
+     "text": "Wer Medikamente braucht, soll 2027 mehr dazuzahlen: 7,50 bis 15 Euro statt bisher 5 bis 10 Euro. Für jeden Tag im Krankenhaus oder in der Kur sollen es 15 Euro statt 10 Euro sein. Beim Zahnersatz soll der Zuschuss der Kasse sinken, von 70 auf 60 Prozent. Mit einem Bonusheft über zehn Jahre sind es 65 statt 75 Prozent. Das sind Pläne. Die Verbraucherzentrale weist darauf hin, dass sie teils noch nicht beschlossen sind.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale: Neue Gesetze 2027",
+       "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+      }
+     ]
+    },
+    {
+     "titel": "Alter Führerschein? Bis 19. Januar umtauschen",
+     "unterzeile": "Gilt für Scheine aus den Jahren 2002 bis 2004",
+     "text": "Führerscheine, die in den Jahren 2002 bis 2004 ausgestellt wurden, müssen bis zum 19. Januar 2027 umgetauscht werden. Das steht in einer Übersicht der Verbraucherzentrale NRW zu den Änderungen 2027. Wenn du oder jemand in deiner Familie so einen Schein hat, lohnt sich ein Blick auf das Ausstellungsdatum. Die Stadt Mülheim hilft beim Umtausch.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale NRW: Änderungen 2027",
+       "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kurz gemeldet",
+    "punkte": [
+     "SPD: Manuela Schwesig und Hubertus Heil sollen die Partei führen. Gewählt wird am 16. und 17. Januar in Bremen.",
+     "Bundestag: Gestern war die letzte reguläre Sitzung des Jahres."
+    ],
+    "quellen": [
+     {
+      "name": "Handelsblatt: Schwesig tritt mit Heil für SPD-Spitze an",
+      "url": "https://www.handelsblatt.com/politik/deutschland/personalaufstellung-der-spd-schwesig-tritt-mit-heil-fuer-spd-spitze-an/100278168.html"
+     },
+     {
+      "name": "news.de: Themen des 18. Dezember",
+      "url": "https://www.news.de/panorama/860281426/18-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-18-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Aus aller Welt",
+   "artikel": [
+    {
+     "titel": "Ein Flusspferd-Baby im Prager Zoo",
+     "unterzeile": "Das erste seit zehn Jahren",
+     "text": "Im Zoo in Prag gibt es Nachwuchs bei den Flusspferden. Das Junge kam am 8. November zur Welt. Seit dem 1. Dezember ist es in der Anlage zu sehen. Es ist das erste Flusspferd-Baby des Zoos seit zehn Jahren. Ob es ein Junge oder ein Mädchen ist, wurde noch nicht offiziell gesagt.",
+     "quellen": [
+      {
+       "name": "Around Prague: Baby hippo at Prague Zoo",
+       "url": "https://aroundprague.cz/en/news/prague/prague-zoo-first-baby-hippo-in-10-years-on-show"
+      }
+     ]
+    },
+    {
+     "titel": "So viele Tannenhäher wie seit 30 Jahren nicht",
+     "unterzeile": "Die Vögel sind in Ostdeutschland unterwegs",
+     "text": "In Brandenburg, Mecklenburg-Vorpommern und anderen Gegenden sind in diesem Winter ungewöhnlich viele Tannenhäher zu sehen. Es sind die meisten seit etwa 30 Jahren, sagen Fachleute. Tannenhäher sind braune Vögel mit weißen Tupfen. Sie sammeln gern Nüsse und Samen. Wenn du einen siehst, hast du etwas Besonderes entdeckt.",
+     "quellen": [
+      {
+       "name": "Tierisch Vielfältig: Tierische News aus dem Ticker (Dez 26)",
+       "url": "https://steady.page/de/kerstinbeckert/posts/1ee8ea5b-1252-44f1-9989-212f228bc08b"
+      }
+     ]
+    },
+    {
+     "titel": "Ameisen im Koffer: Ärger am Flughafen in Brasilien",
+     "unterzeile": "Ein Deutscher wurde festgenommen",
+     "text": "Am Flughafen von São Paulo wurde ein Deutscher festgenommen. Er soll hunderte Ameisennester aus Brasilien nach Deutschland gebracht haben. Die Umweltbehörde Ibama hat die Tiere beschlagnahmt. Sie kamen in das Zoologische Museum der Universität von São Paulo. Wie es weitergeht, ist noch offen.",
+     "quellen": [
+      {
+       "name": "Gerati: Deutscher bei Ausfuhr von Ameisennestern in Brasilien festgenommen",
+       "url": "https://gerati.de/2026/12/17/ausfuhr-von-ameisennestern/"
+      }
+     ]
+    },
+    {
+     "titel": "Eine Eule, 47 Millionen Jahre alt",
+     "unterzeile": "Im Magen steckte sogar eine Kakerlake",
+     "text": "Forscher haben eine versteinerte Eule gefunden. Sie ist etwa 47 Millionen Jahre alt und sehr gut erhalten. Im Magen der Eule steckte eine versteinerte Kakerlake. So weiß man ziemlich genau, was sie zuletzt gefressen hat. Die Meldung stammt aus einem Tier-Blog. Eine zweite Quelle haben wir nicht gefunden.",
+     "quellen": [
+      {
+       "name": "Tierisch Vielfältig: Tierische News aus dem Ticker (Dez 26)",
+       "url": "https://steady.page/de/kerstinbeckert/posts/1ee8ea5b-1252-44f1-9989-212f228bc08b"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Sport: Fußball-Bundesliga",
+   "artikel": [
+    {
+     "titel": "Bayern gewinnt gegen Bremen mit 2:0",
+     "unterzeile": "Zum Auftakt des 14. Spieltags",
+     "text": "Der FC Bayern hat am Freitagabend Werder Bremen mit 2:0 besiegt. Vorher hatte Bayern zwei Spiele verloren. Diaz schoss das erste Tor. Upamecano erhöhte mit einem Kopfball nach einer Ecke auf 2:0. Bremen hatte danach noch eine gute Chance, traf aber nicht.\n\nUpamecano sagte: „Wir haben es heute gut gemacht, die ganze Mannschaft, haben zusammen verteidigt.“ Bayern musste ohne mehrere Stammspieler antreten. Pavlovic fiel kurzfristig aus.",
+     "quellen": [
+      {
+       "name": "Flashscore: Bundesliga 14. Spieltag",
+       "url": "https://www.flashscore.de/news/bundesliga-2026-27-14-spieltag-live-bei-flashscore/fu7Lb7UG/"
+      },
+      {
+       "name": "news.de: Themen des 18. Dezember",
+       "url": "https://www.news.de/panorama/860281426/18-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-18-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+      }
+     ]
+    },
+    {
+     "titel": "Heute Abend: Leipzig gegen Dortmund",
+     "unterzeile": "Der Tabellenführer ist zu Gast",
+     "text": "Heute um 18.30 Uhr spielt RB Leipzig gegen Borussia Dortmund. Dortmund führt die Tabelle an. Vor diesem Spieltag hatte der BVB 30 Punkte. Leipzig liegt auf Platz fünf mit 22 Punkten. Am Nachmittag spielen unter anderem Leverkusen gegen Frankfurt und Mainz gegen Köln.",
+     "quellen": [
+      {
+       "name": "Flashscore: Bundesliga 14. Spieltag",
+       "url": "https://www.flashscore.de/news/bundesliga-2026-27-14-spieltag-live-bei-flashscore/fu7Lb7UG/"
+      }
+     ]
+    },
+    {
+     "titel": "Bayern: Keine neuen Spieler im Winter geplant",
+     "unterzeile": "Das sagt der Vorstand",
+     "text": "Bayern hat im Moment viele Verletzte und Ausfälle. Trotzdem sind neue Spieler im Winter nach Aussage von Vorstand Dreesen „Stand jetzt“ kein Thema. Trainer Kompany muss also mit den vorhandenen Spielern auskommen. Vor dem Spiel gegen Bremen lag Bayern auf Platz vier, vier Punkte hinter Dortmund.",
+     "quellen": [
+      {
+       "name": "Flashscore: Bundesliga 14. Spieltag",
+       "url": "https://www.flashscore.de/news/bundesliga-2026-27-14-spieltag-live-bei-flashscore/fu7Lb7UG/"
+      }
+     ]
+    },
+    {
+     "titel": "Sonntag: Das Duell der Letzten",
+     "unterzeile": "Schalke gegen Gladbach",
+     "text": "Am Sonntag spielen Schalke und Gladbach gegeneinander. Das Spiel gilt als Kellerduell. Gladbach ist Letzter mit nur 6 Punkten. Schalke hat 10 Punkte und steht auf dem Relegationsplatz. Ein Sieg wäre für beide sehr wichtig. Außerdem spielen am Sonntag Freiburg gegen Stuttgart und Union gegen Hoffenheim.",
+     "quellen": [
+      {
+       "name": "Flashscore: Bundesliga 14. Spieltag",
+       "url": "https://www.flashscore.de/news/bundesliga-2026-27-14-spieltag-live-bei-flashscore/fu7Lb7UG/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Ergebnis und Tabelle",
+    "punkte": [
+     "Freitag: Bayern – Bremen 2:0",
+     "Tabelle vor dem Spieltag: Dortmund 30 Punkte, Leverkusen 28, Freiburg 27, Bayern 26",
+     "Heute: Leipzig – Dortmund (18.30 Uhr), Leverkusen – Frankfurt, Mainz – Köln, Elversberg – HSV, Augsburg – Paderborn"
+    ],
+    "quellen": [
+     {
+      "name": "Flashscore: Bundesliga 14. Spieltag",
+      "url": "https://www.flashscore.de/news/bundesliga-2026-27-14-spieltag-live-bei-flashscore/fu7Lb7UG/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Sport: weitere Sportarten",
+   "artikel": [
+    {
+     "titel": "Biathlon: Gute Rennen für die deutschen Frauen",
+     "unterzeile": "Rückblick auf Le Grand-Bornand",
+     "text": "Beim Biathlon-Weltcup in Frankreich vom 10. bis 13. Dezember gab es für die Deutschen keinen Sieg. Es gab aber ein paar gute Plätze. Im Frauen-Sprint wurde Julia Kink Fünfte, ihr bestes Ergebnis im Weltcup. Bei den Männern wurde Philipp Nawrath im Sprint Zehnter.\n\nIm Massenstart der Frauen gewann die Französin Lou Jeanmonnot vor heimischen Fans. Sie schoss alle Scheiben und lag am Ende zehn Sekunden vor der Norwegerin Maren Kirkeeide. Beste Deutsche war Janina Hettich-Walz auf Platz 13.",
+     "quellen": [
+      {
+       "name": "xc-ski.de: Julia Kink glänzt mit Platz fünf",
+       "url": "https://www.xc-ski.de/events/biathlon-weltcup/biathlon-weltcup-news/julia-kink-glaenzt-mit-platz-fuenf-elvira-oeberg-gewinnt-den-sprint-beim-biathlon-weltcup-in-le-grand-bornand/"
+      },
+      {
+       "name": "Sportschau: Jeanmonnot feiert Heimsieg",
+       "url": "https://www.sportschau.de/wintersport/biathlon/jeanmonnot-feiert-im-massenstart-heimsieg-vor-22000-fans,biathlon-massenstart-frauen-112.html"
+      },
+      {
+       "name": "Eurosport: Samuelsson gewinnt Sprint",
+       "url": "https://www.eurosport.de/biathlon/le-grand-bornand/2026/samuelsson-gewinnt-sprint-philipp-nawrath-wird-zehnter-und-verpasst-fuehrung-in-sprintwertung_sto23363715/story.shtml"
+      }
+     ]
+    },
+    {
+     "titel": "Das Handball-Finale ist morgen",
+     "unterzeile": "Mehr dazu auf der Titelseite",
+     "text": "Die deutschen Handball-Frauen spielen morgen um 18 Uhr im Finale der Europameisterschaft in Kattowitz. Der Gegner ist Frankreich. Du siehst das Spiel in ARD, ZDF und bei Joyn. Das Spiel um Platz drei ist am Sonntag schon um 15.15 Uhr.",
+     "quellen": [
+      {
+       "name": "ZDFheute: DHB-Frauen im EM-Endspiel",
+       "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-halbfinale-deutschland-ungarn-100.html"
+      },
+      {
+       "name": "ran: DHB-Frauen stürmen ins Finale",
+       "url": "https://ran.joyn.de/sports/handball/em-frauen/handball-em2026-dhb-frauen-stuermen-ins-finale-ungarn-chancenlos-auf-deutschland-wartet-ein-schwerer-gegner-233270"
+      }
+     ]
+    },
+    {
+     "titel": "Fußball in der Region: Essen schlägt Duisburg",
+     "unterzeile": "Das Derby in der 3. Liga",
+     "text": "Rot-Weiss Essen hat am 12. Dezember das Derby gegen den MSV Duisburg mit 2:1 gewonnen. Das haben mehrere Berichte gemeldet. Die Tore schossen Kother und Obuz, dazu kam ein Tor für Duisburg. Morgen um 19.30 Uhr spielt Essen bei Fortuna Düsseldorf. Die genaue Tabelle war in den Berichten uneinheitlich, deshalb nennen wir sie hier nicht.",
+     "quellen": [
+      {
+       "name": "Weltfussball: RWE – MSV Liveticker",
+       "url": "https://www.weltfussball.de/spielbericht/co4/deutschland-3-liga/ma12242743/rot-weiss-essen_msv-duisburg/liveticker/"
+      },
+      {
+       "name": "news.de: Rot-Weiss Essen gegen MSV Duisburg",
+       "url": "https://www.news.de/sport/860265832/rot-weiss-essen-gegen-msv-duisburg-am-12-12-2026-spielplan-fuer-naechste-spiele/1/"
+      }
+     ]
+    },
+    {
+     "titel": "Eishockey: Ingolstadt schlägt Köln",
+     "unterzeile": "6:1 am Donnerstag",
+     "text": "In der Eishockey-Liga DEL hat der ERC Ingolstadt am Donnerstag die Kölner Haie mit 6:1 besiegt. Am Freitag spielten unter anderem Iserlohn gegen München und Eisbären Berlin gegen Nürnberg. Die Ergebnisse waren in den Quellen nicht eindeutig.",
+     "quellen": [
+      {
+       "name": "Sportschau: DEL Ergebnisse",
+       "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/spiele-und-ergebnisse"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Handball-Bundesliga am Wochenende",
+    "punkte": [
+     "Sa 19 Uhr: Göppingen – Balingen, Kiel – Melsungen",
+     "Sa 20 Uhr: Rhein-Neckar Löwen – Füchse Berlin, Hamburg – Gummersbach",
+     "So 15 Uhr: Bietigheim – Flensburg",
+     "So 16.30 Uhr: Stuttgart – Erlangen, Hannover – Magdeburg",
+     "So 18 Uhr: Lemgo – Eisenach, Wetzlar – Bergischer HC",
+     "Anwurfzeiten können sich ändern."
+    ],
+    "quellen": [
+     {
+      "name": "Sportschau: HBL Spiele und Ergebnisse",
+      "url": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/spiele-und-ergebnisse"
+     },
+     {
+      "name": "Hessenschau: HBL Spielplan",
+      "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/handball-1bl100.html"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+   "artikel": [
+    {
+     "titel": "Oli.P gewinnt die „Let’s Dance“-Weihnachtsshow",
+     "unterzeile": "Ein Sieg für ihn und Renata Lusin",
+     "text": "Gestern Abend lief bei RTL die große „Let’s Dance“-Weihnachtsshow. Oli.P und seine Tanzpartnerin Renata Lusin haben gewonnen. Sie dürfen sich jetzt „Christmas Dancing Star 2026“ nennen.\n\nEntschieden haben die Jury und die Zuschauer per Telefon. In der Jury saßen Joachim Llambi, Motsi Mabuse und Jorge González. Im letzten Jahr hatte Diego Pooth mit Ekaterina Leonova gewonnen.",
+     "quellen": [
+      {
+       "name": "Yahoo Nachrichten: Oli.P gewinnt die große „Let’s Dance“-Weihnachtsshow",
+       "url": "https://de.nachrichten.yahoo.com/oli-p-gewinnt-gro%C3%9Fe-lets-233304096.html"
+      },
+      {
+       "name": "OK-Magazin: Oli P. gewinnt die Weihnachtsshow",
+       "url": "https://www.ok-magazin.de/tv-streaming/er-kam-tanzte-und-siegte-oli-p-gewinnt-die-let-s-dance-weihnachtsshow-116307.html"
+      }
+     ]
+    },
+    {
+     "titel": "Die Helene-Fischer-Show kommt am 1. Weihnachtstag",
+     "unterzeile": "Diese Gäste sind dabei",
+     "text": "Die Helene-Fischer-Show läuft am 25. Dezember. Sie wurde in der Messehalle in Düsseldorf aufgezeichnet. Als Gäste sind unter anderem Roland Kaiser, Giovanni Zarrella, Kerstin Ott und Melissa Naschenweng angekündigt. Auch Wincent Weiss, Nina Chuba, Carolin Kebekus, der Zauberer Hans Klok und die Prinzen sind dabei. Die Sendezeit steht in der Quelle nicht.",
+     "quellen": [
+      {
+       "name": "Deine Schlagerwelt: Helene Fischer-Show 2026",
+       "url": "https://www.deineschlagerwelt.de/radio/news/posts/helene-fischer-show-2026-gaeste-weihnachten.php"
+      }
+     ]
+    },
+    {
+     "titel": "Schlagerhitparade: KAVILA vorn",
+     "unterzeile": "Die Dezember-Auswertung der ARD",
+     "text": "In der ARD-Schlagerhitparade hat im Dezember die junge Sängerin KAVILA knapp gewonnen. Dahinter folgen Howard Carpendale und Beatrice Egli.",
+     "quellen": [
+      {
+       "name": "Schlagerprofis: ARD Schlagerhitparade Dezember 2026",
+       "url": "https://schlagerprofis.de/ard-schlagerhitparade-auswertung-dezember-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "50 Jahre auf der Bühne: Überraschung für Heiko Harig",
+     "unterzeile": "Ein Weihnachtsgeschenk zum Jubiläum",
+     "text": "Der Sänger Heiko Harig feiert 50 Jahre Bühnenjubiläum. Zu Weihnachten gab es für ihn eine Überraschung. Was genau es war, steht in der Meldung bei Schlagerprofis.",
+     "quellen": [
+      {
+       "name": "Schlagerprofis: Schlager-News",
+       "url": "https://schlagerprofis.de/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+   "artikel": [
+    {
+     "titel": "Mark Zuckerberg und Priscilla Chan haben einen Sohn",
+     "unterzeile": "Nach drei Töchtern kam ein Junge",
+     "text": "Der Gründer von Facebook, Mark Zuckerberg, und seine Frau Priscilla Chan haben ihr viertes Kind bekommen. Nach drei Töchtern ist es der erste Sohn. Er heißt Leo.\n\nZuckerberg hat Fotos von dem Baby im Netz gezeigt. Die Überschrift dort lautet „Willkommen Baby Leo“.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Stars und Promi-News Dezember 2026",
+       "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "James Blunt singt auf dem Weihnachtsmarkt",
+     "unterzeile": "In Berlin am Gendarmenmarkt",
+     "text": "Der britische Sänger James Blunt ist am 12. Dezember auf dem Weihnachtsmarkt am Gendarmenmarkt in Berlin aufgetreten. Er ist vor allem durch sein Lied „You’re Beautiful“ bekannt.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Stars und Promi-News Dezember 2026",
+       "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Weihnachtskarte vom König",
+     "unterzeile": "Charles und Camilla grüßen",
+     "text": "König Charles und Königin Camilla haben ihre Weihnachtskarte verschickt. Charles würdigt darin den Einsatz gegen Einsamkeit. Die Königsfamilie trifft sich wohl bald in Sandringham, so erwartet es das Magazin Brisant. Das ist aber nicht bestätigt.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Stars und Promi-News Dezember 2026",
+       "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+      },
+      {
+       "name": "Brisant: So feiert die Royal Family Weihnachten 2026",
+       "url": "https://www.brisant.de/royals/britisches-koenigshaus/2026-koenig-charles-kate-william-harry-weihnachten-familie,royal-family-weihnachten-programm-124.html"
+      }
+     ]
+    },
+    {
+     "titel": "Ehren für Stars aus Hollywood",
+     "unterzeile": "Stallone, Downey und Collins",
+     "text": "Sylvester Stallone soll bei den Golden Globes einen Ehrenpreis bekommen. Robert Downey Jr. hat seinen Stern auf dem Hollywood Walk of Fame eingeweiht. Lily Collins hat eine Wachsfigur im Musée Grévin in Paris bekommen. Das steht in einer Bildergalerie von ZDFheute, die Daten dazu nennt sie nicht.",
+     "quellen": [
+      {
+       "name": "ZDFheute: Stars und Promi-News Dezember 2026",
+       "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Heute Abend: Krimi oder Weihnachtssingen",
+     "unterzeile": "Zwei Tipps für den Samstag",
+     "text": "Im ZDF läuft um 20.15 Uhr der Krimi „München Mord“. Im hr-Fernsehen gibt es um 20.15 Uhr das „hr3 Weihnachtssingen“ mit Tobi Kämmerer. Es findet erstmals im Deutsche Bank Park in Frankfurt statt. Wer es lieber lustig mag, schaut bei Vox „Schöne Bescherung“.",
+     "quellen": [
+      {
+       "name": "Berliner Kurier: TV-Tipps fürs Wochenende",
+       "url": "https://berliner-kurier.de/article/die-besten-tv-tipps-fuers-wochenende-18-bis-20-dezember-2026-10707577"
+      },
+      {
+       "name": "Kino-Zeit: TV-Tipps für Samstag, 19.12.2026",
+       "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-samstag-den-19-12-2026"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "TV-Tipps für heute Abend",
+    "punkte": [
+     "20.15 Uhr, ZDF: „München Mord“ (Krimi)",
+     "20.15 Uhr, hr-Fernsehen: hr3 Weihnachtssingen",
+     "20.15 Uhr, Vox: „Schöne Bescherung“",
+     "23.05 Uhr, Arte: „Tristan Forever“",
+     "Die Zeiten können abweichen. Schau bitte noch einmal ins Programm."
+    ],
+    "quellen": [
+     {
+      "name": "Kino-Zeit: TV-Tipps für Samstag, 19.12.2026",
+      "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-samstag-den-19-12-2026"
+     },
+     {
+      "name": "Berliner Kurier: TV-Tipps fürs Wochenende",
+      "url": "https://berliner-kurier.de/article/die-besten-tv-tipps-fuers-wochenende-18-bis-20-dezember-2026-10707577"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Zum Schluss: Gesundheit und Haushalt",
+   "artikel": [
+    {
+     "titel": "Ein Grad weniger spart rund sechs Prozent",
+     "unterzeile": "Richtig heizen im Winter",
+     "text": "Du musst nicht frieren, um zu sparen. Schon ein Grad weniger Raumtemperatur senkt den Heizverbrauch um etwa sechs Prozent. Das sagt der Verbraucherzentrale Bundesverband.\n\nGut sind etwa 20 Grad im Wohnzimmer und 18 Grad im Schlafzimmer. In Zimmern, die du kaum benutzt, reichen 16 Grad. Schalte die Heizung aber nie ganz aus. Kalte Wände fördern Schimmel. Stelle auch keine Möbel vor die Heizkörper und hänge keine langen Vorhänge davor. Sonst kommt die Wärme nicht in den Raum.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale Niedersachsen: Jetzt die Heizung fit für den Winter machen",
+       "url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/jetzt-die-heizung-fit-fuer-den-winter-machen-125609"
+      },
+      {
+       "name": "Echo24: Richtig heizen",
+       "url": "https://www.echo24.de/verbraucher/richtig-heizen-kleine-aenderungen-koennen-heizkosten-deutlich-senken-94636042.html"
+      }
+     ]
+    },
+    {
+     "titel": "Geräte ganz ausschalten spart Strom",
+     "unterzeile": "Bis zu 60 Euro im Jahr",
+     "text": "Viele Geräte verbrauchen auch dann Strom, wenn sie nur auf Standby stehen. Schalte sie deshalb ganz aus. Eine Steckdosenleiste mit Schalter hilft dabei. Das kann bis zu 60 Euro im Jahr sparen, sagt die Verbraucherzentrale. Der Kühlschrank soll nicht neben dem Herd oder der Heizung stehen. Taue den Gefrierschrank regelmäßig ab.",
+     "quellen": [
+      {
+       "name": "Verbraucherzentrale Energieberatung: Energie sparen im Haushalt",
+       "url": "https://verbraucherzentrale-energieberatung.de/energie-sparen/allgemeines/haushalt/"
+      }
+     ]
+    },
+    {
+     "titel": "Erkältung: Das hilft, das ist nicht bewiesen",
+     "unterzeile": "Ruhe, viel trinken, Hände waschen",
+     "text": "Wenn du dich erkältet hast, helfen vor allem Ruhe und viel Trinken. Kräutertee und Dampf zum Einatmen werden oft empfohlen. Zur Vorbeugung gilt: Wasche dir oft die Hände mit Seife, mindestens 20 Sekunden lang. Lüfte regelmäßig.\n\nBei Vitamin C sind die Quellen sich nicht einig. Auch bei der Hühnersuppe ist eine Heilwirkung nicht bewiesen. Sie tut aber oft gut. Bei starken Beschwerden geh zum Arzt. Das ist ein allgemeiner Hinweis und ersetzt keinen ärztlichen Rat.",
+     "quellen": [
+      {
+       "name": "Die Bayerische: Tipps gegen Erkältung",
+       "url": "https://www.diebayerische.de/ratgeber/ansteckung-grippe-erkaeltung-vorbeugen/"
+      },
+      {
+       "name": "Park-Apotheke Münster: Erkältung & Grippe vorbeugen",
+       "url": "https://www.park-apotheke-muenster.de/blog/gesund-durch-den-winter-erkaeltung-grippe-vorbeugen/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Der Teller für Frau Brandt",
+  "text": "Am Samstag vor dem vierten Advent steht Marta in der Küche. Auf dem Tisch liegen frisch gebackene Plätzchen. Es duftet nach Vanille und nach Zimt. Draußen weht ein milder Wind. Marta sucht einen schönen Teller und legt die Sterne, die Halbmonde und die Kringel darauf. Dann deckt sie alles mit einer Serviette zu. Der Teller ist für Frau Brandt von nebenan. Sie wohnt allein und freut sich über jeden Besuch. Marta zieht ihren dicken Mantel an und geht die Treppe hinauf. Frau Brandt öffnet sofort die Tür. „Das ist aber lieb“, sagt sie und lächelt. „Komm doch kurz herein.“ Bald sitzen die beiden bei einer Tasse Tee zusammen. Sie reden über früher und über den Kranz, auf dem morgen die vierte Kerze brennt. Als Marta nach Hause geht, ist ihr Herz ganz warm. Sie merkt: Ein kleiner Teller kann einen ganzen Tag hell machen."
+ }
+}
