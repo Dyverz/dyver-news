@@ -1,0 +1,749 @@
+{
+ "gruss": "Guten Morgen, Abenteurer! Samstag, 19. Dezember: Das Team schreibt einen Brief an die Community, der Hotfix vom 18. Dezember räumt Loot-Bugs ab, und im Forum brodelt es – von Battlegrounds bis zur Kräuter-Ökonomie.",
+ "aufmacher": {
+  "rubrik": "Blizzard",
+  "titel": "„Das Tempo der letzten Wochen wird nicht die Norm“",
+  "unterzeile": "Community Manager Kaivax schreibt der WoW-Forever-Gemeinde einen Brief – und kündigt mehr für das neue Jahr an",
+  "text": "Am 18. Dezember hat das WoW-Forever-Team einen „Letter From the WoW Forever Team“ veröffentlicht. Kernaussage laut Wowhead und dem Blue-Tracker-Archiv von Classic WoW Forever: Die großen, häufigen Änderungen des vergangenen Monats waren auf die Anfangszeit zugeschnitten, in der die meisten noch leveln und ihr Gear aufbauen. Die Entwickler wollen dieses Tempo nicht beibehalten – „the magnitude and frequency of changes over the past month will not be the norm going forward“.\n\nDazu stellt das Team mehr Informationen zu künftigen Inhalten, Systemen und weiteren Plänen im neuen Jahr in Aussicht. Der Brief endet mit Dank und Feiertagswünschen. Konkrete neue Termine oder Zahlen nennt er nach den vorliegenden Zusammenfassungen nicht. Für Raider heißt das: Nach Hotfix-Wellen im Tagestakt (Raid-Nerfs, Class Tuning, Herbalism) darf man mit ruhigeren Notes rechnen – ein klarer Kurswechsel nach einem turbulenten Start.",
+  "quellen": [
+   {
+    "name": "Wowhead: Message from the WoW: Forever Team",
+    "url": "https://www.wowhead.com/forever/news/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from-384306"
+   },
+   {
+    "name": "Classic WoW Forever: Blue Tracker",
+    "url": "https://classicwowforever.com/blue-tracker/"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Hotfix vom 18. Dezember: Loot-Bugs, Iron Will und Camping",
+     "unterzeile": "Kleine Runde mit praktischen Fixes – eine Build-Nummer nennen die Notes nicht",
+     "text": "Die Hotfix-Notes vom 18. Dezember sind deutlich kleiner als die Kräuter-Runde des Vortags. Warrior: Iron Will reduziert Fear- und Stun-Dauer jetzt korrekt. Barrow Deeps: Wer an Sonya Darkhallow im Seat of the Raven hängen blieb, sollte nicht mehr im Kampf stecken bleiben, und die Cache of the Wardens ist beim Spawn nicht mehr gesperrt und für alle Teilnehmer lootbar. Dazu kommen Quest- und Drop-Fixes in Blackmaw Hold und Maraudon.\n\nEine Build-Nummer nennen die vorliegenden Notes nicht. Hinweis: Mehrere Aggregator-Seiten (mein-mmo, ComicBook) führen unter „18. Dezember“ auch die Änderungen auf, die schon in unserer Ausgabe vom 18. Dezember standen (Herbalism, Kochrezepte, Arcane Mage); die Zuordnung der Daten schwankt zwischen den Quellen.",
+     "quellen": [
+      {
+       "name": "Blue Tracker: Hotfixes 18. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+      },
+      {
+       "name": "ComicBook: Update 18. Dezember",
+       "url": "https://comicbook.com/gaming/news/wow-forever-update-patch-notes-december-18/"
+      },
+      {
+       "name": "mein-mmo: Hotfixes vom 18. Dezember",
+       "url": "https://mein-mmo.de/en/wow-forever-hotfixes-from-december-18-2026-are-currently-the-biggest-point-of-criticism-for-many-players,1600862/"
+      }
+     ]
+    },
+    {
+     "titel": "Camping-Buff: Wird nicht mehr überschrieben",
+     "unterzeile": "Stackt nicht – pausiert aber",
+     "text": "Der Camping-Buff geht nicht mehr verloren, wenn man einen ähnlichen Buff erhält. Stattdessen fällt sein Wert auf 0, solange der andere Buff aktiv ist, und kehrt zurück, sobald dieser ausläuft oder abgebrochen wird – selbst wenn der andere Buff schwächer ist. Ergänzend hatte der Hotfix zuvor festgelegt, dass Leader of the Pack und Moonkin Aura nicht mit dem Camp-Chair-Buff stacken.",
+     "quellen": [
+      {
+       "name": "Blue Tracker: Hotfixes 18. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+      },
+      {
+       "name": "ComicBook: Update 18. Dezember",
+       "url": "https://comicbook.com/gaming/news/wow-forever-update-patch-notes-december-18/"
+      }
+     ]
+    },
+    {
+     "titel": "Kostenlose Apprentice Riding für Paladine und Warlocks",
+     "unterzeile": "Wenn die Level-40-Quest das Reiten nicht gegeben hat",
+     "text": "Paladine und Warlocks, denen nach der Level-40-Klassenquest Apprentice Riding fehlt, können es laut Hotfix-Notes kostenlos bei NPCs holen: Danitha Morr in Bandarion Keep (Forsaken-Paladine), Lord Grayson Shadowbreaker in der Stormwind Cathedral (Allianz-Paladine), Zevrost im Cleft of Shadow in Orgrimmar (Horde-Warlocks) und Ursula Deline im Slaughtered Lamb in Stormwind (Allianz-Warlocks).",
+     "quellen": [
+      {
+       "name": "Blue Tracker: Hotfixes 18. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Item- und Mount-Fixes: Creature-Set-Boni, Ravasaur, Darkmoon Card",
+     "unterzeile": "Ranged Attack Power, 3-Sekunden-Cast und Städte",
+     "text": "Einige kreaturenspezifische Attack-Power-Set-Boni wirken jetzt korrekt auch auf Ranged Attack Power. Der Venomhide Ravasaur braucht kein Raptor Riding mehr und hat eine Cast-Zeit von 3 Sekunden. Beim Darkmoon Card: Heroism ist der Bonus auf die Aktivierungschance in Städten und Festungen nicht mehr dauerhaft aktiv. Die Quelle ComicBook ordnet Letzteres dem Hotfix zu, den andere Seiten dem 17./18. Dezember zuschreiben.",
+     "quellen": [
+      {
+       "name": "Blue Tracker: Hotfixes 18. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+      },
+      {
+       "name": "ComicBook: Update 18. Dezember",
+       "url": "https://comicbook.com/gaming/news/wow-forever-update-patch-notes-december-18/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Hotfix auf einen Blick",
+    "punkte": [
+     "Build-Nummer: in den Notes nicht genannt",
+     "Warrior: Iron Will reduziert Fear/Stun korrekt",
+     "Barrow Deeps: Cache of the Wardens nicht mehr gesperrt",
+     "Camping-Buff pausiert statt überschrieben",
+     "Gadgetzan: Zauber sollen nicht mehr „erratisch“ wirken",
+     "Winter Wonderform in Powderfuse Port repariert"
+    ],
+    "quellen": [
+     {
+      "name": "Blue Tracker: Hotfixes 18. Dezember",
+      "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+     },
+     {
+      "name": "Classic WoW Forever: Blue Tracker",
+      "url": "https://classicwowforever.com/blue-tracker/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Iron Will wirkt jetzt wirklich",
+     "unterzeile": "Warrior-Talent reduziert Fear und Stun",
+     "text": "Laut Hotfix vom 18. Dezember reduziert das Warrior-Talent Iron Will nun korrekt die Dauer von Fear- und Stun-Effekten. Es war eine kleine Korrektur in einer ohnehin Warrior-lastigen Woche: Schon zuvor wurden Mortal Strike (von 100 % auf 150 % Waffenschaden) und Spearing Strike (Cooldown 15 Sekunden) angefasst. Die Blue-Tracker-Zusammenfassung nennt diese Werte unter dem 15. Dezember.",
+     "quellen": [
+      {
+       "name": "Blue Tracker: Hotfixes 18. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+      },
+      {
+       "name": "Wowhead: Class Tuning",
+       "url": "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704"
+      }
+     ]
+    },
+    {
+     "titel": "Arcane-Fixes und Rain of Fire",
+     "unterzeile": "Haste, Eureka! und Arcane Subtlety",
+     "text": "Laut mein-mmo und ComicBook profitiert Arcane Wrath jetzt vom gnomischen Racial Eureka! und vom Talent Arcane Subtlety, und Counterspell profitiert ebenfalls von Arcane Subtlety. Beim Warlock wirkt Haste nicht mehr auf den Channel von Rain of Fire. Beide Quellen führen die Änderungen im Hotfix-Block um den 17./18. Dezember.",
+     "quellen": [
+      {
+       "name": "mein-mmo: Hotfixes vom 18. Dezember",
+       "url": "https://mein-mmo.de/en/wow-forever-hotfixes-from-december-18-2026-are-currently-the-biggest-point-of-criticism-for-many-players,1600862/"
+      },
+      {
+       "name": "ComicBook: Update 18. Dezember",
+       "url": "https://comicbook.com/gaming/news/wow-forever-update-patch-notes-december-18/"
+      }
+     ]
+    },
+    {
+     "titel": "Retribution: Tierlisten gehen auseinander",
+     "unterzeile": "Zwischen B und A – je nach Quelle",
+     "text": "In den Dezember-Tierlisten rangiert Retribution Paladin im Mittelfeld. Conquest Capped hat die Spec nach ersten Hyjal-Summit-Logs und Simulationen vom 10. Dezember von B auf A für Raids angehoben; andere Listen führen sie in B. Die Zahlenwerte stammen aus unterschiedlichen Metriken und sind nicht direkt vergleichbar. Im Blizzard-Forum beschwerten sich am 19. Dezember Spieler, Retri sei in Raids und Dungeons schwach – Meinung, keine Messung. Beachte: Tierlisten sind Fan-Einschätzungen.",
+     "quellen": [
+      {
+       "name": "Conquest Capped: DPS-Tierliste",
+       "url": "https://conquestcapped.com/guides/wow-forever/dps-tier-list/"
+      },
+      {
+       "name": "Blizzard-Forum (EU): WoW Forever",
+       "url": "https://eu.forums.blizzard.com/en/wow/c/wow-forever/359"
+      }
+     ]
+    },
+    {
+     "titel": "Forum-Schlagzeile des Tages: „Nerf Rogues“",
+     "unterzeile": "Stimmungsbild, keine Blizzard-Aussage",
+     "text": "In der Forever-Rubrik des Blizzard-Forums häufen sich am 19. Dezember Threads wie „Nerf rogues“ und „Retri is trash DPS“. Das ist Spielerstimmung; eine offizielle Reaktion des Teams ist in den vorliegenden Quellen nicht zu finden. Die Entwickler haben im Brief vom 18. Dezember angekündigt, das Änderungstempo zu drosseln.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum (EU): WoW Forever",
+       "url": "https://eu.forums.blizzard.com/en/wow/c/wow-forever/359"
+      },
+      {
+       "name": "Wowhead: Message from the WoW: Forever Team",
+       "url": "https://www.wowhead.com/forever/news/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from-384306"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Class-Tuning-Rückblick",
+    "punkte": [
+     "15. Dez: Holy Shock +100 % Basisheilung, Riptide-CD 8 s",
+     "15. Dez: Mortal Strike 150 % Waffenschaden",
+     "11. Dez: Absorb-Schilde (PW:S, Ice Barrier, Mana Shield) +",
+     "8. Dez: Pets von Hunter/Warlock +25 % Leben"
+    ],
+    "quellen": [
+     {
+      "name": "Blue Tracker: Hotfixes 18. Dezember",
+      "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+     },
+     {
+      "name": "Wowhead: Class Tuning",
+      "url": "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Sonya Darkhallow: Cache of the Wardens endlich lootbar",
+     "unterzeile": "Hotfix repariert die gesperrte Kiste – Entschädigung offen",
+     "text": "Mehrere Spieler berichteten in den Blizzard-Foren, dass die Cache of the Wardens nach dem Kill von Sonya Darkhallow gesperrt blieb und keiner lootete; ein Raid sprach vom Verlust einer ganzen Woche Loot. Der Hotfix vom 18. Dezember sorgt dafür, dass die Kiste beim Spawn nicht mehr gesperrt ist und alle Teilnehmer lootbar. Ob bereits gesperrte Kisten nachträglich Loot ausgeben, geht aus den Quellen nicht hervor; ein offizieller Kommentar zu einer Entschädigung ist nicht zu finden.",
+     "quellen": [
+      {
+       "name": "Blue Tracker: Hotfixes 18. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+      },
+      {
+       "name": "Blizzard-Forum (EU): Cache of the Warden is broken",
+       "url": "https://eu.forums.blizzard.com/en/wow/t/hours-of-progression-hundreds-of-gold-zero-loot-%E2%80%93-cache-of-the-warden-is-broken/652160"
+      },
+      {
+       "name": "Blizzard-Forum (US): BUG Cache of the Warden",
+       "url": "https://us.forums.blizzard.com/en/wow/t/bug-cache-of-the-warden/2455070"
+      }
+     ]
+    },
+    {
+     "titel": "Barrow Deeps: Teleport aus dem Ghost-Dasein",
+     "unterzeile": "Fallen Warden bei Winterspring",
+     "text": "Wer in Barrow Deeps stirbt, kann als Geist beim Fallen Warden nahe dem Winterspring-Eingang einen Teleport zum Mount-Hyjal-Eingang nehmen. Außerdem wurde der Bug behoben, der den Credit für Conqueror of the Deeps nach den Kills von Del'lynar Songwood und Sonya Darkhallow blockiert hatte; der Legacy-Punkt kommt allerdings erst mit dem nächsten erfolgreichen Clear.",
+     "quellen": [
+      {
+       "name": "ComicBook: Update 18. Dezember",
+       "url": "https://comicbook.com/gaming/news/wow-forever-update-patch-notes-december-18/"
+      },
+      {
+       "name": "Classic WoW Forever: Blue Tracker",
+       "url": "https://classicwowforever.com/blue-tracker/"
+      }
+     ]
+    },
+    {
+     "titel": "Dungeon-Fixes: Blackmaw Hold, Maraudon, Gadgetzan",
+     "unterzeile": "Quest-Items für die ganze Gruppe",
+     "text": "In Blackmaw Hold kann das Quest-Item für „The Reliquary of Tyr“ von mehreren Gruppenmitgliedern gelootet werden. In Maraudon droppen Shadowshard Fragments für alle Gruppenmitglieder. In Gadgetzan sollen Spielerzauber nicht mehr erratisch wirken. Das bringt weniger Streit über Loot-Rechte bei Gruppen-Quests.",
+     "quellen": [
+      {
+       "name": "Blue Tracker: Hotfixes 18. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Umbrinoth: Wer war zuerst? Die Lage bleibt unklar",
+     "unterzeile": "POLAR, Ice Bear, ripbozo – die Quellen differieren",
+     "text": "Warcraft Tavern meldet POLAR (Allianz, US-PvP) als World First für Barrow Deeps inklusive des Bonusbosses Umbrinoth, mit ripbozo (Horde) dicht dahinter. Andere Quellen schreiben den Umbrinoth-Kill zuerst Ice Bear zu (16. Versuch am 15. Dezember laut Warcraft Logs). Nach übereinstimmender Berichterstattung ist Umbrinoth als einziger Boss von den Raid-Nerfs ausgenommen und wird durch den Kill von Sonya Darkhallow und deren Wiederbelebung freigeschaltet. Wer genau welchen Meilenstein holte, bleibt strittig.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: POLAR Barrow Deeps",
+       "url": "https://www.warcrafttavern.com/forever/news/polar-claims-world-first-barrow-deeps-in-wow-forever"
+      },
+      {
+       "name": "Kami-Labs: Umbrinoth",
+       "url": "https://kami-labs.fr/en/wow-forever/umbrinoth-boss-cache-wow-forever/"
+      },
+      {
+       "name": "PC Games: Umbrinoth",
+       "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-additional-raid-boss-1562794/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Raid-Eckdaten",
+    "punkte": [
+     "Barrow Deeps: 10 Spieler, wöchentlicher Lockout",
+     "Hyjal Summit: 20 Spieler, 13 Bosse",
+     "Onyxia's Lair: 40 Spieler, ein Boss",
+     "Weekly Reset: Dienstag, 7:00 Uhr Pacific (Amerika)"
+    ],
+    "quellen": [
+     {
+      "name": "WoWCalc: Forever-Kalender",
+      "url": "https://wowcalc.net/en/forever/wiki/calendar"
+     },
+     {
+      "name": "WoW Handbook: Onyxia's Lair",
+      "url": "https://wowhandbook.com/raids/onyxias-lair/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Winter Veil: Rote und grüne Hüte sind jetzt Cosmetic",
+     "unterzeile": "Alle Klassen dürfen die Mützen tragen",
+     "text": "Die roten und grünen Winter Hats sind laut Hotfix keine Stoffrüstung mehr, sondern Cosmetic-Items – damit können alle Klassen sie tragen. Winter Revelers verwandeln sich beim Tod nicht mehr in Menschen, und tote Revelers verbreiten beim Küssen unter dem Mistelzweig keine Feiertagsfreude mehr. Das Event läuft vom 15. Dezember bis 2. Januar.",
+     "quellen": [
+      {
+       "name": "ComicBook: Update 18. Dezember",
+       "url": "https://comicbook.com/gaming/news/wow-forever-update-patch-notes-december-18/"
+      },
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      }
+     ]
+    },
+    {
+     "titel": "Craftsman's Writ: Archmage Xylem gibt die Quest nicht mehr",
+     "unterzeile": "Die Quest soll nur über das Writ selbst kommen",
+     "text": "Archmage Xylem bietet die Quest „Craftsman's Writ: Potion of Demonslaying“ nicht mehr an, weil sie nur vom Writ selbst kommen soll. Hintergrund: Craftsman's Writs wurden am 8. Dezember zu einmaligen Quests, mit Reputationswerten von 175 (Journeyman), 225 (Expert) und 300 (Artisan).",
+     "quellen": [
+      {
+       "name": "ComicBook: Update 18. Dezember",
+       "url": "https://comicbook.com/gaming/news/wow-forever-update-patch-notes-december-18/"
+      },
+      {
+       "name": "Blue Tracker: Hotfixes 18. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Pants of Conviction: Erst „Friendly Advice“",
+     "unterzeile": "Voraussetzung für das Schneider-Pattern korrigiert",
+     "text": "Das Pattern: Pants of Conviction setzt nun voraus, dass die Quest „Friendly Advice“ abgeschlossen ist, bevor man es mit einem Seal of Armorsmithing kaufen kann. Zuvor kam die Gloves-Specialization-Freischaltung erst später.",
+     "quellen": [
+      {
+       "name": "ComicBook: Update 18. Dezember",
+       "url": "https://comicbook.com/gaming/news/wow-forever-update-patch-notes-december-18/"
+      },
+      {
+       "name": "mein-mmo: Hotfixes vom 18. Dezember",
+       "url": "https://mein-mmo.de/en/wow-forever-hotfixes-from-december-18-2026-are-currently-the-biggest-point-of-criticism-for-many-players,1600862/"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal-Quest „The Wild King Must Die“ hat jetzt eine Belohnung",
+     "unterzeile": "Rix Xizzix in Booty Bay",
+     "text": "Die Raid-Quest „The Wild King Must Die“ in Hyjal Summit gibt laut Hotfix vom 15. Dezember nun eine Belohnung. Wer sie vorher schon abgeschlossen hatte, kann sich die Belohnung bei Rix Xizzix in Booty Bay abholen. In den Western Plaguelands wurden zudem am 16. Dezember Fixes zu „In Dreams“ eingespielt.",
+     "quellen": [
+      {
+       "name": "Blue Tracker: Hotfixes 18. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Hardcore-Leveln: Das gilt",
+    "punkte": [
+     "Mind. 24 Stunden Lockout pro Dungeon unter Level 60",
+     "Level 60 darf nicht mit Unter-60ern in niedrige Dungeons",
+     "/pvp nötig, bevor man Spieler angreifen kann",
+     "Battlegrounds deaktiviert"
+    ],
+    "quellen": [
+     {
+      "name": "Output Lag: Hardcore ab 4. Februar",
+      "url": "https://outputlag.com/news/wow-forever-hardcore-launches-february-4-and-a-soulstone-wont-save-you/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "Kräuterpreise im freien Fall: AH-Index meldet −41,5 % in 24 Stunden",
+     "unterzeile": "Zahl eines Preis-Trackers – Ursache nicht belegt",
+     "text": "Der Timesaver-Index zeigt für Kräuter am 18. Dezember einen Wert von 61,0, minus 41,5 % binnen 24 Stunden und minus 35,8 % binnen sieben Tagen. Der Zusammenhang mit dem Hotfix, der die Kräuter pro Node verdoppelt, liegt nahe, ist aber nirgends belegt. Im Blizzard-Forum titelt ein Thread am 19. Dezember „You broke the economy: gatherers lose, tanks and healers cash in“ – Spielermeinung.",
+     "quellen": [
+      {
+       "name": "Timesaver: WoWF AH Index",
+       "url": "https://timesaver.gg/wow-forever/auction-prices/wowf-ah-index"
+      },
+      {
+       "name": "Blizzard-Forum (EU): WoW Forever",
+       "url": "https://eu.forums.blizzard.com/en/wow/c/wow-forever/359"
+      }
+     ]
+    },
+    {
+     "titel": "Black Lotus: Preise je nach Tracker unterschiedlich",
+     "unterzeile": "6,50 Gold oder knapp 10 Gold?",
+     "text": "Zwei Preis-Tracker nennen für Black Lotus abweichende Werte: einer etwa 6 Gold 50 Silber, ein anderer knapp 10 Gold – letzterer mit einem Beobachtungsdatum vom 17. November. Die Zahlen sind nicht vergleichbar. Sicher ist: Der Hotfix gibt hochstufigen Kräutern eine Chance von 1 bis 3 % auf einen zusätzlichen Black Lotus.",
+     "quellen": [
+      {
+       "name": "Timesaver: WoWF AH Index",
+       "url": "https://timesaver.gg/wow-forever/auction-prices/wowf-ah-index"
+      },
+      {
+       "name": "mein-mmo: Hotfixes vom 18. Dezember",
+       "url": "https://mein-mmo.de/en/wow-forever-hotfixes-from-december-18-2026-are-currently-the-biggest-point-of-criticism-for-many-players,1600862/"
+      }
+     ]
+    },
+    {
+     "titel": "Kochrezepte ohne BoP: Acht Gerichte für 5 Silber",
+     "unterzeile": "Schnell Rezepte lernen statt suchen",
+     "text": "Acht Rezepte sind nicht mehr Bind on Pickup und kosten beim Händler 5 Silber: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor und Clam Linguine. Auch Formula: Enchant Bracer – Agility ist nicht mehr BoP.",
+     "quellen": [
+      {
+       "name": "ComicBook: Update 18. Dezember",
+       "url": "https://comicbook.com/gaming/news/wow-forever-update-patch-notes-december-18/"
+      }
+     ]
+    },
+    {
+     "titel": "Winter Veil als Gold-Chance: Was die Guides sagen",
+     "unterzeile": "Kleine Margen, einzelne Server",
+     "text": "Gold-Guides nennen Small Eggs und Gingerbread Cookies als günstig farmbare Event-Items (Richtwerte 2g 34s und 3g 10s auf einem Server). Die Margen bei Winter-Crafts liegen demnach bei rund 2 Gold nach AH-Gebühr. Die Zahlen stammen von kommerziellen Gold-Seiten und von einzelnen Servern; prüfe deine eigenen AH-Preise.",
+     "quellen": [
+      {
+       "name": "GoldGoblin: Winter-Veil-Guide",
+       "url": "https://classic.goldgoblin.net/en/wow-forever-feast-of-winter-veil-guide-2026/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Preisindex (Tracker)",
+    "punkte": [
+     "Kräuter-Index 18.12.: 61,0 (−41,5 % in 24 h)",
+     "Gesamter WoWF-AH-Index: 72,1",
+     "Quelle ist ein Fan-Tracker, keine Blizzard-Zahl"
+    ],
+    "quellen": [
+     {
+      "name": "Timesaver: WoWF AH Index",
+      "url": "https://timesaver.gg/wow-forever/auction-prices/wowf-ah-index"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Forum voll: Battlegrounds, World Buffs, „Finally unsubbed“",
+     "unterzeile": "Stimmungslage im EU-Forum am 19. Dezember",
+     "text": "In der Forever-Rubrik des EU-Blizzard-Forums stehen zahlreiche Threads mit letzter Aktivität am 19. Dezember: „Alliance BG Pvp“ (798 Antworten), „World buffs need to be removed“ (79 Antworten), „Exploiting Battlegrounds Needs a Fix!“, „UBRS DG0 Chest Droprate“ und „Finally unsubbed – not coming back“. Das sind Meinungen einzelner Spieler und keine repräsentative Umfrage.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum (EU): WoW Forever",
+       "url": "https://eu.forums.blizzard.com/en/wow/c/wow-forever/359"
+      }
+     ]
+    },
+    {
+     "titel": "PvP-Frust: Blizzard-Patch mit Nebenwirkungen",
+     "unterzeile": "Outdoor-Gegner +20 % Schaden",
+     "text": "Laut GamesRadar wollte Blizzard PvP-Burst bremsen (Heilung aus Bandagen, Essen und Heiltränken +25 %, mehr Gesundheit pro Stamina), erhöhte aber auch den Schaden von Outdoor-Gegnern um 20 % – das traf Low-Level-PvE-Spieler. Zu Weltbuffs in Battlegrounds gibt es Forenthreads, aber keine offizielle Antwort in den vorliegenden Quellen.",
+     "quellen": [
+      {
+       "name": "GamesRadar: PvP-Patch",
+       "url": "https://www.gamesradar.com/games/world-of-warcraft/blizzard-tries-to-fix-world-of-warcraft-forever-pvp-with-health-and-damage-buffs-ends-up-deeply-affecting-low-level-pve-players-instead-rip-casuals/"
+      },
+      {
+       "name": "Blizzard-Forum (US): world buffs in BGs",
+       "url": "https://us.forums.blizzard.com/en/wow/t/please-remove-world-buffs-upon-entering-bgs/2446796"
+      }
+     ]
+    },
+    {
+     "titel": "Twitch: Wie viele schauen noch zu?",
+     "unterzeile": "Launch 1,12 Mio., Mitte Dezember 25.454 für Forever",
+     "text": "Streams Charts nennt für den Launch am 4. November 1.119.734 Peak-Zuschauer. MMOStats meldet für den 15. Dezember 25.454 Live-Zuschauer bei 970 Streams, Peak am 9. Dezember bei 160.284, und minus 27 % in einem Monat. Kategoriezahlen von Kami-Labs mischen Retail und Forever und sind nicht direkt vergleichbar.",
+     "quellen": [
+      {
+       "name": "Streams Charts: Launch-Zuschauer",
+       "url": "https://streamscharts.com/news/world-warcraft-forever-launch-viewership"
+      },
+      {
+       "name": "MMOStats: WoW Forever",
+       "url": "https://mmostats.com/game/world-of-warcraft-forever"
+      },
+      {
+       "name": "Kami-Labs: WoW Forever nach vier Wochen",
+       "url": "https://kami-labs.fr/en/wow-forever/quatre-semaines-wow-forever-chiffres/"
+      }
+     ]
+    },
+    {
+     "titel": "15 Millionen Charaktere, aber Blizzard nennt keine Spielerzahl",
+     "unterzeile": "Raider.IO zeigt Median-Level 22",
+     "text": "Blizzard nannte kumuliert 15.160.147 erstellte Charaktere (Stand 18. November). Raider.IO trackte am 1. Dezember rund 8,4 Millionen Charaktere ab Level 10, 4,8 % davon auf 60; Median-Level 22. Eine offizielle Spieler- oder Abozahl gibt es nicht.",
+     "quellen": [
+      {
+       "name": "Kami-Labs: WoW Forever nach vier Wochen",
+       "url": "https://kami-labs.fr/en/wow-forever/quatre-semaines-wow-forever-chiffres/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Forum-Threads (19.12.)",
+    "punkte": [
+     "Alliance BG Pvp: 798 Antworten",
+     "World buffs: 79 Antworten",
+     "Finally unsubbed: 98 Antworten",
+     "UBRS DG0 Chest Droprate: 118 Antworten"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard-Forum (EU): WoW Forever",
+      "url": "https://eu.forums.blizzard.com/en/wow/c/wow-forever/359"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Onyxia's Lair: Drakefire Amulet in die Taschen",
+     "unterzeile": "Nicht angelegt, aber dabei",
+     "text": "Für Onyxia's Lair braucht jeder Raider das Drakefire Amulet in den Taschen; es muss nicht angelegt sein. Die Quellen widersprechen sich, wie man die Attunement erhält (Blackrock-Questkette oder Fraktions-Questreihe). Ein Guide nennt für den 16. Dezember eine Onyxia-Health-Reduktion um 33 % – das deckt sich mit der Blue-Tracker-Zusammenfassung.",
+     "quellen": [
+      {
+       "name": "WoW Handbook: Onyxia's Lair",
+       "url": "https://wowhandbook.com/raids/onyxias-lair/"
+      },
+      {
+       "name": "Bald.gg: Attunements",
+       "url": "https://bald.gg/wow-forever/blog/wow-forever-attunements"
+      },
+      {
+       "name": "Classic WoW Forever: Blue Tracker",
+       "url": "https://classicwowforever.com/blue-tracker/"
+      }
+     ]
+    },
+    {
+     "titel": "Cache of the Wardens: So vermeidest du Loot-Ärger",
+     "unterzeile": "Nach dem Hotfix prüfen",
+     "text": "Nach dem Fix vom 18. Dezember sollte die Kiste nach Sonya Darkhallow lootbar sein. Falls nicht, dokumentiere es mit Screenshot und poste im Bug-Report-Forum; es gibt dort mehrere Threads. Ob alte Kisten rückwirkend repariert werden, ist unbekannt. Das ist ein Tipp der Redaktion.",
+     "quellen": [
+      {
+       "name": "Blue Tracker: Hotfixes 18. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+      },
+      {
+       "name": "Blizzard-Forum (US): BUG Cache of the Warden",
+       "url": "https://us.forums.blizzard.com/en/wow/t/bug-cache-of-the-warden/2455070"
+      }
+     ]
+    },
+    {
+     "titel": "Stranglethorn Fishing Extravaganza: Sonntag 14 Uhr",
+     "unterzeile": "Wöchentlich, 14 bis 16 Uhr Realmzeit",
+     "text": "Die Fishing Extravaganza in Stranglethorn Vale läuft wöchentlich sonntags, am 20. Dezember um 14:00 Uhr Realmzeit. Die Realmzeit hat Blizzard für Forever nicht veröffentlicht – prüfe den Ingame-Kalender.",
+     "quellen": [
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      },
+      {
+       "name": "Today in WoW: Forever-Events",
+       "url": "https://www.todayinwow.com/forever/all-events"
+      }
+     ]
+    },
+    {
+     "titel": "Apprentice Riding fehlt? NPC-Liste",
+     "unterzeile": "Kostenlos nachholen",
+     "text": "Fehlt dir nach der Klassenquest bei Level 40 Apprentice Riding, hilft die Liste der Trainer aus den Hotfix-Notes (siehe Seite 2).",
+     "quellen": [
+      {
+       "name": "Blue Tracker: Hotfixes 18. Dezember",
+       "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-18-2026/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Schnelltipps",
+    "punkte": [
+     "Drakefire Amulet in Taschen, nicht auf der Bank",
+     "Weekly Reset beachten: Dienstag",
+     "Winter Veil bis 2. Januar"
+    ],
+    "quellen": [
+     {
+      "name": "WoW Handbook: Onyxia's Lair",
+      "url": "https://wowhandbook.com/raids/onyxias-lair/"
+     },
+     {
+      "name": "WoWCalc: Forever-Kalender",
+      "url": "https://wowcalc.net/en/forever/wiki/calendar"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Brief des Teams: Tempo der Änderungen wird gedrosselt",
+     "unterzeile": "Kaivax: Mehr Infos im neuen Jahr",
+     "text": "Der Brief vom 18. Dezember kündigt an, dass die Größe und Frequenz der Änderungen der letzten Wochen nicht zur Norm werden. Das Team will mehr über künftige Inhalte, Systeme und Pläne im neuen Jahr berichten.",
+     "quellen": [
+      {
+       "name": "Wowhead: Message from the WoW: Forever Team",
+       "url": "https://www.wowhead.com/forever/news/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from-384306"
+      },
+      {
+       "name": "Classic WoW Forever: Blue Tracker",
+       "url": "https://classicwowforever.com/blue-tracker/"
+      }
+     ]
+    },
+    {
+     "titel": "Roadmap: Frühling, Sommer, Hardcore im Winter",
+     "unterzeile": "Keine festen Daten außer Hardcore",
+     "text": "Laut Vice nennt die Roadmap im Winter Hardcore. Im Frühling: zwei neue Raids (10 und 20 Spieler), zwei Dungeons, neue Quests, ein Gebiet, eine Legendary-Questreihe und eine PvP-Season. Im Sommer: ein überarbeiteter Kult-Raid, ein neuer Raid, zwei Dungeons und Berufs-/Legacy-Updates. Feste Termine fehlen; Hardcore ist inzwischen auf 4. Februar datiert.",
+     "quellen": [
+      {
+       "name": "Vice: Roadmap 2026/2027",
+       "url": "https://www.vice.com/en/article/world-of-warcraft-forever-december-2026-and-2027-roadmap-details/"
+      },
+      {
+       "name": "Output Lag: Hardcore ab 4. Februar",
+       "url": "https://outputlag.com/news/wow-forever-hardcore-launches-february-4-and-a-soulstone-wont-save-you/"
+      }
+     ]
+    },
+    {
+     "titel": "Hardcore: Rechte, Pflichten, Self-Found",
+     "unterzeile": "Tod endgültig, Battlegrounds aus",
+     "text": "Hardcore startet am 4. Februar um 23:00 UTC und ist laut Berichten im Abo enthalten. Tod ist endgültig – Spirit Healer, Soulstone und Reincarnation helfen nicht, tote Charaktere können nur in andere Rulesets wechseln. Self-Found-Chars haben keine Mail, kein AH und keinen Handel. Titel und genaue Namen widersprechen sich zwischen den Quellen.",
+     "quellen": [
+      {
+       "name": "Output Lag: Hardcore ab 4. Februar",
+       "url": "https://outputlag.com/news/wow-forever-hardcore-launches-february-4-and-a-soulstone-wont-save-you/"
+      },
+      {
+       "name": "PC Games Hardware: Hardcore",
+       "url": "https://www.pcgameshardware.de/World-of-Warcraft-Forever-Spiel-78891/News/Hardcore-Release-February-5-2027-Rules-1562800/"
+      }
+     ]
+    },
+    {
+     "titel": "Podcast Folge 10: Design-Philosophie",
+     "unterzeile": "Weiter aktiv im Forum",
+     "text": "Die Podcast-Folge „Game Design and Development Philosophy“ steht im EU-Forum mit 35 Antworten; im Thread ist zudem das Team-Statement verlinkt. Inhaltliche Details liegen uns nicht vor.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum (EU): WoW Forever",
+       "url": "https://eu.forums.blizzard.com/en/wow/c/wow-forever/359"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Roadmap",
+    "punkte": [
+     "Winter: Hardcore (4. Februar)",
+     "Frühling: zwei Raids, zwei Dungeons",
+     "Sommer: neuer Raid, Raid-Überarbeitung"
+    ],
+    "quellen": [
+     {
+      "name": "Vice: Roadmap 2026/2027",
+      "url": "https://www.vice.com/en/article/world-of-warcraft-forever-december-2026-and-2027-roadmap-details/"
+     },
+     {
+      "name": "Output Lag: Hardcore ab 4. Februar",
+      "url": "https://outputlag.com/news/wow-forever-hardcore-launches-february-4-and-a-soulstone-wont-save-you/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Weekly Reset am Dienstag, 22. Dezember",
+     "unterzeile": "Raid-Lockouts enden",
+     "text": "Barrow Deeps, Hyjal Summit und Onyxia's Lair haben wöchentliche Lockouts, die zum Reset enden. Laut WoWCalc ist der nächste Reset am Dienstag, 22. Dezember, 7:00 Uhr Pacific für Amerika. Für EU gilt ein regionsspezifischer Zeitpunkt.",
+     "quellen": [
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      }
+     ]
+    },
+    {
+     "titel": "Call to Arms: Arathi Basin bis 22. Dezember",
+     "unterzeile": "Danach Warsong Gulch",
+     "text": "Call to Arms Arathi Basin läuft bis 22. Dezember, dann Warsong Gulch (22.–29. Dezember) und Darkspear Islands (29. Dezember bis 5. Januar). Nach ForeverDB gelten dieselben Daten.",
+     "quellen": [
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      },
+      {
+       "name": "ForeverDB: Events",
+       "url": "https://foreverdb.net/events"
+      }
+     ]
+    },
+    {
+     "titel": "Feast of Winter Veil bis 2. Januar",
+     "unterzeile": "Geschenke, Hüte, Küsse",
+     "text": "Das Winterfest läuft vom 15. Dezember bis 2. Januar. Die Hüte sind jetzt Cosmetic. Prüfe die Quest-Ketten und Händler.",
+     "quellen": [
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      },
+      {
+       "name": "GoldGoblin: Winter-Veil-Guide",
+       "url": "https://classic.goldgoblin.net/en/wow-forever-feast-of-winter-veil-guide-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Darkmoon Faire ab 4. Januar in Elwynn Forest",
+     "unterzeile": "Danach eine Woche",
+     "text": "Der nächste Darkmoon Faire öffnet am 4. Januar 2027 in Elwynn Forest und bleibt 7 Tage.",
+     "quellen": [
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      },
+      {
+       "name": "Today in WoW: Forever-Events",
+       "url": "https://www.todayinwow.com/forever/all-events"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kalender",
+    "punkte": [
+     "So 20.12.: Stranglethorn Fishing Extravaganza, 14:00",
+     "Di 22.12.: Reset, Call to Arms Warsong Gulch",
+     "29.12.: Call to Arms Darkspear Islands",
+     "2.1.: Winter Veil endet",
+     "4.1.: Darkmoon Faire"
+    ],
+    "quellen": [
+     {
+      "name": "WoWCalc: Forever-Kalender",
+      "url": "https://wowcalc.net/en/forever/wiki/calendar"
+     },
+     {
+      "name": "Today in WoW: Forever-Events",
+      "url": "https://www.todayinwow.com/forever/all-events"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Sicher durch den Hotfix-Dschungel",
+  "text": "Nach so vielen Änderungen lohnt ein Blick in deine Taschen: Drakefire Amulet für Onyxia dabei? Reparieren, bevor du in einen Raid gehst. Und prüfe vor dem Verkauf deiner Kräuter die aktuellen AH-Preise – sie ändern sich schnell. (Eigener Tipp der Redaktion.)"
+ }
+}
