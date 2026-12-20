@@ -1,0 +1,623 @@
+{
+ "gruss": "Guten Morgen, Abenteurer! Sonntag, 20. Dezember: Heute dreht sich alles ums Lagerfeuer – Blizzards Camping-System, die Camp-Features aller Berufe, dazu Hardcore-Uhrzeit, PvP-Gear und ein Gerücht aus der Chefetage.",
+ "aufmacher": {
+  "rubrik": "Berufe & Camping",
+  "titel": "Lagerfeuer-Zeit: Was Camping und Berufe in Forever bringen",
+  "unterzeile": "Jeder Beruf stellt ein Camp-Feature – mit Buffs, die sich mit Klassenbuffs beißen",
+  "text": "Wer in WoW: Forever rastet, sitzt nicht nur herum: Blizzard hat dem Camping-System einen eigenen Artikel gewidmet, dazu kam laut Wowhead ein neues Video zu Berufen und Campfire-Features. Cooking erzeugt das Basic Campfire, das bis zu drei Camp-Features aufnimmt – jeder Spieler in der Nähe steuert eines bei. Wer mindestens 1 Minute dort sitzt oder craftet, erhält die Buffs; alle Features teilen sich 1 Stunde Cooldown.\n\nDie Features reichen vom First Aid Kit (+3–56 Stamina) über das Mana Well der Alchemisten bis zum Camp Tent der Lederer, das Rested XP bringt. Die Buffs sind exklusiv mit Klassenbuffs wie Power Word: Fortitude oder Blessing of Kings, du planst dein Camp also am besten passend zur Gruppe. Per Hotfix vom 18. Dezember pausieren Camping-Buffs jetzt, statt von ähnlichen Buffs überschrieben zu werden. Auf PvP-Rulesets können Feinde dein Lager finden.",
+  "quellen": [
+   {
+    "name": "Blizzard: Gather Around the Campfire in WoW: Forever",
+    "url": "https://news.blizzard.com/en-us/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever"
+   },
+   {
+    "name": "Wowhead: Blizzard Releases New Video Highlighting Professions and Campfire Features",
+    "url": "https://wowhead.com/forever/news/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in-384281"
+   },
+   {
+    "name": "Blizzard News: WoW: Forever Hotfixes – December 18, 2026",
+    "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Hotfix-Rückblick: Camping-Buffs, Iron Will und Winter Wonderform",
+     "unterzeile": "Blizzard führt alle Hotfixes in einem fortlaufenden Artikel – der Stand vom 18. Dezember",
+     "text": "Blizzards Hotfix-Artikel „WoW: Forever Hotfixes“ wird fortlaufend ergänzt; der aktuelle Eintrag trägt das Datum 18. Dezember. Camping: Camping-Buffs gehen nicht mehr verloren, wenn du einen ähnlichen Buff bekommst – der Camping-Buff pausiert bei Wert 0, solange ein Nicht-Camping-Buff aktiv ist, und läuft danach weiter. Warrior: Iron Will verkürzt Fear- und Stun-Dauer jetzt korrekt.\n\nWeitere Punkte: Die Verwandlung Winter Wonderform funktioniert in Powderfuse Port wieder, in Gadgetzan wurde ein Fehler bei erratischem Zauberverhalten behoben, und einige kreaturenspezifische Attack-Power-Set-Boni wirken nun korrekt auf Ranged Attack Power. Eine Build-Nummer nennen die von uns gesichteten Zusammenfassungen nicht.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 18, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
+      },
+      {
+       "name": "Wowhead Blue Tracker: Hotfixes Dec 14",
+       "url": "https://www.wowhead.com/blue-tracker/topic/us/wow-forever-hotfixes-december-14-2026-2403040"
+      }
+     ]
+    },
+    {
+     "titel": "Elixiere: 30 Minuten werden zu 1 Stunde",
+     "unterzeile": "Stat-Elixiere halten länger – Hinweis zur Datierung",
+     "text": "Laut den Hotfix-Notes wurde die Dauer aller stat-erhöhenden Elixiere mit 30 Minuten Laufzeit auf 1 Stunde verlängert. Elixiere, die ohnehin eine Stunde hielten, bleiben unverändert; auch kurze Utility- und Novelty-Tränke sind nicht betroffen. Die Blizzard-Artikel wiederholen einzelne Einträge unter mehreren Daten, deshalb ist das genaue Datum der Änderung nicht eindeutig – den Wortlaut findest du im offiziellen Hotfix-Artikel.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 15, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026"
+      },
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 18, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Paladin und Hunter: Oath of Light ohne Mana, Volley mit 30 Sekunden CD",
+     "unterzeile": "Zwei kleine Einträge aus den Hotfix-Notes",
+     "text": "Oath of Light kostet laut den Notes kein Mana mehr, und Volley hat nun 30 Sekunden Abklingzeit. Die Quellen führen auch eine Verlängerung der Oath-of-Light-Dauer auf 60 Minuten und eine Verstärkung; die Prozentangaben unterscheiden sich je nach Eintrag (74 % bei Holy Shock am 15. Dezember, rund 50 % in einem Eintrag vom 18.). Prüf also den Originaltext, bevor du Zahlen weitergibst.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 15, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026"
+      },
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 18, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
+      }
+     ]
+    },
+    {
+     "titel": "PTR 1.60.2: Hardcore-Regeln im Test – und ein Build ohne Notes",
+     "unterzeile": "Offiziell nur ein Satz, den Rest liefert Client-Datamining",
+     "text": "Die offiziellen Development Notes zum PTR-Patch 1.60.2 vom 16. Dezember sind knapp: Das Hardcore-Regelwerk ist auf dem PTR für erste Tests aktiviert, und der PTR kann jederzeit ohne Vorwarnung offline gehen. Alles Weitere stammt von der Fan-Seite ForeverChanges, die Client-Dateien auswertet – also Datamining und unbestätigt. Sie nennt für den Build 1.60.2.71347 (15. Dezember) zwölf Hardcore-Erfolge à 1 Legacy Point und für den Build 1.60.2.71567 (19. Dezember) keine veröffentlichten Notes.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: PTR Patch 1.60.2 Development Notes",
+       "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136"
+      },
+      {
+       "name": "ForeverChanges: Patch Notes",
+       "url": "https://foreverchanges.pro/patch-notes"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Build & Stichpunkte",
+    "punkte": [
+     "PTR 1.60.2: Builds 1.60.2.71347 (15.12.) und 1.60.2.71567 (19.12.) laut ForeverChanges (Datamining)",
+     "Hardcore-Ruleset auf dem PTR aktiv",
+     "Camping-Buffs pausieren statt überschrieben zu werden",
+     "30-Minuten-Stat-Elixiere: jetzt 1 Stunde",
+     "Offizielle Live-Build-Nummer: in den Notes nicht genannt"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard-Forum: PTR Patch 1.60.2 Development Notes",
+      "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136"
+     },
+     {
+      "name": "ForeverChanges: Patch Notes",
+      "url": "https://foreverchanges.pro/patch-notes"
+     },
+     {
+      "name": "Blizzard News: WoW: Forever Hotfixes – December 18, 2026",
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Class Tuning vom 15. Dezember: Holy Paladin, Resto Shaman und Warrior",
+     "unterzeile": "Die drei als schwach geltenden Klassen bekamen große Buffs",
+     "text": "Blizzard hatte am 11./12. Dezember Buffs für den wöchentlichen Reset am 15. Dezember (EU: 16.) angekündigt, und sie sind laut wowforever.be live. Resto Shaman: Riptide hat nur noch 8 Sekunden Cooldown (vorher 12) und skaliert mit 20 % Spell Power pro Tick (vorher 10 %). Warrior: Arms' Mortal Strike steigt von 100 % auf 150 % Waffenschaden; Blizzard begründete die Warrior-Änderungen vor allem mit PvP.\n\nHoly Paladin: Holy Shock heilt laut Berichten deutlich mehr, Oath of Light bringt 600 statt 345 bei Level 60. Einzelne Quellen nennen zusätzlich Buffs für Discipline Priest. Die Zahlen stammen aus Medienberichten; der Originaltext steht in den Hotfix-Notes.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Healer Tuning & Warrior Buffs",
+       "url": "https://www.warcrafttavern.com/forever/news/healer-tuning-warrior-buffs-coming-to-wow-forever/"
+      },
+      {
+       "name": "Game Rant: Forever's 3 Worst Classes Getting Huge Buffs",
+       "url": "https://gamerant.com/world-of-warcraft-wow-forever-shaman-paladin-warrior-buffs-healing-dps/"
+      },
+      {
+       "name": "WoW Forever (wowforever.be): Healer buffs and Warrior changes are now live",
+       "url": "https://wowforever.be/news/healer-buffs-and-warrior-changes-are-now-live/"
+      }
+     ]
+    },
+    {
+     "titel": "Frost Mage: Winter's Chill hängt jetzt an der Cast-Zeit",
+     "unterzeile": "Das Frostbolt-Proc wurde umgebaut – Reddit-Frust inklusive",
+     "text": "Seit den Hotfixes vom 14. Dezember hängt die Chance, mit Frostbolt Winter's Chill aufzutragen, von der Cast-Zeit des Frostbolts ab. Blizzards Beispiele: Ein 1-Sekunden-Frostbolt mit Improved Frostbolt hat 40 % Chance, ein 1,5-Sekunden-Frostbolt ohne das Talent 50 %. Dieselbe Runde brachte Fixes für Mages: Flamestrike-Ticks verbrauchen kein Clearcasting mehr, und Arcane Concentration teilt seine Aktivierungschance korrekt auf. Ein Guide-Anbieter berichtet von heftigem Backlash auf Reddit – das ist Stimmungsbild, keine Blizzard-Aussage.",
+     "quellen": [
+      {
+       "name": "Wowhead Blue Tracker: Hotfixes Dec 14",
+       "url": "https://www.wowhead.com/blue-tracker/topic/us/wow-forever-hotfixes-december-14-2026-2403040"
+      },
+      {
+       "name": "Icy Veins: Winter's Chill Proc Changes (Dec 14)",
+       "url": "https://www.icy-veins.com/wow-forever/news/winters-chill-proc-changes-raid-loot-buffs-and-more-wow-forever-hotfixes-december-14th/"
+      }
+     ]
+    },
+    {
+     "titel": "Dezember-16-Hotfix: Wither trifft 4 statt 5 Ziele",
+     "unterzeile": "Warlock und Druid in den Kaivax-Notes",
+     "text": "In einem Kaivax-Beitrag zu den Hotfixes vom 16. Dezember steht eine Reihe von Klassenänderungen: Der Schaden von Moonfire wurde reduziert, und Wither trifft nun 4 Ziele statt 5. Außerdem wurde die Gesundheit von Elder Minderel um 20 % gesenkt. Wer Wither im AoE-Rotation eingeplant hatte, sollte die neue Zielzahl einkalkulieren.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: Hotfixes Dec 16 (Kaivax-Post)",
+       "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/639885/26"
+      }
+     ]
+    },
+    {
+     "titel": "Welche Klasse levelt am schnellsten? Hunter vorne, Priest und Warrior hinten",
+     "unterzeile": "Redaktionelle Tier-Listen sind sich im Kern einig",
+     "text": "Mehrere Leveling-Tier-Listen sehen den Hunter an der Spitze – auch nach den Damage-Cuts vom 4. Dezember –, weil das Pet Schaden schluckt, während du aus der Distanz schießt. Mage und Warlock folgen meist dahinter; Mages töten schnell, sind aber fragil. Priest und Warrior gelten als langsam beim Leveln, aber stark auf Level 60 und in Gruppen. Das sind Meinungen von Guide-Seiten, keine Blizzard-Daten, und die Reihenfolge verschiebt sich mit jedem Hotfix.",
+     "quellen": [
+      {
+       "name": "WoW Forever Leveling Tier List (wow-forever.gg)",
+       "url": "https://wow-forever.gg/guides/leveling/best-class/"
+      },
+      {
+       "name": "Best Leveling Class in WoW Forever (wowforevertierlist.com)",
+       "url": "https://wowforevertierlist.com/tier-list/leveling"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Ice Bear: Erste Gilde mit 22/22 im ersten Raid-Tier",
+     "unterzeile": "Barrow Deeps, Hyjal Summit und Onyxia komplett – der Rückblick",
+     "text": "Laut Wowhead hat die Gilde Ice Bear als erste das gesamte Raid-Tier mit 22/22 Bossen abgeschlossen. Das Barrow-Deeps-Clear gelang laut Warcraft Logs etwa 2,5 Stunden nach dem NA-Reset; WoW Forever Progress datiert es auf den 15. Dezember, 18:08 UTC. Barrow Deeps ist ein Raid für 10 Spieler mit 8 Bossen und wurde am 9. Dezember zusammen mit Hyjal Summit und Onyxia's Lair freigeschaltet.\n\nDer versteckte Boss Umbrinoth zählt nicht zum Raid-Erfolg; die Quellen zur Erstkill-Reihenfolge widersprechen sich teilweise, deshalb erwähnen wir hier nur das Tier-Ergebnis.",
+     "quellen": [
+      {
+       "name": "Wowhead: Ice Bear Claims World First 22/22 Raid Tier Completion",
+       "url": "https://www.wowhead.com/forever/news/ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever-384244"
+      },
+      {
+       "name": "WoW Forever Progress: Barrow Deeps",
+       "url": "https://wowforeverprogress.com/en/raids/barrow-deeps"
+      }
+     ]
+    },
+    {
+     "titel": "Die Rechnung: 13 + 8 + 1 = 22 Bosse",
+     "unterzeile": "Wie sich das Tier zusammensetzt",
+     "text": "Hyjal Summit ist ein 20-Spieler-Raid mit 13 Bossen, Barrow Deeps hat 8 Bosse für 10 Spieler, dazu kommt Onyxia's Lair mit dem Drachen selbst – zusammen 22 Bosse, wie sie die 22/22-Wertung zählt. Alle drei haben wöchentliche Lockouts. Wowheads Raid-Überblick listet Orte, Termine und Guides.",
+     "quellen": [
+      {
+       "name": "Wowhead: Forever Raids Overview",
+       "url": "https://www.wowhead.com/forever/guide/raids-overview-hub-dates-locations"
+      },
+      {
+       "name": "Wowhead: Ice Bear Claims World First 22/22 Raid Tier Completion",
+       "url": "https://www.wowhead.com/forever/news/ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever-384244"
+      }
+     ]
+    },
+    {
+     "titel": "Über 350 Items aufgewertet – und höhere Item Levels für spätere Drops",
+     "unterzeile": "Die Loot-Runde vom 14. Dezember",
+     "text": "Wowhead berichtet, dass Blizzard über 350 Items aus Onyxia, Barrow Deeps und Hyjal Summit aufgewertet hat; ein weiterer Bericht meldet höhere Item Levels für einige Drops in den späteren Teilen beider Raids. Kaivax bestätigte laut Berichten im Forum, dass alle Raid-Drops, die angepasst werden sollten, aktualisiert wurden.",
+     "quellen": [
+      {
+       "name": "Wowhead: Over 350 Items Buffed from Onyxia, Barrow Deeps, Hyjal Summit",
+       "url": "https://www.wowhead.com/forever/news/over-350-items-buffed-from-onyxia-barrow-deeps-hyjal-summit-in-wow-forever-384226"
+      },
+      {
+       "name": "Wowhead: Blizzard Increasing Item Level of Some Drops",
+       "url": "https://www.wowhead.com/forever/news/blizzard-increasing-item-level-of-some-drops-in-barrow-deeps-and-hyjal-summit-384202"
+      }
+     ]
+    },
+    {
+     "titel": "Raid-Nerfs vom 15. Dezember: −15 % Leben bei Trash",
+     "unterzeile": "Beide Raids bekamen weniger Gegner-HP",
+     "text": "Laut Wowhead wurde die Gesundheit der Nicht-Encounter-Gegner in beiden Raids um 15 % gesenkt, und die Hyjal-Quest „The Wild King Must Die“ hat jetzt eine Belohnung. Zu den Bossen berichtet Wowhead zusätzlich, dass die letzten beiden Bosse von Hyjal Summit zwei Änderungen haben, die nicht zu den angekündigten Nerfs passen. Zahlen zum Wild King widersprechen sich in unseren Quellen – wir nennen daher keine.",
+     "quellen": [
+      {
+       "name": "Wowhead: Health and Damage Nerfs to Barrow Deeps and Hyjal Summit",
+       "url": "https://www.wowhead.com/forever/news/health-and-damage-nerfs-to-barrow-deeps-and-hyjal-summit-raids-wow-forever-384248"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Camp Tent: Mehr Rested XP am Lagerfeuer",
+     "unterzeile": "Das Leatherworking-Feature fürs Leveln",
+     "text": "Das Camp Tent der Lederer erhöht deine Rested XP um 5 % eines Levels – hast du bereits mehr Rested XP, bringt es nichts. Wie alle Camp-Features wirken die Buffs erst, wenn du mindestens 1 Minute am Lagerfeuer sitzt oder dort craftest, und alle Camp-Features teilen sich 1 Stunde Cooldown. Für Leveler ist das Zelt das Feature, das am direktesten Zeit spart.",
+     "quellen": [
+      {
+       "name": "Blizzard: Gather Around the Campfire in WoW: Forever",
+       "url": "https://news.blizzard.com/en-us/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever"
+      },
+      {
+       "name": "Icy Veins: Warcraft Forever Camping System Guide",
+       "url": "https://www.icy-veins.com/wow-forever/camping"
+      }
+     ]
+    },
+    {
+     "titel": "Camp-Items freischalten: Starter-Quests und Trainer",
+     "unterzeile": "Ab Skill 20 geht es los",
+     "text": "Profession-Camp-Items schaltest du ab Skill 20 über Quests in den Startgebieten oder bei Profession-Trainern frei. Items, die Skill 140 oder mehr verlangen, droppen aus Dungeons und Raids. Wer neu startet, kann also schon in den ersten Levels sein erstes Camp-Feature besitzen. Hinweis: Auf PvP-Rulesets können Feinde dein Lager finden.",
+     "quellen": [
+      {
+       "name": "Blizzard: Gather Around the Campfire in WoW: Forever",
+       "url": "https://news.blizzard.com/en-us/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever"
+      }
+     ]
+    },
+    {
+     "titel": "Winter Wonderform läuft wieder in Powderfuse Port",
+     "unterzeile": "Kleiner Winter-Veil-Fix",
+     "text": "Die Verwandlung Winter Wonderform funktioniert laut Hotfix vom 18. Dezember in Powderfuse Port wieder. Das Winterfest läuft bis 2. Januar; einen Quest-Überblick liefert der GoldGoblin-Guide.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 18, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
+      },
+      {
+       "name": "GoldGoblin: Winter-Veil-Guide",
+       "url": "https://classic.goldgoblin.net/en/wow-forever-feast-of-winter-veil-guide-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Apprentice Riding nachholen: Paladine und Warlocks",
+     "unterzeile": "Kostenlos nach der Level-40-Klassenquest",
+     "text": "Paladine und Warlocks, denen nach der Level-40-Klassenquest das Apprentice-Riding fehlt, bekommen es laut Hotfix kostenlos bei bestimmten NPCs in Bandarion Keep, Stormwind und Orgrimmar. Prüfe das vor dem Mount-Kauf.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 18, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "Camp-Features nach Beruf: Was jeder Beruf ans Feuer bringt",
+     "unterzeile": "Die Tabelle aus Blizzards Campfire-Artikel",
+     "text": "First Aid: First Aid Kit, +3–56 Stamina. Fishing: Fishing Bowl, +8 % Stats. Alchemy: Mana Well, 10–29 Mana alle 5 Sekunden. Blacksmithing: Sharpening Wheel, +6–34 Strength. Enchanting: Enchanted Lute mit Armor, All Stats und Resistenzen. Herbalism: Incense Candle, +2–25 Intellect. Skinning: Camp Chair, +2 % Crit. Tailoring: Faction Banner, +14–32 Spirit nur für deine Fraktion. Engineering: Reagent Bot zum Reagenzien-Kauf. Leatherworking: Camp Tent (Rested XP). Die Zahlen hängen vom Level ab.",
+     "quellen": [
+      {
+       "name": "Blizzard: Gather Around the Campfire in WoW: Forever",
+       "url": "https://news.blizzard.com/en-us/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever"
+      }
+     ]
+    },
+    {
+     "titel": "Berufe-Regeln: 2 Haupt-, 3 Nebenberufe, vier Ränge",
+     "unterzeile": "Zusätzlich Alchemy Laboratories und Tanning Racks",
+     "text": "Du kannst zwei Primärberufe und alle drei Sekundärberufe (Cooking, Fishing, First Aid) lernen. Die Ränge heißen Apprentice, Journeyman, Expert und Artisan. Cooking erzeugt das Basic Campfire, das drei Camp-Features aufnimmt, Cooks können später Versionen für 5 oder 10 lernen. Dazu lassen sich Alchemy Laboratories und Tanning Racks freischalten.",
+     "quellen": [
+      {
+       "name": "Blizzard: Gather Around the Campfire in WoW: Forever",
+       "url": "https://news.blizzard.com/en-us/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever"
+      },
+      {
+       "name": "Wowhead: Blizzard Releases New Video Highlighting Professions and Campfire Features",
+       "url": "https://wowhead.com/forever/news/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in-384281"
+      }
+     ]
+    },
+    {
+     "titel": "Camp-Buffs sind exklusiv mit Klassenbuffs",
+     "unterzeile": "Wann sich welches Feature lohnt",
+     "text": "Camp-Buffs überschneiden sich mit Klassenbuffs: First Aid Kit mit Power Word: Fortitude, Fishing Bowl mit Blessing of Kings, Mana Well mit Blessing of Wisdom, Incense Candle mit Arcane Intellect, Camp Chair mit Moonkin Aura, Banner mit Divine Spirit. Hast du ohnehin die Klassenbuffs in der Gruppe, bringt das Camp-Feature nichts extra – plane die Features also nach Gruppe.",
+     "quellen": [
+      {
+       "name": "Blizzard: Gather Around the Campfire in WoW: Forever",
+       "url": "https://news.blizzard.com/en-us/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever"
+      }
+     ]
+    },
+    {
+     "titel": "Elixiere mit 1 Stunde Laufzeit: Was das für Alchemie bedeutet",
+     "unterzeile": "Kürzere Wartezeiten, weniger Verbrauch – eine Einschätzung",
+     "text": "Da 30-Minuten-Stat-Elixiere jetzt eine Stunde halten, musst du pro Raid-Abend weniger nachlegen. Wie sich das auf AH-Preise auswirkt, haben wir nicht belegt gefunden – live gehandelte Preise unterscheiden sich je Realm. Die Aussage zum Preiseffekt ist eine Redaktions-Einschätzung, kein Marktdatum.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 18, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Twitch-Rekord: 1,12 Millionen am Launch-Tag",
+     "unterzeile": "Seitdem ist die Kurve gefallen – aber flacher",
+     "text": "Streams Charts verzeichnete am 4. November, dem Launch-Tag, einen Peak von 1.119.734 Zuschauern in der WoW-Kategorie. Zum 1. Dezember lag der Sieben-Tage-Schnitt bei 81.800. Die Kategorie mischt Retail und Forever, deshalb lässt sich der Forever-Anteil nicht isolieren. Die Stunden-Zuschauerzahlen sind gefallen, der Rückgang verlangsamt sich laut Streams Charts.",
+     "quellen": [
+      {
+       "name": "Streams Charts: World of Warcraft Forever",
+       "url": "https://streamscharts.com/games/world-of-warcraft-forever"
+      },
+      {
+       "name": "Kami-Labs: WoW Forever record – no player count, only Twitch views",
+       "url": "https://kami-labs.fr/en/wow-forever/record-lancement-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Keine offizielle Spielerzahl",
+     "unterzeile": "Nur Servernummern und eine Aussage zur Aktivität",
+     "text": "Blizzard hat keine Spielerzahl für Forever veröffentlicht. Laut Forum-Beiträgen hatte der Executive Producer am 18. November gesagt, die wöchentliche Aktivität übertreffe alles, was WoW in 15 Jahren erlebt habe. Eine Forum-Schätzung von rund 570.000 Spielern pro Tag (Stand 26. November) ist unbelegt und ihre Herkunft unklar.",
+     "quellen": [
+      {
+       "name": "Kami-Labs: WoW Forever at Four Weeks",
+       "url": "https://kami-labs.fr/en/wow-forever/quatre-semaines-wow-forever-chiffres/"
+      },
+      {
+       "name": "Blizzard-Forum: Drop in population?",
+       "url": "https://us.forums.blizzard.com/en/wow/t/drop-in-population/2450669?page=2"
+      }
+     ]
+    },
+    {
+     "titel": "„Streamer-Problem“? GameSpot und das Forum",
+     "unterzeile": "Die Debatte ist laut, die Datenlage dünn",
+     "text": "GameSpot titelte „WoW: Forever Has A Streamer Problem“; den Volltext konnten wir nicht abrufen, daher geben wir nur die Überschrift wieder. Im Forum behaupten Spieler, Streamer-Hype habe viele angelockt, die bleiben wollten, andere halten dagegen, persönliche Beschwerden seien nicht die Ursache für den Rückgang. Das sind Meinungen, keine Messwerte.",
+     "quellen": [
+      {
+       "name": "GameSpot: WoW: Forever Has A Streamer Problem",
+       "url": "https://www.gamespot.com/articles/wow-forever-has-a-streamer-problem/"
+      },
+      {
+       "name": "Blizzard-Forum: Drop in population?",
+       "url": "https://us.forums.blizzard.com/en/wow/t/drop-in-population/2450669?page=2"
+      }
+     ]
+    },
+    {
+     "titel": "PvP-Gear und Fraktionsungleichgewicht",
+     "unterzeile": "Forum-Debatte um Gear-Lücke und Queue-Zeiten",
+     "text": "Im Forum wird ausgiebig diskutiert, ob PvP-Gear dem Raid-Gear ebenbürtig sein sollte; ein Thread heißt „PvP gear is free and op“. Ein Teil der Diskussion dreht sich um das Horde/Alliance-Ungleichgewicht in den Warteschlangen. Diese Stimmen sind Spielermeinungen.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: PvP gear is free and op",
+       "url": "https://us.forums.blizzard.com/en/wow/t/pvp-gear-is-free-and-op/2451079"
+      },
+      {
+       "name": "Wowhead: Blizzard Buffing PvP Gear Soon in WoW: Forever",
+       "url": "https://www.wowhead.com/forever/news/blizzard-buffing-pvp-gear-soon-in-wow-forever-384232"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Lagerfeuer in der Praxis: So baust du dein Camp",
+     "unterzeile": "Cooking zuerst, dann Features dazustellen",
+     "text": "Cooking erzeugt das Basic Campfire. Jeder Spieler in der Nähe kann ein Feature beisteuern, bis das Limit erreicht ist (3, mit Upgrades 5 oder 10). Du erhältst Buffs, wenn du mindestens 1 Minute in Lagernähe sitzt oder craftest. Der Icy-Veins-Guide führt das System im Detail.",
+     "quellen": [
+      {
+       "name": "Blizzard: Gather Around the Campfire in WoW: Forever",
+       "url": "https://news.blizzard.com/en-us/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever"
+      },
+      {
+       "name": "Icy Veins: Warcraft Forever Camping System Guide",
+       "url": "https://www.icy-veins.com/wow-forever/camping"
+      }
+     ]
+    },
+    {
+     "titel": "Hardcore Self-Found: Was du vor dem Start wissen musst",
+     "unterzeile": "Vorbereitung auf den 4. Februar",
+     "text": "Self-Found wählst du bei der Charaktererstellung; später beitreten geht nicht. Es blockiert Handel, Auktionshaus und Post. Verlassen ist möglich, aber dauerhaft – über einen Apprentice Watcher in Ironforge, Darnassus, Orgrimmar oder Undercity. Bei Level 60 gibt es den Titel „the Undying“ (Hardcore) oder „the Lone Survivor“ (Self-Found).",
+     "quellen": [
+      {
+       "name": "Game Rant: WoW Forever Hardcore & Self-Found",
+       "url": "https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/"
+      },
+      {
+       "name": "Hotspawn: WoW Forever Hardcore Goes Live 4 February",
+       "url": "https://www.hotspawn.com/world-of-warcraft/news/wow-forever-hardcore-release-date-rules"
+      }
+     ]
+    },
+    {
+     "titel": "Podcast-Tipp: Warcraft Logs erklärt",
+     "unterzeile": "The PULL, Folge 10 mit Vel und Emallson",
+     "text": "Wowhead hat Folge 10 des PULL-Podcasts verlinkt: „Everything About Warcraft Logs“ mit den Gästen Vel und Emallson. Inhaltliche Details nennt die Seite nicht – für Raider, die ihre Logs besser verstehen wollen, ist die Folge ein Hörtipp.",
+     "quellen": [
+      {
+       "name": "Wowhead: Everything About Warcraft Logs – The PULL 10 Podcast",
+       "url": "https://wowhead.com/forever/news/everything-about-warcraft-logs-the-pull-10-podcast-featuring-vel-and-emallson-384286"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Hardcore startet am 4. Februar 2027 – in Deutschland um Mitternacht",
+     "unterzeile": "Blizzard nennt Uhrzeit: 15 Uhr PST",
+     "text": "Blizzard hat bestätigt, dass Hardcore am 4. Februar 2027 um 15:00 Uhr PST global startet; Hotspawn gibt 23:00 GMT an. Für Deutschland ist das Mitternacht auf den 5. Februar – ein Grund, warum einzelne Seiten den 5. nennen. Hardcore ist kein eigener Servertyp, sondern ein Regelwerk neben Normal, Roleplay und PvP. Tod ist permanent; zwölf Hardcore-exklusive Legacy Points gibt es zum Start.",
+     "quellen": [
+      {
+       "name": "Blizzard Watch: WoW: Forever Hardcore mode releases February 4, 2027",
+       "url": "https://blizzardwatch.com/2026/12/17/wow-forever-hardcore-mode-releases-february-4-2027/"
+      },
+      {
+       "name": "Hotspawn: WoW Forever Hardcore Goes Live 4 February",
+       "url": "https://www.hotspawn.com/world-of-warcraft/news/wow-forever-hardcore-release-date-rules"
+      },
+      {
+       "name": "Kami-Labs: WoW Forever Hardcore opens February 5",
+       "url": "https://kami-labs.fr/en/wow-forever/mode-hardcore-wow-forever-5-fevrier/"
+      }
+     ]
+    },
+    {
+     "titel": "PvP-Gear: Kaivax bestätigt Arbeit, Zahlen aus Drittseiten",
+     "unterzeile": "Item Level 68 und 70 – Live-Status uneinheitlich",
+     "text": "Kaivax antwortete am 15. Dezember im Forum, dass an PvP-Items gearbeitet wird. Drittseiten nennen epische PvP-Rüstung auf Item Level 68, Brust und Beine auf 70; Blizzard nannte keine Waffenwerte. Ob der Buff schon live ist, ist nicht eindeutig – eine Quelle meldet ja, die offiziellen Hotfix-Notes vom 15. Dezember listen es nicht.",
+     "quellen": [
+      {
+       "name": "Wowhead: Blizzard Buffing PvP Gear Soon in WoW: Forever",
+       "url": "https://www.wowhead.com/forever/news/blizzard-buffing-pvp-gear-soon-in-wow-forever-384232"
+      },
+      {
+       "name": "Endgametools: WoW Forever PvP gear update",
+       "url": "https://endgametools.com/en/wow-forever/news/wow-forever-pvp-gear-update"
+      }
+     ]
+    },
+    {
+     "titel": "Neues Video: Berufe und Campfire",
+     "unterzeile": "Blizzard zeigt Features",
+     "text": "Blizzard hat laut Wowhead ein Video zu Professions und Campfire-Features veröffentlicht. Blizzards Artikel zum Thema nennt die Details: Camp-Features, Skill-Gates und Cooldown.",
+     "quellen": [
+      {
+       "name": "Wowhead: Blizzard Releases New Video Highlighting Professions and Campfire Features",
+       "url": "https://wowhead.com/forever/news/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in-384281"
+      },
+      {
+       "name": "Blizzard: Gather Around the Campfire in WoW: Forever",
+       "url": "https://news.blizzard.com/en-us/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever"
+      }
+     ]
+    },
+    {
+     "titel": "Gerücht: Holly Longdale zu neuer Classic-Abteilung",
+     "unterzeile": "Ein YouTuber berichtet – Blizzard bestätigt nichts",
+     "text": "Happy Gamer berichtet am 17. Dezember über ein Video des YouTubers Bellular: Holly Longdale habe das WoW-Team verlassen, um eine neue Blizzard-Abteilung für die Classic-Spiele zu leiten. Das ist eine Behauptung ohne Blizzard-Bestätigung; was es für Forever bedeutet, ist offen.",
+     "quellen": [
+      {
+       "name": "Happy Gamer: Holly Longdale Leaves the WoW Team",
+       "url": "https://happygamer.com/holly-longdale-new-blizzard-division-wow-forever-raid-buffs-198983/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Weekly Reset am Dienstag, 22. Dezember",
+     "unterzeile": "Lockouts für Barrow Deeps, Hyjal Summit und Onyxia's Lair",
+     "text": "Die wöchentlichen Lockouts enden zum Reset. Laut WoWCalc ist der nächste Reset am Dienstag, 22. Dezember, 7:00 Uhr Pacific für Amerika; für Europa gilt ein regionsspezifischer Zeitpunkt.",
+     "quellen": [
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      }
+     ]
+    },
+    {
+     "titel": "Call to Arms: Warsong Gulch ab 22. Dezember",
+     "unterzeile": "Danach Darkspear Islands",
+     "text": "Call to Arms Arathi Basin läuft bis 22. Dezember, dann folgt Warsong Gulch (22.–29. Dezember) und Darkspear Islands (29. Dezember bis 5. Januar).",
+     "quellen": [
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      },
+      {
+       "name": "ForeverDB: Events",
+       "url": "https://foreverdb.net/events"
+      }
+     ]
+    },
+    {
+     "titel": "Feast of Winter Veil bis 2. Januar",
+     "unterzeile": "Noch zwei Wochen Winterfest",
+     "text": "Das Winterfest läuft vom 15. Dezember bis 2. Januar. Quest-Ketten und Händler beschreibt der GoldGoblin-Guide.",
+     "quellen": [
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      },
+      {
+       "name": "GoldGoblin: Winter-Veil-Guide",
+       "url": "https://classic.goldgoblin.net/en/wow-forever-feast-of-winter-veil-guide-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Darkmoon Faire ab 4. Januar, Hardcore ab 4. Februar",
+     "unterzeile": "Zwei Daten für den Kalender",
+     "text": "Der nächste Darkmoon Faire öffnet am 4. Januar 2027 in Elwynn Forest und bleibt 7 Tage. Hardcore startet am 4. Februar 2027, 15 Uhr PST.",
+     "quellen": [
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      },
+      {
+       "name": "Today in WoW: Forever-Events",
+       "url": "https://www.todayinwow.com/forever/all-events"
+      },
+      {
+       "name": "Blizzard Watch: WoW: Forever Hardcore mode releases February 4, 2027",
+       "url": "https://blizzardwatch.com/2026/12/17/wow-forever-hardcore-mode-releases-february-4-2027/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kalender",
+    "punkte": [
+     "Di 22.12.: Weekly Reset, Call to Arms Warsong Gulch",
+     "29.12.: Call to Arms Darkspear Islands",
+     "2.1.: Winter Veil endet",
+     "4.1.: Darkmoon Faire (Elwynn Forest)",
+     "4.2.2027: Hardcore-Start, 15 Uhr PST"
+    ],
+    "quellen": [
+     {
+      "name": "WoWCalc: Forever-Kalender",
+      "url": "https://wowcalc.net/en/forever/wiki/calendar"
+     },
+     {
+      "name": "ForeverDB: Events",
+      "url": "https://foreverdb.net/events"
+     },
+     {
+      "name": "Today in WoW: Forever-Events",
+      "url": "https://www.todayinwow.com/forever/all-events"
+     },
+     {
+      "name": "Blizzard Watch: WoW: Forever Hardcore mode releases February 4, 2027",
+      "url": "https://blizzardwatch.com/2026/12/17/wow-forever-hardcore-mode-releases-february-4-2027/"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Camp vor dem Raid planen",
+  "text": "Bevor ihr loszieht: Sitzt eine Minute am Lagerfeuer, damit die Camp-Buffs greifen, und schaut vorher, welche Klassenbuffs eure Gruppe ohnehin mitbringt – sonst verpufft ein Feature. Und denk an den gemeinsamen 1-Stunden-Cooldown. (Eigener Tipp der Redaktion.)"
+ }
+}
