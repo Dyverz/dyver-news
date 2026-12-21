@@ -1,0 +1,539 @@
+{
+ "gruss": "Guten Morgen, Abenteurer! Montag, 21. Dezember: Zum Wochenstart gibt es keinen neuen Hotfix – dafür Blizzards Raid-Eingeständnis, Hardcore-Details vom PTR, den Winter-Veil-Fahrplan und den Montags-AH-Scan.",
+ "aufmacher": {
+  "rubrik": "Raids & Consumables",
+  "titel": "Blizzard gibt zu: Raid-Schwierigkeit lag daneben",
+  "unterzeile": "Weniger Leben und Schaden in Barrow Deeps und Hyjal Summit – und ein Podcast im Januar zu Consumables",
+  "text": "Gut eine Woche nach dem Raid-Start hat Blizzard laut Warcraft Tavern eingeräumt, dass die Schwierigkeit von Barrow Deeps und Hyjal Summit das angestrebte Niveau verfehlt hat. Die Hotfixes davor hätten nicht gereicht, also sinken Leben und Schaden fast jeder Begegnung weiter. Umbrinoth, der optionale Geheim-Boss von Barrow Deeps, bleibt unverändert.\n\nIm Forum ging es zuletzt vor allem um die Kosten: Ein Poster rechnete mit rund 300 Gold Consumables pro Boss-Kill, ein Thread zu Consumable-Stacking kam auf über 240 Antworten (Forenmeinung, keine offizielle Zahl). Blizzard prüft nun Änderungen an der Verfügbarkeit von Consumables und Materialien und will im Januar in einem Podcast erklären, wie es über künftige Inhalte und Consumables denkt.\n\nDazu: Seit Freitag kein neuer Hotfix, auf dem PTR liegt ein Build ohne Notes, und am Dienstag ist Weekly Reset.",
+  "quellen": [
+   {
+    "name": "Warcraft Tavern: Even More Raid Nerfs Are Coming to WoW Forever",
+    "url": "https://www.warcrafttavern.com/forever/news/even-more-raid-nerfs-are-coming-to-wow-forever"
+   },
+   {
+    "name": "Team Overpowered: Raid Launch Week, Difficulty, Consumables",
+    "url": "https://teamoverpowered.com/forever/news/wow-forever-raid-launch-week-difficulty-consumables-player-reaction/"
+   },
+   {
+    "name": "Blizzard News: Hotfixes Dec 18",
+    "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Wochenstart ohne neuen Hotfix: Stand der Dinge",
+     "unterzeile": "Der letzte Blizzard-Post stammt vom Freitag, 18. Dezember",
+     "text": "Zum Wochenstart findet sich in Blizzards Hotfix-Reihe kein Eintrag nach dem 18. Dezember; eine Suche nach einem Post vom 21. Dezember blieb ohne Treffer. Der Freitags-Hotfix brachte den Camping-Fix (der Camping-Buff fällt auf Wert 0, solange ein anderer Buff aktiv ist, und kehrt danach zurück), den Iron-Will-Fix für Warrior, Loot-Fixes in Blackmaw Hold, Maraudon und Barrow Deeps, den Winter-Wonderform-Fix in Powderfuse Port sowie kostenloses Apprentice Riding für Paladine und Warlocks.\n\nDie Woche davor war dichter: Laut ForeverChanges gab es Class-Hotfixes am 14., 15., 16., 17. und 18. Dezember, dazu Raid-Anpassungen. Wer wissen will, ob heute Nacht noch etwas nachkam, schaut am besten in den Blue Tracker bei Wowhead.\n\nEinordnung: Hotfixes kommen bei Forever oft ohne Vorwarnung, meist am späten Abend deutscher Zeit. Der nächste große Termin ist der Weekly Reset am Dienstag.",
+     "quellen": [
+      {
+       "name": "Blizzard News: WoW: Forever Hotfixes – December 18, 2026",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
+      },
+      {
+       "name": "ForeverChanges: Patch Notes (Datamining)",
+       "url": "https://foreverchanges.pro/patch-notes"
+      }
+     ]
+    },
+    {
+     "titel": "Raid-Nerfs: Blizzard räumt ein, dass die Schwierigkeit danebenlag",
+     "unterzeile": "Weniger Leben und Schaden in Barrow Deeps und Hyjal Summit",
+     "text": "Blizzard schreibt laut Warcraft Tavern, die Schwierigkeit der beiden neuen Raids habe das angestrebte Niveau verfehlt. Die Hotfixes bis dahin hätten nicht gereicht, deshalb sinken Leben und Schaden „fast jeder Begegnung“ in Barrow Deeps und Hyjal Summit weiter. Zu den genauen Prozentwerten gibt es in den Berichten keine übereinstimmenden Zahlen.\n\nUmbrinoth, der optionale Endboss von Barrow Deeps, wird nicht angefasst: Er soll eine Herausforderung bleiben. Außerdem prüft Blizzard Änderungen daran, wie Verbrauchsmaterialien und Mats verfügbar sind. Das Startdatum der Nerfs nennen die Berichte unterschiedlich (16. oder 17. Dezember).",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Even More Raid Nerfs Are Coming to WoW Forever",
+       "url": "https://www.warcrafttavern.com/forever/news/even-more-raid-nerfs-are-coming-to-wow-forever"
+      },
+      {
+       "name": "OutputLag: WoW: Forever nerfs almost every raid boss",
+       "url": "https://outputlag.com/news/wow-forever-nerfs-almost-every-raid-boss-after-blizzard-admits-launch-difficulty-missed-the-mark/"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal Summit: Was die Hotfixes vom 17. Dezember an den Bossen änderten",
+     "unterzeile": "Council of Thorns, Anara Chillwind, Nythus und The Wild King",
+     "text": "Laut Blizzards Hotfix-Notes vom 17. Dezember starten Elder Minderel jetzt, wenn Healing Ala'ro beginnt. Der Council of Thorns und Anara Chillwind setzen sich zurück, wenn man den Emerald Antechamber bzw. ihren Kampfbereich verlässt. Bei Nythus wurde die Schadensänderung der Crushing Brambles vom Vortag komplett zurückgenommen. Eine Notiz stellt klar, dass die beabsichtigte Reduktion bei The Wild King 40 % betrug, nicht 60 %.",
+     "quellen": [
+      {
+       "name": "Wowhead Blue Tracker: WoW: Forever Hotfixes – December 17, 2026",
+       "url": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-17-2026-world-of-warcraft-blizzard-news-24315281"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Build & Stichpunkte",
+    "punkte": [
+     "Letzter Blizzard-Hotfix-Post: 18.12.2026",
+     "PTR 1.60.2: Build 1.60.2.71567 (19.12.) laut ForeverChanges, ohne offizielle Notes",
+     "Live-Build-Nummer in den Hotfix-Notes nicht genannt",
+     "Raid-Nerfs: Umbrinoth ausgenommen",
+     "Blizzard prüft Änderungen bei Consumables/Mats"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard News: WoW: Forever Hotfixes – December 18, 2026",
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
+     },
+     {
+      "name": "ForeverChanges: Patch Notes (Datamining)",
+      "url": "https://foreverchanges.pro/patch-notes"
+     },
+     {
+      "name": "Warcraft Tavern: Even More Raid Nerfs Are Coming to WoW Forever",
+      "url": "https://www.warcrafttavern.com/forever/news/even-more-raid-nerfs-are-coming-to-wow-forever"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Datamining: Warrior und Rogue bekommen Sundered Armor",
+     "unterzeile": "PTR-Build vom 19. Dezember – inoffiziell und nicht bestätigt",
+     "text": "Laut der Fan-Seite ForeverChanges, die Client-Dateien des PTR auswertet, wirkt Bastion im Build 1.60.2.71567 (19. Dezember) nur noch auf Physical-Schaden, solange ein Schild getragen wird, statt auf allen Schaden. Sunder Armor soll außerdem den Effekt „Sundered Armor“ setzen, den auch Expose Armor setzt.\n\nBei Rogues steht in den Daten, dass Expose Armor keine eigene Rüstungsreduktion mehr anwendet, sondern pro Combo Point einen Stack Sundered Armor setzt. Das ist Datamining vom PTR: Blizzard hat dazu nichts angekündigt, und Änderungen können vor dem Live-Gang wegfallen.",
+     "quellen": [
+      {
+       "name": "ForeverChanges: Patch Notes (Datamining)",
+       "url": "https://foreverchanges.pro/patch-notes"
+      }
+     ]
+    },
+    {
+     "titel": "Class-Hotfixes vom 15. Dezember: Welche Fähigkeiten betroffen waren",
+     "unterzeile": "Paladin, Priest und Shaman im Überblick",
+     "text": "ForeverChanges listet für den 15. Dezember Live-Hotfixes bei diesen Fähigkeiten: Paladin – Holy Shock, Oath of Light, Infusion of Light, Illumination und Light's Vigil. Priest – Penance, Soul Warding, Power Infusion und Power Word: Shield. Shaman – Riptide, Purification, Tidal Focus und Mana Tide Totem. Bei Warrior wurden Spearing Strike, Mortal Strike, Enrage und Iron Will angefasst. Konkrete Zahlen nennt die Übersicht in den von uns gelesenen Teilen nicht; die Details stehen in Blizzards Hotfix-Notes.",
+     "quellen": [
+      {
+       "name": "ForeverChanges: Patch Notes (Datamining)",
+       "url": "https://foreverchanges.pro/patch-notes"
+      },
+      {
+       "name": "Blizzard News: Hotfix-Reihe",
+       "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Rückblick: Das Class-Tuning vor dem Raid-Start",
+     "unterzeile": "Hunter-Nerf, Rogue-Buffs und der Hinweis „nicht endgültig“",
+     "text": "Blizzards Tuning vom 7. Dezember kam zwei Tage vor Öffnung der ersten drei Raids und betraf laut Softonic Druid, Paladin, Priest, Rogue und Shaman. Hunter hatten schon nach den Nerfs vom 4. Dezember rund 30 % weniger Schaden bei Arcane Shot, Rogues bekamen Buffs von 35 bis 45 % auf einige Gifte und Kernfähigkeiten. Ob diese Änderungen dauerhaft bleiben, hat Blizzard laut dem Bericht nicht bestätigt.",
+     "quellen": [
+      {
+       "name": "Softonic: WoW Forever gets last-minute class changes before raids open",
+       "url": "https://en.softonic.com/articles/wow-forever-gets-last-minute-class-changes-before-raids-open"
+      },
+      {
+       "name": "Wowhead: Official Development Notes and Class Tuning",
+       "url": "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Consumable-Debatte: Wie teuer darf Raiden sein?",
+     "unterzeile": "Blizzard prüft Änderungen bei Verbrauchsmaterialien",
+     "text": "Seit dem Raid-Start am 9. Dezember dreht sich im Forum viel um Kosten. Ein Poster rechnete laut Team Overpowered mit rund 300 Gold an Consumables pro Boss-Kill für ein einzelnes Item; ein Thread zu „mehr Consumable-Stacking als in Classic“ kam auf über 240 Antworten. Das sind Forenmeinungen und Einzelrechnungen, keine offiziellen Zahlen.\n\nBlizzard selbst schreibt laut Warcraft Tavern, man prüfe Änderungen an der Verfügbarkeit von Consumables und Materialien und wolle seine Überlegungen zu künftigen Inhalten und Consumables im Januar in einem Podcast erklären. Parallel erhöhte der Hotfix vom 17. Dezember die Kräuterausbeute um 100 % pro Node.",
+     "quellen": [
+      {
+       "name": "Team Overpowered: Raid Launch Week, Difficulty, Consumables",
+       "url": "https://teamoverpowered.com/forever/news/wow-forever-raid-launch-week-difficulty-consumables-player-reaction/"
+      },
+      {
+       "name": "Warcraft Tavern: Even More Raid Nerfs Are Coming to WoW Forever",
+       "url": "https://www.warcrafttavern.com/forever/news/even-more-raid-nerfs-are-coming-to-wow-forever"
+      },
+      {
+       "name": "Wowhead Blue Tracker: WoW: Forever Hotfixes – December 17, 2026",
+       "url": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-17-2026-world-of-warcraft-blizzard-news-24315281"
+      }
+     ]
+    },
+    {
+     "titel": "Die drei Raids im Überblick",
+     "unterzeile": "Barrow Deeps (10), Hyjal Summit (20), Onyxia's Lair (40)",
+     "text": "Die ersten drei Raids öffneten am 9. Dezember um 15 Uhr PST weltweit gleichzeitig. Barrow Deeps ist ein 10-Spieler-Raid, Hyjal Summit ein 20er mit 13 Bossen, Onyxia's Lair ein 40er. In Barrow Deeps wartet nach den acht Hauptbossen mit Umbrinoth ein optionaler Geheim-Boss. Die Lockouts laufen wöchentlich; der nächste Reset ist am Dienstag, 22. Dezember.",
+     "quellen": [
+      {
+       "name": "IGGM: WoW Forever Opens Its First Three Raids",
+       "url": "https://www.iggm.com/news/wow-forever-first-raids-boss-location-preparation"
+      },
+      {
+       "name": "Team Overpowered: Raid Launch Week, Difficulty, Consumables",
+       "url": "https://teamoverpowered.com/forever/news/wow-forever-raid-launch-week-difficulty-consumables-player-reaction/"
+      },
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      }
+     ]
+    },
+    {
+     "titel": "Spieler-Stimmung: „Wipe Fests“ gegen „anpassen“",
+     "unterzeile": "Zwei Lager im Forum – und Blizzard hat reagiert",
+     "text": "Kritiker nannten die Raids zum Start „overtuned“ und „Wipe Fests“, die nicht zum erwarteten „Beer and Pretzels“-Raiden passten. Andere hielten dagegen: Die Raids würden ja geclearet, man müsse sich anpassen, und einige mögen die harten Bosse ohne Immunitäten. Vor dem Start hatte ein Thread mit etwa 170 Antworten gewarnt, die Raids am 9. Dezember zu öffnen, sei ein Fehler. Inzwischen hat Blizzard Nerfs nachgelegt. Alles hier sind Forenstimmen, die Team Overpowered zusammenträgt.",
+     "quellen": [
+      {
+       "name": "Team Overpowered: Raid Launch Week, Difficulty, Consumables",
+       "url": "https://teamoverpowered.com/forever/news/wow-forever-raid-launch-week-difficulty-consumables-player-reaction/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Winter Veil für Level-Spieler: Die Quest-Leiter",
+     "unterzeile": "Level 10, 30 und 40 – was du wann machen kannst",
+     "text": "Laut dem Guide von WoWForeverProgress startet Winter Veil mit Level 10: Gingerbread-Cookie-Rezept (Cooking 1) bei den Smokywood-Pastures-Händlern, dann fünf Cookies plus einmal Ice Cold Milk zu Greatfather Winter für ein Smokywood Pastures Gift Pack. Mit Level 30 wartet The Abominable Greench, ein Level-36-Elite in den Alterac Mountains; die Belohnung ist ein Special Gift mit einem zufälligen Berufsrezept.\n\nMit Level 40 rettest du Metzen the Reindeer in Searing Gorge oder Tanaris – dafür brauchst du eine Pouch of Reindeer Dust und fünf Preserved Holly. Die meisten Quests lassen sich einmal pro Charakter machen. Das Event läuft vom 15. Dezember bis 2. Januar.",
+     "quellen": [
+      {
+       "name": "WoWForeverProgress: Winter Veil 2026 Guide",
+       "url": "https://wowforeverprogress.com/en/news/wow-forever-winter-veil-2026-guide"
+      },
+      {
+       "name": "OutputLag: WoW Winter Veil 2026",
+       "url": "https://outputlag.com/guides/wow-winter-veil-2026/"
+      }
+     ]
+    },
+    {
+     "titel": "Geschenke ab dem 25. Dezember",
+     "unterzeile": "Unter den Bäumen in Ironforge und Orgrimmar",
+     "text": "Ab dem 25. Dezember erscheinen laut WoWForeverProgress Geschenke unter den Bäumen in Ironforge und Orgrimmar. Der Guide nennt je nach Level Feiertags-Essen und -Trinken (Level 1), die Wand of Holiday Cheer (Level 10), einen zufälligen Winter-Veil-Begleiter (Level 20) und ab Level 40 unter anderem Mechanical Greench und Preserved Holly. Wichtig: Der Guide schreibt selbst, die genaue Forever-Beute sei erst beim Öffnen der Geschenke bestätigt – nimm die Liste als Orientierung.",
+     "quellen": [
+      {
+       "name": "WoWForeverProgress: Winter Veil 2026 Guide",
+       "url": "https://wowforeverprogress.com/en/news/wow-forever-winter-veil-2026-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Vorsicht vor Retail-Guides",
+     "unterzeile": "Nicht alles, was zu „Winter Veil 2026“ im Netz steht, gilt in Forever",
+     "text": "Viele Winter-Veil-Guides beschreiben den Retail-Zweig mit Housing, Snowflakes und neuen Mounts. Laut OutputLag gibt es das in Forever nicht: kein Winterrrgl-Mount, keine Housing- und Snowflake-Aktivitäten, keine neuen Achievements. Stattdessen ist der Greench eine einmalige Level-30-Quest, und Metzen hat eine eigene Level-40-Quest. Prüfe also bei jedem Guide, für welche Version er gilt.",
+     "quellen": [
+      {
+       "name": "OutputLag: WoW Winter Veil 2026",
+       "url": "https://outputlag.com/guides/wow-winter-veil-2026/"
+      },
+      {
+       "name": "GoldGoblin: WoW Forever Feast of Winter Veil Guide 2026",
+       "url": "https://classic.goldgoblin.net/en/wow-forever-feast-of-winter-veil-guide-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "AH-Snapshot vom Montagmorgen: Kräuter erholen sich",
+     "unterzeile": "EU PvP Horde laut Timesaver (Scan 21. Dezember)",
+     "text": "Der Timesaver-Scan für EU PvP Horde vom 21. Dezember zählt 1.094 Trade Goods mit einem Listenwert von 523.786 Gold in 165.010 Auktionen. Der AH-Index steht bei 74,0 (+9,54 %). Black Lotus kostet 7 Gold 13 Silber, Mooncloth 41 Gold 88 Silber, Flask of Distilled Wisdom 19 Gold. Der Kräuter-Index liegt bei 55,9 (+21,9 %), Consumables bei 75,9 (+16,1 %).\n\nBei Materialien weichen die Regionen ab: Thorium Bar kostet in den USA 20s 59c (−11 % in 7 Tagen), in der EU 23s 60c (+48 %). Sungrass fiel in 7 Tagen um 57 % (US) bzw. 50 % (EU). Das sind Daten eines Drittanbieters; Preise ändern sich stündlich.",
+     "quellen": [
+      {
+       "name": "Timesaver: WoW Forever Auction Prices (21.12.)",
+       "url": "https://timesaver.gg/wow-forever/auction-prices"
+      }
+     ]
+    },
+    {
+     "titel": "Welcher Beruf lohnt gerade? Margen und Levelkosten",
+     "unterzeile": "Blacksmithing vorn – Cooking und First Aid am billigsten",
+     "text": "Timesavers Profit-Rechner für US Alliance (Stand 19. Dezember) führt Blacksmithing an: Ironwood Blade etwa +93 Gold pro Craft, Greenhammer +85, Stalwart Helm +67 – nach 5 % AH-Gebühr, ohne Einstellgebühr. Beim Leveln auf 300 nennt Timesaver (US Alliance, 20. Dezember) für Cooking 3 Gold 50 Silber, First Aid ab 16 Gold 36 Silber und Alchemy ab 30 Gold 60 Silber als günstigste Wege; Blacksmithing kostet etwa 458 Gold, Tailoring ab 433 Gold.",
+     "quellen": [
+      {
+       "name": "Timesaver: Most Profitable Crafts",
+       "url": "https://timesaver.gg/tools/wow-forever/professions/profit"
+      },
+      {
+       "name": "Timesaver: Profession Leveling Calculator 1–300",
+       "url": "https://timesaver.gg/tools/wow-forever/professions"
+      }
+     ]
+    },
+    {
+     "titel": "Kurioses aus dem AH: Craftsman's Writs explodieren",
+     "unterzeile": "Prozentzahlen mit winziger Basis",
+     "text": "In den Gewinner-Listen von Timesaver (EU PvP Horde) stehen Craftsman's Writs ganz oben: Cindercloth Robe +388.000 % auf 34s 88c, Elixir of Agility +1.548 % auf 54s 63c. Bei den Verlierern: Waylaid Crate Earthly Artisan Herbs −91,9 % auf 38c. Der Zeitraum der Listen ist nicht angegeben, und bei billigen Items sind riesige Prozente oft nur Silber-Beträge – nicht blind hinterherkaufen.",
+     "quellen": [
+      {
+       "name": "Timesaver: WoW Forever Auction Prices (21.12.)",
+       "url": "https://timesaver.gg/wow-forever/auction-prices"
+      }
+     ]
+    },
+    {
+     "titel": "Winter-Veil-Gold: Rezepte und Kleidung",
+     "unterzeile": "Winter's Might vorn – Preise zwischen den Fraktionen vergleichen",
+     "text": "Laut WoWForeverProgress (Preise vom 18. Dezember, seitdem vermutlich bewegt) waren Winter's Might und Elixir of Frost Power die wertvollsten Event-Rezepte. Kleidung gibt es als Patterns für rund 50 Silber bei Smokywood-Pastures-Händlern: Red and Green Winter Clothes (Tailoring 250) und Winter Boots (Leatherworking 285); die Patterns sind BoP, die fertigen Items BoE. Gingerbread Cookies kosteten etwa 99 Kupfer (Alliance) bzw. 2s 60c (Horde); fünf zu kaufen kann günstiger sein als Eier zu farmen.",
+     "quellen": [
+      {
+       "name": "WoWForeverProgress: Winter Veil 2026 Guide",
+       "url": "https://wowforeverprogress.com/en/news/wow-forever-winter-veil-2026-guide"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Preise EU PvP Horde (21.12.)",
+    "punkte": [
+     "Black Lotus: 7g 13s",
+     "Mooncloth: 41g 88s",
+     "Nexus Crystal: 37g 3s (−6,04 %)",
+     "Flask of Distilled Wisdom: 19g",
+     "AH-Index 74,0 (+9,54 %)"
+    ],
+    "quellen": [
+     {
+      "name": "Timesaver: WoW Forever Auction Prices (21.12.)",
+      "url": "https://timesaver.gg/wow-forever/auction-prices"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Forum-Klima: Kritik, Quit-Threads und Gegenstimmen",
+     "unterzeile": "Titel wie „WoW Forever is over“ – und Widerspruch darunter",
+     "text": "Im Blizzard-Forum für Forever laufen derzeit mehrere Dauerbrenner: Threads wie „WoW Forever is over“ und „Did Blizzard give up on WoW Forever?“ sammeln Kritik, etwa dass Rank Points von Honor getrennt wurden oder Warsong Gulch keinen Timer hat. Laut Suchergebnissen steht am 20. Dezember zudem ein Thread zum Gold-Grind, der einen langjährigen Spieler zum Aufhören bringt, weit oben. In den Threads widersprechen andere Poster. Einzelne Foren-Beiträge sind keine Messgröße für die gesamte Community.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: WoW Forever is over",
+       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-is-over/2440477"
+      },
+      {
+       "name": "Blizzard-Forum: Did Blizzard give up on WoW Forever?",
+       "url": "https://us.forums.blizzard.com/en/wow/t/did-blizzard-give-up-on-wow-forever/2407808"
+      },
+      {
+       "name": "Blizzard-Forum: Latest WoW: Forever topics",
+       "url": "https://us.forums.blizzard.com/en/wow/c/wow-forever/346"
+      }
+     ]
+    },
+    {
+     "titel": "WoW Token in Forever? Blizzards Linie bleibt: nein",
+     "unterzeile": "Auch ein Datamining-Thread ändert daran nichts",
+     "text": "Im Forum kursiert ein Thread über einen datagemineten WoW Token. Offiziell gilt weiter: Im Interview mit YouTuber Destin sagte Blizzard, es gebe aktuell „no plans“ für WoW Token oder Character Boosts in Forever. Laut Berichten nennt auch Blizzards Support-Artikel „Using a WoW Token“, dass Tokens in Forever nicht verfügbar sind. Blizzard betont aber, dass es sich um den aktuellen Plan handelt, und kündigte „andere Wege“ an, auf Level 60 voranzukommen. Der Inhalt des Forum-Threads selbst ließ sich nicht prüfen.",
+     "quellen": [
+      {
+       "name": "Wowhead: No WoW Token or Boosts – Destin Interview",
+       "url": "https://www.wowhead.com/forever/news/no-wow-token-or-boosts-and-the-future-of-forever-destin-interview-with-blizzard-382882"
+      },
+      {
+       "name": "WoWForever.be: The WoW Token and boosts stay out",
+       "url": "https://wowforever.be/news/wow-forever-no-token-or-boosts/"
+      }
+     ]
+    },
+    {
+     "titel": "Rückblick: Der Gold-Exploit und Kaivax' Entwarnung",
+     "unterzeile": "Wer Blackmaw Hold ein paar Mal lief, hat nichts falsch gemacht",
+     "text": "Blizzard hat laut PC Gamer einen inzwischen gehotfixten Grind entfernt, mit dem Frühspieler tausende Gold verdienten. Community-Manager Kaivax sagte laut der Zusammenfassung, wer Blackmaw Hold ein paar Mal gelaufen sei, habe „nichts falsch gemacht“ und müsse keine Strafe fürchten. Separat warnt Blizzard, den Kauf von Gold für echtes Geld „sehr aggressiv“ zu bestrafen. Der Bericht liegt rund einen Monat zurück.",
+     "quellen": [
+      {
+       "name": "PC Gamer: Blizzard drops the hammer on WoW: Forever players who exploited a grind",
+       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-economy-has-a-problem-as-a-now-hotfixed-grind-rakes-in-thousands-of-gold-for-the-people-who-got-in-early/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Hardcore-Check: Was die PTR-Tests über die Regeln verraten",
+     "unterzeile": "Offiziell dünn, Details aus Drittquellen – alles ohne Gewähr",
+     "text": "Blizzards PTR-Notes sind knapp: Das Hardcore-Ruleset ist zum Testen aktiv, der PTR kann jederzeit offline gehen. Drittseiten, die den PTR ausprobiert haben, berichten: Gruppen, Dungeons und Raids nur mit anderen Hardcore-Spielern, Battlegrounds für Hardcore-Charaktere aus, 24 Stunden Dungeon-Lockout unter Level 60, PvP nur nach /pvp, Mobs resetten, wenn man sie aus ihrem Bereich zieht, und beim Paladin lässt sich der Hearthstone nicht unter Blessing of Protection, Divine Protection oder Divine Shield nutzen. Tod ist dauerhaft; ein Bericht meint, tote Charaktere könnten in andere Rulesets wechseln. Der Start ist am 4. Februar um 15 Uhr PST.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: PTR Patch 1.60.2 Development Notes",
+       "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136"
+      },
+      {
+       "name": "WoWForever.be: Hardcore is now open on the PTR",
+       "url": "https://wowforever.be/news/hardcore-is-now-open-on-the-ptr/"
+      },
+      {
+       "name": "Leprestore: WoW Forever Hardcore – Feb 4 Release, Rules and Prep",
+       "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-hardcore-release-date-rules/"
+      }
+     ]
+    },
+    {
+     "titel": "Winter-Veil-Spar-Tipp: Cookies kaufen statt farmen",
+     "unterzeile": "Und die Hero-of-the-Day-Quest nur für Holly",
+     "text": "Für die Level-10-Quest brauchst du fünf Gingerbread Cookies. Laut WoWForeverProgress kann es günstiger sein, sie im AH zu kaufen, als die Zutaten zu farmen. Die Quest „Hero of the Day“ (Cooking 300) kostet 5 Gold und ein Deeprock Salt für fünf Preserved Holly; die Holly sind laut Guide deutlich weniger wert als die 5 Gold – mach sie also nur, wenn du die Holly selbst brauchst. Und: Der PX-238 Winter Wondervolt kann das Aufsitzen blockieren – Buff vorher abbrechen. (Preise: Stand 18. Dezember.)",
+     "quellen": [
+      {
+       "name": "WoWForeverProgress: Winter Veil 2026 Guide",
+       "url": "https://wowforeverprogress.com/en/news/wow-forever-winter-veil-2026-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Tipp: Nach dem Kräuter-Hotfix erst Preise prüfen, dann farmen",
+     "unterzeile": "Doppelte Ausbeute, fallende Preise",
+     "text": "Seit dem Hotfix vom 17. Dezember liefert ein Kräuter-Node im Schnitt 100 % mehr Kräuter (seltene, zonen- und questspezifische Ressourcen ausgenommen). Hochstufige Kräuter haben 1–3 % Chance auf einen zusätzlichen Black Lotus. Der AH-Scan von Timesaver zeigt am Montag den Kräuter-Index bei 55,9 (+21,9 %) – nach dem Absturz also eine Erholung. Unser Tipp: Vor dem Farmen im eigenen AH prüfen, welche Kräuter sich noch lohnen. (Eigener Tipp der Redaktion.)",
+     "quellen": [
+      {
+       "name": "Wowhead Blue Tracker: WoW: Forever Hotfixes – December 17, 2026",
+       "url": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-17-2026-world-of-warcraft-blizzard-news-24315281"
+      },
+      {
+       "name": "Timesaver: WoW Forever Auction Prices (21.12.)",
+       "url": "https://timesaver.gg/wow-forever/auction-prices"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Podcast im Januar: Blizzard will Consumables und künftige Inhalte erklären",
+     "unterzeile": "Zusage nach den Raid-Nerfs",
+     "text": "Blizzard hat laut Warcraft Tavern angekündigt, seine Überlegungen zu künftigen Inhalten und zur Nutzung von Consumables im Januar in einem Podcast zu erläutern. Anlass sind die Raid-Nerfs: Die Hotfixes bis dahin seien nicht genug gewesen, die Schwierigkeit habe das Ziel verfehlt. Ein Termin im Januar steht noch nicht fest.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Even More Raid Nerfs Are Coming to WoW Forever",
+       "url": "https://www.warcrafttavern.com/forever/news/even-more-raid-nerfs-are-coming-to-wow-forever"
+      }
+     ]
+    },
+    {
+     "titel": "PvP-Honor: Das Design hinter dem neuen System",
+     "unterzeile": "Honor kauft nur noch Gear, Ränge laufen separat",
+     "text": "Laut GameSpot und PC Gamer ist Honor in Forever nur noch Währung für PvP-Gear und zählt nicht mehr für den Rang. Der Max-Rang soll pro Season in etwa acht bis neun Wochen erreichbar sein; Blizzard will, dass Spieler wöchentlich statt täglich zurückkehren. Rated PvP wird es laut den Entwicklern nicht geben. Im PvP-Podcast hieß es zudem, die Honor in Battlegrounds außer Alterac Valley sei angehoben worden (Warsong Gulch, Arathi Basin, Darkspear Islands). Ob das aktuell so gilt, prüfe in den Patch-Notes: Teile stammen aus Zweitberichten.",
+     "quellen": [
+      {
+       "name": "GameSpot: How WoW: Forever Is Overhauling Classic's Honor Grind",
+       "url": "https://www.gamespot.com/articles/how-wow-forever-is-overhauling-classic-wows-infamous-pvp-honor-grind/"
+      },
+      {
+       "name": "WoW Forever Database: Podcast episode 4 – PvP",
+       "url": "https://wowfdb.com/news/2383164/"
+      },
+      {
+       "name": "PC Gamer: Alterac Valley requires PvP to win",
+       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-min-maxers-are-upset-that-its-40-player-pvp-mode-now-actually-requires-pvp-to-win/"
+      }
+     ]
+    },
+    {
+     "titel": "Rückblick: „No plans“ für WoW Token und Boosts",
+     "unterzeile": "Blizzard-Produktionsdirektor im Destin-Interview",
+     "text": "Im Gespräch mit YouTuber Destin sagte Blizzards Clay Stone laut Wowhead, es gebe aktuell keine Pläne für WoW Token oder Character Boosts in Forever; die Reise sei das Spiel. Zugleich hieß es sinngemäß, auf Level 60 werde es später bekannt gegebene weitere Wege zum Vorankommen geben.",
+     "quellen": [
+      {
+       "name": "Wowhead: No WoW Token or Boosts – Destin Interview",
+       "url": "https://www.wowhead.com/forever/news/no-wow-token-or-boosts-and-the-future-of-forever-destin-interview-with-blizzard-382882"
+      },
+      {
+       "name": "Icy Veins: No Plans for WoW Token or Character Boosts",
+       "url": "https://www.icy-veins.com/wow-forever/news/no-plans-for-wow-token-or-character-boosts-in-wow-forever/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Diese Woche: Reset, Call to Arms und Bescherung",
+     "unterzeile": "Dienstag, 22. Dezember bis Freitag, 25. Dezember",
+     "text": "Am Dienstag, 22. Dezember, ist Weekly Reset: Die Lockouts für Barrow Deeps, Hyjal Summit und Onyxia's Lair laufen ab, und laut Kalender startet Call to Arms für Warsong Gulch. Am 25. Dezember erscheinen die Winter-Veil-Geschenke unter den Bäumen in Ironforge und Orgrimmar. Die Event-Zeiten sind laut Guides Realm-Zeit; die genaue Startstunde ist in den Quellen nicht einheitlich.",
+     "quellen": [
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      },
+      {
+       "name": "ForeverDB: Events",
+       "url": "https://foreverdb.net/events"
+      },
+      {
+       "name": "WoWForeverProgress: Winter Veil 2026 Guide",
+       "url": "https://wowforeverprogress.com/en/news/wow-forever-winter-veil-2026-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Feast of Winter Veil bis 2. Januar",
+     "unterzeile": "Noch gut eine Woche für Quests und Rezepte",
+     "text": "Das Event läuft vom 15. Dezember 2026 bis 2. Januar 2027 (Realm-Zeit). Die Hauptquests führen über Cairne Bloodhoof (Horde) bzw. King Magni Bronzebeard (Alliance); laut einem Guide sind die spielrelevanten Effekte klein, etwa ein paar XP-Quests und ein Mistletoe-Buff mit +20 Spirit. Der Rest ist überwiegend Kosmetik und Sammelkram.",
+     "quellen": [
+      {
+       "name": "GoldGoblin: WoW Forever Feast of Winter Veil Guide 2026",
+       "url": "https://classic.goldgoblin.net/en/wow-forever-feast-of-winter-veil-guide-2026/"
+      },
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      }
+     ]
+    },
+    {
+     "titel": "Ausblick: Darkmoon Faire und Hardcore-Start",
+     "unterzeile": "4. Januar und 4. Februar 2027",
+     "text": "Die Darkmoon Faire startet laut Kalender am 4. Januar in Elwynn Forest. Das Hardcore-Ruleset geht am 4. Februar um 15 Uhr PST live, in Europa also in der Nacht auf den 5. Februar. Hardcore ist für alle Spieler mit aktivem Abo enthalten; zum Start gibt es zwölf Legacy-Punkte aus Hardcore-only-Achievements.",
+     "quellen": [
+      {
+       "name": "WoWCalc: Forever-Kalender",
+       "url": "https://wowcalc.net/en/forever/wiki/calendar"
+      },
+      {
+       "name": "Blizzard Watch: WoW: Forever Hardcore mode releases February 4, 2027",
+       "url": "https://blizzardwatch.com/2026/12/17/wow-forever-hardcore-mode-releases-february-4-2027/"
+      },
+      {
+       "name": "Wowhead: Hardcore WoW: Forever Now Available for PTR Testing",
+       "url": "https://www.wowhead.com/forever/news/hardcore-wow-forever-now-available-for-ptr-testing-patch-1-60-2-development-384268"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kalender",
+    "punkte": [
+     "Di 22.12.: Weekly Reset, Call to Arms Warsong Gulch",
+     "Fr 25.12.: Winter-Veil-Geschenke",
+     "29.12.: Call to Arms Darkspear Islands",
+     "2.1.: Winter Veil endet",
+     "4.1.: Darkmoon Faire (Elwynn Forest)",
+     "4.2.2027: Hardcore-Start, 15 Uhr PST"
+    ],
+    "quellen": [
+     {
+      "name": "WoWCalc: Forever-Kalender",
+      "url": "https://wowcalc.net/en/forever/wiki/calendar"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages: Winter Veil vor dem Reset planen",
+  "text": "Mach die Level-30-Greench-Quest und die Level-40-Metzen-Quest noch vor dem Jahreswechsel, kauf die Gingerbread Cookies im AH, und heb dir am 25. Dezember einen Slot für die Geschenke auf. Und bevor du Kräuter farmst: erst die AH-Preise checken. (Eigener Tipp der Redaktion.)"
+ }
+}
