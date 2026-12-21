@@ -1,0 +1,674 @@
+{
+  "gruss": "Guten Morgen, Tim! Es ist Montag, der 21. Dezember, drei Tage vor Heiligabend. Draußen steigen die Infektionszahlen, im Netz wird weiter fleißig geleakt, und beim Steam Sale kannst du dein Backlog noch größer machen. Hol dir einen Kaffee, hier kommt dein Kurier.",
+  "aufmacher": {
+    "rubrik": "NRW",
+    "titel": "Grippe und Corona nehmen vor Weihnachten zu",
+    "unterzeile": "In NRW melden Labore rund 1.900 Influenza- und 2.400 Corona-Fälle pro Woche, der RKI erwartet die Grippewelle nach den Feiertagen",
+    "text": "Kurz vor Weihnachten steigen die Atemwegsinfektionen. In NRW liegt die Wocheninzidenz bei Influenza laut antenne NRW bei 10,52 Fällen je 100.000 Einwohner (rund 1.900 Fälle pro Woche), bei Corona bei 13,11 (rund 2.400 Fälle). Bundesweit haben sich die gemeldeten Grippefälle in der Woche vom 7. bis 13. Dezember fast verdoppelt, von 3.605 auf 7.140.\n\nDie Kriterien für eine Grippewelle sind laut RKI noch nicht erfüllt, sie wird aber nach Weihnachten erwartet. Hotspots sind Schulen und Kitas: Kinder bis 15 Jahre haben etwa 3,5-mal so viele fieberhafte Infekte wie Jugendliche und Erwachsene. Influenza und Corona machen zusammen nur rund 20 Prozent der nachgewiesenen Erreger aus, der Rest sind klassische Erkältungsviren.\n\nDer Rat des RKI: Wer laut STIKO eine Grippeimpfung empfohlen bekommt, sollte sie jetzt nachholen. Der Schutz beginnt nach etwa 5 bis 7 Tagen, und Influenza sei „keine harmlose Erkältung“. Für die Feiertage heißt das: Lieber einen Tag früher zu Hause bleiben als Oma und Opa anstecken.",
+    "quellen": [
+      {
+        "name": "antenne NRW: Grippe und Corona in NRW",
+        "url": "https://antenne.nrw/nrw/husten-schnupfen-fieber-grippe-und-corona-machen-nrw-vor-weihnachten-zu-schaffen/"
+      },
+      {
+        "name": "Deutsche Apotheker Zeitung: Grippewelle",
+        "url": "https://www.deutsche-apotheker-zeitung.de/news/artikel/2026/12/17/grippewelle-ante-portas-oder-ist-sie-schon-da"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Rathaus macht Pause, Müllabfuhr rückt vor, Ruhrbahn fährt Ferienfahrplan",
+          "unterzeile": "So läuft Mülheim durch die Feiertage",
+          "text": "Zwischen den Jahren geht in Mülheim vieles auf Sparflamme. Die Stadtverwaltung bleibt laut Stadt vom 24. Dezember bis einschließlich 1. Januar geschlossen, ab Montag, 4. Januar, ist wieder normaler Betrieb. Wer noch einen Termin im Amt braucht, sollte ihn also diese Woche erledigen.\n\nDie Müllabfuhr verschiebt wegen Weihnachten und Neujahr ihre Abholtermine, die Stadt hat dazu eine Meldung veröffentlicht. Schau vor dem Rausstellen der Tonne in den Abfallkalender oder in die Meldung.\n\nBei der Ruhrbahn gilt vom 23. Dezember bis 7. Januar ein angepasstes Angebot für die Weihnachtsferien. Welche Linien genau betroffen sind, steht auf der Verkehrsinfo-Seite nicht dabei, also vor der Fahrt kurz nachschauen. Dauerbaustelle bleibt außerdem die Umleitung der Linie 130 wegen der Erneuerung der Hauskampstraßen-Brücke, laut Ruhrbahn bis auf Weiteres.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            },
+            {
+              "name": "Ruhrbahn: Verkehrsinfo Mülheim",
+              "url": "https://www.ruhrbahn.de/muelheim/aktuelles/verkehrsinfo"
+            }
+          ]
+        },
+        {
+          "titel": "Drittes Kita-Jahr wird kostenfrei",
+          "unterzeile": "Entlastung für Familien, meldet die Stadt",
+          "text": "Die Stadt Mülheim meldet am 9. Dezember, dass das dritte Kita-Jahr kostenfrei wird und Familien damit entlastet werden. Details zu Stichtag und Umfang stehen in der Meldung der Stadt, die uns nur als Überschrift vorlag. Wer Kinder im Kita-Alter hat, schaut am besten dort nach den genauen Regeln.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        },
+        {
+          "titel": "Bauleitplanung: Mitreden bis 20. Januar 2027",
+          "unterzeile": "Mehrere Öffentlichkeitsbeteiligungen laufen",
+          "text": "Bis zum 20. Januar 2027 laufen in Mülheim mehrere Öffentlichkeitsbeteiligungen zur Bauleitplanung. Wer zu Bebauungsplänen Stellung nehmen will, hat dafür also noch bis nach den Feiertagen Zeit. Die Unterlagen und Fristen der einzelnen Verfahren stehen auf den Seiten der Stadt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            }
+          ]
+        },
+        {
+          "titel": "Bundespolizei zeigt mehr Präsenz an Bahnhöfen",
+          "unterzeile": "Vorweihnachtszeit: mehr Streifen, gemeinsame Einsätze",
+          "text": "Wegen höherer Reisezahlen und voller Weihnachtsmärkte hat die Bundespolizei ihre Präsenz an Bahnhöfen in NRW verstärkt. Laut Pressemitteilung vom 16. Dezember erhöht die Bundespolizeiinspektion Dortmund die Streifen und arbeitet bei gemeinsamen Einsätzen mit der Polizei NRW zusammen. Wenn du über Hauptbahnhof oder Mülheim-West fährst, wirst du also eher Uniformierten begegnen.",
+          "quellen": [
+            {
+              "name": "Presseportal: Bundespolizei verstärkt Präsenz an Bahnhöfen",
+              "url": "https://www.presseportal.de/blaulicht/pm/70116/6411618"
+            }
+          ]
+        },
+        {
+          "titel": "Haushalt: Mülheim rechnet mit über 80 Millionen Euro Defizit pro Jahr",
+          "unterzeile": "Hintergrund zur Finanzlage der Stadt",
+          "text": "Die Bezirksregierung Düsseldorf hat den Doppelhaushalt 2026/2027 am 26. August genehmigt. Trotzdem sieht die Stadt wegen höherer Zinsen, Preise und Tarifabschlüsse eine besondere Herausforderung. Erstmals seit Jahren weist der Haushaltsansatz laut Pressemitteilung der Fraktionen ein Defizit von jeweils über 80 Millionen Euro pro Jahr aus. Ein großer Treiber sind die Hilfen zur Erziehung, die laut Stadt von rund 20 Millionen Euro vor gut zehn Jahren auf knapp 70 Millionen Euro im Haushalt 2026 gestiegen sind.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Haushalt 2026/2027 genehmigt",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/haushalt-20262027-genehmigt-stadt-kann-geplante-ausgaben"
+            },
+            {
+              "name": "Stadt Mülheim: Finanzielle Belastung durch Sozialkosten",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/finanzielle-belastung-fuer-muelheim-durch-rasant-steigende"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "NRW-Landtag und der Rekordhaushalt: 116,7 Milliarden Euro",
+          "unterzeile": "4,4 Milliarden mehr als 2026",
+          "text": "Der Landtag in Düsseldorf sollte laut t-online über den NRW-Haushalt 2027 entscheiden. Er sieht Ausgaben von 116,7 Milliarden Euro vor, 4,4 Milliarden mehr als 2026.\n\nFür dich heißt das: Das Land plant weiter mit hohen Ausgaben. Wie viel davon im Ruhrgebiet ankommt, steht in der Meldung nicht.",
+          "quellen": [
+            {
+              "name": "t-online: Rekordhaushalt in NRW",
+              "url": "https://duesseldorf.t-online.de/region/duesseldorf/id_101480926/nrw-landtag-soll-haushalt-mit-116-7-milliarden-beschliessen.html"
+            }
+          ]
+        },
+        {
+          "titel": "Nordrhein-Westfalen-Plan: Förderzusage für Robotik-Netzwerk in Duisburg",
+          "unterzeile": "Rund 31,2 Milliarden Euro über zwölf Jahre",
+          "text": "Am 9. Dezember übergaben Ministerpräsident Wüst und Wissenschaftsministerin Brandes in Duisburg eine Förderzusage für das Robotiknetzwerk KIRO.NRW. Der Nordrhein-Westfalen-Plan umfasst laut Landesregierung rund 31,2 Milliarden Euro über zwölf Jahre für Investitionen im Land.",
+          "quellen": [
+            {
+              "name": "Land NRW: Nordrhein-Westfalen-Plan",
+              "url": "https://www.land.nrw/node/25936"
+            }
+          ]
+        },
+        {
+          "titel": "Engagementpreis NRW: „Vereint Bochum“ bekommt den Sonderpreis",
+          "unterzeile": "Vier Projekte ausgezeichnet",
+          "text": "Das Land NRW hat vier Projekte mit dem Engagementpreis 2026 ausgezeichnet. Das Bochumer Projekt „Vereint Bochum“ erhielt laut Landesregierung den Sonderpreis des Ministerpräsidenten, überreicht im Düsseldorfer Ständehaus.",
+          "quellen": [
+            {
+              "name": "Land NRW: Engagementpreis NRW 2026",
+              "url": "https://www.land.nrw/pressemitteilung/engagementpreis-nrw-2026-vier-herausragende-projekte-ausgezeichnet"
+            }
+          ]
+        },
+        {
+          "titel": "„Jingle Bang“ in Oberhausen: Ballermann-Stars und Weihnachtsmann",
+          "unterzeile": "Party-Show zum Fest",
+          "text": "In Oberhausen läuft die Show „Jingle Bang“ mit Ballermann-Stars und dem Weihnachtsmann in einem festlichen Partyformat. Das meldet Yahoo Nachrichten in der Ausgabe vom 20. Dezember. Termine und Tickets stehen beim Veranstalter.",
+          "quellen": [
+            {
+              "name": "Yahoo Nachrichten: Nachrichten des Tages, 20. Dezember",
+              "url": "https://de.nachrichten.yahoo.com/nachrichten-tages-20-dezem-2026-060043565.html"
+            }
+          ]
+        },
+        {
+          "titel": "Nach Weihnachten geht’s weiter: Märkte und Silvesterpartys",
+          "unterzeile": "Wer im Ruhrgebiet noch geöffnet hat",
+          "text": "Laut Ruhr-Guide laufen einige Märkte über die Feiertage weiter: Der Duisburger Weihnachtsmarkt bis 30. Dezember, der Cranger Weihnachtszauber bis 30. Dezember, die Dortmunder Weihnachtsstadt ebenfalls bis 30. Dezember, der Steeler Weihnachtsmarkt bis 3. Januar. In Gelsenkirchen gibt es das Winterdorf Urbanuskiez vom 28. Dezember bis 6. Januar. Für Silvester hat der Ruhr-Guide eine Übersicht der Partys im Ruhrgebiet. Die Angaben stammen aus Übersichtsseiten, Öffnungszeiten über die Feiertage prüfst du besser beim Veranstalter.",
+          "quellen": [
+            {
+              "name": "Ruhr-Guide: Weihnachtsmärkte im Ruhrgebiet 2026",
+              "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/weihnachtsmaerkte/weihnachtsmaerkte-im-ruhrgebiet-2026/"
+            },
+            {
+              "name": "Ruhr-Guide: Silvesterpartys 2026/2027",
+              "url": "https://www.ruhr-guide.de/ausgehen/ausgehen-im-ruhrgebiet/party-ruhrgebiet/silvesterpartys-2026-2027-im-ruhrgebiet/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "bis 23.12.: Bochumer Weihnacht, täglich 11 bis 22 Uhr",
+          "bis 30.12.: Weihnachtsmärkte Duisburg, Cranger Weihnachtszauber, Dortmunder Weihnachtsstadt, Hagen",
+          "24.12. bis 1.1.: Mülheimer Stadtverwaltung geschlossen",
+          "28.12. bis 6.1.: Winterdorf Urbanuskiez, Gelsenkirchen",
+          "bis 3.1.: Steeler Weihnachtsmarkt, Krippen in Bochum-Stiepel",
+          "15.1.: Bundesjugendorchester in der Stadthalle Mülheim"
+        ],
+        "quellen": [
+          {
+            "name": "Ruhr-Guide: Weihnachtsmärkte im Ruhrgebiet 2026",
+            "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/weihnachtsmaerkte/weihnachtsmaerkte-im-ruhrgebiet-2026/"
+          },
+          {
+            "name": "Stadt Mülheim: Aktuelle Meldungen",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "AfD-Verbotsprüfung: SPD schlägt Kompromiss vor",
+          "unterzeile": "Eichwede will AfD-regiertes Sachsen-Anhalt aus der Arbeitsgruppe lassen",
+          "text": "Nach dem Bundesratsbeschluss für eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots sucht die SPD einen Ausweg. Fraktionsvize Sonja Eichwede schlägt laut dts vor, den Vertreter der AfD-geführten Landesregierung in Sachsen-Anhalt aus der Gruppe auszuschließen. Zugleich solle die Gruppe zügig prüfen, ob Dobrindts Modell einer unabhängigen Kommission mit sechs Richtern verfassungskonform wäre.\n\nHintergrund: Innenminister Dobrindt (CSU) lehnt die Arbeitsgruppe ab, weil dort ein Vertreter der AfD-Regierung säße, mit dem er keine nachrichtendienstlichen Erkenntnisse teilen wolle. Zwölf Länder hatten im Bundesrat zugestimmt. Ob die Gruppe überhaupt kommt, berichten die Quellen unterschiedlich.",
+          "quellen": [
+            {
+              "name": "Radio Osnabrück: SPD-Fraktionsvize schlägt Kompromiss vor",
+              "url": "https://radioosnabrueck.de/spd-fraktionsvize-schlaegt-kompromiss-bei-afd-verbotspruefung-vor/"
+            },
+            {
+              "name": "evangelisch.de: Bundesrat will Arbeitsgruppe, Dobrindt nicht überzeugt",
+              "url": "https://www.evangelisch.de/inhalte/262132/18-12-2026/afd-verbot-bundesrat-will-arbeitsgruppe-dobrindt-nicht-ueberzeugt"
+            }
+          ]
+        },
+        {
+          "titel": "Bundesopferbeauftragter wird gesetzlich verankert",
+          "unterzeile": "Bundestag beschließt Gesetz am 18. Dezember",
+          "text": "Der Bundestag hat am 18. Dezember das Bundesopferbeauftragtengesetz beschlossen. Dafür stimmten CDU/CSU, SPD und Linke, dagegen AfD und Grüne. Das 2018 per Kabinettsbeschluss geschaffene Amt für Betroffene terroristischer Straftaten bekommt damit eine gesetzliche Grundlage. Der Beauftragte wird weiter für eine Wahlperiode benannt und bleibt ein Ehrenamt mit Aufwandsentschädigung.",
+          "quellen": [
+            {
+              "name": "Bundestag: Bundesopferbeauftragtengesetz beschlossen",
+              "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-opferbeauftragter-1245332"
+            }
+          ]
+        },
+        {
+          "titel": "Koalition: Gerüchte über ein Unions-Ultimatum an die SPD",
+          "unterzeile": "Anonyme Insider, mit Vorsicht lesen",
+          "text": "Mehrere Regionalmedien berichten unter Berufung auf Insider, in der Union werde ein Ultimatum an die SPD erwogen: entweder die SPD zieht bei Reformen mit, oder die Koalition steht infrage. Die Quellen sind anonym, offizielle Stellungnahmen dazu gibt es nicht. Teile der neuen SPD-Führung lehnen laut Bericht frühere Kompromisse ab, etwa bei der Rente mit 63. Nimm das als Stimmungsbild, nicht als Beschluss.",
+          "quellen": [
+            {
+              "name": "Kurier-Verlag: Merz-Regierung vor dem Aus?",
+              "url": "https://www.kurierverlag.de/politik/merz-regierung-unions-ultimatum-an-spd-heikle-option-sickert-durch-zr-94645401.html"
+            }
+          ]
+        },
+        {
+          "titel": "Wüst warnt vor „unbedachtem Gang nach Karlsruhe“",
+          "unterzeile": "NRW-Ministerpräsident im Landtag zum AfD-Verbot",
+          "text": "Im Landtag warnte Ministerpräsident Hendrik Wüst am 17. Dezember vor einem unbedachten Gang nach Karlsruhe beim AfD-Verbot. Die NRW-SPD kritisierte danach, Wüst habe sich im Bundesrat nicht zu dem Vorhaben geäußert. Laut Bericht soll Wüst am 22. Dezember außerdem im Untersuchungsausschuss zur Scharrenbach-Affäre aussagen.",
+          "quellen": [
+            {
+              "name": "t-online: Wüst warnt vor unbedachtem Gang nach Karlsruhe",
+              "url": "https://duesseldorf.t-online.de/region/duesseldorf/id_101480926/afd-verbot-hendrik-wuest-warnt-vor-unbedachtem-gang-nach-karlsruhe-.html"
+            },
+            {
+              "name": "NRWSPD: Wer beim Demokratieschutz Führung verspricht",
+              "url": "https://www.nrwspd.de/2026/12/18/wer-beim-demokratieschutz-fuehrung-verspricht-muss-sie-auch-zeigen/"
+            }
+          ]
+        },
+        {
+          "titel": "Umfrage: Mehrheit will den öffentlich-rechtlichen Rundfunk so behalten",
+          "unterzeile": "Am stärksten bei Grünen- und SPD-Wählern",
+          "text": "Laut einer Umfrage, über die Yahoo Nachrichten am 20. Dezember berichtet, wollen die meisten Deutschen den öffentlich-rechtlichen Rundfunk in seiner jetzigen Form erhalten. Die Zustimmung ist bei Grünen-Wählern mit 78 Prozent und SPD-Wählern mit 69 Prozent am höchsten.",
+          "quellen": [
+            {
+              "name": "Yahoo Nachrichten: Nachrichten des Tages, 20. Dezember",
+              "url": "https://de.nachrichten.yahoo.com/nachrichten-tages-20-dezem-2026-060043565.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Trumpf-Chefin: Regierung macht „wenig Hoffnung“",
+          "unterzeile": "Leibinger-Kammüller sorgt sich um die Produktivität",
+          "text": "Nicola Leibinger-Kammüller, Chefin des Maschinenbauers Trumpf, macht sich laut dpa Sorgen um die Wettbewerbsfähigkeit des Standorts Deutschland. Die Produktivität sei zu gering, die Industrie habe sich lange in Sicherheit gewiegt. Der Bundesregierung attestiert sie „wenig Hoffnung“: Vorhaben würden zerredet und verschoben, der Koalitionsvertrag nicht eingehalten. Unternehmen investierten inzwischen massiv im Ausland.\n\nBei Trumpf selbst läuft es: Der Umsatz 2025/26 lag bei 4,34 Milliarden Euro, fürs laufende Jahr erwartet sie niedriges zweistelliges Wachstum, getragen vom KI-Boom und Rechenzentren.",
+          "quellen": [
+            {
+              "name": "Handelsblatt: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht",
+              "url": "https://www.handelsblatt.com/politik/deutschland/nicola-leibinger-kammueller-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279203.html"
+            },
+            {
+              "name": "WZ (dpa)",
+              "url": "https://www.wz.de/thema-des-tages/warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht_aid-160340613"
+            }
+          ]
+        },
+        {
+          "titel": "Altersvorsorge 2027: Riester läuft aus, neues Modell startet",
+          "unterzeile": "Dazu ein „Frühstart“ für Schulkinder",
+          "text": "Ab 1. Januar 2027 gibt es laut Verbraucherzentrale NRW keine neuen Riester-Verträge mehr. Das neue staatlich geförderte Modell bezuschusst Beiträge von 120 bis 360 Euro mit 50 Prozent, weitere Beiträge bis 1.800 Euro im Jahr mit 25 Prozent, maximal 540 Euro Grundzulage. Eltern bekommen bis zu 300 Euro je Kind. Die Frühstart-Rente zahlt Schulkindern zunächst 10 Euro im Monat, beginnend mit den Jahrgängen 2020 und 2021.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        },
+        {
+          "titel": "Teurer wird’s: Private Krankenversicherung und Kfz",
+          "unterzeile": "Für viele Privatversicherte im Schnitt 13,4 Prozent mehr",
+          "text": "Die Beiträge in der privaten Krankenversicherung steigen laut Verbraucherzentrale NRW für mehr als die Hälfte der Privatversicherten im Schnitt um 13,4 Prozent. Bei der Kfz-Versicherung wird ein Plus von etwa 7 Prozent erwartet. Ein Wechsel des Anbieters lohnt sich oft, vergleiche vor Ablauf der Kündigungsfrist.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        },
+        {
+          "titel": "Heizung, Solar, Strom: Förderung sinkt, Umlagen steigen",
+          "unterzeile": "Was 2027 für Hausbesitzer wichtig wird",
+          "text": "Der Bonus für den Austausch funktionierender Öl- und Gasheizungen sinkt laut Verbraucherzentrale NRW von 16 auf 12 Prozent im Februar und auf 8 Prozent im August. Feste Einspeisevergütung gibt es nur noch für Solaranlagen unter 20 kWp, Smart Meter werden ab 2 kWp Pflicht. Die Strom-Umlagen steigen um etwa 23 Prozent, die Stromsteuersenkung ist laut Verbraucherzentrale geplant, aber noch nicht beschlossen.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        },
+        {
+          "titel": "Familien 2027: Kindergeld, Kinderkrankentage, Elterngeld",
+          "unterzeile": "Mehr Geld, weniger Krankentage",
+          "text": "Das Kindergeld soll laut Verbraucherzentrale NRW auf 267 Euro je Kind und Monat steigen (+8 Euro), der Kinderfreibetrag auf 7.128 Euro. Beim Kinderkrankengeld sinken die Tage von 15 auf 10 je Kind und Elternteil, bei Alleinerziehenden auf 20. Beim Elterngeld ist geplant, das Minimum von 300 auf 330 Euro und das Maximum von 1.800 auf 1.900 Euro anzuheben.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Pflegeneuordnungsgesetz: Die Eckdaten im Überblick",
+          "unterzeile": "Finanzlücke von bis zu 10 Milliarden Euro im Jahr 2027",
+          "text": "Ohne Gegenmaßnahmen hätte die Pflegeversicherung 2027 laut ZDFheute eine Finanzlücke von bis zu 10 Milliarden Euro gehabt. Das Gesetz erhöht den Zuschlag für Kinderlose um 0,3 Punkte auf 0,9 Prozent (nur Arbeitnehmer zahlen, erwartet: 3,3 Milliarden Euro) und hebt die Beitragsbemessungsgrenze um 300 Euro im Monat an. Es führt ein Quartalsbudget von 393 Euro ein.\n\nEine Pflegestrukturkommission soll laut ZDFheute bis Ende Januar 2027 ein Konzept für ein weiteres Reformgesetz vorlegen. Verbände und Opposition kritisieren, die Reform schließe nur das Loch und vertage Strukturreformen. Zur Einstufung in Pflegegrad 1 berichten die Quellen unterschiedlich, deshalb hier nur: Die Details prüfst du in den Gesetzestexten.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Pflegereform im Bundestag beschlossen",
+              "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-bundestag-erste-stufe-100.html"
+            },
+            {
+              "name": "Bundesregierung: Pflegeneuordnungsgesetz",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/pflegeneuordnungsgesetz-2454862"
+            }
+          ]
+        },
+        {
+          "titel": "Familienversicherung in der Pflege: Ab 2028 Zuschlag für Ehepartner",
+          "unterzeile": "0,52 Prozent für das beitragszahlende Mitglied",
+          "text": "Ab 2028 wird die beitragsfreie Mitversicherung in der Pflegeversicherung eingeschränkt. Sie bleibt laut ZDFheute für Kinder, Eltern von Kindern unter 12 oder mit Behinderung, pflegende Angehörige und Menschen im regulären Rentenalter. Andere mitversicherte Ehe- oder Lebenspartner lösen einen Zuschlag von 0,52 Prozent für das beitragszahlende Mitglied aus.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Pflegereform im Bundestag beschlossen",
+              "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-bundestag-erste-stufe-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Pflegegeld bleibt 2027 gleich, 2028 gibt es 9 Euro mehr",
+          "unterzeile": "Geplante Budgetierung bei Pflegegeld und Sachleistungen entfällt",
+          "text": "Anders als zunächst geplant, gibt es laut AOK keine Änderungen beim Pflegegeld und bei den Pflegesachleistungen 2027. Ab Januar 2028 steigt das Pflegegeld um neun Euro im Monat. Laut Verbraucherzentrale NRW steigen zudem die Schwellenwerte für die Pflegegrade 1 bis 3. Die AOK weist darauf hin, dass sich bis zum Bundesrat noch Änderungen ergeben konnten, prüfe also den Endstand.",
+          "quellen": [
+            {
+              "name": "AOK: Pflegereform 2027",
+              "url": "https://www.aok.de/pk/news/pflegereform-2027/"
+            },
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        },
+        {
+          "titel": "Streit um den Pflegedeckel: SPD will 1.500 Euro",
+          "unterzeile": "Hintergrund aus dem Herbst",
+          "text": "Die SPD fordert, den einrichtungseinheitlichen Eigenanteil im Heim zunächst auf 1.500 Euro im Monat zu deckeln. Laut einem bekannt gewordenen Papier kostet der erste Schritt rund eine Milliarde Euro. Im ersten Heimjahr würde das nach aktuellen Durchschnittswerten rund 275 Euro im Monat entlasten, Unterkunft, Verpflegung und Investitionskosten bleiben außen vor. Die Union will statt eines Deckels „sozialverträgliche Zuschüsse“, so Linnemann laut dpa. Die Berichte stammen aus dem Herbst.",
+          "quellen": [
+            {
+              "name": "ms-aktuell: SPD bremst Pflegereform mit 1.500-Euro-Deckel",
+              "url": "https://ms-aktuell.de/welt/pflegedeckel-spd-linnemann-26-09-2026/"
+            },
+            {
+              "name": "finanzen.at: Linnemann statt Pflegedeckel",
+              "url": "https://www.finanzen.at/nachrichten/aktien/linnemann-sozialvertragliche-zuschuesse-statt-pflegedeckel-1036587367"
+            }
+          ]
+        },
+        {
+          "titel": "Zahlen zur Pflegeversicherung: Ausgaben haben sich verdreifacht",
+          "unterzeile": "Von 24 auf mehr als 73,8 Milliarden Euro",
+          "text": "Die Ausgaben der Pflegeversicherung stiegen laut ZDFheute von rund 24 Milliarden Euro 2013 auf mehr als 73,8 Milliarden Euro 2025. Die Zahl der Leistungsbezieher hat sich seit 2015 (damals rund 2,6 Millionen) mehr als verdoppelt. Das erklärt, warum die Politik bei Beiträgen und Leistungen ansetzt.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Pflegereform im Bundestag beschlossen",
+              "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-bundestag-erste-stufe-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "Allensbach-Umfrage: Zwei Drittel der Vollzeit-Pflegenden denken an weniger Stunden",
+          "unterzeile": "Befragung für die Pflegekammer NRW",
+          "text": "Für die Pflegekammer NRW wurden rund 2.880 Pflegefachpersonen befragt, die Ergebnisse erschienen am 2. Dezember. Von den Vollzeitbeschäftigten denken 66 Prozent aus Belastungsgründen darüber nach, ihre Arbeitszeit zu reduzieren. Bei den 30- bis 49-Jährigen stieg der Anteil von 41 Prozent (2023) auf 54 Prozent (2026).",
+          "quellen": [
+            {
+              "name": "gegen-hartz.de: Pflegekräfte würden länger arbeiten",
+              "url": "https://www.gegen-hartz.de/news/pflege-in-deutschland-immer-mehr-pflegekraefte-wuerden-laenger-arbeiten-doch-die-bedingungen-stimmen-nicht"
+            }
+          ]
+        },
+        {
+          "titel": "Hinlauftendenz bei Demenz erschwert die Suche nach einem Pflegeplatz",
+          "unterzeile": "Studie aus Schleswig-Holstein",
+          "text": "Eine Studie des Kompetenzzentrums Demenz Schleswig-Holstein (HAW Kiel) befragte 106 Angehörige und 58 Einrichtungen. Menschen mit Hinlauftendenz finden demnach schwerer einen Pflegeplatz oder behalten ihn. Verhalten von Menschen mit Demenz ist laut den Forschenden der häufigste Grund für die Kündigung von Pflegeverträgen.",
+          "quellen": [
+            {
+              "name": "bibliomed Pflege: Hinlauftendenz erschwert Suche nach Pflegeplatz",
+              "url": "https://www.bibliomed-pflege.de/news/demenz-hinlauftendenz-pflegeplatzsuche-studie-schleswig-holstein"
+            }
+          ]
+        },
+        {
+          "titel": "Demenzversorgung: G-BA empfiehlt Dementia Care Management für die Regelversorgung",
+          "unterzeile": "Pflegekräfte mit erweiterten Aufgaben verbessern die Versorgung",
+          "text": "Der Innovationsausschuss beim G-BA empfiehlt, das Dementia Care Management in die Regelversorgung zu überführen. Dazu passt die DZNE-Studie InDePendent: Sie zeigt, dass Pflegekräfte mit erweiterten Aufgaben die ambulante Demenzversorgung verbessern. Beide Berichte betreffen die ambulante Versorgung, nicht das Heim.",
+          "quellen": [
+            {
+              "name": "bibliomed Pflege: G-BA empfiehlt Dementia Care Management",
+              "url": "https://www.bibliomed-pflege.de/news/pflegekonzept-demenz-regelversorgung"
+            },
+            {
+              "name": "idw: Studie belegt Nutzen neuer Aufgabenverteilung",
+              "url": "https://idw-online.de/de/news860497"
+            }
+          ]
+        },
+        {
+          "titel": "Live-in-Betreuerinnen: Arbeitszeitgrenzen werden oft überschritten",
+          "unterzeile": "Hans-Böckler-Stiftung, 14. Dezember",
+          "text": "Eine Studie der Hans-Böckler-Stiftung zu Betreuerinnen in Privathaushalten zeigt laut Bericht, dass Arbeitszeitgrenzen oft überschritten und der gesetzliche Mindestlohn nicht eingehalten wird. Die Studie betrifft die 24-Stunden-Betreuung zu Hause, nicht Pflegeheime.",
+          "quellen": [
+            {
+              "name": "headtopics: Betreuerinnen für Privathaushalte",
+              "url": "https://de.headtopics.com/news/betreuerinnen-fur-privathaushalte-leiden-haufig-unter-90722977"
+            }
+          ]
+        },
+        {
+          "titel": "Pflegerat: Drei Viertel der Krankenpflegekräfte schaffen die Arbeit nur mit Mühe",
+          "unterzeile": "Auch bei Altenpflegekräften sind es 65 Prozent",
+          "text": "Laut der Zusammenstellung „Pflegeprofession 2026“ des Deutschen Pflegerats geben 74 Prozent der Krankenpflegekräfte an, ihre Arbeit mit dem vorhandenen Personal nur unter großen Anstrengungen zu schaffen. Bei Altenpflegekräften sind es 65 Prozent. Die Zahlen stammen teils aus 2023 und 2024.",
+          "quellen": [
+            {
+              "name": "Deutscher Pflegerat: Pflegeprofession 2026, Zahlen und Fakten",
+              "url": "https://deutscher-pflegerat.de/dpt26/DPT26_Pflege-in-Zahlen-und-Fakten.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "Winter Sale läuft bis 4. Januar: Neuer Boot-Film „Chicken Scratch“",
+          "unterzeile": "Steam-Replay und Awards laufen parallel",
+          "text": "Der Steam Winter Sale läuft vom 17. Dezember bis 4. Januar. Zum Sale hat Valve einen neuen Startfilm namens „Chicken Scratch“ veröffentlicht: ein lila Drache und ein Huhn zeichnen mit einem riesigen Stift, am Ende erscheint das Steam-Logo. Er kostet 3.000 Steam-Punkte im Punkteshop und läuft auf Steam Deck, Steam Machine und im Big-Picture-Modus.\n\nAuf Hardware gibt es laut Berichten keinen Rabatt. Die Steam Awards laufen bis 2. Januar, die Gewinner folgen um 10 Uhr PT, das „Best of Steam 2026“ kommt am 29. Dezember.",
+          "quellen": [
+            {
+              "name": "Gaming on Steam: Steam Replay 2026 und Steam-Machine-Dock",
+              "url": "https://gamingonsteam.com/2026/12/19/steam-deck-news-steam-replay-2026-jsaux-m2-dock/"
+            },
+            {
+              "name": "Shattered: Steam Winter Sale 2026",
+              "url": "https://shattered.io/steam-winter-sale-2026-dec-17-start-steam-replay-live-zero-prices-dec-16/"
+            }
+          ]
+        },
+        {
+          "titel": "Januar-Releases auf dem PC: Stranger Than Heaven, Titan Quest 2, Witchbrook",
+          "unterzeile": "Die wichtigsten Termine laut Release-Kalendern",
+          "text": "Laut PC Gamer und anderen Kalendern erscheint Stranger Than Heaven am 14. oder 15. Januar (die Quellen unterscheiden sich), Danganronpa 2x2 am 14. Januar, Titan Quest 2 am 19. Januar, Witchbrook und Tropico 7 am 28. Januar. Dazu kommt Warhammer 40,000: Dark Heresy am 28. Januar. Termine können sich verschieben, schau vorher im Steam-Store nach.",
+          "quellen": [
+            {
+              "name": "PC Gamer: New 2027 games",
+              "url": "https://www.pcgamer.com/games/new-pc-games-2027/"
+            },
+            {
+              "name": "Games.gg: January 2027 releases",
+              "url": "https://games.gg/lists/releases/2027/january/"
+            }
+          ]
+        },
+        {
+          "titel": "Steam-Deck-Plugin Gamu Translator: Bitte Vorsicht",
+          "unterzeile": "Closed Source, eigener API-Key nötig",
+          "text": "Das Decky-Loader-Plugin Gamu Translator (v0.14.1) übersetzt Spieluntertitel in Echtzeit auf dem Steam Deck. Es ist aber Closed Source, nur als ZIP von der Entwicklerseite zu haben, nicht im offiziellen Decky-Store, und braucht einen eigenen API-Key. Der Entwickler sagt, rund 70 Prozent des Codes seien KI-unterstützt. Gaming on Steam rät zur Vorsicht, bevor du es installierst.",
+          "quellen": [
+            {
+              "name": "Gaming on Steam: Steam Replay 2026 und Steam-Machine-Dock",
+              "url": "https://gamingonsteam.com/2026/12/19/steam-deck-news-steam-replay-2026-jsaux-m2-dock/"
+            }
+          ]
+        },
+        {
+          "titel": "Steam Machine bekommt ein SSD-Dock für 36 Dollar",
+          "unterzeile": "JSAUX HB0204 steht auf „coming soon“",
+          "text": "Der Zubehörhersteller JSAUX listet ein M.2-Dock für die Steam Machine für 35,99 Dollar. Es verbindet per USB-C (bis 10 Gbit/s) und nimmt NVMe- oder SATA-SSDs bis 2 TB auf, die SSD ist nicht dabei. Das Dock ist laut Seite noch „coming soon“.",
+          "quellen": [
+            {
+              "name": "Gaming on Steam: Steam Replay 2026 und Steam-Machine-Dock",
+              "url": "https://gamingonsteam.com/2026/12/19/steam-deck-news-steam-replay-2026-jsaux-m2-dock/"
+            }
+          ]
+        },
+        {
+          "titel": "Steam Deck: Slay the Spire 2 ist das meistgespielte Spiel 2026",
+          "unterzeile": "Und Valve nimmt die Docking Station aus dem Shop",
+          "text": "Steam hat die Top 20 der meistgespielten Steam-Deck-Spiele 2026 veröffentlicht, auf Platz 1 steht Slay the Spire 2. Außerdem hat Valve laut Gaming on Steam die offizielle Steam-Deck-Docking-Station von der Store-Seite entfernt. Warum, steht in der Meldung nicht.",
+          "quellen": [
+            {
+              "name": "Gaming on Steam: Steam Replay 2026 und Steam-Machine-Dock",
+              "url": "https://gamingonsteam.com/2026/12/19/steam-deck-news-steam-replay-2026-jsaux-m2-dock/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Steam-Termine",
+        "punkte": [
+          "bis 2.1.: Steam-Awards-Voting, Gewinner am 2.1. um 10 Uhr PT",
+          "29.12.: Best of Steam 2026",
+          "bis 4.1.: Winter Sale",
+          "18. bis 25.3.2027: Spring Sale"
+        ],
+        "quellen": [
+          {
+            "name": "Gaming on Steam: Steam Replay 2026 und Steam-Machine-Dock",
+            "url": "https://gamingonsteam.com/2026/12/19/steam-deck-news-steam-replay-2026-jsaux-m2-dock/"
+          },
+          {
+            "name": "Shattered",
+            "url": "https://shattered.io/steam-winter-sale-2026-dec-17-start-steam-replay-live-zero-prices-dec-16/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Switch 2 beherrscht die Black-Friday-Woche in den USA",
+          "unterzeile": "45 Prozent der verkauften Hardware",
+          "text": "Die Switch 2 war laut Circana in der US-Black-Friday-Woche 2026 die meistverkaufte Hardware und kam auf 45 Prozent der verkauften Geräte. Die PS5 folgte mit 21 Prozent. Laut einem Bericht sank der PS5-Anteil gegenüber 2025 um mehr als die Hälfte.",
+          "quellen": [
+            {
+              "name": "Nintendo Everything: Switch 2 hat 45% der Black-Friday-Hardware",
+              "url": "https://nintendoeverything.com/nintendo-switch-2-accounted-for-45-of-2026-black-friday-hardware-sales-in-the-u-s-big-increase-from-2025/"
+            },
+            {
+              "name": "Final Weapon",
+              "url": "https://finalweapon.net/2026/12/09/nintendo-switch-2-top-selling-hardware-black-friday-2026/"
+            }
+          ]
+        },
+        {
+          "titel": "Japan: Switch 2 verkauft sich schwächer als im Vorjahr",
+          "unterzeile": "Rund 68.000 Geräte in der ersten Dezemberwoche",
+          "text": "In Japan wurden laut Berichten in der Woche bis 6. Dezember rund 68.000 Switch 2 verkauft, deutlich weniger als im Vorjahr. Insgesamt meldet Nintendo laut einem Bericht 26,35 Millionen verkaufte Geräte und hält die Prognose von 16,5 Millionen Switch 2 für das Geschäftsjahr bis März 2027. Die Quellen widersprechen sich beim Wochenrang (Platz 1 oder 2), die Stückzahl passt überein.",
+          "quellen": [
+            {
+              "name": "Japan Reacts",
+              "url": "https://japanreacts.com/2026/12/12/switch-2s-year-end-weekly-sales-closing-in-on-wiiu-era-numbers-5ch-asks-why-isnt-it-selling/"
+            },
+            {
+              "name": "Punch Jump",
+              "url": "https://news.punchjump.com/2026/12/14/nintendo-switch-2-no-1-in-dec-6-japan-sales-6-76-sold/"
+            },
+            {
+              "name": "Speaks: Switch 2 26,35 Mio.",
+              "url": "https://speaks.co.in/technology/nintendo-switch-2-sales-reach-26-35-million-as-zelda-anniversary-edition-boosts-momentum/"
+            }
+          ]
+        },
+        {
+          "titel": "Capcom-Sale im eShop: Phoenix Wright, Mega Man und mehr",
+          "unterzeile": "Dezember-Aktion auf Switch 2 und Switch",
+          "text": "Capcom hat laut Nintendo Everything einen Dezember-Sale für Switch 2 und Switch gestartet, unter anderem mit der Phoenix Wright: Ace Attorney Trilogy und Mega-Man-Sammlungen zu neuen Tiefstpreisen. Die Preise stehen im eShop deines Landes.",
+          "quellen": [
+            {
+              "name": "Nintendo Everything: Capcom December 2026 Sale",
+              "url": "https://nintendoeverything.com/capcom-december-2026-nintendo-switch-2-and-switch-sale-live-with-phoenix-wright-ace-attorney-trilogy-mega-man-collections-more-at-new-low-prices/"
+            }
+          ]
+        },
+        {
+          "titel": "Switch-2-Dezember: Was Nintendo offiziell gelistet hat",
+          "unterzeile": "Monster Hunter Wilds, Xenoblade 3 und Layton",
+          "text": "Nintendos Dezember-Liste nennt unter anderem Xenoblade Chronicles 3 Switch 2 Edition und Rayman Legends Retold (beide 3. Dezember), Monster Hunter Wilds (4. Dezember) sowie Riders Republic Premium Edition und Professor Layton und die Neue Welt des Dampfes (beide 9. Dezember). Alle genannten Titel sind schon erschienen.",
+          "quellen": [
+            {
+              "name": "Nintendo: Diese Spiele erscheinen im Dezember 2026",
+              "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Diese-Spiele-erscheinen-im-Dezember-2026--3255475.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Zuletzt erschienen (Switch 2)",
+        "punkte": [
+          "1.12.: Hela: of Mice & Magic",
+          "3.12.: Xenoblade Chronicles 3 Switch 2 Edition, Rayman Legends Retold, Dragon Quest Monsters: Die welkende Welt",
+          "4.12.: Monster Hunter Wilds",
+          "9.12.: Riders Republic Premium Edition, Professor Layton und die Neue Welt des Dampfes",
+          "Für diese Woche haben wir keine bestätigten Neuerscheinungen gefunden"
+        ],
+        "quellen": [
+          {
+            "name": "Nintendo: Dezember 2026",
+            "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Diese-Spiele-erscheinen-im-Dezember-2026--3255475.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "Datenleck-Serie: Douglas, Hostelworld, Feratel, InterNetX und Fotocommunity",
+          "unterzeile": "Neue Fälle neben dem Yotpo-Einbruch",
+          "text": "Douglas hat am 9. Dezember unbefugten Zugriff auf seine Kundendatenplattform festgestellt, betroffen sein können Namen, Kontaktdaten und in einigen Fällen Passwort-Hashes. Bei Hostelworld wurden am 10. Dezember Namen, E-Mails, Telefonnummern und Buchungsdaten abgegriffen, Passwörter und Zahlungsdaten laut Unternehmen nicht.\n\nDer Tourismus-Dienstleister Feratel war vom 9. bis 13. Dezember betroffen, bei InterNetX (Ionos-Gruppe) wurden Vertragsdaten aus dem System AutoDNS abgerufen. Fotocommunity ging nach einem Angriff in der Nacht zum 16. Dezember offline, alle Passwörter wurden zurückgesetzt.\n\nDer Rat von heise: Sei misstrauisch bei Mails, die echte Bestellungen oder Buchungen nennen, klicke keine Links und gib keine Zahlungsdaten auf Anforderung ein.",
+          "quellen": [
+            {
+              "name": "heise: Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren",
+              "url": "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html"
+            }
+          ]
+        },
+        {
+          "titel": "Aktiv ausgenutzt: Lücken in Barracuda ESG, Drupal, PingAM und SonicWall",
+          "unterzeile": "CISA hat drei davon im KEV-Katalog",
+          "text": "Die US-Behörde CISA hat am 17. Dezember drei Lücken (Barracuda ESG, Drupal, PingAM) in ihren Katalog aktiv ausgenutzter Schwachstellen aufgenommen. Für Barracuda gilt: auf Version 9.4.0.033 aktualisieren. Bei Drupal wurden Updates auf 12.0.1, 11.5.1, 11.4.15 und 10.6.24 veröffentlicht, als Notlösung kann man das JSON:API-Modul deinstallieren. Bei SonicWall SMA-1000 steht ein Update auf 12.4.3-04052 bereit. Entdeckt wurde die Drupal-Lücke laut heise von einem KI-Scanner von Anthropic.",
+          "quellen": [
+            {
+              "name": "heise: Angriffe auf Barracuda ESG, Drupal, PingAM und SonicWall",
+              "url": "https://www.heise.de/news/Angriffe-auf-Barracuda-ESG-Drupal-PingAM-und-SonicWall-11565434.html"
+            }
+          ]
+        },
+        {
+          "titel": "Chrome 159: Updates für Android und Desktop",
+          "unterzeile": "Sechs kritische Lücken im Dezember-Update",
+          "text": "Googles Dezember-Update für den Desktop-Chrome brachte laut Malwarebytes 273 Sicherheitsfixes, sechs davon als kritisch eingestuft. Für Android erschienen am 15. und 17. Dezember neue Builds von Chrome 159. Prüf in den Einstellungen unter „Über Chrome“, ob du aktuell bist.",
+          "quellen": [
+            {
+              "name": "Malwarebytes: Chrome-Update schließt sechs kritische Lücken",
+              "url": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities"
+            },
+            {
+              "name": "Chrome Releases: Android",
+              "url": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html"
+            }
+          ]
+        },
+        {
+          "titel": "Starship-Testflug kurzfristig abgesagt",
+          "unterzeile": "Leck im Treibstoffsystem",
+          "text": "SpaceX hat einen geplanten Starship-Testflug kurzfristig wegen eines Lecks im Treibstoffsystem abgesagt. Im November hatte SpaceX bei einer Rückkehr zum ersten Mal die Oberstufe der Rakete mit Roboterarmen gefangen. Ein neuer Termin steht in der Meldung nicht.",
+          "quellen": [
+            {
+              "name": "Yahoo Nachrichten: Nachrichten des Tages, 20. Dezember",
+              "url": "https://de.nachrichten.yahoo.com/nachrichten-tages-20-dezem-2026-060043565.html"
+            }
+          ]
+        },
+        {
+          "titel": "Austauschbare Akkus: Pflicht in der EU ab 18. Februar 2027",
+          "unterzeile": "Smartphones, Laptops, Kopfhörer, Controller",
+          "text": "Laut Verbraucherzentrale NRW müssen Batterien in neu auf den Markt gebrachten Smartphones, Laptops und ähnlichen Geräten ab 18. Februar 2027 austauschbar sein. Der EU-Cyber-Resilience-Act gilt vollständig ab 11. Dezember 2027 und verlangt Sicherheitsupdates für vernetzte Geräte, in der Regel mindestens fünf Jahre.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Phishing nach Datenlecks",
+    "text": "Nach den vielen Datenlecks dieser Woche gilt: Mails mit echten Bestell- oder Buchungsdaten sind nicht automatisch echt. Öffne Links nicht aus der Mail, sondern tippe die Adresse selbst ein. Und wenn du dasselbe Passwort bei mehreren Diensten nutzt, ändere es jetzt, am besten mit einem Passwortmanager und Zwei-Faktor-Login."
+  }
+}
