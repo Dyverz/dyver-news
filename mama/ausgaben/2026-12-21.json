@@ -1,0 +1,630 @@
+{
+  "gruss": "Guten Morgen und eine gute neue Woche! Heute ist Montag, der 21. Dezember. Es sind nur noch drei Tage bis Heiligabend. Mach es dir mit einer Tasse Tee gemütlich. Hier kommt dein Morgenblatt.",
+  "aufmacher": {
+    "rubrik": "Sport",
+    "titel": "Zverev und Aicher sind Sportler des Jahres",
+    "unterzeile": "Bei der großen Gala in Baden-Baden gab es Preise für Tennis, Ski und Hockey – nur die Handballerinnen verloren ihr Finale",
+    "text": "Der Tennisspieler Alexander Zverev ist Sportler des Jahres 2026. Er hat in diesem Jahr die French Open und die US Open gewonnen. Bei den Frauen siegte die Skirennfahrerin Emma Aicher. Sie holte bei den Olympischen Spielen zweimal Silber. Die Gala fand am Sonntag im Kurhaus von Baden-Baden statt.\n\nAls Team des Jahres wurden die deutschen Hockey-Männer geehrt. Sie wurden Weltmeister und gewannen das Finale mit 1:0 gegen Spanien.\n\nAm selben Tag gab es auch eine traurige Nachricht. Die deutschen Handballerinnen verloren das Finale der Europameisterschaft gegen Frankreich mit 18:28. Silber ist trotzdem ein schöner Erfolg. Mehr dazu steht auf den Sportseiten. Außerdem in dieser Ausgabe: viel Neues aus Mülheim, ein Blick auf die Bahn und eine kleine Geschichte zum Schluss.",
+    "quellen": [
+      {
+        "name": "ZDFheute",
+        "url": "https://www.zdfheute.de/sport/sportler-des-jahres-2026-100.html"
+      },
+      {
+        "name": "ZDFheute",
+        "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-finale-frankreich-deutschland-spielbericht-100.html"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Der Fußweg am Wasserwerk Kahlenberg ist gesperrt",
+          "unterzeile": "Die Stadt sucht nach einer Umleitung",
+          "text": "Wer gern an der Ruhr spazieren geht, braucht gerade eine andere Strecke. Der Fußweg am Wasserwerk Kahlenberg ist seit dem 19. Dezember gesperrt.\n\nDer Wasserversorger RWW hat ihn kurzfristig geschlossen. Der Grund sind Sicherheitsprüfungen.\n\nDie Stadt und RWW suchen jetzt gemeinsam einen Weg zwischen der Schleuseninsel und dem Ruhrinselweg. Wann der Weg wieder frei ist, steht in der Meldung noch nicht.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelles",
+              "url": "https://cms.muelheim-ruhr.de/"
+            }
+          ]
+        },
+        {
+          "titel": "Warum gehen die Straßenlaternen mal früher, mal später an?",
+          "unterzeile": "Der „Rathaus-Reporter“ erklärt die Lichtsteuerung",
+          "text": "Vielleicht ist dir das auch schon aufgefallen: Die Straßenlaternen gehen nicht jeden Abend zur gleichen Zeit an. Die Stadt Mülheim erklärt das in einem Beitrag ihres „Rathaus-Reporters“.\n\nDort steht, warum die Zeiten wechseln und wie die Steuerung der Beleuchtung funktioniert. Wer es genau wissen will, findet den Beitrag auf der Internetseite der Stadt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelles",
+              "url": "https://cms.muelheim-ruhr.de/"
+            }
+          ]
+        },
+        {
+          "titel": "Bürger dürfen bei Bauplänen mitreden",
+          "unterzeile": "Bis zum 20. Januar sind Stellungnahmen möglich",
+          "text": "Die Stadt Mülheim möchte wissen, was die Bürger zu neuen Bauplänen sagen. Dafür laufen mehrere öffentliche Beteiligungen zur Bauleitplanung. Das sind Pläne, in denen steht, wo in der Stadt gebaut werden darf.\n\nDie Beteiligungen laufen bis zum 20. Januar 2027. Die Einzelheiten stehen auf der Seite der Stadt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelles",
+              "url": "https://cms.muelheim-ruhr.de/"
+            }
+          ]
+        },
+        {
+          "titel": "Baum fällt auf ein Auto am Uhlenhorstweg",
+          "unterzeile": "Zwei Menschen wurden leicht verletzt",
+          "text": "Am Abend des 10. Dezember stürzte am Uhlenhorstweg ein Baum auf ein fahrendes Auto. Fahrer und Beifahrer wurden leicht verletzt. Ins Krankenhaus mussten sie nicht.\n\nSpäter fuhr ein zweites Auto auf den Baum, der auf der Straße lag. Die Fahrerin blieb unverletzt. Die Feuerwehr sägte beide Bäume klein und sperrte die Straße in beide Richtungen.",
+          "quellen": [
+            {
+              "name": "Feuerwehr Mülheim (presseportal.de)",
+              "url": "https://www.presseportal.de/blaulicht/pm/115880/6408081"
+            }
+          ]
+        },
+        {
+          "titel": "Radfahrerin angefahren: Polizei sucht Zeugen",
+          "unterzeile": "Der Autofahrer fuhr einfach weiter",
+          "text": "In Heißen ist am 3. Dezember gegen 12:40 Uhr eine Radfahrerin gestürzt. Ein Autofahrer war rückwärts auf die Kleiststraße gefahren und hatte sie dabei angestoßen. Die 50-Jährige wurde leicht verletzt.\n\nDer Mann fuhr weiter. Die Polizei beschreibt ihn als älteren Mann. Wer etwas gesehen hat, kann sich unter 0201/829-0 melden.",
+          "quellen": [
+            {
+              "name": "Polizei Essen (presseportal.de)",
+              "url": "https://www.presseportal.de/blaulicht/pm/11562/6403735"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Der Nussknacker tanzt in der Stadthalle",
+          "unterzeile": "Weihnachtsballett am 22. Dezember",
+          "text": "Am Dienstag, dem 22. Dezember, kommt der „Nussknacker“ in die Stadthalle. Das ist ein Ballett zur Weihnachtszeit. Die Karten kosten laut Veranstaltungsliste ab 49,40 Euro.\n\nAm 16. Januar gibt es in der Stadthalle noch einmal Ballett. Dann zeigt eine italienische Tanzgruppe den „Nussknacker“ und „Schwanensee“.",
+          "quellen": [
+            {
+              "name": "Veranstaltungen in Mülheim",
+              "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/"
+            }
+          ]
+        },
+        {
+          "titel": "Viel Programm für Kinder im WodoStudio",
+          "unterzeile": "Von Conni bis zum Eisbären Lars",
+          "text": "Im WodoStudio im Ringlokschuppen laufen in diesen Tagen mehrere Stücke für Kinder. „Conni kommt – weihnachtlich“ ist bis zum 21. Dezember zu sehen. Am 22. und 23. Dezember folgt „Wir warten auf den Weihnachtsmann“. Am 24. Dezember steht „Nulli und Priesemut“ auf dem Plan.\n\nIm neuen Jahr geht es weiter: Am 3. Januar kommt „Der kleine Eisbär Lars“. Die Karten kosten ab 7,63 Euro.",
+          "quellen": [
+            {
+              "name": "Veranstaltungen in Mülheim",
+              "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/"
+            }
+          ]
+        },
+        {
+          "titel": "Musik zum Jahreswechsel",
+          "unterzeile": "Zwei Konzerte in der Stadthalle",
+          "text": "Wer nach Weihnachten Musik hören möchte, findet in der Stadthalle etwas. Am 2. Januar spielt das Folkwang Kammerorchester „The Final Countdown“. Karten gibt es ab 42 Euro.\n\nAm 10. Januar folgt das Wiener Neujahrskonzert. Dafür kosten die Karten ab 32 Euro.",
+          "quellen": [
+            {
+              "name": "Veranstaltungen in Mülheim",
+              "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/"
+            }
+          ]
+        },
+        {
+          "titel": "Vorverkauf für die „Nacht der Sieger“ hat begonnen",
+          "unterzeile": "Der Sportabend ist am 13. März 2027",
+          "text": "Die Stadt weist auf den Vorverkauf für die „medl Nacht der Sieger“ hin. Das ist ein Abend, an dem Mülheimer Sportlerinnen und Sportler geehrt werden. Er findet am 13. März 2027 statt.\n\nAußerdem hat die Stadt eine Übersicht zu den Weihnachtsmärkten in Mülheim ins Netz gestellt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelles",
+              "url": "https://cms.muelheim-ruhr.de/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Mo 21.12., 16 Uhr: „Conni kommt – weihnachtlich“, WodoStudio",
+          "Di 22.12., 16 Uhr: „Wir warten auf den Weihnachtsmann“, WodoStudio",
+          "Di 22.12.: Ballett „Der Nussknacker“, Stadthalle",
+          "Do 24.12.: „Nulli und Priesemut“, WodoStudio",
+          "Sa 02.01.: „The Final Countdown“, Stadthalle",
+          "So 10.01.: Wiener Neujahrskonzert, Stadthalle"
+        ],
+        "quellen": [
+          {
+            "name": "Veranstaltungen in Mülheim",
+            "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/"
+          },
+          {
+            "name": "Stadt Mülheim: Wir warten auf den Weihnachtsmann",
+            "url": "https://www1.muelheim-ruhr.de/veranstaltungen/wir_warten_auf_den_weihnachtsmann/476990"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "100 Milliarden Euro für bessere Bahnstrecken",
+          "unterzeile": "Bund und Bahn haben einen Vertrag unterschrieben",
+          "text": "Die Bahn soll in den nächsten fünf Jahren viel Geld bekommen. Am Freitag haben Verkehrsminister Steffen Bilger und Bahn-Chefin Evelyn Palla einen Vertrag unterschrieben. Es geht um rund 100 Milliarden Euro. Etwa 83 Milliarden kommen vom Bund, 15 Milliarden von der Bahn selbst.\n\nMit dem Geld sollen Tausende Kilometer Gleise erneuert werden. Rund 500 Bahnhöfe sollen schöner und moderner werden. Der Vertrag gilt ab dem 1. Januar 2027.\n\nDas ist wichtig, weil die Fernzüge im Moment nur gut jeden zweiten Halt pünktlich erreichen.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/politik/deutschland/bahn-bilger-palla-investitionen-schienennetz-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Briefe werden ab Januar teurer",
+          "unterzeile": "Ein Standardbrief kostet dann 1,15 Euro",
+          "text": "Ab Januar 2027 steigt das Porto. Ein Standardbrief bis 20 Gramm kostet dann 1,15 Euro. Das sind 20 Cent mehr als bisher. Die neuen Preise gelten bis Ende 2028.\n\nDie neuen Briefmarken gibt es ab dem 2. Januar in den Filialen. Alte Marken bleiben gültig. Du musst dann aber eine 20-Cent-Marke dazukleben.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/wirtschaft/brief-paket-versand-porto-post-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Mehr Schutz für Mieter",
+          "unterzeile": "Der Bundestag hat das Mietrecht geändert",
+          "text": "Der Bundestag hat am Donnerstag das Mietrecht geändert. Die Änderung soll Mietern mehr Schutz geben. Sie betrifft Mieten, die an die Preise gekoppelt sind, möblierte Wohnungen und Wohnungen, die nur kurz vermietet werden.\n\nDer Deutsche Mieterbund begrüßt die Reform. Ab wann die Regeln gelten, steht in der Meldung nicht.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/video/heute-nachrichten/mietrecht-mieterschutz-bundestag-video-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Lebensmittel sind in diesem Jahr im Schnitt billiger",
+          "unterzeile": "Butter und Milch kosten deutlich weniger – Eier mehr",
+          "text": "Eine Auswertung von 4,4 Millionen Kassenbons zeigt: Lebensmittel sind 2026 im Schnitt um 2,2 Prozent günstiger geworden. Butter kostet 26 Prozent weniger, Milch fast 11 Prozent.\n\nTeurer wurden Eier mit plus 17 Prozent, außerdem Wurzelgemüse und Paprika. Das Statistische Bundesamt sieht für November dagegen einen kleinen Anstieg von 0,8 Prozent. Die Zahlen passen also nicht ganz zusammen.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/wirtschaft/lebensmittel-preise-einkaufen-essen-inflation-preisentwicklung-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Wer wird die nächste Bundespräsidentin?",
+          "unterzeile": "Die Wahl ist am 30. Januar 2027",
+          "text": "Im Januar wählt die Bundesversammlung ein neues Staatsoberhaupt, denn Frank-Walter Steinmeier tritt 2027 ab. Die Linke schlägt die Anwältin Seda Başay-Yıldız vor. Sie hat Opfer der NSU-Morde vertreten.\n\nIhre Chancen gelten als gering. Den größten Rückhalt hat Ilse Aigner von der CSU. Sie wurde von Union und SPD vorgeschlagen.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/politik/deutschland/bundespraesidentin-linke-kandidatin-basay-yildiz-100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Zehn Jahre nach dem Anschlag auf dem Berliner Breitscheidplatz gedachte Bundespräsident Steinmeier am Samstag der 13 Toten. Der Staat sei damals nicht gut genug vorbereitet gewesen, sagte er.",
+          "Der Bundesrat will prüfen lassen, ob ein Verbotsverfahren gegen die AfD Aussicht auf Erfolg hat. Innenminister Dobrindt lehnt die dafür geplante Arbeitsgruppe ab."
+        ],
+        "quellen": [
+          {
+            "name": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-steinmeier-gedenken-berlin-100.html"
+          },
+          {
+            "name": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefung-spd-kluessendorf-kritik-dobrindt-100.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Hunderte Lichter auf dem Wasser in Kopenhagen",
+          "unterzeile": "Beleuchtete Kajaks feiern das Luciafest",
+          "text": "In Kopenhagen war am 13. Dezember ein besonderes Bild zu sehen. Hunderte beleuchtete Kajaks und Stehpaddel-Bretter fuhren in einer Parade durch die Kanäle der Stadt.\n\nAnlass war der Tag der Heiligen Lucia. Kopenhagen feierte dieses Lichterfest in diesem Jahr zum 20. Mal auf dem Wasser. Die Boote wurden von Chorgesang begleitet.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/video/hallo-deutschland/beleuchtete-kajaks-kopenhagen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Haus mit 100.000 Lichtern",
+          "unterzeile": "Weihnachtszauber in Indianapolis",
+          "text": "In Indianapolis in den USA steht ein dreistöckiges Haus, das voller Lichter hängt. Es sind etwa 100.000. Der Besitzer, Kurt Flock, schaltet sie jeden Abend an.\n\nDie Idee kam ihm in der Corona-Zeit. Vor dem Haus steht auch ein leuchtender Schneemann.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/video/hallo-deutschland/weihnachtshaus-indianapolis-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Autofahrer irrt zwei Kilometer durch den Stadtbahntunnel",
+          "unterzeile": "In Stuttgart ging es zum Glück glimpflich aus",
+          "text": "In der Nacht zum Samstag ist ein 39-Jähriger in Stuttgart mit seinem Auto auf die Gleise geraten. Er fuhr etwa zwei Kilometer durch den Tunnel der Stadtbahn. Erst mit platten Reifen blieb er stehen.\n\nNiemand wurde verletzt, und es fuhren zu der Zeit keine Bahnen. Die Polizei vermutet Alkohol im Spiel. Ein Video der Fahrt wurde über elf Millionen Mal angesehen.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/panorama/stuttgart-irrfahrt-stadtbahntunnel-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Die Zahl 2027 leuchtet bald am Times Square",
+          "unterzeile": "Neue Ziffern für Silvester in New York",
+          "text": "In New York wurden die neuen Leucht-Ziffern für den Jahreswechsel vorgestellt. Sie zeigen die Zahl 2027. Mehr als 600 LED-Lampen sind darin verbaut. Zu Silvester werden sie am Times Square beleuchtet.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/video/hallo-deutschland/neue-leucht-zahlen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Wohnhaus in Hessen eingestürzt",
+          "unterzeile": "Zwei Bewohner wurden gerettet",
+          "text": "In Homberg in Mittelhessen ist am Sonntag ein Wohnhaus eingestürzt. Die Feuerwehr rettete zwei verletzte Bewohner aus den Trümmern. Die Polizei schließt eine Gasexplosion als Ursache nicht aus. Das Haus ist ein Totalschaden. Die Abrissarbeiten haben schon begonnen.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/video/panorama-gasexplosion-haus-zerstoert-homberg-video-100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Ein Künstler aus Kroatien hat Michelangelos „David“ aus Streichhölzern nachgebaut."
+        ],
+        "quellen": [
+          {
+            "name": "ZDFheute",
+            "url": "https://www.zdfheute.de/video/streichholzmaennchen-fuer-fortgeschrittene-video-100.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Schalke gewinnt in der Nachspielzeit",
+          "unterzeile": "Mertcan Ayhan schießt das Siegtor gegen Gladbach",
+          "text": "Das war ein spätes Glück für Schalke. Im Spiel gegen Borussia Mönchengladbach fiel das Siegtor erst in der Nachspielzeit. Mertcan Ayhan traf in der 94. Minute.\n\nSchalke hat nach 14 Spielen 13 Punkte und steht auf Platz 16. Gladbach ist Letzter mit 6 Punkten.",
+          "quellen": [
+            {
+              "name": "Sportschau: Bundesliga",
+              "url": "https://www.sportschau.de/fussball/bundesliga"
+            },
+            {
+              "name": "Sportschau: Bundesliga-Tabelle 2026/27",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/tabelle"
+            }
+          ]
+        },
+        {
+          "titel": "Leverkusen führt, Dortmund rutscht ab",
+          "unterzeile": "Der BVB verliert in Leipzig die Tabellenspitze",
+          "text": "Nach dem 14. Spieltag steht Bayer Leverkusen mit 31 Punkten ganz oben. Freiburg und Dortmund haben je 30 Punkte, Bayern München hat 29.\n\nDortmund hatte zuvor die Spitze. Dann verlor die Mannschaft in Leipzig. Der BVB bekam dabei zwei Platzverweise.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Sport",
+              "url": "https://www.zdfheute.de/sport/"
+            },
+            {
+              "name": "Sportschau: Bundesliga-Tabelle 2026/27",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/tabelle"
+            }
+          ]
+        },
+        {
+          "titel": "Freiburg gewinnt spät und ist Zweiter",
+          "unterzeile": "Ein Tor kurz vor Schluss gegen Stuttgart",
+          "text": "Der SC Freiburg hat Stuttgart mit einem späten Tor geschlagen. Damit sind die Freiburger jetzt Zweiter. Sie haben 30 Punkte, so viele wie Dortmund. Der Abstand zur Spitze beträgt nur einen Punkt.",
+          "quellen": [
+            {
+              "name": "Sportschau: Bundesliga",
+              "url": "https://www.sportschau.de/fussball/bundesliga"
+            },
+            {
+              "name": "Sportschau: Bundesliga-Tabelle 2026/27",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/tabelle"
+            }
+          ]
+        },
+        {
+          "titel": "Köln dreht ein 0:2 in Mainz",
+          "unterzeile": "Am Ende steht es 2:2",
+          "text": "Der 1. FC Köln hat in Mainz einen Rückstand von zwei Toren aufgeholt. Am Ende hieß es 2:2. Köln hat jetzt 17 Punkte und steht auf Platz 11.",
+          "quellen": [
+            {
+              "name": "Sportschau: Bundesliga",
+              "url": "https://www.sportschau.de/fussball/bundesliga"
+            },
+            {
+              "name": "Sportschau: Bundesliga-Tabelle 2026/27",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/tabelle"
+            }
+          ]
+        },
+        {
+          "titel": "Union Berlin steckt tief in der Krise",
+          "unterzeile": "Sechs Niederlagen in Folge",
+          "text": "Bei Union Berlin läuft es gerade gar nicht. Das Team verlor bei der TSG Hoffenheim und hat nun sechs Spiele hintereinander verloren. Union hat nur 7 Punkte und steht auf Platz 17.",
+          "quellen": [
+            {
+              "name": "Sportschau: Bundesliga",
+              "url": "https://www.sportschau.de/fussball/bundesliga"
+            },
+            {
+              "name": "Sportschau: Bundesliga-Tabelle 2026/27",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/tabelle"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Tabelle nach dem 14. Spieltag",
+        "punkte": [
+          "1. Bayer Leverkusen – 31 Punkte",
+          "2. SC Freiburg – 30 Punkte",
+          "3. Borussia Dortmund – 30 Punkte",
+          "4. Bayern München – 29 Punkte",
+          "5. RB Leipzig – 25 Punkte"
+        ],
+        "quellen": [
+          {
+            "name": "Sportschau: Bundesliga-Tabelle 2026/27",
+            "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/tabelle"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten",
+      "artikel": [
+        {
+          "titel": "Handballerinnen holen EM-Silber",
+          "unterzeile": "18:28 im Finale gegen Frankreich",
+          "text": "Der Traum vom ersten EM-Titel ist geplatzt. Die deutschen Handballerinnen verloren das Finale in Kattowitz mit 18:28 gegen Frankreich. Nach der ersten Halbzeit stand es schon 6:14.\n\nIn der zweiten Hälfte kämpfte sich das Team auf 14:19 heran. Doch die französische Torhüterin Laura Glauser hielt viele Bälle. Für Silber gibt es 430.000 Euro Prämie.\n\nDirekte Tickets für die Olympischen Spiele, die EM 2028 und die WM 2027 gab es nicht. Im April spielt das Team gegen die Ukraine um die WM-Teilnahme.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-finale-frankreich-deutschland-spielbericht-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Die Sportler des Jahres 2026",
+          "unterzeile": "Zverev, Aicher und die Hockey-Männer",
+          "text": "Alexander Zverev wurde mit 2.510 Stimmen Sportler des Jahres. Zweiter wurde Leo Neugebauer, Dritter Florian Wellbrock. Bei den Frauen gewann Emma Aicher vor Darja Varfolomeev und Julia Taubitz.\n\nTeam des Jahres sind die Hockey-Männer. Die Weitspringerin Malaika Mihambo bekam den Preis für Vorbilder im Sport. Die Wahl gibt es zum 80. Mal.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/sport/sportler-des-jahres-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Wintersport: Rodeln und Bob",
+          "unterzeile": "Langenhan gewinnt um eine Tausendstelsekunde",
+          "text": "Der Rodler Max Langenhan gewann das Rennen im chinesischen Yanqing um eine Tausendstelsekunde. Merle Fräbel gewann bei den Frauen. Im Zweierbob hat Laura Nolte alle vier Rennen dieser Saison gewonnen.\n\nIn der Nordischen Kombination siegte Nathalie Armbruster in Ramsau. Skicrosserin Daniela Maier gewann ihr erstes Weltcup-Rennen der Saison.",
+          "quellen": [
+            {
+              "name": "Sportschau: Wintersport",
+              "url": "https://www.sportschau.de/wintersport"
+            }
+          ]
+        },
+        {
+          "titel": "Ski alpin: Regen und Nebel",
+          "unterzeile": "Braathen gewinnt in Alta Badia",
+          "text": "Beim Riesenslalom in Alta Badia gewann Lucas Pinheiro Braathen im Regen. Die deutschen Fahrer kamen nicht unter die ersten Zehn. In St. Moritz machte Nebel den Super-G schwer, auch für Emma Aicher.",
+          "quellen": [
+            {
+              "name": "Sportschau: Wintersport",
+              "url": "https://www.sportschau.de/wintersport"
+            }
+          ]
+        },
+        {
+          "titel": "Noch mehr aus dem Sport",
+          "unterzeile": "Darts, 2. Liga und Frauenfußball",
+          "text": "Bei der Darts-WM schied Gabriel Clemens gegen Greaves aus. In der 2. Liga gewann Magdeburg in Bochum, und Hertha schlug St. Pauli mit 4:1. Die Bayern-Frauen gewannen beim HSV mit 3:1.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/sport/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Handball-WM 2027: Entscheidung im April gegen die Ukraine",
+          "Rodeln: Merle Fräbel gewinnt in Yanqing"
+        ],
+        "quellen": [
+          {
+            "name": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-finale-frankreich-deutschland-spielbericht-100.html"
+          },
+          {
+            "name": "Sportschau: Wintersport",
+            "url": "https://www.sportschau.de/wintersport"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Wer kommt zur Helene-Fischer-Show?",
+          "unterzeile": "Am 25. Dezember um 20:15 Uhr im ZDF",
+          "text": "Helene Fischer feiert Weihnachten wieder im Fernsehen. Ihre Show läuft am ersten Weihnachtstag, Freitag, dem 25. Dezember, um 20:15 Uhr im ZDF.\n\nNach den Angaben von Joyn sind unter anderem Roland Kaiser, Kerstin Ott, Giovanni Zarrella, Nina Chuba, Wincent Weiss und die Prinzen dabei. Auch Unheilig, Ronan Keating, Josh Groban und die Comedienne Carolin Kebekus werden genannt.\n\nEs gibt zudem Zirkus und Zauberkunst, unter anderem mit Hans Klok. Das ZDF hat diese Namen laut anderen Berichten noch nicht alle offiziell bestätigt.",
+          "quellen": [
+            {
+              "name": "Joyn: Gäste der Helene Fischer Show",
+              "url": "https://www.joyn.de/bts/themen/zdf/die-helene-fischer-show2026-an-weihnachten-diese-gaeste-sind-dabei-207509"
+            }
+          ]
+        },
+        {
+          "titel": "Herbert Grönemeyer kündigt ein neues Album an",
+          "unterzeile": "„Herb“ kommt im April",
+          "text": "Herbert Grönemeyer hat sein 18. Studioalbum angekündigt. Es heißt „Herb“ und erscheint am 16. April 2027. Im Mai 2027 gibt es eine Tour durch Hallen, sie startet in Kiel.\n\nFür 2028 sind außerdem acht große Konzerte geplant. Los geht es am 9. Juni 2028 in Braunschweig.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/panorama/prominente/herbert-groenemeyer-album-tour-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Abschied von Cornelia Froboess",
+          "unterzeile": "Die Sängerin und Schauspielerin wurde 83",
+          "text": "Cornelia Froboess ist tot. Sie wurde 83 Jahre alt. Das ZDF erfuhr es am 8. Dezember aus ihrer Familie.\n\nBekannt wurde sie als Kind mit dem Lied „Pack die Badehose ein“. Später spielte sie in Filmen und am Theater und sang Schlager.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/panorama/prominente/cornelia-froboess-saengerin-schauspielerin-gestorben-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Ralph Siegel ist gestorben",
+          "unterzeile": "Er schrieb „Ein bisschen Frieden“",
+          "text": "Der Komponist Ralph Siegel wurde 81 Jahre alt. Die Meldung kam am 4. Dezember. Er schrieb mehr als 2.000 Lieder.\n\nBeim Eurovision Song Contest hatte er große Erfolge. 1982 gewann Nicole mit seinem Lied „Ein bisschen Frieden“.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/panorama/prominente/ralph-siegel-tot-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "Robert Downey Jr. bekommt einen Stern in Hollywood",
+          "unterzeile": "Er feierte mit Liegestützen",
+          "text": "Der Schauspieler Robert Downey Jr. hat einen Stern auf dem Walk of Fame in Hollywood bekommen. Das war am 15. Dezember. Bei der Feier machte er zur Freude der Gäste einen Liegestütz.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "William und Kate beim Weihnachtsgottesdienst",
+          "unterzeile": "Die Familie in der Westminster Abbey",
+          "text": "Prinz William und seine Frau Kate haben mit ihren Kindern den Weihnachtsgottesdienst in der Westminster Abbey in London besucht. Das war am 11. Dezember.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "George Clooney beim Papst",
+          "unterzeile": "Weihnachtskonzert im Vatikan",
+          "text": "Papst Leo XIV. hat am 11. Dezember in Rom den Schauspieler George Clooney empfangen. Es ging um das „Weihnachtskonzert im Vatikan“. Schon am 5. Dezember hatte der Papst die Sängerin Jennifer Hudson getroffen.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Michael Caine ist mit 93 gestorben",
+          "unterzeile": "Er spielte Butler Alfred bei Batman",
+          "text": "Der britische Schauspieler Michael Caine ist tot. Er wurde 93 Jahre alt. Die Nachricht kam am 1. Dezember.\n\nBekannt war er aus Filmen wie „Hannah und ihre Schwestern“ und „Zulu“. In den Batman-Filmen von Christopher Nolan spielte er den Butler Alfred.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/panorama/prominente/michael-caine-schauspieler-tot-100.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend",
+        "punkte": [
+          "20:15 Uhr, ZDF: Krimi „Nord Nord Mord: Sievers und die letzte Fähre“",
+          "20:15 Uhr, ARD: Reportage über Feinkost von Aldi und Lidl, danach der ARD-Jahresrückblick 2026",
+          "20:15 Uhr, Kabel eins: Film „Die Geister, die ich rief“ mit Bill Murray",
+          "20:15 Uhr, arte: Western „Rio Bravo“ mit John Wayne",
+          "22:15 Uhr, ZDF: „Ghostbusters: Frozen Empire“",
+          "Bitte noch einmal ins Programm schauen. Die Zeiten können sich ändern."
+        ],
+        "quellen": [
+          {
+            "name": "kino-zeit.de: TV-Tipps für Montag, 21.12.2026",
+            "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-montag-den-21-12-2026"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Viele Menschen haben gerade eine Erkältung",
+          "unterzeile": "Die Grippewelle beginnt",
+          "text": "Das Robert Koch-Institut meldet, dass eine Grippewelle beginnt. Die Zahl der Atemwegserkrankungen ist so hoch wie noch nie in diesem Winter. Fast jeder Zehnte hat gerade eine Erkältung.\n\nIn der Woche vom 7. bis 13. Dezember haben sich die gemeldeten Grippefälle fast verdoppelt. Auch die Corona-Fälle sind gestiegen. Die Zahlen können noch größer werden, weil Meldungen nachkommen.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/wissen/erkaeltung-grippe-welle-rki-106.html"
+            }
+          ]
+        },
+        {
+          "titel": "Aldi macht einige Lebensmittel dauerhaft günstiger",
+          "unterzeile": "Olivenöl und Nudeln kosten weniger",
+          "text": "Aldi hat Anfang Dezember die Preise für einige Waren gesenkt. Das soll dauerhaft sein. Ein halber Liter griechisches Olivenöl kostet bei Aldi Süd jetzt 4,99 statt 5,99 Euro. Spaghetti und andere Nudeln kosten 59 statt 69 Cent.\n\nAuch Senf und Balsamico-Essig sind etwas billiger geworden. Nicht jeder Preis gilt in beiden Aldi-Regionen.",
+          "quellen": [
+            {
+              "name": "Aldi (presseportal.de)",
+              "url": "https://www.presseportal.de/pm/112096/6404732"
+            }
+          ]
+        },
+        {
+          "titel": "Heizung: Experten raten zur Vorsicht bei Gas",
+          "unterzeile": "Die Gasspeicher sind nur zu etwa 45 Prozent gefüllt",
+          "text": "Die Gasspeicher in Deutschland sind im Moment nur zu etwa 45 Prozent gefüllt. Vor einem Jahr waren es um diese Zeit 64 Prozent. Die Wirtschaftsweise Monika Schnitzer warnt deshalb vor höheren Gaspreisen.\n\nWirtschaftsministerin Katherina Reiche erwartet, dass das Gas über den Winter reicht – aber zu hohen Preisen.\n\nSchnitzer rät: Wenn die alte Heizung kaputt geht, lieber keine neue Gasheizung einbauen.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/wirtschaft/gas-heizung-preise-100.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Die Lichter von Frau Berger",
+    "text": "Frau Berger saß am Fenster und sah hinaus. Gegenüber ging in einem Haus nach dem anderen ein Licht an. Sie dachte: Bald werden die Tage wieder länger. Dann klingelte es an der Tür. Draußen stand der kleine Nachbarsjunge Paul, eine Laterne in der Hand. „Ich soll dir was bringen“, sagte er und gab ihr einen Teller mit Plätzchen. „Die habe ich selbst gebacken“, sagte Paul stolz. Frau Berger lachte und holte zwei Tassen Kakao. Sie setzten sich zusammen ans Fenster. Paul zählte die Lichter im Haus gegenüber. Als er ging, brannte auf einmal ein kleines Licht mehr in der Straße. Es war ihre eigene Kerze im Fenster. Das Dunkel draußen machte ihr plötzlich gar nichts mehr aus."
+  }
+}
