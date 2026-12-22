@@ -1,0 +1,619 @@
+{
+  "gruss": "Guten Morgen, Abenteurer – Dienstag ist Reset-Tag. Mages bekommen Schaden obendrauf, und Blizzard verspricht ruhigere Zeiten.",
+  "aufmacher": {
+    "rubrik": "Klassen & Balance",
+    "titel": "Mages bekommen mehr Schaden – und Blizzard will das Tempo drosseln",
+    "unterzeile": "Fire und Arcane werden angehoben, ein Brief des Teams verspricht weniger große Änderungen",
+    "text": "Zum Wochenreset hebt Blizzard den Schaden mehrerer Mage-Zauber an: Arcane Wrath +19 %, Arcane Blast +14 %, Fireball und Arcane Missiles je +13 %, Scorch +12 %, Pyroblast +11 % und Fire Blast +9 %. Kaivax stützt sich auf vorläufige Daten und kündigt weitere Class-Änderungen für Januar an. Im Forum halten viele Mages Mana für das größere Problem.\n\nParallel hat das Team um den 19. Dezember in einem Brief erklärt, Umfang und Häufigkeit der Änderungen im letzten Monat sollten nicht der Normalfall sein. Konkrete Inhalte nennt der Brief nicht; mehr will Blizzard im neuen Jahr sagen.\n\nHeute stehen außerdem Reset und der Wechsel zu Call to Arms in Warsong Gulch an.",
+    "quellen": [
+      {
+        "name": "Blizzard-Forum: Mage Tuning Incoming – December 22",
+        "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1"
+      },
+      {
+        "name": "Blizzard-Forum: A Letter From the WoW Forever Team",
+        "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Hotfixes & Patches",
+      "artikel": [
+        {
+          "titel": "Mage-Buff zum Reset: Fire und Arcane bekommen mehr Schaden",
+          "unterzeile": "Kaivax kündigt Anpassungen an – weitere Class-Änderungen im Januar",
+          "text": "Blizzard hebt den Schaden mehrerer Fire- und Arcane-Zauber der Mages an. Community-Manager Kaivax kündigte das am 21. Dezember an; die Änderung kommt mit der wöchentlichen Wartung. Als Grundlage nennt Blizzard vorläufige Daten.\n\nDie größten Anhebungen laut Ankündigung: Arcane Wrath +19 %, Arcane Blast +14 %, Fireball +13 %, Arcane Missiles +13 %, Scorch +12 %, Pyroblast +11 % und Fire Blast +9 %. Bei Pyroblast und Fireball betrifft das die nicht periodische Impact-Komponente. Für Januar stellt Blizzard weitere Class-Änderungen in Aussicht.\n\nIm Forum ist die Reaktion gemischt: Viele Mages halten Mana, nicht Schaden, für das eigentliche Problem und wünschen sich günstigere Kosten. Frost-Mages gingen leer aus und fordern ebenfalls Änderungen.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: Mage Tuning Incoming – December 22",
+              "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1"
+            }
+          ]
+        },
+        {
+          "titel": "Dreamless Sleep und Co.: Heiltränke und Essen heilen mehr (Fan-Seite)",
+          "unterzeile": "Hotfix vom 21. Dezember laut Fan-Seiten",
+          "text": "Laut der Fan-Seite foreverchanges.pro heilen Dreamless Sleep, Greater Dreamless Sleep, Lily Root und Blessed Sunfruit nach einem Hotfix mehr. Eine andere Zusammenstellung nennt für Dreamless Sleep 1500 statt 1200 Heilung und für Greater Dreamless Sleep 2624 statt 2100. Die Änderung gleicht aus, dass die Anhebung von Essen und Heiltränken um 25 % am 1. Dezember diese Items ausgelassen hatte. Eine offizielle Blizzard-Notiz dazu haben wir nicht gefunden – bitte als Fan-Meldung lesen.",
+          "quellen": [
+            {
+              "name": "foreverchanges.pro (Fan-Seite)",
+              "url": "https://foreverchanges.pro/patch-notes"
+            }
+          ]
+        },
+        {
+          "titel": "Sonya Darkhallow: Shadow Sphere schlägt 25 % schwächer zu",
+          "unterzeile": "Live-Hotfix für den achten Boss der Barrow Deeps",
+          "text": "Ein Live-Hotfix senkt den Schaden von Shadow Sphere in der 25-%-Phase von Sonya Darkhallow um 25 %. In dieser Phase beschwört ein Add immer wieder unauswählbare Klone, die ihr nächstes Ziel mit Shadow Sphere beschießen. Am Ende können laut Bericht sechs bis zehn Klone gleichzeitig wirken. Seramate stützt sich auf einen Wowhead-Bericht; Schattenresistenz und Consumables helfen weiter.",
+          "quellen": [
+            {
+              "name": "Seramate (nach Wowhead)",
+              "url": "https://seramate.com/forever/news/2026/12/21/barrow-deeps-sonya-darkhallow-nerfed-ddb284c6"
+            }
+          ]
+        },
+        {
+          "titel": "Dezember-18-Hotfix im Rückblick: Camping-Buffs pausieren nur",
+          "unterzeile": "Gilt weiter als jüngste offizielle Liste",
+          "text": "Die letzte offizielle Hotfix-Liste datiert vom 18. Dezember. Camping-Buffs wie Mana Well gehen nicht mehr verloren, wenn ein ähnlicher Buff wie Blessing of Wisdom dazukommt – sie pausieren und laufen danach weiter. Außerdem: Iron Will beim Warrior wirkt wieder gegen Fear und Stun, in Maraudon fallen Shadowshard Fragments für jedes Gruppenmitglied, und die Cache of the Wardens ist für alle Beteiligten lootbar.",
+          "quellen": [
+            {
+              "name": "Vi.ki Hotfix Tracker (Fan-Seite)",
+              "url": "https://wowforever.vi.ki/hotfixes-and-patch-notes"
+            },
+            {
+              "name": "Skill-Capped: WoW Forever News",
+              "url": "https://www.skill-capped.com/wowarticles/forever/news/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Stand der Dinge",
+        "punkte": [
+          "Letzte offizielle Hotfix-Liste: 18. Dezember",
+          "Live-Build laut Fan-Tracker: 71427 (vom 14. Dezember, ohne neuen Eintrag)",
+          "Mage-Tuning: mit der Wartung nach dem 21. Dezember angekündigt",
+          "PTR 1.60.2 läuft seit 15. Dezember, kein Release-Termin"
+        ],
+        "quellen": [
+          {
+            "name": "Vi.ki Hotfix Tracker (Fan-Seite)",
+            "url": "https://wowforever.vi.ki/hotfixes-and-patch-notes"
+          },
+          {
+            "name": "Blizzard-Forum: Mage Tuning Incoming – December 22",
+            "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klassen & Balance",
+      "artikel": [
+        {
+          "titel": "Mage-Debatte: Schaden ist nicht das Problem, sagen viele",
+          "unterzeile": "Forum-Reaktionen auf den Buff vom 22. Dezember",
+          "text": "Der angekündigte Mage-Buff stößt im Forum auf geteiltes Echo. Viele Spieler schreiben, nicht der Schaden, sondern Mana sei der Engpass, und wünschen sich Mana-Kostensenkungen. Andere sorgen sich, dass mehr Schaden zu mehr One-Shots im PvP führt. Warlocks fordern Aufmerksamkeit für Scaling und Life Drain, Hunter verlangen Buffs oder erwarten Nerfs. Mehrere Mages freuen sich dagegen, dass die Klasse bedacht wird.\n\nWichtig: Das ist die Stimmung in einem Forum-Thread, keine repräsentative Umfrage.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: Mage Tuning Incoming – December 22",
+              "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1"
+            }
+          ]
+        },
+        {
+          "titel": "Frost-Mages gehen leer aus – und sagen das laut",
+          "unterzeile": "Winter's Chill hängt seit 14. Dezember an der Cast-Zeit",
+          "text": "Im Mage-Tuning vom 22. Dezember sind Frost-Mages nicht aufgeführt. Im Thread melden sie sich entsprechend zu Wort. Zuletzt geändert wurde Frost am 14. Dezember: Die Chance auf Winter's Chill skaliert seitdem mit der Cast-Zeit von Frostbolt. Ob Blizzard im Januar nachlegt, steht nicht fest; angekündigt sind lediglich weitere Class-Änderungen.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: Mage Tuning Incoming – December 22",
+              "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1"
+            },
+            {
+              "name": "foreverchanges.pro (Fan-Seite)",
+              "url": "https://foreverchanges.pro/patch-notes"
+            }
+          ]
+        },
+        {
+          "titel": "PTR: Bastion soll nur noch Physical-Schaden verstärken",
+          "unterzeile": "Warrior Protection – Änderung aus PTR-Build 1.60.2.71567 (Fan-Seite)",
+          "text": "Laut foreverchanges.pro verstärkt Protection Warriors Bastion im PTR-Build 1.60.2.71567 nur noch Physical-Schaden statt allen Schaden. Zusätzlich lasse Sunder Armor künftig den Effekt Sundered Armor aufziehen, identisch zum Expose Armor des Rogues. Das sind PTR-Daten und können sich bis zum Live-Gang ändern.",
+          "quellen": [
+            {
+              "name": "foreverchanges.pro (Fan-Seite)",
+              "url": "https://foreverchanges.pro/patch-notes"
+            }
+          ]
+        },
+        {
+          "titel": "Tier Lists: Hunter und Demonology Warlock vorn – aber uneinig",
+          "unterzeile": "Fan-Listen sind 10 bis 20 Tage alt",
+          "text": "Die DPS-Tier-List von wow-forever.gg sieht Marksmanship Hunter und Demonology Warlock oben (je 4,4). Forever Upgrades kommt aus Simulationen vom 5. Dezember auf Beast Mastery Hunter als besten Schadensspec; Retribution Paladin liegt dort in der B-Tier. Die Listen stammen aus der Zeit vor den Class-Hotfixes vom 15. Dezember und sind nur eine Orientierung.",
+          "quellen": [
+            {
+              "name": "wow-forever.gg: DPS Tier List (Fan-Seite)",
+              "url": "https://wow-forever.gg/tier-list/dps/"
+            },
+            {
+              "name": "Forever Upgrades: Tier List Dezember 2026 (Fan-Seite)",
+              "url": "https://foreverupgrades.com/news-article.html?a=wow-forever-tier-list-dps-tier-list-december-2026"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Mage-Zahlen (angekündigt)",
+        "punkte": [
+          "Arcane Wrath +19 %",
+          "Arcane Blast +14 %",
+          "Fireball +13 %",
+          "Arcane Missiles +13 %",
+          "Scorch +12 %",
+          "Pyroblast +11 %",
+          "Fire Blast +9 %"
+        ],
+        "quellen": [
+          {
+            "name": "Blizzard-Forum: Mage Tuning Incoming – December 22",
+            "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Dungeons & Raids",
+      "artikel": [
+        {
+          "titel": "Spielerzahl der Raids: Hyjal Summit hat die Masse, Barrow Deeps die Elite",
+          "unterzeile": "Wo die Gilden laut Fan-Tracker stehen",
+          "text": "Laut dem Fan-Tracker WoW Forever Progress sind alle drei Raids im Weltrennen durch. Barrow Deeps (9 Bosse, 10 Spieler) haben 73 Gilden komplett besiegt, Hyjal Summit (13 Bosse, 20 Spieler) 1.527 Gilden, Onyxia's Lair 2.810. Die Weltersten in Hyjal Summit waren Vexillum, Numen und Progress; in Barrow Deeps POLAR, ripbozo und Центури Трайб. Die Zahlen sind Momentaufnahmen aus Warcraft-Logs-Daten und nicht von Blizzard bestätigt.",
+          "quellen": [
+            {
+              "name": "WoW Forever Progress (Fan-Seite)",
+              "url": "https://wowforeverprogress.com/en/race"
+            }
+          ]
+        },
+        {
+          "titel": "Sonya Darkhallow: Die 25-%-Phase im Detail",
+          "unterzeile": "Warum der Boss als schwerer als die meisten gilt",
+          "text": "Sonya Darkhallow gilt laut Seramate als einer der härtesten Bosse des Tiers, abgesehen von Umbrinoth. Nach einer weiteren Darkness-Phase erscheint ein Add mit reinem Magieschaden, das Tanks schwer zu halten ist. Viele Gruppen setzten Consumables ein und versuchten, das Add schnell zu burnen. Der Hotfix mit 25 % weniger Shadow-Sphere-Schaden soll die Phase für Gruppen mit weniger DPS zugänglicher machen.",
+          "quellen": [
+            {
+              "name": "Seramate (nach Wowhead)",
+              "url": "https://seramate.com/forever/news/2026/12/21/barrow-deeps-sonya-darkhallow-nerfed-ddb284c6"
+            }
+          ]
+        },
+        {
+          "titel": "Umbrinoth bleibt optional – so hat es Blizzard gesagt",
+          "unterzeile": "Von den Raid-Nerfs ausgenommen",
+          "text": "In den zusätzlichen Raid-Anpassungen vom 16. Dezember kündigte Blizzard Senkungen bei Leben und Schaden fast aller Encounter in beiden neuen Raids an – ausgenommen Umbrinoth. Er sei als optionale Herausforderung gedacht. Ziel sei ein Schwierigkeitsgrad nahe an einem typischen Einstiegs-Raid-Tier.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: Additional Raid Adjustments – December 16",
+              "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1"
+            }
+          ]
+        },
+        {
+          "titel": "Launch-Woche der Raids: 240 Antworten auf „overtuned“",
+          "unterzeile": "Rückblick auf die Stimmung",
+          "text": "Zum Raid-Start am 9. Dezember sprachen viele von überzogener Schwierigkeit; ein Beschwerde-Thread sammelte über 240 Antworten. Eine Gilde auf 7/13 und in den Top 50 der Welt wollte laut Bericht trotzdem Classic-Schwierigkeit. Die oft genannten 300 Gold Consumables pro Boss in Barrow Deeps stammen von einem einzelnen Forennutzer und sind unbestätigt.",
+          "quellen": [
+            {
+              "name": "teamoverpowered: Raid Launch Week",
+              "url": "https://teamoverpowered.com/forever/news/wow-forever-raid-launch-week-difficulty-consumables-player-reaction/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Quests, Leveln & Gebiete",
+      "artikel": [
+        {
+          "titel": "Mount Hyjal: Leveln von 55 bis 60 in den Tainted Foothills und darüber hinaus",
+          "unterzeile": "Eine Fan-Route durch das neue Gebiet",
+          "text": "Mount Hyjal ist das neue Endgebiet für etwa Level 55 bis 60. Die Quests laut Wowhead-Daten liegen bei 56 bis 60, die ersten öffnen ab Level 54. Ein Guide empfiehlt: ab Level 55/56 in den Tainted Foothills starten, dann Barkskin Burrow und Elderwild, zuletzt Dae'gun und den Summit of Eternity. Das Shroud of the Winter Wilds ist laut Guide keine Pflicht für den Zutritt, der zugehörige Trank hilft aber beim Übergang über Darkwhisper Gorge.\n\nDie Angaben zur Quest-Zahl gehen auseinander (102 bis 158). Prüfe die Route daher in einer Datenbank wie Wowhead.",
+          "quellen": [
+            {
+              "name": "Leprestore: Mount Hyjal Leveling Guide 55–60 (Fan-Seite)",
+              "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-mount-hyjal-leveling-guide/"
+            }
+          ]
+        },
+        {
+          "titel": "Top of the Post: 18-Slot-Satchel und Trinket",
+          "unterzeile": "Questkette in Mount Hyjal",
+          "text": "Die Questkette Top of the Post liefert laut Fan-Guide das Hyjal Postal Satchel (18 Slots) und das Trinket Hyjal Postal Clasp. Die Guardians-Kette auf dem Summit bringt etwa 650 Ruf. Die Zahlen stammen von einer einzelnen Fan-Seite.",
+          "quellen": [
+            {
+              "name": "Leprestore: Mount Hyjal Leveling Guide 55–60 (Fan-Seite)",
+              "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-mount-hyjal-leveling-guide/"
+            }
+          ]
+        },
+        {
+          "titel": "Winter Veil für Leveler: Level-30-Hürde bei Greench",
+          "unterzeile": "Was bis 2. Januar geht",
+          "text": "Die Feast-of-Winter-Veil-Quests belohnen mit kleinem XP-Bonus und Ruf (Horde: 200 bei Thunder Bluff). Die Greench-Quests verlangen Level 30. Fast alle Belohnungen sind kosmetisch: Pets, Geschenke, Hüte, Rezepte und Festessen. Das Geschenk auf Level 20 enthält ein Haustier ohne Kampffunktion (non-combat Pet).",
+          "quellen": [
+            {
+              "name": "Leprestore: WoW Forever Winter Veil 2026 (Fan-Seite)",
+              "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-winter-veil-guide/"
+            }
+          ]
+        },
+        {
+          "titel": "Hüte für alle: Winter Veil macht Kopfbedeckung kosmetisch",
+          "unterzeile": "Hotfix vom 17. Dezember",
+          "text": "Die roten und grünen Winter Hats sind jetzt kosmetisch statt Stoff und damit für jede Klasse tragbar. Das Venomhide Ravasaur braucht kein Raptor Riding mehr und hat eine Zauberzeit von 3 Sekunden.",
+          "quellen": [
+            {
+              "name": "MMOHuts: Hotfixes Double Herb Yields",
+              "url": "https://mmohuts.com/news/wow-forever-hotfixes-double-herb-yields-and-tackle-barrow-deeps-bugs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Berufe, Gold & Auktionshaus",
+      "artikel": [
+        {
+          "titel": "Gold-Berufe: Alchemy und Tailoring auf Platz eins",
+          "unterzeile": "Fan-Ranking mit Live-Preisen vom 18. Dezember",
+          "text": "ForeverStacks sieht Alchemy und Tailoring in A-Tier, Leatherworking, Herbalism und Enchanting in B, Mining in C und Skinning in D. Das Ranking ist redaktionell und nicht gemessen. Preise dienten als Basis: Arcanite Bar etwa 24g 14s (rund 12g Profit pro Transmute), Mooncloth 40g 87s, Nexus Crystal 45g 84s. Cooldowns stammen aus Tooltips von Spielern und sind nicht gestoppt.\n\nWichtig: Beim Cross-Faction-AH fallen 15 % statt 5 % Gebühr an. Preise ändern sich stündlich.",
+          "quellen": [
+            {
+              "name": "ForeverStacks: Best Professions for Gold",
+              "url": "https://foreverstacks.com/blog/best-professions-for-gold-wow-forever/"
+            }
+          ]
+        },
+        {
+          "titel": "Flask of Distilled Wisdom: Rezept für 123 Gold, Gewinn etwa 7",
+          "unterzeile": "Rechnung laut ForeverStacks",
+          "text": "Laut Rechnung kosten die Materialien einer Flask etwa 16 Gold, verkauft wird sie für rund 24 Gold, nach 5 % AH-Gebühr bleiben etwa 7 Gold. Das Rezept (123 Gold) hätte sich nach 15 bis 20 Flasks amortisiert. Die Black-Lotus-Kosten sind eine Annahme des Autors.",
+          "quellen": [
+            {
+              "name": "ForeverStacks: Best Professions for Gold",
+              "url": "https://foreverstacks.com/blog/best-professions-for-gold-wow-forever/"
+            }
+          ]
+        },
+        {
+          "titel": "Kräuter-Hotfix: doppelte Ausbeute und Black-Lotus-Bonus",
+          "unterzeile": "Seit dem 17. Dezember",
+          "text": "Kräuterpflanzen geben im Schnitt 100 % mehr Ertrag, ausgenommen knappe, zonen- oder questgebundene Ressourcen. Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage und Marefoil haben 1 bis 3 % Chance auf einen Bonus-Black-Lotus. Gegner lassen doppelt so oft Manatränke fallen, Essen etwas seltener.",
+          "quellen": [
+            {
+              "name": "MMOHuts: Hotfixes Double Herb Yields",
+              "url": "https://mmohuts.com/news/wow-forever-hotfixes-double-herb-yields-and-tackle-barrow-deeps-bugs"
+            }
+          ]
+        },
+        {
+          "titel": "Kochrezepte nicht mehr Bind-on-Pickup",
+          "unterzeile": "Cooking und Formula: Enchant Bracer – Agility",
+          "text": "Mehrere Cooking-Rezepte und das Formula: Enchant Bracer – Agility sind seit dem Hotfix nicht mehr Bind-on-Pickup und damit handelbar. Wie sich das auf die Preise auswirkt, ist offen.",
+          "quellen": [
+            {
+              "name": "MMOHuts: Hotfixes Double Herb Yields",
+              "url": "https://mmohuts.com/news/wow-forever-hotfixes-double-herb-yields-and-tackle-barrow-deeps-bugs"
+            }
+          ]
+        },
+        {
+          "titel": "Kräuterpreise schwanken stark je nach Quelle",
+          "unterzeile": "Black Lotus zwischen 5 und 9 Gold",
+          "text": "Preis-Tracker nennen für Black Lotus Werte von rund 5g 74s bis etwa 9 Gold; Peacebloom liegt bei wenigen Kupfer. Die Unterschiede entstehen durch Zeitpunkt und Messmethode. Prüfe vor dem Farmen immer den aktuellen AH-Preis auf deinem Server.",
+          "quellen": [
+            {
+              "name": "MetaMMO: Herb Preise (Fan-Seite)",
+              "url": "https://metammo.com/wow-forever/auction-house/herbs"
+            },
+            {
+              "name": "ForeverStacks: Best Professions for Gold",
+              "url": "https://foreverstacks.com/blog/best-professions-for-gold-wow-forever/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Community: Rekorde, Gilden, Streamer, Server",
+      "artikel": [
+        {
+          "titel": "Brief an die Spieler: „Tempo der Änderungen wird nicht zur Norm“",
+          "unterzeile": "Kaivax zum Jahreswechsel",
+          "text": "Das WoW-Forever-Team hat sich um den 19. Dezember mit einem Brief an die Community gewandt (PC Games nennt den 21. Dezember). Zentrale Aussage: Umfang und Häufigkeit der Änderungen im letzten Monat sollen künftig nicht der Normalfall sein. Das hohe Tempo sei nötig gewesen, solange die meisten Spieler noch levelten.\n\nÜber Zukunftsinhalte will das Team im neuen Jahr sprechen. Konkrete Termine oder Features nennt der Brief nicht – Berichte, die Details für Frühjahr und Sommer 2027 behaupten, stützen sich nicht auf den Brief selbst und bleiben hier unberücksichtigt.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: A Letter From the WoW Forever Team",
+              "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1"
+            },
+            {
+              "name": "Gamerfuzion: Team Letter",
+              "url": "https://www.gamerfuzion.com/world-of-warcraft-forever-team-letter-balance-changes-slow-down-new-year-plans/"
+            },
+            {
+              "name": "PC Games: Brief an Spieler",
+              "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Brief-an-Spieler-1562998/"
+            }
+          ]
+        },
+        {
+          "titel": "Foren-Stimmung zum Brief: gemischt bis skeptisch",
+          "unterzeile": "Lob, Kritik und Zweifel",
+          "text": "Im Thread danken einige Spieler dem Team etwa für die wiederhergestellten Dungeon-XP. Andere finden Dungeons zu leicht und PvP-Gear zu stark. Ein Nutzer zweifelt, ob das Versprechen weniger Änderungen hält, da vor dem Launch Ähnliches gesagt wurde. Dazu kommen Meldungen über Disconnects an der US-Ostküste, die ein Thread auf DDoS-Angriffe auf eine Netzwerkroute zurückführt.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: A Letter From the WoW Forever Team",
+              "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1"
+            }
+          ]
+        },
+        {
+          "titel": "Ice Bear und der Streit um den „Weltersten“",
+          "unterzeile": "Barrow Deeps: Fraktion, Server und Zugang",
+          "text": "Wowhead meldete Ice Bear als Weltersten bei 22/22 im ersten Raid-Tier. Ein Kommentator bestreitet den Titel, weil der Raid nicht für EU-Spieler offen gewesen sei. Der Fan-Tracker führt für Barrow Deeps dagegen POLAR, ripbozo und Центури Трайб als Gilden mit 9/9. Die Titel hängen also von der Zählweise ab.",
+          "quellen": [
+            {
+              "name": "Wowhead: Ice Bear 22/22",
+              "url": "https://www.wowhead.com/forever/news/ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever-384244"
+            },
+            {
+              "name": "WoW Forever Progress (Fan-Seite)",
+              "url": "https://wowforeverprogress.com/en/race"
+            }
+          ]
+        },
+        {
+          "titel": "Vexillum: Hyjal Summit zuerst, aber ohne Blizzard-Bestätigung",
+          "unterzeile": "Horde-Gilde aus der EU",
+          "text": "Wowhead vermeldete Vexillum als erste Gilde, die Hyjal Summit besiegt hat. Blizzard hat das nach Berichten nicht bestätigt. Der Fan-Tracker listet Vexillum, Numen und Progress mit 13/13. Zahlen laut Tracker: Horde führt bei den Boss-Kills 35.230 zu 28.506 (55 % zu 45 %).",
+          "quellen": [
+            {
+              "name": "Wowhead: Vexillum Hyjal-Summit-Clear",
+              "url": "https://www.wowhead.com/forever/news/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever-384174"
+            },
+            {
+              "name": "WoW Forever Progress (Fan-Seite)",
+              "url": "https://wowforeverprogress.com/en/race"
+            },
+            {
+              "name": "teamoverpowered: Raid Launch Week",
+              "url": "https://teamoverpowered.com/forever/news/wow-forever-raid-launch-week-difficulty-consumables-player-reaction/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Zahlen vom Tracker",
+        "punkte": [
+          "Gilden gelistet: rund 3.800",
+          "Boss-Kills gesamt: 63.736",
+          "Full Clears: 4.410",
+          "Horde-Anteil bei Kills: 55 %"
+        ],
+        "quellen": [
+          {
+            "name": "WoW Forever Progress (Fan-Seite)",
+            "url": "https://wowforeverprogress.com/en/race"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Guides & Tipps",
+      "artikel": [
+        {
+          "titel": "PvP in Forever: Honor, Ranks und Marks einfach erklärt",
+          "unterzeile": "So funktioniert das System",
+          "text": "Honor ist die Währung für PvP-Gear, Rank Points (RP) entscheiden über den Rang von 1 bis 14 und werden nie ausgegeben. Rank 1 braucht 750 RP, Rank 14 insgesamt 24.750. Ein Sieg bringt 150 RP, eine Niederlage 35. Alterac Valley gibt keine RP. Ein wöchentliches Limit steigt über die Zeit; verpasste Wochen kann man nachholen.\n\nBlaues PvP-Set braucht nur Honor, die Premier Emboldened Seals für das Epic-Upgrade erst ab Rank 8. Marks of Honor: 3 für einen Sieg, 1 für eine Niederlage.",
+          "quellen": [
+            {
+              "name": "wowforever.be: PvP-Guide (Fan-Seite)",
+              "url": "https://wowforever.be/guides/pvp/"
+            }
+          ]
+        },
+        {
+          "titel": "Warsong Gulch: 180 Honor pro Flaggen-Capture",
+          "unterzeile": "Seit dem Hotfix vom 10. Dezember",
+          "text": "Ein Flag-Capture in Warsong Gulch gibt seit dem 10. Dezember 180 statt 80 Honor. Die Brackets laufen von 10–19 bis Level 60. Diese Woche ist Warsong Gulch Call to Arms.",
+          "quellen": [
+            {
+              "name": "wowforever.be: PvP-Guide (Fan-Seite)",
+              "url": "https://wowforever.be/guides/pvp/"
+            },
+            {
+              "name": "WoW Forever Call to Arms Schedule (pvppath.com)",
+              "url": "https://pvppath.com/guides/call-to-arms"
+            }
+          ]
+        },
+        {
+          "titel": "Brackets im Überblick",
+          "unterzeile": "Wer wo spielt",
+          "text": "Warsong Gulch: 10–19 bis 60, Arathi Basin: 20–29 bis 60, Darkspear Islands: 30–39 bis 60, Alterac Valley nur 51–60. Gruppen-Queues treffen nur auf andere Gruppen. Hardcore-Spieler sind in gemischten Schlachtfeldern nicht dabei.",
+          "quellen": [
+            {
+              "name": "wowforever.be: PvP-Guide (Fan-Seite)",
+              "url": "https://wowforever.be/guides/pvp/"
+            }
+          ]
+        },
+        {
+          "titel": "Wöchentliche Quests von Wizzik Dustfizz",
+          "unterzeile": "Tipp aus dem Guide",
+          "text": "Die wöchentlichen PvP-Quests beim Gadgetzan-NPC Wizzik Dustfizz bleiben verfügbar, du kannst verpasste nachholen. Field-of-Honor-Quests geben laut anderem Guide 500 RP pro Quest. Das PvP-Flag lässt du nach 5 Minuten im eigenen Gebiet fallen.",
+          "quellen": [
+            {
+              "name": "wowforever.be: PvP-Guide (Fan-Seite)",
+              "url": "https://wowforever.be/guides/pvp/"
+            }
+          ]
+        },
+        {
+          "titel": "Hardcore Self-Found: Das gilt laut Fan-Guides",
+          "unterzeile": "Mail, AH und Handel gesperrt",
+          "text": "Self-Found wird bei der Charaktererstellung gewählt und sperrt Mail, Auktionshaus und Handel. Ob man es später abschalten kann, ist in den Quellen widersprüchlich. Laut Client-Daten gibt es 12 Hardcore-Legacy-Achievements zu je 1 Punkt; zwei verlangen Hardcore plus Self-Found. Blizzard selbst hat zum PTR nur geschrieben, dass das Hardcore-Regelwerk dort zum Test aktiviert ist.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: PTR 1.60.2 Development Notes",
+              "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136/1"
+            },
+            {
+              "name": "Conquest Capped: Hardcore Self-Found Guide (Fan-Seite)",
+              "url": "https://conquestcapped.com/guides/wow-forever/hardcore-self-found/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+      "artikel": [
+        {
+          "titel": "Blizzard erklärt: Raids waren schwerer als geplant",
+          "unterzeile": "Aus den Raid-Anpassungen vom 16. Dezember",
+          "text": "Blizzard räumt ein, dass Hyjal Summit und Barrow Deeps schwerer und consumable-lastiger waren als beabsichtigt. Das Team überstimme lieber, weil es fairer sei, Inhalt zu entschärfen als nach Release schwerer zu machen. Ab dem 17. Dezember senkt es Leben und Schaden fast aller Encounter, Umbrinoth ausgenommen.\n\nDarüber hinaus erwägt Blizzard gezielte Änderungen an Consumable- und Materialverfügbarkeit.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: Additional Raid Adjustments – December 16",
+              "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1"
+            }
+          ]
+        },
+        {
+          "titel": "Podcast im Januar: Consumables und Content-Prozess",
+          "unterzeile": "Tiefere Erklärung angekündigt",
+          "text": "Eine ausführlichere Diskussion über den Content-Prozess, künftige Inhalte und das Consumable-System soll im Januar im WoW: Forever Podcast folgen. Ein Datum nennt Blizzard nicht.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: Additional Raid Adjustments – December 16",
+              "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1"
+            }
+          ]
+        },
+        {
+          "titel": "Mage-Tuning mit Datenbezug",
+          "unterzeile": "Blizzard nennt „vorläufige Daten“",
+          "text": "Die Mage-Anpassungen stützen sich laut Kaivax auf vorläufige Daten. Weitere Class-Änderungen kündigte er für Januar an.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: Mage Tuning Incoming – December 22",
+              "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1"
+            }
+          ]
+        },
+        {
+          "titel": "PTR 1.60.2: Nur Hardcore offiziell erwähnt",
+          "unterzeile": "Dev Notes minimal",
+          "text": "In den PTR-1.60.2-Development-Notes schreibt Blizzard, dass das Hardcore-Regelwerk auf dem PTR zum Test aktiv ist und der PTR jederzeit offline gehen kann. Alles Weitere stammt aus Datamining und Fan-Seiten.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: PTR 1.60.2 Development Notes",
+              "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136/1"
+            },
+            {
+              "name": "Blizzard-Forum: Patch 1.60.2 PTR (Themenübersicht)",
+              "url": "https://us.forums.blizzard.com/en/wow/c/in-development/wow-forever-patch-1602-ptr/355"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Termine & Events",
+      "artikel": [
+        {
+          "titel": "Reset diese Woche: Americas Dienstag, Europa Mittwoch",
+          "unterzeile": "Raid-Lockouts und Call to Arms",
+          "text": "Laut Kalender-Seiten setzt der Raid-Reset in Amerika am Dienstag, 22. Dezember, um 15:00 UTC zurück, in Europa am 23. Dezember um 04:00 UTC. Zeitangaben stammen von Fan-Kalendern, die den Client auslesen; maßgeblich ist der Server.",
+          "quellen": [
+            {
+              "name": "wowcalc.net: WoW Forever Calendar",
+              "url": "https://wowcalc.net/en/forever/wiki/calendar"
+            }
+          ]
+        },
+        {
+          "titel": "Call to Arms: Warsong Gulch bis 29. Dezember",
+          "unterzeile": "Danach Darkspear Islands",
+          "text": "Arathi Basin läuft laut Client-Kalender bis Dienstag, 22. Dezember. Danach ist bis zum 29. Dezember Warsong Gulch dran, anschließend Darkspear Islands. Alterac Valley ist nicht in der Rotation.",
+          "quellen": [
+            {
+              "name": "WoW Forever Call to Arms Schedule (pvppath.com)",
+              "url": "https://pvppath.com/guides/call-to-arms"
+            },
+            {
+              "name": "Wowhead: Forever World Events",
+              "url": "https://www.wowhead.com/forever/events"
+            }
+          ]
+        },
+        {
+          "titel": "Feast of Winter Veil bis 2. Januar",
+          "unterzeile": "Nur Kosmetik und Spaß",
+          "text": "Das Fest läuft laut Client-Kalender bis Samstag, 2. Januar 2027. Eine Quelle nennt 06:00 Uhr Realm-Zeit, eine andere 14:00 Uhr als Ende. Plane daher nicht auf die letzte Minute.",
+          "quellen": [
+            {
+              "name": "Wowhead: Forever World Events",
+              "url": "https://www.wowhead.com/forever/events"
+            },
+            {
+              "name": "Leprestore: WoW Forever Winter Veil 2026 (Fan-Seite)",
+              "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-winter-veil-guide/"
+            }
+          ]
+        },
+        {
+          "titel": "PTR 1.60.2 ohne Termin",
+          "unterzeile": "Hardcore im Test",
+          "text": "Der PTR für Patch 1.60.2 läuft seit dem 15./16. Dezember. Ein Live-Termin ist nicht genannt.",
+          "quellen": [
+            {
+              "name": "Blizzard-Forum: Patch 1.60.2 PTR (Themenübersicht)",
+              "url": "https://us.forums.blizzard.com/en/wow/c/in-development/wow-forever-patch-1602-ptr/355"
+            },
+            {
+              "name": "Vi.ki Hotfix Tracker (Fan-Seite)",
+              "url": "https://wowforever.vi.ki/hotfixes-and-patch-notes"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "22.12. 15:00 UTC: Raid-Reset Americas",
+          "23.12. 04:00 UTC: Raid-Reset Europa",
+          "22.–29.12.: Call to Arms Warsong Gulch",
+          "bis 2.1.2027: Feast of Winter Veil"
+        ],
+        "quellen": [
+          {
+            "name": "wowcalc.net: WoW Forever Calendar",
+            "url": "https://wowcalc.net/en/forever/wiki/calendar"
+          },
+          {
+            "name": "WoW Forever Call to Arms Schedule (pvppath.com)",
+            "url": "https://pvppath.com/guides/call-to-arms"
+          }
+        ]
+      }
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages",
+    "text": "Vor dem Reset: Kräuter und Tränke verkaufst du besser jetzt als später. Wenn du für Winter Veil Hüte oder Gebäck brauchst, hol sie dir vor dem 2. Januar – und prüfe vor jedem Farm-Trip den aktuellen AH-Preis, denn die Kräuterpreise schwanken stark."
+  }
+}
