@@ -1,0 +1,505 @@
+{
+  "gruss": "Guten Morgen, Tim! Es ist Dienstag, der 22. Dezember, noch zwei Tage bis Heiligabend. Die Pflegekammer in Rheinland-Pfalz steht vor dem Aus, bei VW drohen Warnstreiks, und Nintendo zeigt heute Abend einen Zelda-Film. Hol dir einen Kaffee, hier kommt dein Kurier.",
+  "aufmacher": {
+    "rubrik": "Altenpflege",
+    "titel": "Pflegekammer Rheinland-Pfalz soll aufgelöst werden",
+    "unterzeile": "Im Januar ist das Geld alle, die Kammer-Spitze wehrt sich",
+    "text": "Die Landespflegekammer Rheinland-Pfalz kann ihre Rechnungen im Januar 2027 nicht mehr bezahlen. Das hat Gesundheitsministerin Sabine Bätzing-Lichtenthäler (SPD) laut Altenpflege Online angekündigt, die Kammer sei dann „finanziell am Ende“. Als Gründe nennt das Ministerium unbezahlte Beiträge, hohe Rückstände aus früheren Jahren und ungeklärte Probleme nach Urteilen von Verwaltungsgerichten zur Beitragserhebung.\n\nGeplant ist, dass die Auflösung am 1. April 2027 beginnt. Dann enden Pflichtmitgliedschaft und Beitragspflicht, Ende 2027 soll es die Kammer nicht mehr geben, die gesetzlichen Aufgaben übernimmt das Land. Bis dahin zahlt das Land die Gehälter der Beschäftigten. Eine Mitgliederbefragung, die im Koalitionsvertrag versprochen war, soll es nicht mehr geben.\n\nDie Kammer-Präsidentin Alexandra Schug und ihr Vorstand weisen das zurück: Das Ministerium verfolge politische Ziele gegen die zahlenden Mitglieder und wolle mit der schnellen Abwicklung eine Reformdebatte verhindern. Der Vorstand hat einen Eilantrag beim Verwaltungsgericht Mainz gestellt. Für dich als Pflege-Leser interessant: In NRW läuft die Kammer weiter, ab August 2027 aber nur noch mit Mitgliedsbeiträgen.",
+    "quellen": [
+      {
+        "name": "Altenpflege Online: Pflegekammer Rheinland-Pfalz wird aufgelöst",
+        "url": "https://www.altenpflege-online.net/pflegekammer-rheinland-pfalz-wird-aufgeloest/"
+      },
+      {
+        "name": "Altenpflege Online: Pflegekammer NRW, Mitglieder zahlen 44 Euro im Jahr",
+        "url": "https://www.altenpflege-online.net/pflegekammer-nrw-mitglieder-zahlen-44-euro-im-jahr/"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Heimat-Preis 2026: SUSI hilft Senioren beim Digitalen",
+          "unterzeile": "15.000 Euro an drei Mülheimer Projekte",
+          "text": "Die Stadt hat am 17. Dezember den Heimat-Preis 2026 an drei Projekte vergeben, insgesamt 15.000 Euro. Das Land NRW finanziert den Preis über sein Programm „Heimat. Zukunft. Nordrhein-Westfalen“, ausgerichtet wird er mit dem Centrum für bürgerschaftliches Engagement.\n\nDen ersten Preis (6.000 Euro) bekommt „SUSI“, die Senioren-Unterstützungs- und Schulungs-Initiative. Das Team um Michael Claßmann bietet Kurse an, die älteren Menschen den Umgang mit digitalen Geräten erklären. Angefangen hat es 2023 in Dümpten mit Onlinebanking, inzwischen läuft es stadtweit.\n\nPlatz zwei (5.000 Euro) geht an den SVLS e. V., der Beratung und einen offenen Treff am Regenbogenplatz anbietet. Platz drei (4.000 Euro) bekommt die Arbeitsgemeinschaft Mülheimer Künstlerinnen und Künstler mit dem Programm „Kunstblicke“, bei dem Ateliers für Besucher öffnen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Heimat-Preis 2026 an drei Mülheimer Projekte verliehen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/politik/repraesentation-der-stadt/veranstaltungen-und-empfaenge/heimat-preis-2026-an-drei"
+            }
+          ]
+        },
+        {
+          "titel": "Otto-Pankok-Schule: 42 Millionen Euro für Sanierung und Anbau",
+          "unterzeile": "Hauptgebäude ist wieder in Betrieb, draußen wird noch gebaut",
+          "text": "Oberbürgermeister Marc Buchholz hat sich bei einem Rundgang über den Stand an der Otto-Pankok-Schule informiert. Sanierung und Erweiterung kosten rund 42 Millionen Euro, finanziert auch mit Landesprogrammen. Nach der Freigabe von Feuerwehr und Bauaufsicht ist das Hauptgebäude seit Ende der Sommerferien 2026 wieder normal im Betrieb. Der Neubau bringt 11 Klassenräume, 3 Musikräume und 9 Fachräume für Biologie, Chemie und Physik, dazu ein Forum für rund 400 Leute. Die ganze Schule hängt jetzt am Fernwärmenetz, auf den Dächern laufen Photovoltaikanlagen. Zuletzt werden noch die Außenanlagen neu gestaltet.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Oberbürgermeister informiert sich bei Rundgang durch Otto-Pankok-Schule",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/sanierungs-und-erweiterungsmassnahmen-oberbuergermeister"
+            }
+          ]
+        },
+        {
+          "titel": "Fahrerflucht in Heißen: Polizei sucht Zeugen",
+          "unterzeile": "Radfahrerin auf der Kleiststraße angefahren",
+          "text": "Am Donnerstag, 3. Dezember, gegen 12.40 Uhr hat auf der Kleiststraße in Heißen ein Autofahrer beim Rückwärtsfahren eine 50-jährige Radfahrerin angefahren, so die Polizei Essen. Die Frau stürzte und wurde leicht verletzt, der Fahrer fuhr weg. Beschrieben wird er nur als älterer Herr, eine Fahrzeugbeschreibung nennt die Polizei nicht. Hinweise nimmt die Polizei Essen unter 0201/829-0 oder per Mail an hinweise.essen@polizei.nrw.de entgegen.",
+          "quellen": [
+            {
+              "name": "Polizei Essen auf Presseportal",
+              "url": "https://www.presseportal.de/blaulicht/pm/11562/6403735"
+            }
+          ]
+        },
+        {
+          "titel": "Baum stürzt auf fahrendes Auto am Uhlenhorstweg",
+          "unterzeile": "Zwei Leichtverletzte, Straße zeitweise gesperrt",
+          "text": "Am Abend des 10. Dezember fiel am Uhlenhorstweg ein Baum auf ein fahrendes Auto. Fahrer und Beifahrer wurden leicht verletzt und vor Ort versorgt, ins Krankenhaus mussten sie laut Feuerwehr nicht. Während die Stelle gesichert wurde, fuhr noch ein weiteres Auto in den Baum; dessen Fahrer blieb unverletzt. Die Feuerwehr sperrte die Straße in beide Richtungen, sägte den Baum und einen zweiten, der zu stürzen drohte, ab und war rund anderthalb Stunden im Einsatz. Später am Abend räumte sie noch zwei umgestürzte Bäume in Menden-Holthausen.",
+          "quellen": [
+            {
+              "name": "Feuerwehr Mülheim auf Presseportal",
+              "url": "https://www.presseportal.de/blaulicht/pm/115880/6408081"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Letzte Chance für Weihnachtsmärkte: Wo noch offen ist",
+          "unterzeile": "Viele machen am 23. Dezember dicht, Dortmund hält länger durch",
+          "text": "Der Mülheimer Weihnachtstreff hat laut Ruhr-Guide noch bis zum 23. Dezember geöffnet, täglich von 11 bis 20 Uhr. Ebenfalls bis zum 23. laufen der Internationale Weihnachtsmarkt in Essen, die Bochumer Weihnacht und der Markt am Westfield Centro in Oberhausen. Länger geht es in Steele (bis 3. Januar), in Dortmund (bis 30. Dezember) und beim Wintermarkt am Ruhr Park in Bochum (bis 9. Januar). Der Ruhr-Guide weist darauf hin, dass sich Angaben ändern können. Schau also kurz bei den Veranstaltern nach, bevor du losfährst.",
+          "quellen": [
+            {
+              "name": "Ruhr-Guide: Weihnachtsmärkte im Ruhrgebiet 2026",
+              "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/weihnachtsmaerkte/weihnachtsmaerkte-im-ruhrgebiet-2026/"
+            }
+          ]
+        },
+        {
+          "titel": "A565 Bonn-Nord: Neue Rheinbrücke soll schon 2028 stehen",
+          "unterzeile": "Vertrag unterschrieben, Baustart im Januar",
+          "text": "Die Autobahn GmbH des Bundes hat den Vertrag für den Ersatz der linksrheinischen Vorlandbrücke der Rheinbrücke Bonn-Nord an der A565 unterschrieben. Den Auftrag bekommt eine Arbeitsgemeinschaft aus AMAND Bau und Mostostal Kielce. Die Brücke entsteht aus Fertigteilen, die Baustelleneinrichtung beginnt im Januar 2027. Freigabe soll im zweiten Quartal 2028 sein, rund ein halbes Jahr früher als zuerst geplant. Die Brücke war im Juni 2026 gesperrt und abgerissen worden, seitdem gibt es Umleitungen und mehr Verkehr auf den Ausweichstrecken.",
+          "quellen": [
+            {
+              "name": "antenne NRW: A565 Bonn-Nord, Neue Brücke soll schon 2028 fertig sein",
+              "url": "https://antenne.nrw/nrw/a565-bonn-nord-neue-bruecke-soll-schon-2028-fertig-sein/"
+            }
+          ]
+        },
+        {
+          "titel": "NRW-Gefängnisse: Gutachten sieht große Lücken beim Korruptionsschutz",
+          "unterzeile": "38 Maßnahmen, fünf davon sollen bald starten",
+          "text": "Justizminister Benjamin Limbach hat ein 87-seitiges Gutachten zur Korruptionsvorbeugung in den Gefängnissen des Landes vorgestellt. Die Experten besuchten 12 von 36 Anstalten und fanden keine mit einem Verhaltenskodex für Beschäftigte, nur eine hatte einen Antikorruptionsbeauftragten. Strukturelle Korruption fanden sie nicht, das Hauptrisiko sei der ständige Kontakt zu Gefangenen, die Bedienstete bestechen wollen. Vorgeschlagen werden 38 Maßnahmen, fünf will Limbach in den kommenden Monaten starten. Über Taschenkontrollen wie am Flughafen wird noch gestritten. SPD und FDP nannten die Pläne unzureichend. Anlass waren Fälle in Euskirchen und Rheinbach.",
+          "quellen": [
+            {
+              "name": "antenne NRW: Gutachten deckt Lücken beim Korruptionsschutz auf",
+              "url": "https://antenne.nrw/nrw/nrw-gefaengnisse-gutachten-deckt-luecken-beim-korruptionsschutz-auf/"
+            }
+          ]
+        },
+        {
+          "titel": "Einbruchswelle im Kreis Mettmann",
+          "unterzeile": "Wülfrath, Ratingen und Haan betroffen",
+          "text": "Im Kreis Mettmann gab es in den letzten Tagen mehrere Einbrüche, unter anderem in Wülfrath, Ratingen und Haan. Antenne NRW nennt in seinem Beitrag die betroffenen Orte und Schutztipps. In der dunklen Jahreszeit lohnt sich ein Blick darauf, ob Fenster und Türen zu sind, auch wenn du nur kurz weg bist.",
+          "quellen": [
+            {
+              "name": "antenne NRW: Einbruchswelle im Kreis Mettmann",
+              "url": "https://antenne.nrw/nrw/einbruchswelle-im-kreis-mettmann-diese-orte-hats-in-den-letzten-tagen-erwischt/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "Bis Mi 23.12., 11–20 Uhr: Mülheimer Weihnachtstreff",
+          "Bis Mi 23.12., 11–22 Uhr: Bochumer Weihnacht",
+          "Bis Mi 23.12.: Internationaler Weihnachtsmarkt Essen",
+          "Bis Mi 30.12.: Weihnachtsstadt Dortmund",
+          "Bis So 3.1.: Steeler Weihnachtsmarkt (Essen)",
+          "Bis Sa 9.1.: Wintermarkt am Westfield Ruhr Park, Bochum",
+          "Fr 15.1., Stadthalle Mülheim: Bundesjugendorchester"
+        ],
+        "quellen": [
+          {
+            "name": "Ruhr-Guide: Weihnachtsmärkte im Ruhrgebiet 2026",
+            "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/weihnachtsmaerkte/weihnachtsmaerkte-im-ruhrgebiet-2026/"
+          },
+          {
+            "name": "Stadt Mülheim: Bundesjugendorchester",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/das-bundesjugendorchester-zu-gast-in-der-stadthalle"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "Sachsen-Anhalt: Zwei Wochen AfD-Regierung, wenig Konkretes",
+          "unterzeile": "Von zehn Punkten des 100-Tage-Programms ist einer erledigt",
+          "text": "Ulrich Siegmund (AfD) führt in Sachsen-Anhalt eine Minderheitsregierung und ist der erste AfD-Ministerpräsident. Beim ersten Pressetermin am 11. Dezember sagte er laut Handelsblatt, rund 20 Prozent des 100-Tage-Programms seien schon umgesetzt. Tatsächlich war erst einer von zehn Punkten erledigt: Die Zahl der Ministerien sank von neun auf acht. Der Politikwissenschaftler Benjamin Höhne von der TU Chemnitz spricht von viel Ankündigungspolitik und wenig Konkretem. Für Gesetze braucht Siegmund Stimmen aus anderen Fraktionen.",
+          "quellen": [
+            {
+              "name": "Handelsblatt: Die ersten zwei Wochen der AfD-Landesregierung",
+              "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-viel-ankuendigungspolitik-in-zwei-wochen-afd-regierung/100277884.html"
+            }
+          ]
+        },
+        {
+          "titel": "Grundsicherung bleibt bis Juli 2028 gleich, Asylbewerber bekommen weniger",
+          "unterzeile": "Kabinett beschließt neue Regelsätze",
+          "text": "Das Bundeskabinett hat am Freitag einen Gesetzentwurf zu neuen Regelsätzen für Grundsicherung, Sozialhilfe und Asylbewerberleistungen beschlossen. Die neu berechneten Bedarfe fielen überwiegend niedriger aus, die Zahlungen bleiben aber bis Juli 2028 unverändert. Ein alleinstehender Erwachsener bekommt weiter 563 Euro im Monat plus Miete und Heizung. Es ist die dritte Nullrunde in Folge. Künftig wird zum 1. Juli statt zum 1. Januar angepasst. Nur bei Asylbewerbern soll gekürzt werden, Zahlen nennt der Bericht nicht. Zuletzt hatten laut Handelsblatt knapp 5 Millionen Menschen Anspruch auf Grundsicherung.",
+          "quellen": [
+            {
+              "name": "Handelsblatt: Keine Kürzung der Grundsicherung, weniger Geld für Asylbewerber",
+              "url": "https://www.handelsblatt.com/politik/deutschland/sozialstaat-grundsicherung-bleibt-ungekuerzt-weniger-geld-fuer-asylbewerber/100279063.html"
+            }
+          ]
+        },
+        {
+          "titel": "Aktivrente: Mehr Rentner arbeiten als geplant",
+          "unterzeile": "Hat sich die Koalition verkalkuliert?",
+          "text": "Die Aktivrente gibt es seit fast einem Jahr: Wer nach der Regelaltersgrenze freiwillig sozialversicherungspflichtig weiterarbeitet, bleibt auf die ersten 2.000 Euro Verdienst steuerfrei. Laut einem Bericht, den das Handelsblatt vom Tagesspiegel übernommen hat, arbeiten mehr Rentner als die Koalition in ihren Planungen angenommen hat. Das kostet den Staat Steuereinnahmen, was bei knappen Kassen ein Problem ist. Konkrete Zahlen nennt der Auszug nicht.",
+          "quellen": [
+            {
+              "name": "Handelsblatt: Hat sich Schwarz-Rot bei der Aktivrente verkalkuliert?",
+              "url": "https://www.handelsblatt.com/politik/deutschland/rente-hat-sich-schwarz-rot-bei-der-aktivrente-verkalkuliert/100279238.html"
+            }
+          ]
+        },
+        {
+          "titel": "Maut-Debakel: Scheuer legt Revision ein",
+          "unterzeile": "Ex-Verkehrsminister akzeptiert Verurteilung nicht",
+          "text": "Der frühere Verkehrsminister Andreas Scheuer wehrt sich gegen seine Verurteilung im Zusammenhang mit der gescheiterten Pkw-Maut. Laut Handelsblatt hat ein Gericht festgestellt, dass er zu einem Detail der Maut die Unwahrheit gesagt hat. Scheuer bestreitet das und hat Revision eingelegt.",
+          "quellen": [
+            {
+              "name": "Handelsblatt: Scheuer akzeptiert Verurteilung nicht",
+              "url": "https://www.handelsblatt.com/politik/deutschland/maut-debakel-scheuer-akzeptiert-verurteilung-nicht-revision-eingelegt/100279487.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Gasspeicher bei 45 Prozent: Netzagentur sieht keinen Grund zur Sorge",
+          "unterzeile": "Im Süden sind manche Speicher unter 30 Prozent gefüllt",
+          "text": "Bundesnetzagentur-Präsident Klaus Müller sagte im Deutschlandfunk: „Nein, ich bin nicht in Sorge.“ Die deutschen Gasspeicher waren zuletzt zu 45 Prozent gefüllt, einige im Süden zu weniger als 30 Prozent. Mildes Wetter hielt die Füllstände zuletzt stabil, am Sonntag wurden sogar kleine Mengen eingespeichert. Auf dem Weltmarkt gebe es genug Gas, es sei aber teuer. Warnungen vor Engpässen am Ende eines harten Winters hält Müller für unbegründet. Hohe Gaspreise belasten Verbraucher und Industrie, der DGB warnt vor stillgelegten Maschinen.",
+          "quellen": [
+            {
+              "name": "Handelsblatt: Netzagentur sieht bei Gasversorgung keinen Grund zur Sorge",
+              "url": "https://www.handelsblatt.com/politik/deutschland/energie-netzagentur-sieht-bei-gasversorgung-keinen-grund-zur-sorge/100279492.html"
+            }
+          ]
+        },
+        {
+          "titel": "VW-Tarifrunde: IG Metall droht mit Warnstreiks nach dem Jahreswechsel",
+          "unterzeile": "Friedenspflicht endet am 31. Dezember",
+          "text": "Nach zwei ergebnislosen Verhandlungsrunden hat die Tarifkommission der IG Metall einstimmig Warnstreiks nach Neujahr beschlossen. Wann und wie, soll im Januar bekannt werden. Es geht um rund 120.000 Beschäftigte. VW will Nullrunden für 2027 und 2028, den Wegfall von Prämien und eine Lockerung der 35-Stunden-Woche. Die IG Metall fordert 5 Prozent mehr Geld und wirft VW vor, die Zukunftsvereinbarung von 2024 nicht einzuhalten, was VW bestreitet. Die dritte Runde ist für den 7. Januar in Hannover angesetzt.",
+          "quellen": [
+            {
+              "name": "heise online: VW-Tarifrunde eskaliert",
+              "url": "https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html"
+            }
+          ]
+        },
+        {
+          "titel": "Bahn so unpünktlich wie nie: 57 Prozent im Fernverkehr",
+          "unterzeile": "Marktuntersuchung der Bundesnetzagentur",
+          "text": "Laut der Marktuntersuchung Eisenbahnen 2026 der Bundesnetzagentur waren 2025 nur 57 Prozent der Fernverkehrshalte und 82 Prozent der Halte im Regionalverkehr pünktlich, so schlecht wie nie. Rund 1.510 Kilometer Gleis gelten als dauerhaft überlastet, 2024 waren es 1.056. Die generalsanierte Riedbahn zeigt, dass es hilft: Dort sanken die Verspätungsminuten um etwa ein Drittel. DB-InfraGO-Chef Philipp Nagl erwartet spürbare Besserung erst ab 2029.",
+          "quellen": [
+            {
+              "name": "heise online: Pünktlichkeit der Bahn so schlecht wie nie",
+              "url": "https://www.heise.de/news/Puenktlichkeit-der-Bahn-so-schlecht-wie-nie-11568538.html"
+            }
+          ]
+        },
+        {
+          "titel": "Zum Jahresende: Heizkostenzähler, Tankrabatt, Steuererklärung",
+          "unterzeile": "Diese Fristen und Änderungen solltest du kennen",
+          "text": "Seit dem 9. Dezember gilt das neue Produkthaftungsgesetz: Software ist ausdrücklich ein Produkt, Hersteller haften auch für Mängel bei Updates und fehlende Sicherheitsupdates. Zum 31. Dezember läuft die Energiesteuersenkung auf Benzin und Diesel aus, ab 1. Januar ist ein befristeter Spritpreisdeckel geplant, dessen Details offen sind. Ebenfalls bis 31. Dezember müssen Vermieter Heizkostenzähler fernablesbar machen, sonst dürfen Mieter ihren Anteil um 3 Prozent kürzen. Und wer freiwillig eine Steuererklärung für 2022 abgeben will, muss sie bis zum 31. Dezember einreichen.",
+          "quellen": [
+            {
+              "name": "finanzen.net: Das ändert sich ab Dezember 2026",
+              "url": "https://www.finanzen.net/nachricht/aktien/neuerungen-und-gesetze-verbraucher-aufgepasst-das-aendert-sich-ab-dezember-2026-bei-tanken-haftung-und-steuern-00-16086072"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Pflegekammer Rheinland-Pfalz: Das Aus im Detail",
+          "unterzeile": "Auflösung ab 1. April 2027, Streit um den Weg dorthin",
+          "text": "Im November hatte das Ministerium einen Beauftragten in die Kammer geschickt, die schärfste Maßnahme der Rechtsaufsicht. Dessen Bericht ist die Grundlage der Entscheidung. Das Ministerium will einen Gesetzentwurf zur Auflösung in den Landtag einbringen und lehnt eine beitragsfreie, steuerfinanzierte Kammer ab. Der Vorstand sagt, ein neuer Geschäftsführer könne wegen der Ausgabensperre des Beauftragten nicht unterschrieben werden. Mehr dazu auf der Titelseite.",
+          "quellen": [
+            {
+              "name": "Altenpflege Online: Pflegekammer Rheinland-Pfalz wird aufgelöst",
+              "url": "https://www.altenpflege-online.net/pflegekammer-rheinland-pfalz-wird-aufgeloest/"
+            }
+          ]
+        },
+        {
+          "titel": "Pflegerat: Finanzkommission misst die Pflege mit zweierlei Maß",
+          "unterzeile": "Kritik am zweiten Bericht der FinanzKommission Gesundheit",
+          "text": "Der Deutsche Pflegerat wirft der FinanzKommission Gesundheit ein „grundlegendes Versäumnis“ vor. Die sektorenübergreifende Versorgungsplanung orientiere sich vor allem an Arztpraxen und Krankenhäusern, Pflegedienste und Pflegeeinrichtungen seien nicht verbindlich eingebunden. Bis 2030 soll es eine verbindliche hausärztliche Steuerung geben, für die Pflege fehle ein solches Ziel. Pflegerat-Präsidentin Christine Vogler: „Die Profession Pflege soll dagegen erst erneut beweisen, was sie längst kann.“ Der Rat fordert eine „Kompetenzwende“ mit eigenen Entscheidungs- und Abrechnungsbefugnissen und ein Gesetz für Advanced Practice Nursing. Gut findet er den Fokus auf Prävention und ambulante Versorgung.",
+          "quellen": [
+            {
+              "name": "Altenpflege Online: Pflegerat zur FinanzKommission",
+              "url": "https://www.altenpflege-online.net/pflegerat-finanzkommission-misst-die-pflege-mit-zweierlei-mass/"
+            }
+          ]
+        },
+        {
+          "titel": "Pflegekammer NRW stellt sich vor internationale Pflegekräfte",
+          "unterzeile": "Kritik an AfD-Aussagen zu „Remigration“",
+          "text": "Die Pflegekammer NRW verurteilt Aussagen der AfD zu „Remigration“ und bietet bedrohten Pflegefachpersonen, die sich in Deutschland neu aufbauen, Beratung und Unterstützung an. Das berichtet Altenpflege Online unter Berufung auf die Kammer.",
+          "quellen": [
+            {
+              "name": "Altenpflege Online: Pflegekammer NRW stellt sich vor internationale Pflegekräfte",
+              "url": "https://www.altenpflege-online.net/pflegekammer-nrw-stellt-sich-vor-internationale-pflegekraefte/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "6,4 Millionen Pflegebedürftige, Heime wachsen kaum",
+          "unterzeile": "Neue Zahlen des Statistischen Bundesamts",
+          "text": "Ende 2025 waren in Deutschland rund 6,4 Millionen Menschen pflegebedürftig, 13 Prozent mehr als Ende 2023. Die große Mehrheit lebt zu Hause: 3,7 Millionen Menschen in den Pflegegraden 2 bis 5 bekamen nur Pflegegeld, 1,1 Millionen nutzten ambulante Dienste. Nur 13 Prozent lebten im Heim, deren Zahl stieg nur um 1,1 Prozent. Pflegegrad 2 ist mit 2,6 Millionen (41 Prozent) die größte Gruppe, Pflegegrad 1 wuchs mit 18 Prozent am stärksten. 76 Prozent sind mindestens 65 Jahre alt, ab 90 sind 88 Prozent pflegebedürftig.",
+          "quellen": [
+            {
+              "name": "Altenpflege Online: Zahl der Pflegebedürftigen steigt auf 6,4 Millionen",
+              "url": "https://www.altenpflege-online.net/zahl-der-pflegebeduerftigen-steigt-auf-64-millionen-pflegeheime-wachsen-kaum/"
+            }
+          ]
+        },
+        {
+          "titel": "Online-Bewertungen: Projekt ErPA gibt Empfehlungen für Einrichtungen",
+          "unterzeile": "Freundliches Personal gelobt, Kommunikation kritisiert",
+          "text": "Das Forschungsprojekt ErPA hat öffentliche Online-Bewertungen von Bewohnern und Angehörigen ausgewertet. Häufig wird freundliches Personal gelobt, die Kommunikation dagegen kritisiert. Die Projektgruppe hat Empfehlungen veröffentlicht, wie Einrichtungen solche Rückmeldungen systematisch aufgreifen und für die Qualitätsentwicklung nutzen können. Die konkreten Empfehlungen stehen hinter der Bezahlschranke, hier gibt es nur den Anriss.",
+          "quellen": [
+            {
+              "name": "Altenpflege Online: Aus Online-Bewertungen lernen",
+              "url": "https://www.altenpflege-online.net/aus-online-bewertungen-lernen/"
+            }
+          ]
+        },
+        {
+          "titel": "Junge Pflege: Disco, Kino und Eintracht-Spiele im Altenzentrum Rodenbach",
+          "unterzeile": "Betreuung für 30 Menschen unter 60 mit neurologischen Einschränkungen",
+          "text": "Im Altenzentrum Rodenbach (Altenpflegezentren des Main-Kinzig-Kreises) leben 30 Menschen unter 60 mit neurologischen Einschränkungen nach Krankheit oder Unfall. Laut Nicole Oymak, Leiterin der sozialen Betreuung, arbeiten Pflege, Physiotherapie, Heilerziehungspfleger und Musiktherapeuten zusammen. Angeboten werden zum Beispiel Besuche bei Eintracht-Frankfurt-Spielen, Disco-Abende und Kinobesuche. Mit dem Hufelandhaus Frankfurt gibt es einen Austausch. Achtung: Der Beitrag ist als Anzeige gekennzeichnet.",
+          "quellen": [
+            {
+              "name": "Altenpflege Online: Soziale Betreuung in der jungen Pflege (Anzeige)",
+              "url": "https://www.altenpflege-online.net/video-soziale-betreuung-in-der-jungen-pflege/"
+            }
+          ]
+        },
+        {
+          "titel": "MODINA: Pflegelehrer lernen Katastrophenpflege",
+          "unterzeile": "Pretest im Januar, Kurse bundesweit ab Februar",
+          "text": "Das Projekt MODINA der DRK-Schwesternschaft „Bonn“ im Auftrag des Bundesinstituts für Berufsbildung will Pflegelehrende für Krisen und Katastrophen qualifizieren, denn Katastrophenpflege ist noch kein fester Teil der Ausbildung. Im Januar 2027 startet in Bonn ein Pretest, ab Februar folgen bundesweit dreitägige Kurse, vor Ort, hybrid oder online. Themen sind Entscheidungen unter Unsicherheit, ethische Dilemmata und die Zusammenarbeit mit Katastrophenschutz. Die Hochschule Frankfurt evaluiert das Projekt. Auch dieser Beitrag ist als Anzeige gekennzeichnet.",
+          "quellen": [
+            {
+              "name": "Altenpflege Online: Pflege-Lehrende auf Katastrophen vorbereiten (Anzeige)",
+              "url": "https://www.altenpflege-online.net/hier-koennen-sich-pflege-lehrende-auf-katastrophen-vorbereiten/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "SteamOS 3.10.3 Preview: Mehr GPU-Leistung, aber nicht fürs Steam Deck",
+          "unterzeile": "Gewinn nur bei aktiviertem IOMMU, z. B. Legion Go 2",
+          "text": "Die Vorschau auf SteamOS 3.10.3 verspricht bessere Leistung für integrierte AMD-GPUs, aber nur mit aktiviertem IOMMU. Genannt wird das Lenovo Legion Go 2. Beide Steam-Deck-Modelle liefern mit abgeschaltetem IOMMU aus und profitieren nicht, die Steam Machine ebenfalls nicht. Zahlen gibt es noch nicht. Dazu kommen Fixes, etwa für das Mikrofon des MSI Claw A8 und Overlays wie Discord. Du bekommst das Update nur im Preview-Kanal, Stable bleibt vorerst bei 3.9.8. Valve warnt vor Bugs, ein Release-Termin ist nicht genannt.",
+          "quellen": [
+            {
+              "name": "PCGH: SteamOS 3.10.3 Vorschau",
+              "url": "https://www.pcgameshardware.de/SteamOS-Software-258049/News/Version-3-10-3-Vorschau-GPU-Leistung-AMD-APU-Legion-Go-2-1562965/"
+            }
+          ]
+        },
+        {
+          "titel": "Gratis auf Steam: The Holiday Express",
+          "unterzeile": "Behalten, wenn du bis 4. Januar zugreifst",
+          "text": "Dovetail Games verschenkt „The Holiday Express“ dauerhaft: Wer es bis zum 4. Januar 2027 um 19 Uhr seiner Bibliothek hinzufügt, behält es. Steam führt es als DLC zu Train Simulator Classic, laut Dovetail ist aber alles Nötige zum Spielen enthalten. Die vollen Strecken und Fahrzeuge des Hauptspiels schaltet es nicht frei. Das Spiel erschien 2013, die Anforderungen sind niedrig.",
+          "quellen": [
+            {
+              "name": "PCGH: Steam verschenkt Modelleisenbahn-Simulation",
+              "url": "https://www.pcgameshardware.de/Steam-Software-69900/News/Steam-verschenkt-Modelleisenbahn-Simulation-zu-Weihnachten-dauerhaft-gratis-1562986/"
+            }
+          ]
+        },
+        {
+          "titel": "Micron: Speicherkrise dauert wohl bis 2028",
+          "unterzeile": "Rekordgewinne, steigende Preise für RAM und SSDs",
+          "text": "Micron meldete für das erste Quartal des Geschäftsjahres 2027 laut PCGH 63,6 Milliarden Dollar Umsatz und 47,2 Milliarden Dollar Nettogewinn. Im Geschäft mit PC- und Smartphone-Speicher liegt die Bruttomarge bei 90 Prozent. Micron rechnet damit, dass die Nachfrage das Angebot 2027 und 2028 übersteigt. DRAM verteuerte sich zuletzt um etwa 10 Prozent, NAND um etwa 20 Prozent. Die erste neue Fab in Idaho soll Mitte 2027 Wafer liefern. PCGH folgert: DDR5 wird kaum vor 2028 deutlich billiger, SSDs könnten teurer werden. Wer einen PC plant, sollte das einkalkulieren.",
+          "quellen": [
+            {
+              "name": "PCGH: Micron, Speicherkrise bis 2028",
+              "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/News/Micron-Speicherkrise-90-Prozent-Marge-PC-Speicher-2028-1562937/"
+            }
+          ]
+        },
+        {
+          "titel": "AMD könnte Radeon-RX-9000-Preise anheben",
+          "unterzeile": "Grund: teurerer GDDR6-Speicher (Bericht)",
+          "text": "PCGH berichtet am 21. Dezember, AMD könnte wegen höherer GDDR6-Speicherkosten die Preise der Radeon-RX-9000-Karten erhöhen. Es handelt sich um einen Bericht, eine offizielle Bestätigung gibt es in der Quelle nicht. Passend dazu meldet PCGH, dass die Auslieferungen von Grafikkarten an den Handel in China stark eingebrochen sind.",
+          "quellen": [
+            {
+              "name": "PCGH: AMD hebt Preise bei GDDR6-Speicher an",
+              "url": "https://www.pcgameshardware.de/AMD-Radeon-Grafikkarte-255597/News/RX-9000-RDNA-4-AMD-hebt-Preise-bei-GDDR6-Speicher-an-1562677/"
+            },
+            {
+              "name": "PCGH: GPU-Markt bricht ein",
+              "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/News/GPU-Markt-bricht-ein-Auslieferungen-stark-eingebrochen-1563060/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Heute Abend: Nintendo Direct zum Zelda-Film",
+          "unterzeile": "Kinostart ist der 30. April 2027, Spiele gibt es keine",
+          "text": "Nintendo zeigt heute, am 22. Dezember, um 15 Uhr deutscher Zeit (14 Uhr GMT) ein Direct zum Live-Action-Film „The Legend of Zelda“. Es soll einen ersten Blick auf die Welt des Films geben. Nintendo stellt klar, dass es keine Spiele-Infos gibt. Bekannt ist bisher, dass Benjamin Evan Ainsworth Link und Bo Bragason Zelda spielt, der Rest der Besetzung steht noch aus.",
+          "quellen": [
+            {
+              "name": "Nintendo Life: Zelda Movie Nintendo Direct",
+              "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december"
+            }
+          ]
+        },
+        {
+          "titel": "eShop Holiday Sale: Bis zu 90 Prozent Rabatt bis 10. Januar",
+          "unterzeile": "Hogwarts Legacy, FF7 Remake, Persona 5 Royal und mehr",
+          "text": "Im Nintendo eShop läuft bis zum 10. Januar 2027 ein Weihnachtsverkauf mit bis zu 90 Prozent Rabatt. Laut PCGH kostet Hogwarts Legacy auf Switch 2 17,99 Euro (statt 59,99), Final Fantasy VII Remake Intergrade 9,99 Euro, Spyro Reignited Trilogy 9,99 Euro, Persona 5 Royal 17,99 Euro und Cyberpunk 2077 Ultimate Edition 27,99 Euro. Hollow Knight: Silksong gibt es für 14,62 Euro. Die Preise stammen von PCGH, prüf sie vor dem Kauf im Shop.",
+          "quellen": [
+            {
+              "name": "PCGH: eShop Holiday Sale",
+              "url": "https://www.pcgameshardware.de/Nintendo-eShop-Brands-280646/News/eshop-holiday-sale-90-prozent-rabatt-nintendo-switch-2-1562601/"
+            }
+          ]
+        },
+        {
+          "titel": "Divinity: Original Sin 2 bekommt Cross-Gen-Multiplayer",
+          "unterzeile": "Switch 1 und Switch 2 spielen zusammen",
+          "text": "Larian hat per Überraschungs-Update Cross-Generation-Multiplayer für Divinity: Original Sin 2 nachgereicht. Spieler auf Switch und Switch 2 können gemeinsam spielen, ebenso auf PS4 und PS5. Die Switch-2-Version gibt es seit letztem Dezember, das Upgrade ist kostenlos. Nintendo Life nennt als Preis 19,99 Dollar.",
+          "quellen": [
+            {
+              "name": "Nintendo Life: Divinity Original Sin 2 Cross-Gen",
+              "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update"
+            }
+          ]
+        },
+        {
+          "titel": "The Duskbloods: Limited Edition Switch 2, Spiel am 18. März",
+          "unterzeile": "Vorbestellung läuft, 519,99 Dollar in den USA",
+          "text": "Zu FromSoftwares Switch-2-Exklusivspiel The Duskbloods, das am 18. März 2027 erscheint, gibt es laut Nintendo Life eine Limited-Edition-Konsole für 519,99 US-Dollar, Vorbestellungen laufen. Ein deutscher Preis wird in der Quelle nicht genannt. Außerdem hat Nintendo Life Verpackungsbilder von Hyrule Warriors: Age of Calamity für Switch 2 gezeigt, das als Game-Key-Card erscheint. Ein Datum fehlt noch.",
+          "quellen": [
+            {
+              "name": "Nintendo Life: Duskbloods Limited Edition",
+              "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2"
+            },
+            {
+              "name": "Nintendo Life: Hyrule Warriors Box Art",
+              "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Neue Spiele und Termine",
+        "punkte": [
+          "Di 22.12., 15 Uhr: Nintendo Direct zum Zelda-Film",
+          "Do 24.12.: Fashion Mall Story (Kairosoft) für Switch 2 und Switch",
+          "Bis 10.1.2027: eShop Holiday Sale",
+          "18.3.2027: The Duskbloods (Switch 2)",
+          "30.4.2027: Zelda-Film im Kino"
+        ],
+        "quellen": [
+          {
+            "name": "Nintendo Everything: Fashion Mall Story",
+            "url": "https://nintendoeverything.com/fashion-mall-story-releasing-on-nintendo-switch-2-and-switch-this-week"
+          },
+          {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "Stanford-Studie: Immer mehr Firmen verbieten unabhängige Tests",
+          "unterzeile": "Benchmark-Verbote in sieben Prozent der Produktbedingungen",
+          "text": "Eine Studie der Stanford University hat rund 30.000 Nutzungsbedingungen geprüft. Etwa 1.500 enthielten Testbeschränkungen. Der Anteil solcher Klauseln stieg von 2019 bis 2026 von 4,2 auf 7,0 Prozent. Nvidia verbietet etwa, Testergebnisse seiner GPUs ohne schriftliche Erlaubnis weiterzugeben. Laut heise gab es zahlreiche Fälle, in denen Firmen mit rechtlichen Schritten drohten. Betroffen sind vor allem Forscher und kleine Firmen, die sich nicht mit großen Konkurrenten vergleichen können.",
+          "quellen": [
+            {
+              "name": "heise online: Benchmark-Verbote",
+              "url": "https://www.heise.de/news/Benchmark-Verbote-Firmen-untersagen-Tests-ihrer-Produkte-11568552.html"
+            }
+          ]
+        },
+        {
+          "titel": "EZB-Aufseherin rät zu Bargeld im Haus",
+          "unterzeile": "Cyber-Vorfälle bei Banken haben sich 2026 verdoppelt",
+          "text": "Anneli Tuominen aus dem EZB-Aufsichtsgremium rät Haushalten, einen Notgroschen in bar zu Hause zu haben. Laut ihrem Handelsblatt-Interview stieg die Zahl der Cyber-Vorfälle bei Banken 2026 von 45 auf 90. Ihr Erspartes sei nicht in Gefahr, Kunden müssten aber mit mehr Verzögerungen und kurzen Ausfällen rechnen. Als „Gamechanger“ nennt sie das KI-Modell Claude Mythos von Anthropic, das Sicherheitslücken schnell ausnutzen könne. Das BBK empfiehlt Bargeld ohnehin in seiner Notvorrats-Checkliste.",
+          "quellen": [
+            {
+              "name": "heise online: EZB-Bankenaufsicht rät zu einem Bargeldvorrat",
+              "url": "https://www.heise.de/news/EZB-Bankenaufsicht-raet-wegen-Cyberangriffen-zu-einem-Bargeldvorrat-11568676.html"
+            }
+          ]
+        },
+        {
+          "titel": "Jolla Smartpad: Linux-Tablet ohne Google, mit E-Ink-Rückseite",
+          "unterzeile": "Vorbestellpreis 649 Euro, Lieferung ab Juli 2027",
+          "text": "Jolla hat ein Tablet mit Sailfish OS ohne Google-Dienste angekündigt: 8,4-Zoll-OLED mit 120 Hz, 16 GB RAM, 256 GB Speicher. Optional gibt es für 299 Euro eine Rückseite mit 7-Zoll-E-Ink-Display, der Stift kostet 79 Euro. Handschrifterkennung läuft lokal, Zusatzfunktionen kosten ein Abo ab rund 10 Euro netto im Monat. Vorbestellpreis 649 Euro, regulär 849 Euro, Auslieferung zwischen 1. Juli und 31. August 2027.",
+          "quellen": [
+            {
+              "name": "heise online: Jolla Sailfish-OS-Tablet",
+              "url": "https://www.heise.de/news/Jolla-kuendigt-Google-freies-Sailfish-OS-Tablet-mit-optionalem-E-Ink-Cover-an-11568388.html"
+            }
+          ]
+        },
+        {
+          "titel": "EUDI-Wallet d-you: Wann wechselt der Bund die Verschlüsselung?",
+          "unterzeile": "Zweifel vor dem Start",
+          "text": "Vor dem Start der Wallet-App d-you wachsen laut heise die Zweifel an den eingesetzten Verschlüsselungsverfahren. Die Bundesregierung hat erklärt, wann sie auf alternative Kryptografie umsteigen will. Details nennt der Anriss nicht, sie stehen im Artikel.",
+          "quellen": [
+            {
+              "name": "heise online: EUDI-Wallet d-you",
+              "url": "https://www.heise.de/news/EUDI-Wallet-d-you-Bundesregierung-reagiert-auf-Bedrohungen-fuer-Verschluesselung-11568380.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Der kleine Notgroschen",
+    "text": "Die EZB-Aufseherin rät zu Bargeld im Haus, das BBK auch. Muss keine Panik sein: Ein paar Scheine in kleinen Stückelungen, dazu Kerzen und eine Powerbank, sind schnell besorgt und helfen auch bei einem normalen Stromausfall. Und ganz nebenbei: Heute läuft der Zelda-Film-Direct, danach hast du sicher Lust auf einen Abend auf der Couch."
+  }
+}
