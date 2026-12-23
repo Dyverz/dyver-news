@@ -1,0 +1,478 @@
+{
+  "gruss": "Guten Morgen, liebe Mama! Heute ist Mittwoch, der 23. Dezember. Morgen ist schon Heiligabend. Mach dir einen warmen Tee und nimm dir einen Moment Zeit. Wir haben wieder schöne und wichtige Meldungen für dich gesammelt.",
+  "aufmacher": {
+    "rubrik": "Zum Fest",
+    "titel": "Morgen ist Heiligabend: mild, nass und kein Schnee",
+    "unterzeile": "Der Wetterdienst erwartet 8 bis 13 Grad. Auf den Autobahnen wird es heute voll.",
+    "text": "Weiße Weihnachten wird es dieses Jahr wohl nicht geben. Der Deutsche Wetterdienst erwartet an Heiligabend und über die Feiertage fast überall mildes, nasses und windiges Wetter. Die Höchstwerte liegen bei etwa 8 bis 13 Grad. Schnee fällt nur in den Bergen. Dort liegt die Schneefallgrenze bei etwa 800 Metern.\n\nAuch ein Blick in die Geschichte zeigt: Schnee an Heiligabend ist selten. Seit dem Jahr 1881 gab es ihn deutschlandweit nur sechsmal. Pack also lieber den Regenschirm ein, wenn du morgen noch einmal vor die Tür gehst.\n\nWer verreist, braucht heute Geduld. Der ADAC rechnet wegen des Beginns der Weihnachtsferien mit vollen Straßen. Rund um Mülheim ist vor allem am Mittwochmittag viel los, zum Beispiel auf der A2, der A3, der A40 und der A52. Am Donnerstag und an den Feiertagen soll es ruhiger werden.",
+    "quellen": [
+      { "name": "Rhein-Zeitung (dpa): Typisches Weihnachtswetter", "url": "https://www.rhein-zeitung.de/deutschland-welt/panorama/typisches-weihnachtswetter-mild-nass-und-verregnet_arid-4179442.html" },
+      { "name": "Berliner Zeitung: DWD-Prognose zu Heiligabend", "url": "https://www.berliner-zeitung.de/article/neue-dwd-prognose-dauerregen-und-zwoelf-grad-an-heiligabend-die-weisse-weihnacht-faellt-aus-10721885" },
+      { "name": "Radio Mülheim: Der Tag bei uns am 22. Dezember", "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-22-dezember-2839348" }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Heiligabend nicht allein: Das Theater an der Ruhr lädt ein",
+          "unterzeile": "Suppe, Gebäck und Spiele im Foyer. Der Eintritt ist frei.",
+          "text": "Nicht jeder möchte an Heiligabend zu Hause sitzen. Das Theater an der Ruhr hat deshalb eine schöne Idee. Am Donnerstag ab 14 Uhr ist das Foyer an der Akazienallee offen.\n\nEs gibt Suppe, Getränke und Gebäck. Es gibt auch Bastel- und Spielangebote. Alle sind willkommen, Junge und Alte. Der Eintritt ist frei.\n\nDie Feier wird von Ehrenamtlichen organisiert. Sie richtet sich besonders an Menschen, die sich an den Feiertagen wenig leisten können. Eine kurze Anmeldung vorher wird erbeten. Vielleicht kennst du jemanden, dem du davon erzählen möchtest.",
+          "quellen": [
+            { "name": "Radio Mülheim: Der Tag bei uns am 22. Dezember", "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-22-dezember-2839348" }
+          ]
+        },
+        {
+          "titel": "Volle Autobahnen rund um Mülheim",
+          "unterzeile": "Der Ferienstart bringt Stau. Am Samstag wird es wieder eng.",
+          "text": "Mit dem Start der Weihnachtsferien wird es auf den Straßen voll. Der ADAC warnt vor allem für den Mittwochmittag. Betroffen sind die A2, die A3, die A40 und die A52. Am Donnerstag soll es ruhiger werden. An Heiligabend und am ersten Weihnachtstag ist wenig los. Ab Samstag wird es wieder eng. Auch Baustellen können die Fahrt bremsen.",
+          "quellen": [
+            { "name": "Radio Mülheim: Der Tag bei uns am 22. Dezember", "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-22-dezember-2839348" }
+          ]
+        },
+        {
+          "titel": "Neuer Busfahrplan ab dem 7. Januar",
+          "unterzeile": "Die Linie 136 verbindet Mülheim, Oberhausen und Duisburg.",
+          "text": "Die Ruhrbahn stellt am 7. Januar auf ein neues Netz um. Es heißt Metropolnetz 2027PLUS. Die Buslinie 136 fährt dann direkt zwischen Mülheim, Oberhausen und Duisburg. Sie fährt weiter am Landschaftspark Duisburg-Nord vorbei bis zum St. Johannes-Klinikum. Auch die Wege rund um das HafenCenter ändern sich. Der Nachtexpress NE10 bekommt eine direktere Strecke. Schau vor der ersten Fahrt im neuen Jahr lieber noch einmal auf den Fahrplan.",
+          "quellen": [
+            { "name": "Radio Mülheim: Der Tag bei uns am 17. Dezember", "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-17-dezember-2835691" }
+          ]
+        },
+        {
+          "titel": "Vorsicht vor Taschendieben am Bahnhof",
+          "unterzeile": "Die Bundespolizei ist vor Weihnachten öfter vor Ort.",
+          "text": "Vor dem Fest sind viele Menschen unterwegs. Das nutzen Taschendiebe aus. Deshalb zeigt die Bundespolizei mehr Präsenz an Bahnhöfen, auch am Mülheimer Hauptbahnhof. Manche Einsätze macht sie gemeinsam mit der Landespolizei. Unser Tipp: Trag Geldbeutel und Handy nah am Körper. Halte die Tasche im Gedränge geschlossen.",
+          "quellen": [
+            { "name": "Radio Mülheim: Der Tag bei uns am 17. Dezember", "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-17-dezember-2835691" }
+          ]
+        },
+        {
+          "titel": "Weg am Wasserwerk Kahlenberg gesperrt",
+          "unterzeile": "Prüfungen zur Sicherheit machten eine schnelle Sperrung nötig.",
+          "text": "Der Fußweg zwischen der Schleuseninsel und dem Ruhrinselweg ist gesperrt. Grund sind Sicherheitsprüfungen am Wasserwerk Kahlenberg. Die Sperrung kam kurzfristig. Die Stadt und der Wasserversorger RWW suchen nach einer Lösung. Wenn du dort sonst spazieren gehst, such dir für die Feiertage einen anderen Weg.",
+          "quellen": [
+            { "name": "Stadt Mülheim: Aktuelle Meldungen", "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Müllabfuhr: Rund um Weihnachten und Neujahr werden die Abholungen an den Feiertagen auf frühere Tage verlegt.",
+          "Ruhrbahn: An Heiligabend und Silvester sind Kundencenter und Hotline nur von 8 bis 13 Uhr besetzt.",
+          "Ruhrbahn: Bei der ZÄPP-App kann es wegen einer Störung beim Ticketkauf Probleme geben."
+        ],
+        "quellen": [
+          { "name": "Stadt Mülheim: Aktuelle Meldungen", "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen" },
+          { "name": "Radio Mülheim: Der Tag bei uns am 22. Dezember", "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-22-dezember-2839348" }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Silvester ganz ohne Trubel",
+          "unterzeile": "In der Ladenkirche gibt es Spiele und Gespräche statt Konfetti.",
+          "text": "Du magst es an Silvester lieber ruhig? Dann ist dieser Tipp etwas für dich. Am Donnerstag, dem 31. Dezember, gibt es um 20 Uhr einen Silvester Social in der Evangelischen Ladenkirche. Es gibt keine Party mit Tanz und Konfetti. Stattdessen sind Begegnungen, Spiele und gute Gespräche geplant. Wer lieber feiert: Der Melody Music Club lädt zu einer Silvesterparty im Schilderhaus. Dafür gibt es Karten nur im Vorverkauf. Beide Angaben stammen aus Veranstaltungslisten. Frag vor dem Besuch noch einmal nach.",
+          "quellen": [
+            { "name": "Oazis: Was ist los in Mülheim", "url": "https://oazis.app/en/whats-on/mulheim-an-der-ruhr" },
+            { "name": "Regioactive: Veranstaltungen in Mülheim", "url": "https://www.regioactive.de/events/21167/muelheim/veranstaltungen-party-konzerte" }
+          ]
+        },
+        {
+          "titel": "Junge Musiker kommen in die Stadthalle",
+          "unterzeile": "Das Bundesjugendorchester spielt am 15. Januar.",
+          "text": "Im neuen Jahr gibt es ein schönes Konzert. Am 15. Januar 2027 spielt das Bundesjugendorchester in der Stadthalle. Es ist das Jugendorchester des ganzen Landes. Das Konzert gehört zu einer Reihe, die auch als Geschenkpaket angeboten wird. Das wäre vielleicht noch eine Idee für ein spätes Geschenk.",
+          "quellen": [
+            { "name": "Stadt Mülheim: Aktuelle Meldungen", "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen" }
+          ]
+        },
+        {
+          "titel": "Ein ruhiger Tag im Kunstmuseum",
+          "unterzeile": "Von Dienstag bis Sonntag ist das Haus geöffnet.",
+          "text": "Das Kunstmuseum liegt am Synagogenplatz 1. Nach den Angaben im Ruhr-Tourismus-Portal ist es von Dienstag bis Sonntag von 11 bis 18 Uhr geöffnet. Montags ist zu. Mittwochs ab 14 Uhr soll der Eintritt frei sein. An den Feiertagen können die Zeiten abweichen. Ruf deshalb vorher an oder schau auf die Seite der Stadt.",
+          "quellen": [
+            { "name": "Ruhr Tourismus: Kunstmuseum Mülheim", "url": "https://www.ruhr-tourismus.de/en/poi/kunstmuseum-muelheim-an-der-ruhr/" }
+          ]
+        },
+        {
+          "titel": "Die Stadt ehrt Menschen, die sich einsetzen",
+          "unterzeile": "Ehrenspange und Heimat-Preis gingen an Mülheimer.",
+          "text": "Die Stadt hat zwei engagierte Mülheimer mit der Ehrenspange ausgezeichnet. Diese Ehrung gibt es seit dem Jahr 1975. Außerdem gingen drei Mülheimer Projekte an den Heimat-Preis des Landes Nordrhein-Westfalen. Es sind Menschen, die für andere da sind. Das tut gerade in der Weihnachtszeit gut zu hören.",
+          "quellen": [
+            { "name": "Stadt Mülheim: Aktuelle Meldungen", "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Do 24.12., ab 14 Uhr: Beisammensein im Foyer des Theaters an der Ruhr (Eintritt frei)",
+          "Do 31.12., 20 Uhr: Silvester Social in der Evangelischen Ladenkirche (laut Veranstaltungsliste)",
+          "Do 07.01.: Neuer Fahrplan der Ruhrbahn",
+          "Fr 15.01.: Bundesjugendorchester in der Stadthalle"
+        ],
+        "quellen": [
+          { "name": "Radio Mülheim", "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-22-dezember-2839348" },
+          { "name": "Oazis", "url": "https://oazis.app/en/whats-on/mulheim-an-der-ruhr" },
+          { "name": "Stadt Mülheim", "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen" }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Die Pflegereform ist beschlossen",
+          "unterzeile": "Der Bundesrat hat am 18. Dezember zugestimmt.",
+          "text": "Der Bundesrat hat die Pflegereform gebilligt. Sie heißt Pflegeneuordnungsgesetz. Wer Pflegegrad 1 hat und zu Hause lebt, behält den Entlastungsbetrag von 131 Euro im Monat. Das gilt bis Ende Juni 2028, wenn der Anspruch schon 2026 bestand.\n\nEs gibt auch Belastungen. Menschen ohne Kinder zahlen ab 1. Januar einen höheren Zuschlag zur Pflegeversicherung. Er steigt von 0,6 auf 0,9 Punkte. Außerdem sollen für neue Einstufungen in Pflegegrade ab 2027 die Schwellen höher liegen.\n\nDie Länder haben dazu auch eine Entschließung verabschiedet. Darin üben sie Kritik an einzelnen Regeln. Bei den genauen Beträgen weichen die Berichte teils voneinander ab. Frag bei Fragen deine Pflegekasse.",
+          "quellen": [
+            { "name": "Bundesrat: Rückblick auf die Sitzung am 18. Dezember 2026", "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html" },
+            { "name": "Pflege-Dschungel: PNOG im Bundesrat", "url": "https://pflege-dschungel.de/pnog-bundesrat-beschluss-strukturreform-2027/" },
+            { "name": "Tagesspiegel (dpa): Beschlüsse des Bundesrats", "url": "https://www.tagesspiegel.de/politik/dpa-spritpreisdeckel-bis-zuckersteuer-diese-beschlusse-hat-der-bundesrat-schon-gefasst-16425453.html" }
+          ]
+        },
+        {
+          "titel": "Medikamente werden ab Januar teurer",
+          "unterzeile": "Die Zuzahlung steigt. Auch im Krankenhaus zahlst du mehr.",
+          "text": "Ab Januar zahlst du mehr dazu, wenn du Medikamente aus der Apotheke holst. Die Zuzahlung beträgt dann 10 Prozent vom Preis. Mindestens sind es 7,50 Euro, höchstens 15 Euro je Packung. Bisher waren es 5 bis 10 Euro. Im Krankenhaus steigt die Zuzahlung von 10 auf 15 Euro pro Tag. Auch die Krankenkassen können mehr verlangen. Wenn deine Kasse den Beitrag erhöht, darfst du außerdem kündigen.",
+          "quellen": [
+            { "name": "Bürger-Geld.org: Änderungen im Januar 2027", "url": "https://www.buerger-geld.org/news/finanzen/aenderungen-im-januar-2027-mindestlohn-1460-euro-hoehere-zuzahlungen-und-was-fuer-rentner-und-familien-noch-offen-ist/" }
+          ]
+        },
+        {
+          "titel": "Kindergeld bleibt im Januar noch gleich",
+          "unterzeile": "Die Erhöhung auf 267 Euro kommt später, wenn überhaupt.",
+          "text": "Viele hatten gehofft, dass das Kindergeld im Januar steigt. Das passiert vorerst nicht. Es bleibt bei 259 Euro. Die Erhöhung auf 267 Euro steht in der Reform der Einkommensteuer. Die hat der Bundestag dieses Jahr nicht mehr beschlossen. Der Bundesrat musste deshalb gar nicht darüber entscheiden. Die Regierung will das im neuen Jahr nachholen.",
+          "quellen": [
+            { "name": "Bürger-Geld.org: Änderungen im Januar 2027", "url": "https://www.buerger-geld.org/news/finanzen/aenderungen-im-januar-2027-mindestlohn-1460-euro-hoehere-zuzahlungen-und-was-fuer-rentner-und-familien-noch-offen-ist/" },
+            { "name": "Bundesrat und Bericht zur Sitzung", "url": "https://pflege-dschungel.de/pnog-bundesrat-beschluss-strukturreform-2027/" }
+          ]
+        },
+        {
+          "titel": "Kanzler Merz will keine Arbeitsgruppe zum AfD-Verbot",
+          "unterzeile": "Auch Ministerpräsident Kretschmer hält das für den falschen Weg.",
+          "text": "Der Bundesrat sollte über eine Arbeitsgruppe von Bund und Ländern abstimmen. Sie sollte prüfen, wie der Staat mit der AfD umgehen kann. Bundeskanzler Friedrich Merz lehnt die Arbeitsgruppe klar ab. Auch Sachsens Ministerpräsident Michael Kretschmer hält ein Verbotsverfahren für den falschen Weg. Wir halten dich auf dem Laufenden.",
+          "quellen": [
+            { "name": "news.de: Nachrichten am 22. Dezember 2026", "url": "https://www.news.de/panorama/860290705/22-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-22-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/" }
+          ]
+        },
+        {
+          "titel": "Mieten steigen in den nächsten Jahren nur langsam",
+          "unterzeile": "Das erwartet das Wirtschaftsforschungsinstitut DIW.",
+          "text": "Das DIW erwartet für die Jahre 2027 bis 2029 nur einen mäßigen Anstieg bei Mieten und Häusern. Mieten und Einfamilienhäuser sollen sich jeweils um knapp sieben Prozent verteuern. Das sind etwas mehr als zwei Prozent im Jahr. Das ist keine ganz schlechte Nachricht.",
+          "quellen": [
+            { "name": "news.de: Nachrichten am 22. Dezember 2026", "url": "https://www.news.de/panorama/860290705/22-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-22-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Zahlen für Januar 2027",
+        "punkte": [
+          "Medikamente: 7,50 bis 15 Euro Zuzahlung pro Packung",
+          "Krankenhaus: 15 Euro pro Tag",
+          "Kindergeld: bleibt vorerst bei 259 Euro",
+          "Pflegegrad 1 zu Hause: 131 Euro Entlastungsbetrag bleibt bis Ende Juni 2028"
+        ],
+        "quellen": [
+          { "name": "Bürger-Geld.org", "url": "https://www.buerger-geld.org/news/finanzen/aenderungen-im-januar-2027-mindestlohn-1460-euro-hoehere-zuzahlungen-und-was-fuer-rentner-und-familien-noch-offen-ist/" },
+          { "name": "Bundesrat", "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html" }
+        ]
+      }
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Santa wird zum 71. Mal verfolgt",
+          "unterzeile": "Am 24. Dezember kann jeder seine Reise im Internet ansehen.",
+          "text": "In den USA und Kanada verfolgt eine Einsatzzentrale jedes Jahr den Flug des Weihnachtsmanns. Sie heißt NORAD. In diesem Jahr passiert das schon zum 71. Mal. Die Idee entstand 1955 zufällig. Ein Kind wählte eine falsche Nummer und rief statt beim Weihnachtsmann in der Einsatzzentrale an. Seitdem gibt es die Tradition.\n\nAm 24. Dezember kann man die Reise auf der offiziellen Internetseite oder in der App ansehen. Man kann auch anrufen. Die Telefonleitungen öffnen um 6 Uhr morgens US-Zeit. Die Seite wird jedes Jahr von mehreren Millionen Menschen aus mehr als 200 Ländern besucht. Achtung: Es gibt auch Apps von anderen Anbietern. Die sind nicht offiziell.",
+          "quellen": [
+            { "name": "Stars and Stripes: NORAD tracks Santa", "url": "https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html" },
+            { "name": "NORAD Tracks Santa", "url": "https://www.noradsanta.org/noradhq" }
+          ]
+        },
+        {
+          "titel": "Die kleinste Schranke Deutschlands",
+          "unterzeile": "Sie ist nur 46 Zentimeter hoch und steht in Köln.",
+          "text": "In Köln-Weidenpesch steht vermutlich die kleinste Schranke Deutschlands. Sie ist nur 46 Zentimeter hoch. Die Kölner mögen sie sehr. Sie ist zu einer kleinen Berühmtheit geworden. Die Nachrichtenagentur dpa nennt sie in ihrem Rückblick auf die lustigsten Meldungen des Jahres.",
+          "quellen": [
+            { "name": "t-online: Darüber schmunzelte Deutschland 2026", "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101586746/darueber-schmunzelte-deutschland-2026.html" },
+            { "name": "ad-hoc-news: Kuriose Nachrichten 2026", "url": "https://www.ad-hoc-news.de/unterhaltung/kultur/kuriose-nachrichten-2026-46-zentimeter-schranke-wird-hingucker/70691936" }
+          ]
+        },
+        {
+          "titel": "Schildkröte Harry ist nach vier Jahren wieder da",
+          "unterzeile": "Ein Radfahrer fand das Tier auf der Straße.",
+          "text": "Das ist eine Geschichte zum Schmunzeln. Die griechische Landschildkröte Harry aus Opfenbach war vier Jahre lang weg. Dann entdeckte ein Radfahrer sie auf einer Straße. Harry ist zu seiner Besitzerin zurückgekehrt. Schildkröten sind eben langsam, aber sie finden ihren Weg.",
+          "quellen": [
+            { "name": "ad-hoc-news: Kuriose Nachrichten 2026", "url": "https://www.ad-hoc-news.de/unterhaltung/kultur/kuriose-nachrichten-2026-46-zentimeter-schranke-wird-hingucker/70691936" }
+          ]
+        },
+        {
+          "titel": "Weitere Schmunzler des Jahres",
+          "unterzeile": "Ein Lastenrad und eine Dose Thunfisch machten Schlagzeilen.",
+          "text": "In Schwäbisch Hall wurde ein Lastenrad mit einem Kind an Bord mit 44 Kilometern pro Stunde geblitzt. Dort gilt Tempo 30. In Dortmund löste ein schlimmer Geruch einen Einsatz von Polizei und Feuerwehr aus. Man vermutete eine gefährliche Säure. Die Ursache war eine kaputte Dose mit verdorbenem Thunfisch. Niemand wurde verletzt.",
+          "quellen": [
+            { "name": "Tagesspiegel (dpa): Darüber schmunzelte Deutschland 2026", "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-kuriositat-daruber-schmunzelte-deutschland-2026-16437328.html" },
+            { "name": "radioeins: Darüber schmunzelte Deutschland 2026", "url": "https://www.radioeins.com/darueber-schmunzelte-deutschland-2026-2188661/" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Zahl des Tages",
+        "punkte": [
+          "71: So oft verfolgt NORAD in diesem Jahr den Flug des Weihnachtsmanns.",
+          "46: So viele Zentimeter ist die kleinste Schranke Deutschlands hoch."
+        ],
+        "quellen": [
+          { "name": "Stars and Stripes", "url": "https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html" },
+          { "name": "t-online", "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101586746/darueber-schmunzelte-deutschland-2026.html" }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Leverkusen ist Herbstmeister",
+          "unterzeile": "4:1 gegen Frankfurt zum Abschluss vor der Winterpause.",
+          "text": "Bayer Leverkusen hat das letzte Spiel des Jahres gewonnen. Es hieß 4:1 gegen Eintracht Frankfurt. Afonso Moreira schoss zwei Tore, Patrik Schick traf per Elfmeter und Nathan Tella machte das vierte Tor. Für Frankfurt traf Malik Pimpong. Es war der sechste Sieg in Folge für Leverkusen. Das ist die längste Serie in der Liga.\n\nFrankfurt spielte ab der 63. Minute zu zehnt, weil Elias Baum die Rote Karte sah. Leverkusen-Torwart Mark Flekken gab zu, dass das Ergebnis etwas schmeichelhaft war. Das Spiel sei nicht top gewesen.\n\nWeil Borussia Dortmund bei RB Leipzig mit 1:2 verlor, ist Leverkusen jetzt Tabellenführer mit 31 Punkten.",
+          "quellen": [
+            { "name": "Sportschau: Leverkusen setzt Serie fort", "url": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html" },
+            { "name": "Wikipedia: Bundesliga 2026/27", "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2026/27" }
+          ]
+        },
+        {
+          "titel": "Ein Elfmeter, über den noch gesprochen wird",
+          "unterzeile": "Frankfurts Trainer sprach von einer klaren Fehlentscheidung.",
+          "text": "Nach dem Spiel gab es Streit um den Elfmeter zum 2:0. Frankfurts Trainer Hütter nannte ihn eine klare Fehlentscheidung. Der Schiedsrichter Siebert sagte später, es sei die wesentlich schlechtere seiner beiden Entscheidungen gewesen. Frankfurt verlor außerdem Fares Chaibi durch eine Verletzung. Die sechs Spiele ohne Niederlage sind für die Eintracht damit zu Ende.",
+          "quellen": [
+            { "name": "Sportschau: Leverkusen setzt Serie fort", "url": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html" }
+          ]
+        },
+        {
+          "titel": "Schick ist der beste Torschütze",
+          "unterzeile": "14 Tore in 14 Spielen.",
+          "text": "Der beste Torschütze der Liga ist Patrik Schick von Bayer Leverkusen. Er hat bisher 14 Tore und 2 Vorlagen gemacht. Das sind zusammen 16 Punkte in der Wertung der Torjäger.",
+          "quellen": [
+            { "name": "Wikipedia: Bundesliga 2026/27", "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2026/27" }
+          ]
+        },
+        {
+          "titel": "Winterpause: Am 8. Januar geht es weiter",
+          "unterzeile": "Frankfurt gegen Schalke und HSV gegen Leverkusen sind die ersten Spiele, die wir kennen.",
+          "text": "Die Spieler haben jetzt Pause. Am 8. Januar 2027 geht es weiter. Am Samstag, dem 9. Januar, spielt Frankfurt um 15.30 Uhr gegen Schalke. Am Sonntag, dem 10. Januar, tritt der Hamburger SV um 17.30 Uhr gegen Leverkusen an. Der letzte Spieltag der Saison ist am 22. Mai 2027.",
+          "quellen": [
+            { "name": "Wikipedia: Bundesliga 2026/27", "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2026/27" },
+            { "name": "Sportschau: Leverkusen setzt Serie fort", "url": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Tabellenspitze nach dem 14. Spieltag",
+        "punkte": [
+          "1. Bayer Leverkusen: 31 Punkte",
+          "2. SC Freiburg: 30 Punkte",
+          "3. Borussia Dortmund: 30 Punkte",
+          "4. FC Bayern München: 29 Punkte",
+          "5. RB Leipzig: 25 Punkte"
+        ],
+        "quellen": [
+          { "name": "Wikipedia: Bundesliga 2026/27", "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2026/27" }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten",
+      "artikel": [
+        {
+          "titel": "Die Vierschanzentournee beginnt am 28. Dezember",
+          "unterzeile": "Es ist die 75. Tournee. Auftakt ist in Oberstdorf.",
+          "text": "Die Skispringer starten bald in ihr großes Turnier. Die 75. Vierschanzentournee beginnt am 28. Dezember in Oberstdorf. Das Springen der Männer ist laut einer Übersicht am 29. Dezember. Danach geht es nach Garmisch-Partenkirchen, Innsbruck und Bischofshofen. Die Tournee endet Anfang Januar. Bei den genauen Terminen weichen die Quellen etwas ab. Schau deshalb kurz vorher ins Fernsehprogramm.\n\nIm vergangenen Jahr gewann der Slowene Domen Prevc die Gesamtwertung.",
+          "quellen": [
+            { "name": "ZDFheute: Vierschanzentournee kommt noch dieses Jahr", "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-saison-2026-2027-100.html" },
+            { "name": "Heidelberg24: Vierschanzentournee 2026/27", "url": "https://www.heidelberg24.de/sport/vierschanzentournee-2026-27-alle-termine-und-ergebnisse-zr-94641535.html" },
+            { "name": "skispringen.com: Gesamtwertung 2025/26", "url": "https://www.skispringen.com/gesamtwertung/vierschanzentournee-20252026/" }
+          ]
+        },
+        {
+          "titel": "Zum ersten Mal springen auch die Frauen",
+          "unterzeile": "Die Tournee der Frauen ist neu.",
+          "text": "Das ist eine Premiere. Bei der 75. Tournee springen die Frauen erstmals an allen vier Orten. Früher gab es für sie nur eine kleine Tournee mit zwei Stationen. Die Frauen-Qualifikation in Oberstdorf ist laut einer Übersicht am Montag, dem 28. Dezember, um 13.30 Uhr.",
+          "quellen": [
+            { "name": "ZDFheute: Vierschanzentournee kommt noch dieses Jahr", "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-saison-2026-2027-100.html" },
+            { "name": "Joyn/ran: Vierschanzentournee in Oberstdorf", "url": "https://ran.joyn.de/sports/wintersport/skispringen/vierschanzentournee-in-oberstdorf-live-im-tv-und-stream-wer-uebertraegt-alle-sendezeiten-ab-der-qualifikation-233196" }
+          ]
+        },
+        {
+          "titel": "Eishockey: Spannende Spiele am Sonntag",
+          "unterzeile": "Köln schlägt Mannheim nach Verlängerung.",
+          "text": "In der Deutschen Eishockey Liga gab es am Sonntag viele knappe Spiele. Die Kölner Haie gewannen 2:1 nach Verlängerung gegen Mannheim. Augsburg schlug Bremerhaven 3:2 nach Verlängerung. Der EHC München gewann 2:0 gegen Krefeld. München führt die Tabelle an, mit 63 Punkten nach dem 28. Spieltag. Die Berliner Eisbären verloren zu Hause 3:4 gegen Ingolstadt. Die Angaben der Seiten stimmen nicht in allen Zahlen überein.",
+          "quellen": [
+            { "name": "Sportschau: DEL-Tabelle", "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/tabelle" },
+            { "name": "Hessenschau: DEL Spielplan und Ergebnisse", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-102.html" }
+          ]
+        },
+        {
+          "titel": "Junge Badmintonspieler kämpften in Mülheim",
+          "unterzeile": "Deutsche Meisterschaften der U15 bis U19 im Dezember.",
+          "text": "Vom 11. bis 13. Dezember fanden in Mülheim die Deutschen Meisterschaften im Badminton für Jugendliche statt. Es ging um die Altersklassen von U15 bis U19. Das zeigt der Turnierkalender des Deutschen Badminton-Verbands. Auch ein Tischtennis-Turnier gab es am 12. und 13. Dezember. Mülheim ist also ein guter Ort für Sport.",
+          "quellen": [
+            { "name": "Deutscher Badminton-Verband: Turnierkalender", "url": "https://turniere.badminton.de/" },
+            { "name": "MüKaGe: Turnier", "url": "https://www.muekage.de/veranstaltungen/turnier/" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "DEL: Ergebnisse vom Sonntag",
+        "punkte": [
+          "Kölner Haie 2:1 n.V. Adler Mannheim",
+          "EHC München 2:0 Krefeld Pinguine",
+          "Nürnberg Ice Tigers 4:2 Straubing Tigers",
+          "Eisbären Berlin 3:4 ERC Ingolstadt"
+        ],
+        "quellen": [
+          { "name": "Hessenschau", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-102.html" },
+          { "name": "BR24 Sport", "url": "https://live.br24sport.de/eishockey/deutschland-del/spiele-und-ergebnisse/" }
+        ]
+      }
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Helene Fischer kommt ins Fernsehen zurück",
+          "unterzeile": "Die Sängerin singt an Weihnachten im ZDF.",
+          "text": "Nach einer Pause im letzten Jahr kehrt Helene Fischer an Weihnachten ins ZDF zurück. Mehrere Fernsehübersichten nennen den ersten Weihnachtsfeiertag, den 25. Dezember, um 20.15 Uhr. Eine Übersicht nennt dagegen den 23. Dezember. Die Termine sind also nicht ganz sicher. Schau am besten in dein Fernsehprogramm.",
+          "quellen": [
+            { "name": "ka-news: Schlager-TV an Weihnachten und Silvester 2026", "url": "https://www.ka-news.de/deutschland-welt/-115589190" },
+            { "name": "kukksi: Schlager an Weihnachten und Silvester 2026", "url": "https://www.kukksi.de/schlager-an-weihnachten-und-silvester-2026-alle-tv-shows-mit-helene-fischer-florian-silbereisen-und-co-im-ueberblick/" }
+          ]
+        },
+        {
+          "titel": "Silbereisen: Schlagerparty zu Silvester",
+          "unterzeile": "Am 31. Dezember um 20.15 Uhr im Ersten.",
+          "text": "Florian Silbereisen feiert mit dem Publikum ins neue Jahr. Er moderiert den Silvester-Schlagerbooom 2027 live. Die Show heißt Die Wunderlichtershow. Sie läuft am 31. Dezember um 20.15 Uhr in der ARD. Auch das Adventsfest der 100.000 Lichter moderiert er in diesem Jahr wieder.",
+          "quellen": [
+            { "name": "ka-news: Schlager-TV an Weihnachten und Silvester 2026", "url": "https://www.ka-news.de/deutschland-welt/-115589190" },
+            { "name": "kukksi: Schlager an Weihnachten und Silvester 2026", "url": "https://www.kukksi.de/schlager-an-weihnachten-und-silvester-2026-alle-tv-shows-mit-helene-fischer-florian-silbereisen-und-co-im-ueberblick/" }
+          ]
+        },
+        {
+          "titel": "Grönemeyer kündigt neues Album an",
+          "unterzeile": "Es heißt HERB und erscheint im April.",
+          "text": "Der Bochumer Sänger Herbert Grönemeyer hat ein neues Album angekündigt. Es heißt HERB und erscheint am 16. April 2027. Die erste Single Familie gibt es schon seit dem 4. Dezember. Im Sommer 2028 geht er auf Tour. Los geht es am 9. Juni 2028 in Braunschweig. Heute Abend zeigt die ARD um 23.20 Uhr die Dokumentation Alles bleibt anders über ihn.",
+          "quellen": [
+            { "name": "ZDFheute: Grönemeyer kündigt Album an", "url": "https://www.zdfheute.de/panorama/prominente/herbert-groenemeyer-album-tour-100.html" },
+            { "name": "ms-aktuell: Grönemeyer Album und Tour 2028", "url": "https://ms-aktuell.de/welt/herbert-groenemeyer-album-herb-tour-2028/" },
+            { "name": "spielfilm.de: Kultur-Tipps am 23. Dezember", "url": "https://www.spielfilm.de/news/103991/tv-kultur-tipps" }
+          ]
+        },
+        {
+          "titel": "Tanzen im Weihnachtsglanz",
+          "unterzeile": "Die Let's-Dance-Weihnachtsshow lief am 18. Dezember.",
+          "text": "Bei RTL gab es eine Weihnachtsshow von Let's Dance. Mit dabei waren zum Beispiel Ross Antony, Oli.P, Yvonne Catterfeld, Gustav Schäfer und Sophia Thomalla. Victoria Swarovski und Daniel Hartwich moderierten. In der Jury saßen Joachim Llambi, Motsi Mabuse und Jorge González. Du findest die Sendung vielleicht in der Mediathek.",
+          "quellen": [
+            { "name": "Schlagerpuls: Let's Dance Weihnachtsshow 2026", "url": "https://www.schlagerpuls.com/news/lets-dance-weihnachtsshow-2026-alle-stars-paare-und-sendetermin-des-specials/" },
+            { "name": "nordbayern: Diese Shows haben 2026 Weihnachtsspecials", "url": "https://www.nordbayern.de/promis-trends/diese-shows-haben-2026-weihnachtsspecials-1.15374767" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "So feiern die Royals in England",
+          "unterzeile": "Kate und William wohl bei König Charles in Sandringham.",
+          "text": "Die britische Königsfamilie trifft sich kurz vor den Feiertagen auf Schloss Sandringham in Norfolk. Kate und William verbringen die Feiertage laut Berichten wohl dort mit König Charles und Königin Camilla. Das ist aber nicht offiziell bestätigt.\n\nDie Bescherung ist am 24. Dezember beim Nachmittagstee. Man schenkt sich gern lustige Kleinigkeiten statt teurer Dinge. Am Weihnachtsmorgen geht die Familie in die Kirche. Danach gibt es Truthahn, und der König hält seine Weihnachtsansprache. Im Buckingham-Palast gab es vorher ein Weihnachtsessen. Harry und Meghan waren nicht dabei.",
+          "quellen": [
+            { "name": "Brisant: So feiert die britische Royal Family Weihnachten 2026", "url": "https://www.brisant.de/royals/britisches-koenigshaus/2026-koenig-charles-kate-william-harry-weihnachten-familie,royal-family-weihnachten-programm-124.html" },
+            { "name": "oe24: So feiern die Royals Weihnachten 2026", "url": "https://www.oe24.at/a/von-kate-bis-charlene-so-feiern-die-royals-weihnachten-2026-900143617" }
+          ]
+        },
+        {
+          "titel": "Harry und Meghan feiern in Kalifornien",
+          "unterzeile": "Mit den Kindern und Meghans Mutter.",
+          "text": "Harry und Meghan feiern fern von der Königsfamilie. Laut oe24 sind sie seit dem 17. Dezember mit Archie und Lilibet wieder in Kalifornien. Sie wollen in Montecito mit Meghans Mutter Doria Ragland feiern. Sie mischen britische und amerikanische Bräuche. Harry soll angedeutet haben, dass es neben dem Truthahn auch Gumbo geben könnte. Das ist ein Eintopf aus dem Süden der USA.",
+          "quellen": [
+            { "name": "oe24: So feiern die Royals Weihnachten 2026", "url": "https://www.oe24.at/a/von-kate-bis-charlene-so-feiern-die-royals-weihnachten-2026-900143617" }
+          ]
+        },
+        {
+          "titel": "Monaco: Geschenke für 600 Kinder",
+          "unterzeile": "Charlène und Albert laden jedes Jahr in den Palast.",
+          "text": "In Monaco ist es Tradition, dass das Fürstenpaar im Palast ein Weihnachtsfest für mehr als 600 Kinder gibt. Charlène und Albert verteilen die Geschenke selbst. An Heiligabend gehen sie in die Kirche. Zum Nachtisch gibt es in der Region traditionell 13 Desserts. Sie stehen für Jesus und seine zwölf Jünger. Wo die niederländischen Royals feiern, ist nicht bekannt. Manchmal reisen sie nach Argentinien, in die Heimat von Königin Máxima.",
+          "quellen": [
+            { "name": "oe24: So feiern die Royals Weihnachten 2026", "url": "https://www.oe24.at/a/von-kate-bis-charlene-so-feiern-die-royals-weihnachten-2026-900143617" }
+          ]
+        },
+        {
+          "titel": "Kino und Streaming über die Feiertage",
+          "unterzeile": "Für die ganze Familie ist etwas dabei.",
+          "text": "Im Kino laufen über die Feiertage mehrere große Filme. Avengers: Doomsday und Dune: Part Three sind in der Woche vor Weihnachten gestartet. Für Familien gibt es zum Fest Angry Birds 3 und Jumanji: Open World. Die Termine sind in den Übersichten nicht ganz einheitlich. Bei Netflix läuft der Weihnachtsfilm In a Holidaze. Bei Prime Video gibt es 12 Dates bis Weihnachten. Beide sind Liebesfilme zum Fest.",
+          "quellen": [
+            { "name": "kino.de: Neue Weihnachtsfilme 2026", "url": "https://www.kino.de/film/neue-weihnachtsfilme-diese-kinohighlights-und-streamingstarts-erwarten-uns-im-november-und-dezember-2026--01M6NXPAGEG6TX20CMR8BV5P6E" },
+            { "name": "KINOFANS: Kinohighlights im Dezember 2026", "url": "https://kinofans.com/kinohighlights-dezember-2026-filmstarts/" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend (Mi 23.12.)",
+        "punkte": [
+          "20.15 Uhr, Das Erste: O du fröhliche – Deutschland singt! mit Esther Sedlaczek, Sarah Connor und Jonas Kaufmann",
+          "20.15 Uhr, ZDF: Friesland – Mörderische Bescherung (Krimi)",
+          "20.15 Uhr, RTL: Sissi (Film von 1955)",
+          "20.15 Uhr, Sat.1: Eine zauberhafte Nanny",
+          "20.15 Uhr, ProSieben: Joko & Klaas gegen ProSieben – Die Weihnachtsshow",
+          "21.45 Uhr, ONE: Poirot beim Weihnachtsfest",
+          "23.20 Uhr, Das Erste: Grönemeyer – Alles bleibt anders"
+        ],
+        "quellen": [
+          { "name": "spielfilm.de: Kultur-Tipps am 23. Dezember", "url": "https://www.spielfilm.de/news/103991/tv-kultur-tipps" },
+          { "name": "kino-zeit: TV-Tipps für Mittwoch, den 23.12.2026", "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-mittwoch-den-23-12-2026" }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Die Grippewelle rollt an: So schützt du dich",
+          "unterzeile": "Die Zahl der Fälle hat sich in einer Woche fast verdoppelt.",
+          "text": "Das Robert Koch-Institut meldete für die Woche vom 7. bis 13. Dezember 7.140 Grippe-Fälle. In der Woche davor waren es 3.605. Die Zahl hat sich also fast verdoppelt. Besonders gefährdet sind ältere Menschen, Schwangere und Menschen mit manchen Dauerkrankheiten.\n\nEine Impfung ist auch jetzt noch möglich. Der Schutz baut sich aber erst nach zehn bis 14 Tagen auf. Sprich am besten mit deiner Hausärztin oder deinem Hausarzt. Wasch dir oft gründlich die Hände. Wenn du Menschen treffen musst, die besonders gefährdet sind, kann eine Maske zum Schutz anderer helfen.",
+          "quellen": [
+            { "name": "Pharmazeutische Zeitung: Zahl gemeldeter Grippe-Fälle steigt stark", "url": "https://www.pharmazeutische-zeitung.de/zahl-gemeldeter-grippe-faelle-steigt-stark-172806/" },
+            { "name": "ms-aktuell: Grippewelle und Impfung", "url": "https://ms-aktuell.de/welt/grippewelle-rki-impfung-18-12-2026/" },
+            { "name": "ÖKO-TEST: Grippewelle, wie bleibe ich verschont", "url": "https://www.oekotest.de/gesundheit-medikamente/Grippewelle-Wie-bleibe-ich-verschont_15252_1.html" }
+          ]
+        },
+        {
+          "titel": "Das Festessen gut planen",
+          "unterzeile": "So bleibt am Ende weniger übrig.",
+          "text": "Die Verbraucherzentrale rät, das Festessen vorher zu planen. Als Richtwert gelten etwa 500 bis 600 Gramm Essen pro Person. Es hilft, ein Reste-Essen für den Tag danach schon einzuplanen. Aus vielem lässt sich am nächsten Tag etwas Neues machen. Reste solltest du schnell verpacken und kalt stellen. Abgedeckt halten sie sich im Kühlschrank mindestens zwei Tage. Brot kannst du einfrieren. Kuchen und Gebäck halten sich im Gefrierfach drei bis vier Monate. Für Gäste kannst du leere Gläser als Mitnahmedosen nutzen.",
+          "quellen": [
+            { "name": "Verbraucherzentrale: Festessen planen und Reste vermeiden", "url": "https://www.verbraucherzentrale.de/faq/festessen-planen-und-reste-vermeiden-92199" },
+            { "name": "Verbraucherzentrale: Weihnachtsessen, Reste vermeiden und verwerten", "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/weihnachtsessen-reste-vermeiden-und-sinnvoll-verwerten-11231" },
+            { "name": "ÖKO-TEST: Rest vom Fest", "url": "https://www.oekotest.de/essen-trinken/Rest-vom-Fest-Was-sich-vom-Weihnachtsessen-einfrieren-und-weiter-verwerten-laesst_12334_1.html" }
+          ]
+        },
+        {
+          "titel": "Heizen wird teurer: Das kostet es in einfachen Wohnungen",
+          "unterzeile": "In zehn Jahren stiegen die Heizkosten um fast 47 Prozent.",
+          "text": "Eine Untersuchung des Pestel-Instituts zeigt: In einfachen Wohnungen sind die Heizkosten in zehn Jahren um fast 47 Prozent gestiegen. Mieter in diesem Bereich zahlen etwa 52 Cent mehr pro Quadratmeter im Monat. Bei einer Wohnung mit 60 Quadratmetern sind das rund 31 Euro mehr. Auftraggeber der Studie war der Baustoff-Fachhandel. Er wünscht sich mehr Hilfe für das Sanieren. Dreh die Heizung trotzdem nicht zu weit herunter. Eine gemütliche Wohnung ist wichtig.",
+          "quellen": [
+            { "name": "Radio Mülheim: Der Tag bei uns am 17. Dezember", "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-17-dezember-2835691" }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Der Stern im Küchenfenster",
+    "text": "Oma Lotte stand am Küchenfenster und hängte einen kleinen Papierstern auf. Draußen war es grau und nass, aber drinnen duftete es nach Zimt. Auf dem Tisch lag der Teig für die Plätzchen. Ihr Enkel Emil kam in die Küche gelaufen. „Darf ich helfen?“, fragte er. Lotte lächelte und gab ihm den Ausstecher in Herzform. Emil drückte und drückte, bis die ganze Platte voll war. Ein Herz wurde schief, und er wollte es verstecken. „Das ist das schönste“, sagte Lotte und legte es ganz nach vorn. Als die Plätzchen im Ofen waren, setzten sie sich zusammen ans Fenster. Der Papierstern drehte sich im warmen Luftzug. „Weißt du“, sagte Lotte leise, „es kommt gar nicht auf den Schnee an.“ Emil nickte und lehnte seinen Kopf an ihre Schulter. Dann klingelte der Ofen, und beide mussten lachen."
+  }
+}
