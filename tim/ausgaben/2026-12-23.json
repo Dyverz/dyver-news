@@ -1,0 +1,542 @@
+{
+  "gruss": "Guten Morgen, Tim! Es ist Mittwoch, der 23. Dezember, noch ein Tag bis Heiligabend. Der Bundestag hat die IP-Speicherpflicht beschlossen, die Pflegereform ist durch den Bundesrat, und auf den Autobahnen wird es heute voll. Schnapp dir einen Kaffee, hier kommt dein Kurier.",
+  "aufmacher": {
+    "rubrik": "Tech & Netz",
+    "titel": "IP-Adressen werden künftig drei Monate gespeichert",
+    "unterzeile": "Der Bundestag beschließt die Vorratsdatenspeicherung light, Datenschützer schlagen Alarm",
+    "text": "Der Bundestag hat am 18. Dezember beschlossen, dass Internetanbieter vergebene IP-Adressen künftig drei Monate lang speichern müssen, und zwar ohne konkreten Anlass. Union und SPD stimmten dafür, Grüne, Linke und AfD dagegen. Gespeichert wird bei den Providern, nicht bei den Behörden. Abgefragt werden dürfen die Daten nur bei einem Anfangsverdacht auf eine bestimmte Straftat. Justizministerin Stefanie Hubig begründet das damit, dass die IP-Adresse im Netz oft die einzige Spur eines Täters sei.\n\nDie Pflicht greift nach einer Übergangsfrist von sechs Monaten. Die Koalition hat den Regierungsentwurf geändert und den Kreis der Behörden erweitert, die zugreifen dürfen, darunter Verfassungsschutz, BND und Generalzolldirektion. Bei Berufsgeheimnisträgern wie Ärzten, Anwälten und Journalisten sind Abfragen grundsätzlich ausgeschlossen. Der Bundesrat hat laut heise kein Vetorecht, Widerstand von dort wird nicht erwartet.\n\nDie Datenschutzkonferenz von Bund und Ländern nennt die Regelung unverhältnismäßig, die FDP hat eine Verfassungsbeschwerde angekündigt. Das Thema hat eine lange Vorgeschichte: Frühere deutsche Regeln scheiterten vor dem Bundesverfassungsgericht und dem EuGH, 2024 ließ der EuGH die Speicherung von IP-Adressen grundsätzlich zu, wenn sie strikt von den Identitätsdaten getrennt wird. Ob das neue Gesetz in Karlsruhe hält, wird sich zeigen.",
+    "quellen": [
+      {
+        "name": "heise: Bundestag beschließt Speicherpflicht für IP-Adressen",
+        "url": "https://www.heise.de/news/Vorratsdatenspeicherung-Bundestag-beschliesst-Speicherpflicht-fuer-IP-Adressen-11566043.html"
+      },
+      {
+        "name": "heise: Datenschützer kritisieren Bundestagsbeschluss scharf",
+        "url": "https://www.heise.de/news/Vorratsdatenspeicherung-Datenschuetzer-kritisieren-Bundestagsbeschluss-scharf-11569667.html"
+      },
+      {
+        "name": "netzpolitik.org: Bundestag beschließt drei Monate Speicherfrist",
+        "url": "https://netzpolitik.org/2026/vorratsdatenspeicherung-bundestag-beschliesst-drei-monate-speicherfrist/"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Mordkommission: Verdächtiger auch für Tat am Radschnellweg im Visier",
+          "unterzeile": "Zwei Männer lebensgefährlich verletzt, Zeugen gesucht",
+          "text": "Nach den Messerangriffen vom 9./10. Dezember in der Mülheimer Altstadt, bei denen zwei Männer lebensgefährlich verletzt wurden, gibt es laut Polizei Essen und Staatsanwaltschaft Duisburg einen Tatverdächtigen: einen am 10. Dezember festgenommenen Mülheimer. Grundlage sind eine übereinstimmende Personenbeschreibung und weitere Ermittlungsergebnisse.\n\nDer Mann soll außerdem am 5. Dezember gegen 19:40 Uhr am Radschnellweg zwei 17-jährige Mädchen mit Reizgas angegriffen haben. Eine der beiden wurde zusätzlich in den Nacken geschlagen, in ihrer Kapuze fand sich später eine abgebrochene Messerklinge. Beide wurden leicht verletzt. Die Staatsanwaltschaft wertet die Tat inzwischen als versuchten Mord.\n\nDie Mordkommission sucht Zeugen, die am 5. Dezember am Radschnellweg etwas beobachtet haben: Telefon 0201/8290 oder hinweise.essen@polizei.nrw.de. Das ist der Stand der Folgemeldung vom 17. Dezember.",
+          "quellen": [
+            {
+              "name": "Polizei Essen / StA Duisburg: 1. Folgemeldung (via MeineStadt)",
+              "url": "https://aktuell.meinestadt.de/essen-ruhr/polizeimeldungen/855596051"
+            }
+          ]
+        },
+        {
+          "titel": "Rathausturm leuchtet, die großen Sterne bleiben dunkel",
+          "unterzeile": "Neue Weihnachtsbeleuchtung in der City, Baustelle als Grund",
+          "text": "Der Rathausturm wird seit Ende November abends angestrahlt, vier Lichterketten an den Arkaden sorgen für Stimmung. Die vier großen Leuchtsterne bleiben dieses Jahr aus, weil in dem Bereich gebaut wird. Acht Bäume in der Innenstadt haben neue LED-Lichterketten bekommen.\n\nDas ist laut Stadt der erste Schritt einer Erneuerung der Winter- und Weihnachtsbeleuchtung, die über vier Jahre laufen soll. In den kommenden Jahren sollen weitere Elemente in den Straßen der City folgen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Rathausturm sorgt für Weihnachtsstimmung",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/rathausturm-sorgt-fuer-weihnachtsstimmung"
+            },
+            {
+              "name": "Stadt Mülheim: Neue Winter- und Weihnachtsbeleuchtung",
+              "url": "https://cms.muelheim-ruhr.de/stadtraum/planen-und-bauen/stadtentwicklung/erste-massnahme-umgesetzt-neue-winter-und"
+            }
+          ]
+        },
+        {
+          "titel": "Ruhrinselweg: Komplett gesperrt, Ende für Dezember geplant",
+          "unterzeile": "Radler müssen zwischen RWW-Kraftwerk und Florabrücke umleiten",
+          "text": "Der Ruhrinselweg ist zwischen dem Kraftwerk RWW und der Florabrücke seit dem 12. Oktober komplett gesperrt. Laut Baustellenseite der Stadt ist das Ende für Dezember 2026 vorgesehen, Umleitungen für Radfahrende sind eingerichtet. Wenn du die Strecke über die Feiertage nutzen willst, schau vorher auf die Baustellenkarte, ob die Sperrung schon aufgehoben ist.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Baustelle Ruhrinselweg",
+              "url": "https://geo.muelheim-ruhr.de/baustelle/ruhrinselweg/1300317"
+            }
+          ]
+        },
+        {
+          "titel": "Hans-Böckler-Platz bleibt Brennpunkt",
+          "unterzeile": "Drogenhandel, Handtaschenraub, Fahrerflucht: Die Polizei-Lage im Dezember",
+          "text": "Der Hans-Böckler-Platz taucht in den Polizeimeldungen immer wieder auf. Im November nahmen Zivilkräfte dort vier mutmaßliche Drogendealer fest, gegen drei von ihnen (28, 22 und 27 Jahre) erwirkte die Staatsanwaltschaft Duisburg Untersuchungshaftbefehle. Am 2. Dezember wurde dort einer 72-Jährigen die Handtasche geraubt.\n\nAm 3. Dezember verletzte außerdem ein flüchtiger Autofahrer in Heißen eine Radfahrerin leicht. Die Polizei sucht in beiden Fällen Zeugen, Hinweise unter 0201/829-0.",
+          "quellen": [
+            {
+              "name": "MeineStadt: Polizei nimmt mutmaßliche Drogendealer fest",
+              "url": "https://aktuell.meinestadt.de/essen-ruhr/polizeimeldungen/843549012"
+            },
+            {
+              "name": "MeineStadt: Unbekannter raubt Seniorin die Handtasche",
+              "url": "https://aktuell.meinestadt.de/essen-ruhr/polizeimeldungen/849697953"
+            },
+            {
+              "name": "MeineStadt: Autofahrer flüchtet nach Kollision mit Radfahrerin",
+              "url": "https://aktuell.meinestadt.de/essen-ruhr/polizeimeldungen/850056366"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Weihnachtsverkehr: Heute und morgen wird es auf A40, A3 und A2 voll",
+          "unterzeile": "Höhepunkt bundesweit am Mittwoch",
+          "text": "Der letzte Schultag vor den Weihnachtsferien war gestern, jetzt rollt der Reiseverkehr. Laut ADAC-Prognose besteht erhöhte Staugefahr unter anderem auf der A40 (Dortmund–Essen–Duisburg), der A3 (Oberhausen–Köln), der A2 (Oberhausen–Dortmund) und der A1. Der ACE erwartete gestern zwischen 13 und 17 Uhr besonders viel Verkehr, bundesweit liegt der Höhepunkt heute, am 23. Dezember.\n\nAn Heiligabend und am ersten Feiertag entspannt es sich deutlich, ab dem 26. und besonders am Sonntag, dem 27. Dezember, steigt der Verkehr wieder. Langfristige Sperrungen wie auf der A59 bei Monheim und der A565 bei Bonn bleiben bestehen. Alles sind Prognosen, kurzfristig kann es anders kommen.",
+          "quellen": [
+            {
+              "name": "Blaulicht MYK: Weihnachtsverkehr in NRW",
+              "url": "https://blaulichtmyk.de/weihnachtsverkehr-in-nrw-ab-dienstagmittag-drohen-lange-staus-rund-um-koeln-und-im-ruhrgebiet/"
+            }
+          ]
+        },
+        {
+          "titel": "Böllerverbot-Zonen im Revier: Duisburg und Bochum haben welche, Essen appelliert",
+          "unterzeile": "Mülheim: In der Übersicht nichts gefunden",
+          "text": "Zu Silvester gelten im Ruhrgebiet unterschiedliche Regeln. In Duisburg ist das Zünden von F2-Feuerwerk im Umkreis von mindestens 100 Metern um den Zoo verboten, vom 31. Dezember 0 Uhr bis 1. Januar 23:59 Uhr. In Bochum gilt im Bermuda3Eck (u. a. Brüderstraße, Teile der Kortumstraße) vom 31. Dezember 20 Uhr bis 1. Januar 4 Uhr ein Verbot für Tragen und Zünden von F2-Feuerwerk.\n\nEssen richtet keine zusätzlichen Verbotszonen ein, bittet aber, auf Feuerwerk zu verzichten. Dortmund plant kein zentrales Feuerwerk und appelliert ebenfalls. Zu Mülheim enthält die Übersicht keine Angaben, schau dazu auf der Seite der Stadt nach.",
+          "quellen": [
+            {
+              "name": "lokalklick: Silvester 2026/27, Feuerwerksverbote in NRW",
+              "url": "https://lokalklick.eu/2026/12/22/silvester-2026-2027-feuerwerksverbote-in-nrw-im-ueberblick"
+            }
+          ]
+        },
+        {
+          "titel": "NRW-Landespolitik: Wüst im Untersuchungsausschuss, Land zahlt Musiklizenzen für Festumzüge",
+          "unterzeile": "Der Ruhrpilot vom 22. Dezember in Stichpunkten",
+          "text": "Laut Ruhrpilot soll Ministerpräsident Hendrik Wüst als Zeuge im Untersuchungsausschuss „Machtmissbrauch“ aussagen. Außerdem übernimmt das Land die Lizenzgebühren für Musik bei Festumzügen, die FDP fordert Krisenübungen für Kitas und Schulen, und das BSW tritt mit Ulrike Guérot zur NRW-Landtagswahl an. Der Ruhrpilot listet nur Überschriften der Originalmedien (teils hinter Bezahlschranke), Details solltest du dort nachlesen.",
+          "quellen": [
+            {
+              "name": "Ruhrbarone: Der Ruhrpilot, 22. Dezember",
+              "url": "https://www.ruhrbarone.de/der-ruhrpilot-6027/275317/"
+            }
+          ]
+        },
+        {
+          "titel": "Berliner-Check: Werne und Lünen vorn, Essen Schlusslicht",
+          "unterzeile": "Bäckerei wertet 145 Filialen in 33 Orten aus",
+          "text": "Wer im Ruhrgebiet zu Silvester die meisten Berliner isst, hat eine Bäckerei aus Gelsenkirchen ausgewertet: Malzers wertete die Verkäufe in 145 Filialen in 33 Städten und Gemeinden aus. Vorn liegen Werne und Lünen, Essen bildet laut der Auswertung das Schlusslicht. Eine Marketing-Statistik, aber eine nette Gesprächsgrundlage für den Jahreswechsel.",
+          "quellen": [
+            {
+              "name": "Neue Gladbecker Zeitung: Berliner-Hochburgen im Ruhrgebiet",
+              "url": "https://neue-gladbecker-zeitung.de/berliner-ruhrgebiet-werne-luenen-silvester/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "Mi 23.12.: Internationaler Weihnachtsmarkt Essen, letzter Tag",
+          "Do 24.12.: Heiligabend, deutlich weniger Verkehr ab mittags",
+          "Bis 30.12.: Weihnachtsmarkt Duisburg",
+          "Bis 03.01.: Steeler Weihnachtsmarkt in Essen",
+          "Do 31.12.: Silvesterpartys, u. a. Delta Musikpark und Zeche Carl in Essen",
+          "So 27.12.: Rückreisewelle, erhöhte Staugefahr"
+        ],
+        "quellen": [
+          {
+            "name": "ruhr-guide: Weihnachtsmärkte im Ruhrgebiet 2026",
+            "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/weihnachtsmaerkte/weihnachtsmaerkte-im-ruhrgebiet-2026/"
+          },
+          {
+            "name": "ruhr-guide: Silvesterpartys im Ruhrgebiet",
+            "url": "https://www.ruhr-guide.de/ausgehen/ausgehen-im-ruhrgebiet/party-ruhrgebiet/silvesterpartys-2026-2027-im-ruhrgebiet/"
+          },
+          {
+            "name": "Blaulicht MYK: Weihnachtsverkehr",
+            "url": "https://blaulichtmyk.de/weihnachtsverkehr-in-nrw-ab-dienstagmittag-drohen-lange-staus-rund-um-koeln-und-im-ruhrgebiet/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "AfD-Verbot: Länder wollen Arbeitsgruppe, Dobrindt will lieber Richter-Gremium",
+          "unterzeile": "Zwölf von 16 Ländern stimmen im Bundesrat für Bund-Länder-Gruppe",
+          "text": "Im Bundesrat haben zwölf von 16 Ländern für eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots gestimmt. Dagegen waren das AfD-regierte Sachsen-Anhalt und das CSU-regierte Bayern. In der Gruppe sollen unter Vorsitz der Innenminister Vertreter des Verfassungsschutzes und Verfassungsrechtler sitzen.\n\nInnenminister Alexander Dobrindt (CSU) hält das laut Bild-Bericht für den falschen Weg, auch weil dort Sachsen-Anhalt vertreten wäre. Er favorisiert ein unabhängiges Gremium aus sechs Richtern, das die Verfassungstreue einzelner Parteien begutachtet. Berlins Regierender Bürgermeister Wegner sieht darin offenbar keinen Widerspruch. Ob die Arbeitsgruppe überhaupt zustande kommt, ist offen. Ein Verbot aussprechen kann ohnehin nur das Bundesverfassungsgericht.",
+          "quellen": [
+            {
+              "name": "ZDFheute: AfD-Verbotsverfahren, Dobrindt laut Bericht gegen Arbeitsgruppe",
+              "url": "https://www.zdfheute.de/politik/deutschland/afd-verbotsverfahren-arbeitsgruppe-dobrindt-dagegen-100.html"
+            },
+            {
+              "name": "diebewertung.de: Schwarz-Rot geht mit Baustellen in die Weihnachtspause",
+              "url": "https://www.diebewertung.de/deutsche-innenpolitik-schwarz-rot-geht-mit-erheblichen-baustellen-in-die-weihnachtspause/"
+            }
+          ]
+        },
+        {
+          "titel": "Koalition in die Pause: Haushalt 2027 durch, Baustellen bleiben",
+          "unterzeile": "Kommunen, Sozialversicherungen, Umgang mit der AfD",
+          "text": "Bundestag und Bundesrat haben den Bundeshaushalt 2027 gebilligt. Trotzdem geht Schwarz-Rot laut einem Kommentar vom 22. Dezember mit offenen Baustellen in die Weihnachtspause: Umgang mit der AfD, Sozialversicherungen und die Lage der Kommunen. Sachsens Ministerpräsident Michael Kretschmer (CDU) nennt ein kommunales Defizit von 30 Milliarden Euro und kritisiert das Reformtempo.\n\nDazu kommen schwache Umfragewerte: Laut einer YouGov-Umfrage vom 15. Dezember liegt die AfD bei 28,2 Prozent, die Union bei rund 20 Prozent. Laut einer Forsa-Auswertung vom 22. Dezember hätte die jetzige Koalition keine Mehrheit mehr. Umfragen sind Momentaufnahmen, aber für Merz wird 2027 eine Bewährungsprobe.",
+          "quellen": [
+            {
+              "name": "diebewertung.de: Schwarz-Rot geht mit Baustellen in die Weihnachtspause",
+              "url": "https://www.diebewertung.de/deutsche-innenpolitik-schwarz-rot-geht-mit-erheblichen-baustellen-in-die-weihnachtspause/"
+            },
+            {
+              "name": "DAWUM: Forsa-Umfrage vom 22.12.2026",
+              "url": "https://dawum.de/Bundestag/Forsa/2026-12-22/"
+            }
+          ]
+        },
+        {
+          "titel": "Böllerverbot: Bundestag lehnt Linken-Antrag ab, Grünen-Antrag geht in den Ausschuss",
+          "unterzeile": "Kein Verbot für Silvester 2026",
+          "text": "Der Bundestag hat am 18. Dezember über zwei Anträge zum Silvesterfeuerwerk beraten. Der Antrag der Linken, Kommunen strengere Regeln für private Böllerei zu erlauben, wurde abgelehnt: CDU/CSU, AfD und SPD stimmten dagegen. Der Grünen-Antrag „Böllerstopp jetzt“, der langfristig ein bundesweites Verbot privater F2-Feuerwerke anstrebt, wurde an den Innenausschuss überwiesen. Für dieses Silvester ändert sich damit nichts, lokale Verbotszonen der Städte gelten aber weiter.",
+          "quellen": [
+            {
+              "name": "retail-news: Bundestag lehnt Antrag für strengere lokale Regeln zu Feuerwerk ab",
+              "url": "https://retail-news.de/bundestag-silvesterfeuerwerk-boellerverbot/"
+            },
+            {
+              "name": "netzwelt: Bundestag berät über Böllerverbot",
+              "url": "https://www.netzwelt.de/news/262280-kein-feuerwerk-silvester-bundestag-beraet-ueber-boellerverbot.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Inflation: 2,6 Prozent im November, zum Jahreswechsel geht es wieder hoch",
+          "unterzeile": "Tankrabatt läuft am 31. Dezember aus",
+          "text": "Die Inflationsrate lag im November bei 2,6 Prozent, nach 2,8 Prozent im Oktober und 3,3 Prozent im September. Gedämpft haben das sinkende Ölpreise und der Tankrabatt, der vom 1. Oktober bis Ende Dezember gilt. Haushaltsenergie und Kraftstoffe waren trotzdem 9,6 Prozent teurer als vor einem Jahr, Lebensmittel stiegen um 0,8 Prozent.\n\nMit dem Ende des Tankrabatts erwarten Ökonomen zum Jahreswechsel einen Anstieg. Für Januar wird eine Rate über 3 Prozent prognostiziert, neben dem Tankrabatt tragen höhere Gaspreise, Alkohol- und Tabaksteuer und höhere Zuzahlungen dazu bei. Für das Gesamtjahr 2027 rechnen die Wirtschaftsweisen mit 3,3 Prozent nach 2,8 Prozent in diesem Jahr. Tipp für heute: Wenn du noch volltanken wolltest, lohnt sich das vor Silvester.",
+          "quellen": [
+            {
+              "name": "Handelsblatt/dpa: Inflationsrate weiter gesunken, keine Trendwende für 2027",
+              "url": "https://www.handelsblatt.com/politik/deutschland/verbraucherpreise-inflationsrate-weiter-gesunken-keine-trendwende-fuer-2027/100276630.html"
+            }
+          ]
+        },
+        {
+          "titel": "Mindestlohn steigt auf 14,60 Euro",
+          "unterzeile": "Minijob-Grenze folgt automatisch",
+          "text": "Zum 1. Januar steigt der gesetzliche Mindestlohn von 13,90 auf 14,60 Euro brutto pro Stunde, die Verordnung ist erlassen. Die Minijob-Grenze wächst damit automatisch von 603 auf 633 Euro im Monat. Auch das Porto soll laut Verbraucherportalen auf 1,15 Euro steigen. Bei anderen Punkten wie Kindergeld oder Deutschlandticket-Preis gehen die Angaben der Portale auseinander, dazu gibt es hier erst Meldungen, wenn es amtlich ist.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Neue Gesetze 2027",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+            },
+            {
+              "name": "buerger-geld.org: Änderungen Januar 2027",
+              "url": "https://www.buerger-geld.org/news/finanzen/aenderungen-im-januar-2027-mindestlohn-1460-euro-hoehere-zuzahlungen-und-was-fuer-rentner-und-familien-noch-offen-ist/"
+            }
+          ]
+        },
+        {
+          "titel": "Apotheke und Klinik werden teurer",
+          "unterzeile": "Zuzahlung für Medikamente steigt auf mindestens 7,50 Euro",
+          "text": "Ab Januar zahlst du für Medikamente mindestens 7,50 statt bisher 5 Euro dazu, der Höchstbetrag steigt von 10 auf 15 Euro je Mittel. Die Zuzahlung im Krankenhaus steigt von 10 auf 15 Euro pro Tag. Beschlossen wurde das mit dem GKV-Beitragssatzstabilisierungsgesetz. Die Angaben stammen aus Verbraucherportalen, die Details prüfst du am besten bei deiner Krankenkasse.",
+          "quellen": [
+            {
+              "name": "buerger-geld.org: Änderungen Januar 2027",
+              "url": "https://www.buerger-geld.org/news/finanzen/aenderungen-im-januar-2027-mindestlohn-1460-euro-hoehere-zuzahlungen-und-was-fuer-rentner-und-familien-noch-offen-ist/"
+            },
+            {
+              "name": "biallo: Das ändert sich ab Januar 2027",
+              "url": "https://www.biallo.de/verbraucherschutz/news/das-aendert-sich-ab-januar-2027-alle-geld-neuerungen-im-ueberblick/"
+            }
+          ]
+        },
+        {
+          "titel": "Strom wird entlastet, Sprit nicht",
+          "unterzeile": "Stromsteuer sinkt auf EU-Mindestsatz, Status teils unklar",
+          "text": "Für Haushalte soll die Stromsteuer auf den EU-Mindestsatz von 0,1 Cent je Kilowattstunde sinken (bisher 2,05 Cent), befristet bis Ende 2027. Die Portale sind sich uneins, ob das schon beschlossen oder nur vom Koalitionsausschuss vereinbart ist. Sicher ist das Ende des Tankrabatts am 31. Dezember, Tanken dürfte ab Januar teurer werden.",
+          "quellen": [
+            {
+              "name": "aktiencheck: Jahreswechsel 2027, Mindestlohn, Stromsteuer, Tankrabatt-Ende",
+              "url": "https://aktiencheck.de/artikel/jahreswechsel-2027-mindestlohn-stromsteuer-tankrabatt-ende-was-bleibt-netto-was"
+            },
+            {
+              "name": "finanzen.net: Neuerungen ab 2027",
+              "url": "https://www.finanzen.net/nachricht/aktien/neuerungen-und-gesetze-verbraucher-aufgepasst-das-aendert-sich-ab-2027-bei-steuern-strom-und-rente-16122172"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Pflegeneuordnungsgesetz hat den Bundesrat passiert",
+          "unterzeile": "Start zum 1. Januar, Pflegekommission legt Ende Januar nach",
+          "text": "Der Bundesrat hat das Pflegeneuordnungsgesetz am 18. Dezember passiert. Zustimmen musste er nicht, er hätte aber den Vermittlungsausschuss anrufen können, darauf verzichtete er. Die Neuregelungen sollen größtenteils am 1. Januar 2027 gelten. Das Gesetz soll die Beiträge stabilisieren und das erwartete Defizit der Pflegeversicherung von rund 8 Milliarden Euro im kommenden Jahr ausgleichen.\n\nZum Zeitplan: Die Vorschläge der Pflegekommission sollen Ende Januar 2027 vorliegen, eine große Strukturreform ist für 2027 geplant. Ab 2028 soll eine Pflegebegleitung eingeführt werden, die pflegerische und koordinierende Aufgaben in der häuslichen Pflege übernimmt, mit Fokus auf Prävention und Reha. Bundesgesundheitsminister Carsten Linnemann (CDU) sagte den Ländern zu, sie und die Kommunen einzubeziehen.",
+          "quellen": [
+            {
+              "name": "Ärzteblatt: Pflegeneuordnungsgesetz passiert Bundesrat",
+              "url": "https://www.aerzteblatt.de/news/pflegeneuordnungsgesetz-passiert-bundesrat-5cf084d8-fadc-4c43-b22f-a77f8a5f8a7f"
+            }
+          ]
+        },
+        {
+          "titel": "Länder üben Kritik: Eigenanteile, Hilfe zur Pflege, Verhinderungspflege",
+          "unterzeile": "Entschließung fordert weitere Strukturreformen",
+          "text": "Zum Beschluss legte der Bundesrat eine Entschließung vor. Die Länder sehen die langfristige Finanzierung der Pflegeversicherung nicht gesichert, warnen vor weiter steigenden Eigenanteilen im Heim und davor, dass Lasten über die Hilfe zur Pflege auf Länder und Kommunen verschoben werden. Die Bundesregierung gab dazu eine Protokollerklärung ab.\n\nDer Paritätische sagt, im Verfahren seien zentrale Kürzungen zurückgenommen oder stark abgemildert worden. Bei der Verhinderungspflege bleiben aber weniger Möglichkeiten als bisher, die Zuschüsse sinken.",
+          "quellen": [
+            {
+              "name": "Der Paritätische: Bundesrat stimmt Pflegereform zu",
+              "url": "https://www.der-paritaetische.de/alle-meldungen/bundesrat-stimmt-pflegereform-zu"
+            },
+            {
+              "name": "Ärzteblatt: Pflegeneuordnungsgesetz passiert Bundesrat",
+              "url": "https://www.aerzteblatt.de/news/pflegeneuordnungsgesetz-passiert-bundesrat-5cf084d8-fadc-4c43-b22f-a77f8a5f8a7f"
+            }
+          ]
+        },
+        {
+          "titel": "Was sich bei Beiträgen und Entlastungsbetrag ändert",
+          "unterzeile": "Kinderlose zahlen mehr, Mitversicherung wird eingeschränkt",
+          "text": "Laut Ärzteblatt steigt die Beitragsbemessungsgrenze, Kinderlose zahlen ab dem kommenden Jahr mehr, und die kostenlose Mitversicherung von Familienangehörigen wird eingeschränkt. Der Entlastungsbetrag bleibt für Pflegegrad 1 bis zur Einführung der Pflegebegleitung erhalten, wenn 2026 bereits ein Anspruch bestand, danach entfällt er für Pflegegrad 1. Für Pflegegrad 2 bis 5 bleibt er bestehen. Das Pflegegeld soll nach Angaben der Bundesregierung ab Januar 2028 um neun Euro steigen.",
+          "quellen": [
+            {
+              "name": "Ärzteblatt: Pflegeneuordnungsgesetz passiert Bundesrat",
+              "url": "https://www.aerzteblatt.de/news/pflegeneuordnungsgesetz-passiert-bundesrat-5cf084d8-fadc-4c43-b22f-a77f8a5f8a7f"
+            },
+            {
+              "name": "Bundesregierung: Pflegeneuordnungsgesetz",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/pflegeneuordnungsgesetz-2454862"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "Pflegia-Umfrage: 56 Prozent denken an Ausstieg",
+          "unterzeile": "639 Pflegekräfte befragt, nicht repräsentativ",
+          "text": "Die Jobplattform Pflegia hat 639 registrierte Pflegekräfte befragt, die Ergebnisse stammen vom 17. Dezember. 56 Prozent können sich vorstellen, innerhalb von fünf Jahren aus der Pflege auszusteigen (22,8 Prozent „eher wahrscheinlich“, 33,2 Prozent „sehr wahrscheinlich“). 18,3 Prozent erwarten, in fünf Jahren nicht mehr in der Pflege zu arbeiten, 30,4 Prozent sind unentschlossen.\n\nDas ist eine Plattformbefragung und keine repräsentative Studie, sie sagt nichts darüber, wie viele tatsächlich gehen. Der Hintergrund bleibt aber ernst: Ende 2025 gab es rund 6,4 Millionen Pflegebedürftige, etwa 740.000 mehr als zwei Jahre zuvor. Finanzierung allein löse Personalmangel und Arbeitsbedingungen nicht, so der Bericht.",
+          "quellen": [
+            {
+              "name": "ad-hoc-news: Pflegekräfte, 56 Prozent erwägen Ausstieg binnen fünf Jahren",
+              "url": "https://www.ad-hoc-news.de/wirtschaft/pflegekraefte-56-prozent-erwaegen-ausstieg-binnen-fuenf-jahren/70682522"
+            }
+          ]
+        },
+        {
+          "titel": "DGB-Index: Durchhalten bis zur Rente? In der Pflege zweifelt mehr als die Hälfte",
+          "unterzeile": "Hebelasten und Zeitdruck als Haupttreiber",
+          "text": "Der DGB-Index „Gute Arbeit“ hat in dem Report „Durchhalten bis zur Rente?“ Daten von 2022 bis 2026 ausgewertet. In der Kranken- und Altenpflege erwartet mehr als die Hälfte, nicht bis zur Rente durchzuhalten. Im Schnitt aller Beschäftigten rechnen 53 Prozent damit, ihre Tätigkeit bis zum Rentenalter ohne Einschränkungen ausüben zu können, 40 Prozent nicht.\n\nBei sehr häufigem schwerem Heben und Tragen erwarten 72 Prozent, nicht durchzuhalten, bei ständigem Gehetztsein knapp 60 Prozent. Fehlt betriebliche Gesundheitsförderung komplett, sind es 46 Prozent. Der Report ist vom Juli, passt aber gut zur aktuellen Debatte.",
+          "quellen": [
+            {
+              "name": "bibliomed-pflege: Viele Pflegekräfte zweifeln an Arbeit bis zur Rente",
+              "url": "https://www.bibliomed-pflege.de/news/pflegekraefte-zweifeln-an-arbeit-bis-zur-rente-dgb-index-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Altenpflege: Stellen bleiben im Schnitt 242 Tage offen",
+          "unterzeile": "Auf 10.241 Fachkraft-Stellen kommen nur 4.923 Arbeitslose",
+          "text": "Laut Engpassanalyse der Bundesagentur für Arbeit (Bericht von Mai 2026, Daten Oktober 2025) waren gemeldete Stellen in der Altenpflege im Schnitt 242 Tage offen. Auf Fachkraftniveau standen 10.241 gemeldete Stellen nur 4.923 Arbeitslosen gegenüber. Von 43.037 Arbeitslosen in der Altenpflege suchten 37.915 eine Tätigkeit auf Helferniveau. Die Zahlen stammen aus einer Zusammenfassung der Seite pflegematch.app, den Originalbericht der BA haben wir nicht geprüft.",
+          "quellen": [
+            {
+              "name": "pflegematch: Fachkräftemangel Pflege 2026, Zahlen je Bundesland",
+              "url": "https://pflegematch.app/ratgeber/fachkraeftemangel-pflege-zahlen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "Winter Sale: Hardware bleibt außen vor, Spiele bis 90 Prozent runter",
+          "unterzeile": "Läuft bis 4. Januar 2027",
+          "text": "Der Steam Winter Sale läuft bis zum 4. Januar. Steam Deck und Steam Machine sind laut mehreren Berichten nicht reduziert, es geht nur um Spiele. Die Rabatte reichen bis 90 Prozent, Beispiele aus US-Preisen: Hogwarts Legacy für 5,99 Dollar, Control Ultimate Edition für 3,99 Dollar, Hades für 6,24 Dollar, Cyberpunk 2077 und Persona 5 Royal für je 17,99 Dollar.\n\nDie Kompatibilität stammt aus Valves Einstufungen: Hogwarts Legacy, Cyberpunk, God of War, Witcher 3 und Control sind für Deck und Machine verifiziert. Resident Evil 4 (9,99 Dollar) gilt nur für die Steam Machine als verifiziert, nicht fürs Deck. Preise in Euro können abweichen.",
+          "quellen": [
+            {
+              "name": "Gaming on Steam: Winter Sale 2026, beste Deck/Machine/Frame-Deals",
+              "url": "https://gamingonsteam.com/2026/12/17/steam-winter-sale-2026-best-deals-steam-deck-machine-frame/"
+            },
+            {
+              "name": "Hardcore Gamer: Steam Winter Sale bis 4. Januar",
+              "url": "https://hardcoregamer.com/steam-winter-sale-2026/"
+            }
+          ]
+        },
+        {
+          "titel": "Neue Deck-Startanimation für 3.000 Punkte",
+          "unterzeile": "Drache malt, Huhn zeichnet das Steam-Logo",
+          "text": "Valve hat im Steam Points Shop eine neue Startanimation für das Steam Deck veröffentlicht. Ein Drache malt Bilder auf den Boden, ein Huhn mit riesigem Bleistift zeichnet das Steam-Logo. Sie kostet 3.000 Punkte, laut Notebookcheck rund 30 Dollar im Steam-Shop. Weil sie das Steam-Logo statt des Deck-Logos zeigt, könnte sie auch für Steam-Machine-Besitzer interessant sein. Auf Reddit freuen sich Nutzer über eine sinnvolle Verwendung der Punkte, wünschen sich aber mehr Anpassungen, etwa Themes für die virtuelle Tastatur.",
+          "quellen": [
+            {
+              "name": "Notebookcheck: Valve gibt Steam Points endlich einen Sinn",
+              "url": "https://www.notebookcheck.net/Steam-Deck-Valve-finally-gives-gamers-a-reason-to-spend-their-Steam-Points.1485910.0.html"
+            }
+          ]
+        },
+        {
+          "titel": "Januar auf Steam: Dark Heresy, Emberville, ANANTA",
+          "unterzeile": "Die Liste ist lang, über 1.000 Spiele",
+          "text": "Laut PlayRecon sind im Januar 2027 insgesamt 1.096 Spiele für Steam angesetzt, 595 davon mit Demo. Neben den großen Namen stehen unter anderem Emberville (Early Access, 7. Januar), ANANTA (14. Januar) und Warhammer 40,000: Dark Heresy (28. Januar) im Kalender. Für Stranger Than Heaven nennen die Quellen widersprüchlich den 14. oder 15. Januar. Termine können sich verschieben.",
+          "quellen": [
+            {
+              "name": "PlayRecon: Januar 2027, Steam-Releases",
+              "url": "https://app.playrecon.com/calendar/2027/month/1"
+            },
+            {
+              "name": "PCQuest: Januar-2027-Spielekalender",
+              "url": "https://www.pcquest.com/gaming/upcoming-games-january-2027-12906550"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Metroid Ravenous bekommt eine eigene Direct am 7. Januar",
+          "unterzeile": "Erscheint am 28. Januar, exklusiv für Switch 2",
+          "text": "Nintendo hat für den 7. Januar eine rund 15-minütige Direct zu Metroid Ravenous angekündigt, Beginn 15 Uhr deutscher Zeit (6 Uhr PT). Das 2D-Spiel, ein Nachfolger von Metroid Dread, erscheint am 28. Januar nur für die Switch 2, digital und physisch. Nintendo kündigt an, in der Direct auch 2D-Metroid-Spiele vorzustellen, die auf Switch und Switch 2 spielbar sind. Ob das über Nintendo Switch Online läuft oder als eigene Releases, ist Spekulation.",
+          "quellen": [
+            {
+              "name": "VGC: Metroid-Ravenous-Direct",
+              "url": "https://www.videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month/"
+            },
+            {
+              "name": "GameRant: Direct am 7. Januar bestätigt",
+              "url": "https://gamerant.com/nintendo-direct-metroid-ravenous-confirmed-january-7/"
+            }
+          ]
+        },
+        {
+          "titel": "Zelda-Film: Direct gestern ohne Spielenews, Kinostart 30. April",
+          "unterzeile": "Wes Ball führt Regie, Ainsworth spielt Link",
+          "text": "Gestern um 15 Uhr deutscher Zeit lief die Nintendo Direct zum Live-Action-Film The Legend of Zelda. Nintendo hatte vorab gesagt, dass es keine Spiele-Informationen gibt. Der Kinostart ist der 30. April 2027, Regie führt laut Berichten Wes Ball, Benjamin Evan Ainsworth spielt Link, Bo Bragason Zelda. Was in der Direct konkret gezeigt wurde, konnten wir nicht prüfen, unsere Quellen sind Vorberichte.",
+          "quellen": [
+            {
+              "name": "Nintendo: The Legend of Zelda (Movie) Direct 12.22.2026",
+              "url": "https://www.nintendo.com/us/whatsnew/the-legend-of-zelda-movie-direct-12-22-2026/"
+            },
+            {
+              "name": "9to5Toys: First look at live-action Zelda movie",
+              "url": "https://9to5toys.com/2026/12/22/first-look-live-action-legend-zelda-movie-today/"
+            }
+          ]
+        },
+        {
+          "titel": "eShop-Sale „Play the Hits“ läuft bis 3. Januar",
+          "unterzeile": "Beispiel: Final Fantasy VII Remake Intergrade für 9,99 Euro",
+          "text": "Nintendos eShop-Sale „Play the Hits“ läuft seit dem 21. Dezember und endet am 3. Januar 2027. Laut pro-gamer.gg gelten einige Angebote bis 31. Dezember, zum Beispiel Final Fantasy VII Remake Intergrade für 9,99 statt 49,99 Euro. Zu Hardware: Nintendo nannte zuletzt 26,35 Millionen ausgelieferte Switch 2 (Stand 30. September 2026). Ein Nachfolgemodell oder Preissenkung ist nicht angekündigt.",
+          "quellen": [
+            {
+              "name": "Notebookcheck: Nintendo startet 14-tägigen Play-the-Hits-Sale",
+              "url": "https://www.notebookcheck.net/Nintendo-kicks-off-14-day-Play-the-Hits-eShop-sale.1485105.0.html"
+            },
+            {
+              "name": "pro-gamer.gg: eShop Holiday Sale 2026",
+              "url": "https://pro-gamer.gg/nintendo-eshop-holiday-sale-2026/"
+            },
+            {
+              "name": "gameconsolesales: Switch 2 Sales",
+              "url": "https://gameconsolesales.com/nintendo/switch-2"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Neue Spiele der Woche",
+        "punkte": [
+          "Für 23. bis 27. Dezember haben wir keine offiziell gelisteten Switch-2-Releases gefunden",
+          "Nintendos Dezember-Liste endet am 9. Dezember (Layton, Riders Republic)",
+          "Vorschau: Witchbrook am 28. Januar, Metroid Ravenous am 28. Januar"
+        ],
+        "quellen": [
+          {
+            "name": "Nintendo: Diese Spiele erscheinen im Dezember 2026",
+            "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Diese-Spiele-erscheinen-im-Dezember-2026--3255475.html"
+          },
+          {
+            "name": "PlayRecon: Januar 2027",
+            "url": "https://app.playrecon.com/calendar/2027/month/1"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "d-you: BSI gibt grünes Licht, aber mit Auflagen",
+          "unterzeile": "Start am 2. Januar, nur mittleres Sicherheitsniveau",
+          "text": "Das BSI hat die digitale Brieftasche des Bundes für den Start am 2. Januar freigegeben, aber nur für das mittlere der drei EU-Sicherheitsniveaus („substantiell“). Für Anwendungen mit hohem Schutzbedarf, etwa als Online-Ausweis für Behörden, ist d-you noch nicht geeignet, das dürfte weiter der Personalausweis übernehmen. Die Freigabe hängt von einer Reihe von Auflagen ab, die rechtzeitig und vollständig erfüllt sein müssen.\n\nBSI-Präsidentin Claudia Plattner nannte als Schwachstellen, dass sich Verschlüsselungsverfahren schneller austauschen lassen müssen und das Informationssicherheitsmanagement überarbeitet werden muss. Quantensichere Verschlüsselung gibt es zum Start nicht. Plattner rechnet laut Handelsblatt mit Angriffen. Zum Start sollen etwa Kontoeröffnung, eSIM-Aktivierung und digitaler Führerschein funktionieren, Bezahlen noch nicht, weil die EU-Kommission die technischen Vorgaben noch nicht geliefert hat.",
+          "quellen": [
+            {
+              "name": "heise: BSI gibt grünes Licht für d-you, allerdings mit Auflagen",
+              "url": "https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html"
+            },
+            {
+              "name": "Handelsblatt: Cyberattacken auf d-you erwartet",
+              "url": "https://www.handelsblatt.com/politik/deutschland/d-you-app-cyberattacken-auf-digitale-brieftasche-des-bundes-erwartet/100279769.html"
+            }
+          ]
+        },
+        {
+          "titel": "Govee: Fest eingebauter Schlüssel öffnete 14,8 Millionen Konten",
+          "unterzeile": "Lücke inzwischen geschlossen, Prämie 26.900 Dollar",
+          "text": "Sicherheitsforscher Sammy Azdoufal hat bei Govee Lücken gefunden, die laut seinem Bericht 14.785.821 Konten und 37.614.802 Geräte betrafen. Ursache war ein in die Android-App eingebauter Schlüssel, mit dem sich Zugangstoken für beliebige Konten erzeugen ließen, dazu fortlaufende Konto-IDs und unbegrenzte Passwort-Reset-Versuche. Bei rund 399.000 Konten waren Standortkoordinaten abrufbar.\n\nGovee sagt, die Lücken seien behoben und es gebe keine Hinweise auf Missbrauch. Der Forscher bekam 26.900 Dollar Prämie. Die Zahlen stammen vom Forscher und sind nicht unabhängig geprüft. Wenn du Govee nutzt: Unbekannte Geräte-Freigaben in der App prüfen und entfernen.",
+          "quellen": [
+            {
+              "name": "PC-WELT: Govee-Geräte ließen sich aus der Ferne steuern",
+              "url": "https://www.pcwelt.de/article/3319637/govee-smart-home-sicherheitsluecke-geraete-aus-der-ferne-steuern.html"
+            },
+            {
+              "name": "Basic Tutorials: Govee App, Sicherheitslücke",
+              "url": "https://basic-tutorials.de/news/govee-app-sicherheitsluecke/"
+            }
+          ]
+        },
+        {
+          "titel": "Update-Liste vor den Feiertagen: Nextcloud, Samba, Apple, Keycloak",
+          "unterzeile": "Patchen, bevor die Familie anruft",
+          "text": "Laut heise-Newsticker vom 22. Dezember gibt es Updates für mehrere kritische Lücken: In Nextcloud Server lässt sich die Zwei-Faktor-Authentifizierung umgehen, in Samba lassen sich über eine kritische Lücke Passwort-Hashes abgreifen, und Apple hat iOS und macOS 27.3.1 veröffentlicht und warnt vor einem ausgenutzten Exploit. Eine Keycloak-Lücke erlaubt Kontoübernahmen, dort steht ein Update bereit. Fritz schließt eine kritische Lücke per FritzOS-Update für neun Modelle.",
+          "quellen": [
+            {
+              "name": "heise security: Newsticker",
+              "url": "https://www.heise.de/security/Newsticker"
+            },
+            {
+              "name": "heise: Cybersecurity-Überblick",
+              "url": "https://www.heise.de/thema/Cybersecurity"
+            }
+          ]
+        },
+        {
+          "titel": "Datenleck-Nachschlag: Afterbuy, Ivanti, Signal Iduna und mehr",
+          "unterzeile": "Cyberangriffe vor Weihnachten",
+          "text": "Auch heute gibt es Meldungen: Die Plattform Afterbuy startet nach einem Cyberangriff rechtzeitig zum Weihnachtsgeschäft neu, Ivanti hat seine Cloud für IT-Service-Management nach einem Sicherheitsvorfall abgeschaltet, und Signal Iduna hat nach eigener Aussage wegen KI-gestützter Angriffe unnötige Systeme heruntergefahren. Am Montag waren Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments gemeldet worden. Die Meldungen sind nur Überschriften aus dem heise-Ticker, Details stehen in den Originalartikeln.",
+          "quellen": [
+            {
+              "name": "heise security: Newsticker",
+              "url": "https://www.heise.de/security/Newsticker"
+            },
+            {
+              "name": "heise: Datenleck-Themenseite",
+              "url": "https://www.heise.de/thema/Datenleck"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Updates vor den Feiertagen",
+    "text": "Bevor du heute Abend das Handy weglegst: Installier ausstehende Updates für Handy, Router und Smart-Home-Apps und prüf, ob in der Govee-App fremde Geräte-Freigaben stehen, falls du sie nutzt. Und wenn du Technik für die Familie einrichtest: Lieber jetzt Passwort-Manager und Zwei-Faktor-Login einrichten als im Januar die Daten zu verlieren. Schöne Feiertage!"
+  }
+}
