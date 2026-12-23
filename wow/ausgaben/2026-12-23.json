@@ -1,0 +1,791 @@
+{
+ "gruss": "Guten Morgen, Abenteurer! Heute ist EU-Reset: Die Mage-Buffs landen auf den europäischen Servern, und Blizzard hat in den letzten Tagen mehrere Solo-Gold-Farms zugemacht. Hier ist dein Überblick.",
+ "aufmacher": {
+  "rubrik": "Hotfixes & Gold",
+  "titel": "Blizzard dreht zwei weitere Solo-Gold-Farms ab",
+  "unterzeile": "Rogue-DMT und Mage-Shaper's-Terrace sind gefixt, die Mage-Buffs kommen heute nach Europa",
+  "text": "Blizzard hat laut Gamerant zwei Solo-Gold-Farms per Hotfix entschärft: Beim Rogue-Run in Dire Maul Tribute ist Cho'Rush jetzt immun gegen Sap, in Shaper's Terrace können die Lashers per Poison Bolt aus der Distanz treffen. Die Farms brachten laut Bericht etwa 100 bis 150 (Rogue) beziehungsweise 150 bis 180 Gold pro Stunde (Mage).\n\nAm selben Tag meldete Wowhead Nerfs für Dragonbreath Chili und Oil sowie einen Buff für das Caster-Enchant Arcanum of Rapidity. Die genauen Zahlen standen in den zugänglichen Ausschnitten nicht, Tooltips im Spiel prüfen. Heute folgt in Europa der Reset samt Mage-Tuning: Arcane Wrath +19 %, Arcane Blast +14 %, Fireball-Impact +13 %.\n\nWer Gold macht, sollte die Hotfix-Lage vor jeder Farm prüfen: Blizzard hat in den letzten Wochen mehrere Spots abgedreht.",
+  "quellen": [
+   {
+    "name": "Gamerant",
+    "url": "https://gamerant.com/world-of-warcraft-wow-forever-gold-farm-mage-rogue-dmt-shapers-terrace-nerf/"
+   },
+   {
+    "name": "Wowhead",
+    "url": "https://www.wowhead.com/forever/news/another-solo-farm-bites-the-dust-rogue-dmt-nerfed-384327"
+   },
+   {
+    "name": "Wowhead",
+    "url": "https://www.wowhead.com/news=384329/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever"
+   },
+   {
+    "name": "Wowhead",
+    "url": "https://www.wowhead.com/news=384328/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix"
+   },
+   {
+    "name": "Endgame Tools",
+    "url": "https://endgametools.com/en/wow-forever/news/wow-forever-mage-tuning-december-22"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Solo-Farms im Visier: Rogue-DMT und Mage-Shaper's-Terrace gefixt",
+     "unterzeile": "Zwei Gold-Spots auf einen Streich",
+     "text": "Blizzard hat laut Gamerant in der Nacht zum 22. Dezember zwei Solo-Gold-Farms per Hotfix entschärft. Beim Rogue-Run in Dire Maul Tribute (DM North) ist Cho'Rush the Observer jetzt immun gegen Sap. Genau dieses Incapacitate nutzten Rogues, um vor dem Kampf gegen King Gordok freie Bahn zu haben. Die Farm brachte laut Bericht etwa 100 bis 150 Gold pro Stunde.\n\nIn Shaper's Terrace bekommen die Lashers außerdem Poison Bolt, der Mages aus der Distanz treffen kann. Die Mage-Methode (großen Pull über eine grüne Kristallformation springen und per AoE legen) soll 150 bis 180 Gold pro Stunde oder mehr abgeworfen haben und ist jetzt deutlich riskanter. Gamerant weist darauf hin, dass Blizzard solche Spots offenbar nicht als Bann-Grund wertet, Spieler aber vermutlich neue Wege finden. Wowhead berichtet außerdem von einer ähnlichen Sap-Immunität bei einem Blackrock-Depths-Boss; Details dazu nennen die Quellen nicht.",
+     "quellen": [
+      {
+       "name": "Gamerant",
+       "url": "https://gamerant.com/world-of-warcraft-wow-forever-gold-farm-mage-rogue-dmt-shapers-terrace-nerf/"
+      },
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/another-solo-farm-bites-the-dust-rogue-dmt-nerfed-384327"
+      },
+      {
+       "name": "Wowhead",
+       "url": "https://wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321"
+      }
+     ]
+    },
+    {
+     "titel": "Dragonbreath Chili und Oil: Nerfs bei den Consumables",
+     "unterzeile": "Wowhead meldet Änderungen vom Reset",
+     "text": "Wowhead hat am 22. Dezember Nerfs für die Consumables Dragonbreath Chili und Dragonbreath Oil gemeldet. Die genauen Zahlenwerte standen in den uns zugänglichen Ausschnitten nicht. Prüf die Tooltips im Spiel, bevor du auf Vorrat produzierst oder kaufst. Relevant ist das vor allem für Raider, denn Consumables sind seit dem Raid-Start das große Preisthema.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/news=384329/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever"
+      }
+     ]
+    },
+    {
+     "titel": "Arcanum of Rapidity: Hotfix buffed das Caster-Enchant",
+     "unterzeile": "Mehr Wert für Zauberwirker",
+     "text": "Ein weiterer Hotfix vom 22. Dezember hebt laut Wowhead das Enchant Arcanum of Rapidity für Caster an. Die konkrete Höhe der Anpassung nennt der zugängliche Teil der Meldung nicht. Wer das Enchant nutzt, sollte die neuen Werte im Tooltip prüfen.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/news=384328/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix"
+      }
+     ]
+    },
+    {
+     "titel": "Hunter-Volley: Schaden nur noch bei Sichtlinie zur Mitte (Fan-Seite)",
+     "unterzeile": "Wie bei Consecration und Fire Nova",
+     "text": "Die Fan-Seite ForeverChanges listet für den 22. Dezember einen Hotfix, nach dem Volley nur noch Gegner trifft, die in Sichtlinie zur Mitte des Zielgebiets stehen. Das entspreche laut der Seite der Funktionsweise von Consecration und Fire Nova. Eine offizielle Blizzard-Bestätigung konnten wir nicht prüfen, die Angabe ist also mit Vorsicht zu lesen.",
+     "quellen": [
+      {
+       "name": "ForeverChanges (Fan-Seite)",
+       "url": "https://foreverchanges.pro/patch-notes"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Stand der Dinge",
+    "punkte": [
+     "EU-Reset heute (Mi 23.12.): Mage-Tuning laut Ankündigung live (US: 22.12.)",
+     "Neu per Hotfix (22.12.): Rogue-DMT-Sap-Immunität, Shaper's-Terrace-Lasher, Consumable- und Enchant-Anpassungen",
+     "PTR 1.60.2 weiter ohne Release-Termin",
+     "Nächster Blizzard-Hinweis: weitere Klassenänderungen für Januar erwartet"
+    ],
+    "quellen": [
+     {
+      "name": "Endgame Tools",
+      "url": "https://endgametools.com/en/wow-forever/news/wow-forever-mage-tuning-december-22"
+     },
+     {
+      "name": "Wowhead",
+      "url": "https://www.wowhead.com/news=384329/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever"
+     },
+     {
+      "name": "Wowhead",
+      "url": "https://www.wowhead.com/news=384328/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Mage-Buffs im Detail: Arcane Wrath legt am stärksten zu",
+     "unterzeile": "Die Prozentwerte laut Ankündigung",
+     "text": "Laut Kaivax' Forenpost vom 21. Dezember steigt der Basisschaden bei sieben Fire- und Arcane-Zaubern. Arcane Wrath (16-Punkte-Talent) bekommt +19 %, Arcane Blast +14 %, Arcane Missiles +13 %. Bei Fire gibt es +13 % für den Fireball-Impact, +12 % für Scorch, +11 % für den Pyroblast-Impact und +9 % für Fire Blast. Die Damage-over-Time-Anteile bleiben unverändert.\n\nFrost taucht in der Liste nicht auf. Die Änderung kam mit der Wartung am US-Reset (22.12.) und kommt in Europa am heutigen 23.12. Der Spieleschaden steigt wegen unberührter Spell-Power-Boni etwas weniger als die Prozentwerte, schreibt Endgame Tools; die dortigen Nachher-Werte sind Schätzungen.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum (Kaivax)",
+       "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1"
+      },
+      {
+       "name": "Endgame Tools",
+       "url": "https://endgametools.com/en/wow-forever/news/wow-forever-mage-tuning-december-22"
+      }
+     ]
+    },
+    {
+     "titel": "Wer spielt was? Klassen-Popularität im Überblick",
+     "unterzeile": "Druid vorn, Paladin dicht dahinter",
+     "text": "Eine Icy-Veins-Auswertung zeigt Druiden mit 15,1 % als beliebteste Klasse, 1,6 Prozentpunkte vor den Paladinen. Innerhalb der Klassen dominiert Feral bei den Druiden mit 70,3 %, Retribution bei den Paladinen mit 63,9 %, und bei Hunter ist Beast Mastery mit 74 % die häufigste Wahl. Als beliebteste Rasse-Klasse-Kombination nennt der Artikel den Undead Paladin.",
+     "quellen": [
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/top-specs-and-combos-wow-forever-class-and-race-popularity-faction-balance-and-more-stats/"
+      }
+     ]
+    },
+    {
+     "titel": "Raid-Logs Woche 2: Arms springt nach oben, Retribution fällt",
+     "unterzeile": "Bewegung in den Charts",
+     "text": "Laut Icy Veins haben sich die Spielerzahlen in Hyjal Summit und Barrow Deeps mindestens verdreifacht; die Top-Specs in Hyjal kommen jetzt auf 200.000 bis 250.000 Logs statt rund 55.000 bis 70.000. Arms klettert 13 Plätze auf Rang 5 und überholt Fury, Affliction steigt um einen Platz, Retribution fällt drei Plätze auf Rang 7. Zusammen kommt Hyjal auf etwa 2,1 Millionen Logs.",
+     "quellen": [
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/skyrocketing-populations-most-popular-and-top-dps-specs-for-the-first-week-of-wow-forever-raids-week-2/"
+      }
+     ]
+    },
+    {
+     "titel": "Rogues vorn bei DPS, aber wenig gespielt",
+     "unterzeile": "Zwei Datenquellen, zwei Bilder",
+     "text": "Schon in Woche 1 meldete Icy Veins, dass Rogues die Parse-Charts dominieren, in Hyjal Summit sogar mit einem reinen Rogue-Podium. Zugleich war das die am wenigsten gespielte Klasse. Tier-List-Seiten wie Timesaver sehen Subtlety Rogue als einziges S-Tier-DPS-Spec in Hyjal, während die Clear-Composition-Daten von AOTC Marksmanship Hunter und Enhancement Shaman am häufigsten in vollen Clears sehen. Die Metriken (Simulation, Logs, Clear-Zusammensetzung) unterscheiden sich, ein klares „bestes Spec“ gibt es nicht.",
+     "quellen": [
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/rogues-dominating-most-popular-and-top-dps-specs-for-the-first-week-of-wow-forever-raids/"
+      },
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/skyrocketing-populations-most-popular-and-top-dps-specs-for-the-first-week-of-wow-forever-raids-week-2/"
+      },
+      {
+       "name": "Timesaver (Fan-Seite)",
+       "url": "https://timesaver.gg/guides/wow-forever/tier-list/dps/hyjal-summit"
+      },
+      {
+       "name": "AOTC.gg",
+       "url": "https://www.aotc.gg/forever/raids/hyjal-summit"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kurz gemeldet",
+    "punkte": [
+     "Blizzard: Weitere Klassenänderungen im Januar erwartet",
+     "Frost Mage bei der Mage-Tuning-Liste ohne Änderung",
+     "Letzter Rückblick: Tuning vom 7. Dezember (Rogue, Paladin, Druid), 15. Dezember (Healer, Warrior)"
+    ],
+    "quellen": [
+     {
+      "name": "Endgame Tools",
+      "url": "https://endgametools.com/en/wow-forever/news/wow-forever-mage-tuning-december-22"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Tier 1 komplett: Welcher Boss, welcher Dungeon, welches Token?",
+     "unterzeile": "Wowhead listet die Zuordnung",
+     "text": "Wowhead hat die Tier-1-Tokens zusammengefasst: Harbinger gilt für Warrior, Shaman und Warlock, Sentinel für Paladin, Rogue und Priest, Warden für Hunter, Mage und Druid. Ein Token allein reicht nicht; bei Loren Ravenlock gibt es eine Quest, die einen Dungeon voraussetzt.\n\nLaut Wowhead droppt das Helm-Token bei Onyxia (Quest in UBRS), Shoulders bei Kathris, Chest beim Wild King (beide Hyjal Summit), Gloves bei Ravus und Darlissa und Legs bei Sonya Darkhallow (beide Barrow Deeps), Boots bei Tracker Chillwind in Hyjal Summit. Andere Guides schreiben „Stillwind“; achte auf die Schreibweise im Spiel. Ältere Guides nennen für Gloves und Legs noch keine Drops, die neueren schon.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons-384297"
+      }
+     ]
+    },
+    {
+     "titel": "Raid-Nerfs im Rückblick: Nahkampfschaden der Bosse um 25 % gesenkt",
+     "unterzeile": "Blizzard räumte Schwierigkeit ein",
+     "text": "PC Gamer berichtet, dass Blizzard den Nahkampfschaden in den ersten Raids um 25 % gesenkt hat, mit der Begründung, Raid-Encounter sollten generell zugänglich sein. Kaivax schrieb am 16. Dezember, dass Hyjal Summit und Barrow Deeps beim Start zu schwer und beim Consumable-Verbrauch zu teuer waren; die Schwierigkeit habe das Ziel verfehlt. Zu den Consumables will Blizzard sich in einer Januar-Folge des WoW-Forever-Podcasts äußern, berichtet GameLoop unter Verweis auf IGN.",
+     "quellen": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/"
+      },
+      {
+       "name": "GameLoop",
+       "url": "https://gameloop.gg/articles/wow-forever-december-16-hotfixes-nerf-barrow-deeps-hyjal-summit-world-warcraft/"
+      },
+      {
+       "name": "Mobalytics",
+       "url": "https://mobalytics.gg/wow-forever/profile/the-comeback-kids/news/wow-forever-news-blizzard-admits-raid-difficulty-missed-the-mark-as-major-nerfs-arrive"
+      }
+     ]
+    },
+    {
+     "titel": "Umbrinoth: Der optionale Boss wird laut Blizzard nicht generft",
+     "unterzeile": "Icy Veins mit Taktik-Hinweisen",
+     "text": "Icy Veins berichtet, dass Blizzard den optionalen Geheimboss Umbrinoth in Barrow Deeps nicht abschwächen will, und liefert eine Taktikübersicht dazu. Mehr nennt die zugängliche Zusammenfassung nicht; Details und Taktik stehen im Artikel.",
+     "quellen": [
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/blizzard-wont-nerf-wow-forevers-secret-boss-heres-how-to-beat-umbrinoth/"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal-Lockouts: Anzeige-Bug nach der Wartung",
+     "unterzeile": "Blizzard vermutet Fehler in der UI",
+     "text": "Mitte Dezember meldeten viele Spieler, dass Raid-Lockouts nach der Wartung nicht zurückgesetzt wurden, etwa bei Onyxia. Blizzard hielt das laut The Forever Era für einen UI-Fehler, weil die Raids für die betroffenen Spieler tatsächlich zurückgesetzt erscheinen. Vor dem heutigen EU-Reset lohnt es sich, den Lockout-Status in der Raid-Info zu prüfen.",
+     "quellen": [
+      {
+       "name": "The Forever Era",
+       "url": "https://theforeverera.com/en/news/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Raids auf einen Blick",
+    "punkte": [
+     "Barrow Deeps, Hyjal Summit, Onyxia's Lair",
+     "Reset: US Dienstag, EU Mittwoch (heute)",
+     "Tier-1-Quests bei Loren Ravenlock"
+    ],
+    "quellen": [
+     {
+      "name": "Wowhead",
+      "url": "https://www.wowhead.com/forever/news/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons-384297"
+     },
+     {
+      "name": "Blizzard",
+      "url": "https://news.blizzard.com/en-us/feed/world-of-warcraft"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Winter-Veil-Greench: Ab Level 30 die Leckerlis zurückholen",
+     "unterzeile": "Quest-Kette in Kurzform",
+     "text": "Laut Forever-Guides startet die Greench-Kette ab Level 30: Wulmort Jinglepocket (Allianz) bzw. Kaymard Copperpinch (Horde) schickt dich nach den gestohlenen Winter-Veil-Leckerlis. Der Abominable Greench ist ein Level-36-Elite-Yeti in den Yeti-Höhlen; die Beute bringst du zurück und bekommst dafür von Greatfather Winter das Smokywood Pastures Special Gift. Einige Guides empfehlen, die Kette mit jedem Charakter ab Level 30 zu machen. Der Event läuft laut Guides bis 2. Januar.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern",
+       "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+      },
+      {
+       "name": "Conquest Capped",
+       "url": "https://conquestcapped.com/guides/wow-forever/feast-of-winter-veil/"
+      }
+     ]
+    },
+    {
+     "titel": "Geschenke an Weihnachten: Was in den Packages steckt",
+     "unterzeile": "Gifts ab dem 25. Dezember",
+     "text": "Aus den Guides: Das Gently Shaken Gift (Level 1) enthält Winter Veil Roast oder Eggnog, das Festive Gift (Level 10) einen Wand of Holiday Cheer, das Ticking Present (Level 40) einen Mechanical Greench, 5 Preserved Holly und mit Glück ein Rezept wie Plans: Edge of Winter oder Formula: Enchant Weapon – Winter's Might. Einzelne Details unterscheiden sich zwischen den Guides leicht.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern",
+       "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+      },
+      {
+       "name": "Conquest Capped",
+       "url": "https://conquestcapped.com/guides/wow-forever/feast-of-winter-veil/"
+      }
+     ]
+    },
+    {
+     "titel": "Retail-Belohnungen gibt es in Forever nicht",
+     "unterzeile": "Eigene Kosmetik statt Greench-Mount",
+     "text": "Ein Guide weist darauf hin, dass die neuen Retail-Belohnungen (Greench-Mount, Wreath, Sweatsuit) nicht Teil von Forever sind. Stattdessen gibt es in Forever eigene Kosmetik wie Red Winter Clothes, Green Winter Clothes und Winter Boots, die als neue Tailoring- und Leatherworking-Muster eingeführt wurden. Vorsicht also bei Retail-Guides.",
+     "quellen": [
+      {
+       "name": "Conquest Capped",
+       "url": "https://conquestcapped.com/guides/wow-forever/feast-of-winter-veil/"
+      }
+     ]
+    },
+    {
+     "titel": "Neues Battleground ab Level 30: Battle for the Darkspear Islands",
+     "unterzeile": "15v15 vor Dustwallow Marsh",
+     "text": "Das Forever-exklusive Battleground liegt vor der Küste von Dustwallow Marsh und ist laut Wowhead 15 gegen 15 für Spieler ab Level 30. Anstehen geht bei Battlemastern in den Hauptstädten und im Barrens; die Horde-Basis liegt an der Merchant Coast, die Allianz-Basis bei Northwatch. Blizzards Level-Angabe (30–60) und die Fan-Quellen weichen bei der Obergrenze leicht ab.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/new-battleground-preview-in-world-of-warcraft-forever-battle-for-the-darkspear-383294"
+      },
+      {
+       "name": "ForeverDB",
+       "url": "https://foreverdb.net/events"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Winter Veil",
+    "punkte": [
+     "Läuft bis 2. Januar",
+     "Greench: ab Level 30",
+     "Gifts: ab 25. Dezember"
+    ],
+    "quellen": [
+     {
+      "name": "Warcraft Tavern",
+      "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+     },
+     {
+      "name": "Conquest Capped",
+      "url": "https://conquestcapped.com/guides/wow-forever/feast-of-winter-veil/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "Gold-Farms kippen: Blizzard bleibt am Ball",
+     "unterzeile": "Dire Maul, Shaper's Terrace, Krol'dok",
+     "text": "Gamerant zählt die jüngsten Eingriffe auf: Ein Mage-Farm in Krol'dok Stronghold wurde etwa eine Woche zuvor behandelt, ein Gnome-Rogue-Lockpicking-Farm in Scholomance Wochen früher, jetzt folgen Shaper's Terrace und Dire Maul Tribute. Zuvor hatte Blizzard schon die Hunter-Tribute-Runs gestoppt; PC Games berichtet, dass sich der Inhalt der Truhe aber weiter an NPCs verkaufen lässt. Beim Tribute-Run wurden zuletzt auch die Truhen-Belohnungen bei Boss-Resets verringert.",
+     "quellen": [
+      {
+       "name": "Gamerant",
+       "url": "https://gamerant.com/world-of-warcraft-wow-forever-gold-farm-mage-rogue-dmt-shapers-terrace-nerf/"
+      },
+      {
+       "name": "PC Games",
+       "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Forever-Hunter-Tribute-Run-Nerf-Dire-Maul-Gold-Farm-1562075/"
+      },
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever-383989"
+      }
+     ]
+    },
+    {
+     "titel": "Wöchentliche Gold-Quest: In Demand – Plague Records",
+     "unterzeile": "Stratholme und Scholomance",
+     "text": "Die Weekly dieser Woche führt laut Wowhead und LepreStore nach Stratholme und Scholomance: drei Boss-Kills bei Balnazzar, Baron Rivendare und Darkmaster Gandling. Als Belohnung gibt es den Undermine Satchel. Rund die Hälfte der Satchels enthält den 10-Gold-Nugget; realistisch sind also 10 bis 20 Gold pro Woche. Shaper's Terrace war nur in der Titan-Relics-Woche ab 15. Dezember dabei.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever-384325"
+      },
+      {
+       "name": "LepreStore",
+       "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-weekly-gold-quest-stratholme-scholomance/"
+      }
+     ]
+    },
+    {
+     "titel": "Rückblick: Kräuter verdoppelt, 150+ Rezepte billiger",
+     "unterzeile": "Die Preisbewegung dahinter",
+     "text": "Zwei Hotfix-Runden haben den Handwerksmarkt im Dezember bewegt: Am 9. Dezember senkte Blizzard laut Icy Veins die Materialkosten bei mehr als 150 Rezepten, am 17. Dezember wurden Drops einfacher Kräuter verdoppelt und Black Lotus verbessert. Wer jetzt Preise vergleicht, sollte beides einrechnen.",
+     "quellen": [
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/over-150-crafting-recipes-just-got-cheaper-in-wow-forever/"
+      },
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/basic-herb-drops-doubled-lotus-buffed-wow-forever-hotfixes-december-17th/"
+      }
+     ]
+    },
+    {
+     "titel": "Camping & Professions: Das Video, das Handwerker kennen sollten",
+     "unterzeile": "Ein Lagerfeuer als Craft-Hub",
+     "text": "Blizzard hat am 17. Dezember ein Video zu Professions und Camping-Features veröffentlicht. Laut Camping-Artikel macht das System aus dem Cooking Fire ein Basic Campfire, das bis zu drei von Mitspielern beigesteuerte Objekte tragen kann. Wer mindestens eine Minute am Camp sitzt oder craftet, bekommt die Buffs; Profession-Features teilen sich eine Stunde Cooldown und werden ab Skill 20 gelernt. Einzelne Zahlen können laut Guides vom Client abweichen.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in-384281"
+      },
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/camping-system-breakdown-in-world-of-warcraft-forever-383522"
+      },
+      {
+       "name": "wowcalc.net",
+       "url": "https://wowcalc.net/en/forever/news/wow-forever-camping-campfires-camp-features"
+      }
+     ]
+    },
+    {
+     "titel": "Low-Level-Goldfarm in Arathi Highlands",
+     "unterzeile": "Icy Veins empfiehlt einen leicht übersehenen Spot",
+     "text": "Icy Veins hat einen leicht zu übersehenden Low-Level-Gold-Farm in den Arathi Highlands beschrieben. Zahlen nennt die zugängliche Zusammenfassung nicht; den kompletten Text findest du in der Quelle. Wie bei allen Gold-Farms gilt: Blizzard hat in den letzten Wochen mehrere Spots per Hotfix entschärft.",
+     "quellen": [
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/this-low-level-gold-farm-can-be-easy-to-miss-in-arathi-highlands/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Gold-Tipp der Woche",
+    "punkte": [
+     "Weekly: In Demand – Plague Records (Stratholme + Scholomance)",
+     "Satchel: meist 10–20 Gold",
+     "Vor dem Farmen Hotfix-Lage prüfen"
+    ],
+    "quellen": [
+     {
+      "name": "Wowhead",
+      "url": "https://www.wowhead.com/forever/news/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever-384325"
+     },
+     {
+      "name": "LepreStore",
+      "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-weekly-gold-quest-stratholme-scholomance/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Report-Missbrauch? Spieler fürchten Sperren durch Fremdmails",
+     "unterzeile": "Ein Reddit-Fall, nicht bestätigt",
+     "text": "Icy Veins berichtet am 22. Dezember über Sorgen, das Meldesystem könne missbraucht werden. Ein Spieler gibt an, einen Monat gesperrt worden zu sein, nachdem er Gold und unerbetene Items per Post erhalten hatte, was Blizzard als vermeintlichen Goldkauf wertete. Der Bericht stammt aus einem einzelnen Reddit-Post und ist unbestätigt; Spieler widersprechen zudem der Idee, dass Massen-Reports direkt zu Bans führen.",
+     "quellen": [
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-raise-concerns-over-alleged-abuse-of-blizzards-reporting-system/"
+      }
+     ]
+    },
+    {
+     "titel": "RMT-Bans: Haben die Filter auch Unschuldige erwischt?",
+     "unterzeile": "Temporary Economy Hold als Vorstufe",
+     "text": "Ein früherer Icy-Veins-Artikel sammelt Berichte von Spielern, die Sperren wegen vermeintlichem Real Money Trading erhielten, obwohl sie nach eigener Aussage nie Gold gekauft haben, etwa nach Gold-Post zwischen eigenen Charakteren. Laut PC Gamer hat Forever eine neue Bann-Art gegen RMT. Fan-Guides beschreiben eine „Temporary Economy Hold“, die Handel, Post, Gildenbank und AH während der Prüfung einschränkt. Blizzard Support rät, Gold von unbekannten Absendern nicht anzunehmen. Die Zahlen stammen aus Fan- und Guide-Seiten.",
+     "quellen": [
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/wow-forevers-rmt-ban-system-is-catching-innocent-players/"
+      },
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-a-new-kind-of-ban-to-deal-with-real-money-trading/"
+      }
+     ]
+    },
+    {
+     "titel": "Hardcore-Sorgen: Layering, Respawns, ungewollte PvP-Flags",
+     "unterzeile": "Spieler fürchten ein „Disaster“",
+     "text": "Icy Veins berichtet, dass Teile der Community vor dem Hardcore-Start am 4. Februar Probleme mit Layering, hohen Respawn-Raten und Open-World-PvP befürchten. Blizzard hat laut dem Artikel schon reagiert: Wer einen Spieler angreift, wird nicht mehr automatisch für PvP geflaggt, sondern muss /pvp eingeben.",
+     "quellen": [
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-fear-hardcore-mode-could-be-a-disaster-before-it-even-launches/"
+      }
+     ]
+    },
+    {
+     "titel": "Weltersten-Rennen: Hyjal Summit und Barrow Deeps",
+     "unterzeile": "Wer hat was zuerst gelegt?",
+     "text": "Wowhead meldet Vexillum als Hyjal-Summit-Weltersten. Beim Barrow-Deeps-Rennen widersprechen sich die Quellen: Wowhead nennt Ice Bear (15. Dezember, rund 2,5 Stunden nach dem NA-Reset, zugleich erste Gilde mit 22/22), Warcraft Tavern nennt POLAR mit dem Bonusboss Umbrinoth. Ein verlässlicher Stand lässt sich nur über die Warcraft-Logs-Rennseite prüfen.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever-384174"
+      },
+      {
+       "name": "Warcraft Tavern",
+       "url": "https://www.warcrafttavern.com/forever/news/polar-claims-world-first-barrow-deeps-in-wow-forever"
+      },
+      {
+       "name": "WoW Forever Progress",
+       "url": "https://wowforeverprogress.com/en/race"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Wichtig zu wissen",
+    "punkte": [
+     "Gold von Unbekannten nicht annehmen (Rat des Blizzard Support)",
+     "Hardcore-Start: 4. Februar",
+     "Barrow-Deeps-Weltersten: Quellenlage uneinheitlich"
+    ],
+    "quellen": [
+     {
+      "name": "Icy Veins",
+      "url": "https://www.icy-veins.com/wow-forever/news/wow-forevers-rmt-ban-system-is-catching-innocent-players/"
+     },
+     {
+      "name": "Warcraft Tavern",
+      "url": "https://www.warcrafttavern.com/forever/news/polar-claims-world-first-barrow-deeps-in-wow-forever"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Weekly effizient: Route vorab planen",
+     "unterzeile": "Plague Records effizient abarbeiten",
+     "text": "Für die aktuelle Weekly brauchst du Balnazzar (Live Stratholme), Baron Rivendare (Undead Stratholme) und Darkmaster Gandling (Scholomance). Laut LepreStore droppen Tier-0-Helm und -Hose bei Gandling und Rivendare, du kannst die Quest also mit Tier-0-Farm kombinieren. Plane die Route vor, damit du nicht doppelt läufst.",
+     "quellen": [
+      {
+       "name": "LepreStore",
+       "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-weekly-gold-quest-stratholme-scholomance/"
+      },
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever-384325"
+      }
+     ]
+    },
+    {
+     "titel": "Tier-1-Quests vorbereiten: Dungeons im Voraus clearen",
+     "unterzeile": "Welche Instanz zu welchem Slot gehört",
+     "text": "Weil jedes Tier-1-Token eine Quest bei Loren Ravenlock mit Dungeon-Pflicht braucht, lohnt sich eine Liste: Helm – The Eyes of the Spire (UBRS), Shoulders – The Weight of the World (Stratholme), Chest – Heart of Flesh, Heart of Stone (Shaper's Terrace), Gloves – Blood Pact (Dire Maul West), Legs – A Kingly Tribute (Dire Maul), Boots – The Path of Frost (Scholomance). Alles laut Wowhead.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons-384297"
+      }
+     ]
+    },
+    {
+     "titel": "Camping-Basics: So baust du das Lager",
+     "unterzeile": "Cooking Fire wird Campfire",
+     "text": "Das Basic Campfire kann ein Koch ab Skill 1 bauen und mit bis zu drei Objekten von nahen Spielern aufwerten, je Spieler eines. Wer mindestens eine Minute am Camp sitzt oder craftet, bekommt die Camp-Buffs. Die Profession-Features haben einen gemeinsamen Cooldown von einer Stunde und werden ab Skill 20 gelernt.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/camping-system-breakdown-in-world-of-warcraft-forever-383522"
+      },
+      {
+       "name": "wowcalc.net",
+       "url": "https://wowcalc.net/en/forever/news/wow-forever-camping-campfires-camp-features"
+      }
+     ]
+    },
+    {
+     "titel": "Hardcore-Training auf der PTR",
+     "unterzeile": "Tod kostet dort nichts",
+     "text": "Das Hardcore-Ruleset ist seit dem 16. Dezember auf dem 1.60.2-PTR aktiv. Laut Fan-Guides hat der Tod auf der PTR keine Folgen, was ihn zum Übungsplatz macht; die PTR kann aber jederzeit offline gehen. Zu den bisher bekannten Regeln gehören PvP nur nach /pvp, geschlossene Gruppen nur mit Hardcore-Spielern und mindestens 24 Stunden Dungeon-Lockout unter Level 60. Alles kann sich bis zum Start ändern; Details stammen von Fan-Seiten.",
+     "quellen": [
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/hardcore-ruleset-is-up-for-testing-on-the-wow-forever-1-60-2-ptr/"
+      },
+      {
+       "name": "Conquest Capped (Fan-Seite)",
+       "url": "https://conquestcapped.com/guides/wow-forever/hardcore/"
+      },
+      {
+       "name": "Blizzard-Forum: PTR 1.60.2 Development Notes",
+       "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Tipp",
+    "punkte": [
+     "Hardcore auf PTR üben",
+     "Tier-1-Dungeons vorab clearen",
+     "Hotfix-Lage vor jeder Farm prüfen"
+    ],
+    "quellen": [
+     {
+      "name": "Wowhead",
+      "url": "https://www.wowhead.com/forever/news/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons-384297"
+     },
+     {
+      "name": "Icy Veins",
+      "url": "https://www.icy-veins.com/wow-forever/news/hardcore-ruleset-is-up-for-testing-on-the-wow-forever-1-60-2-ptr/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Der Brief des Forever-Teams: Weniger Änderungen künftig",
+     "unterzeile": "Kein Freifahrtschein für Stillstand",
+     "text": "In einem Forenpost vom 18./19. Dezember schrieb Kaivax, dass Umfang und Häufigkeit der Änderungen der letzten Wochen nicht zur Norm werden sollen. Der frühe Eingriff sei nötig gewesen, solange die meisten Spieler noch leveln und ausrüsten. Gamerant betont: Das ist kein Versprechen, dass Klassen unangetastet bleiben, einen festen Takt für Balance-Updates nannte Blizzard nicht. Das Datum unterscheidet sich je nach Quelle (18. oder 19. Dezember).",
+     "quellen": [
+      {
+       "name": "Gamerant",
+       "url": "https://gamerant.com/world-of-warcraft-wow-forever-class-balance-patch-fewer-buffs-nerfs/"
+      },
+      {
+       "name": "Wowhead",
+       "url": "https://wowhead.com/forever/news/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from-384306"
+      },
+      {
+       "name": "PC Games",
+       "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Brief-an-Spieler-1562998/"
+      }
+     ]
+    },
+    {
+     "titel": "Mage-Tuning „auf Basis vorläufiger Daten“",
+     "unterzeile": "Blizzard erwartet weitere Änderungen im Januar",
+     "text": "Kaivax begründete das Mage-Tuning mit vorläufigen Daten. Laut Endgame Tools will Blizzard die Klassen-Performance weiter beobachten und rechnet mit weiteren Klassenänderungen im Januar. Zu den Raids hatte Blizzard zuvor gesagt, Encounter sollten generell zugänglich sein (PC Gamer).",
+     "quellen": [
+      {
+       "name": "Endgame Tools",
+       "url": "https://endgametools.com/en/wow-forever/news/wow-forever-mage-tuning-december-22"
+      },
+      {
+       "name": "Blizzard-Forum (Kaivax)",
+       "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1"
+      },
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/"
+      }
+     ]
+    },
+    {
+     "titel": "Podcast im Januar: Consumables und Prozess",
+     "unterzeile": "Blizzard will erklären statt nur ändern",
+     "text": "Blizzard hat laut IGN (zitiert von GameLoop) angekündigt, den Umgang mit Consumables und den Entscheidungsprozess in einer Januar-Folge des WoW-Forever-Podcasts zu besprechen. Im Forum hatte Blizzard eingeräumt, dass Barrow Deeps und Hyjal Summit stark an die Consumable-Wirtschaft gebunden waren. Eine direkte Systemänderung wurde bislang nicht angekündigt; den Primärpost haben wir nicht gesehen.",
+     "quellen": [
+      {
+       "name": "GameLoop",
+       "url": "https://gameloop.gg/articles/wow-forever-december-16-hotfixes-nerf-barrow-deeps-hyjal-summit-world-warcraft/"
+      }
+     ]
+    },
+    {
+     "titel": "Hardcore: Start am 4. Februar um 15 Uhr Pacific",
+     "unterzeile": "Offizielle Ankündigung vom 16. Dezember",
+     "text": "Blizzard kündigte am 16. Dezember an, dass das Hardcore-Ruleset am 4. Februar live geht. Der Tod ist permanent; wer stirbt, muss einen neuen Charakter anlegen. Laut Fan-Seiten ist die Startzeit 15 Uhr Pacific, also 0 Uhr in Mitteleuropa in der Nacht auf den 5. Februar; das stammt nicht aus Blizzards Ankündigungstext. Zwölf Hardcore-Legacy-Achievements und die Titel „Undying“ bzw. „Lone Survivor“ nennen die Fan-Seiten.",
+     "quellen": [
+      {
+       "name": "The Forever Era",
+       "url": "https://theforeverera.com/en/news/"
+      },
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/hardcore-ruleset-is-up-for-testing-on-the-wow-forever-1-60-2-ptr/"
+      },
+      {
+       "name": "Conquest Capped (Fan-Seite)",
+       "url": "https://conquestcapped.com/guides/wow-forever/hardcore/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Blizzard in Kürze",
+    "punkte": [
+     "Podcast-Folge im Januar zu Consumables",
+     "Klassenänderungen im Januar erwartet",
+     "Hardcore: 4. Februar"
+    ],
+    "quellen": [
+     {
+      "name": "Endgame Tools",
+      "url": "https://endgametools.com/en/wow-forever/news/wow-forever-mage-tuning-december-22"
+     },
+     {
+      "name": "GameLoop",
+      "url": "https://gameloop.gg/articles/wow-forever-december-16-hotfixes-nerf-barrow-deeps-hyjal-summit-world-warcraft/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Heute: EU-Reset und Mage-Tuning",
+     "unterzeile": "Wartung am Mittwoch",
+     "text": "In Europa gibt es heute (Mittwoch, 23. Dezember) den wöchentlichen Reset. Laut Ankündigung kommen mit der Wartung die Mage-Buffs auf die EU-Server (US: 22. Dezember). Nach dem Reset lohnt ein Blick in die Raid-Info, weil es im Dezember schon Lockout-Anzeigeprobleme gab.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum (Kaivax)",
+       "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1"
+      },
+      {
+       "name": "The Forever Era",
+       "url": "https://theforeverera.com/en/news/"
+      }
+     ]
+    },
+    {
+     "titel": "Call to Arms: Warsong Gulch bis 29. Dezember",
+     "unterzeile": "Danach Darkspear Islands",
+     "text": "Nach Client-Daten läuft Call to Arms: Warsong Gulch vom 22. bis 29. Dezember, 8 Uhr Realmzeit. Danach folgt vom 29. Dezember bis 5. Januar Darkspear Islands. Der Rotationszyklus hat drei Wochen; Alterac Valley hat keine eigene Bonus-Woche. Blizzard hat keinen offiziellen Plan veröffentlicht, die Angaben stammen aus Client-Daten und Fan-Seiten; im Zweifel zählt der Ingame-Kalender.",
+     "quellen": [
+      {
+       "name": "ForeverDB",
+       "url": "https://foreverdb.net/events"
+      },
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/new-battleground-preview-in-world-of-warcraft-forever-battle-for-the-darkspear-383294"
+      }
+     ]
+    },
+    {
+     "titel": "Feast of Winter Veil: Gifts am 25., Event bis 2. Januar",
+     "unterzeile": "Geschenke unterm Baum",
+     "text": "Das Winterfest läuft laut Guides vom 15. Dezember bis 2. Januar, die Geschenke gibt es ab dem 25. Dezember. Wer noch Level 30 erreichen will, sollte den Greench-Run einplanen.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern",
+       "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+      },
+      {
+       "name": "Conquest Capped",
+       "url": "https://conquestcapped.com/guides/wow-forever/feast-of-winter-veil/"
+      }
+     ]
+    },
+    {
+     "titel": "Ausblick: Hardcore am 4. Februar, PTR 1.60.2 offen",
+     "unterzeile": "Noch kein Termin für den Patch",
+     "text": "Das Hardcore-Ruleset geht am 4. Februar live, die PTR 1.60.2 läuft für Tests. Einen Release-Termin für den Patch nennen unsere Quellen nicht.",
+     "quellen": [
+      {
+       "name": "The Forever Era",
+       "url": "https://theforeverera.com/en/news/"
+      },
+      {
+       "name": "Blizzard-Forum: PTR 1.60.2 Development Notes",
+       "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kalender",
+    "punkte": [
+     "23.12.: EU-Reset",
+     "22.–29.12.: Call to Arms Warsong Gulch",
+     "25.12.: Winter-Veil-Gifts",
+     "29.12.–5.1.: Darkspear Islands",
+     "2.1.: Winter Veil endet",
+     "4.2.: Hardcore-Start"
+    ],
+    "quellen": [
+     {
+      "name": "ForeverDB",
+      "url": "https://foreverdb.net/events"
+     },
+     {
+      "name": "Warcraft Tavern",
+      "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages",
+  "text": "Prüf vor jedem Farm-Run kurz, ob dein Spot noch aktuell ist, und nimm Gold-Post nur von Leuten an, die du kennst. So sparst du dir Zeit und Ärger mit der Wirtschafts-Sperre."
+ }
+}
