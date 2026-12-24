@@ -1,0 +1,658 @@
+{
+  "gruss": "Guten Morgen, liebe Mama! Heute ist Donnerstag, der 24. Dezember. Es ist Heiligabend. Ich wünsche dir einen ruhigen, warmen Tag. Draußen ist es nass, aber drinnen ist es hoffentlich gemütlich. Hier sind unsere Meldungen für dich.",
+  "aufmacher": {
+    "rubrik": "Heiligabend",
+    "titel": "Heiligabend: Viel Regen, aber der Mond ist heute besonders groß",
+    "unterzeile": "Der Vollmond fällt auf den 24. Dezember. Ob du ihn siehst, hängt von den Wolken ab.",
+    "text": "Heute Abend ist Heiligabend. Der Wetterdienst sagt für Deutschland viele Wolken und Regenschauer voraus. Es wird mild: Die Höchstwerte liegen zwischen 7 und 12 Grad. Dazu weht ein frischer Wind aus Westen. Schnee gibt es nur in den Bergen.\n\nUnd noch etwas Schönes: Heute ist Vollmond, und zwar ein besonders großer. Fachleute sprechen von einem „Supermond“, weil der Mond der Erde dann etwas näher ist als sonst. Mehrere Berichte nennen die Nacht zum 24. Dezember. Die Zeitangaben in den Berichten sind aber nicht einheitlich. Ob du ihn wirklich siehst, hängt vom Wetter ab. Wenn die Wolken aufreißen, lohnt sich ein Blick aus dem Fenster.\n\nNoch ein Hinweis für heute: Das Rathaus in Mülheim ist ab heute geschlossen. Es öffnet erst wieder am Montag, dem 4. Januar. Mehr dazu findest du auf Seite 2.",
+    "quellen": [
+      {
+        "name": "Deutscher Wetterdienst",
+        "url": "https://www.dwd.de/DE/wetter/vorhersage_aktuell/vhs_brd_node.html"
+      },
+      {
+        "name": "news.de: Supermond an Heiligabend",
+        "url": "https://www.news.de/panorama/860287318/vollmond-am-24-12-2026-als-cold-moon-sichtbar-groesster-supermond-des-jahres-an-heiligabend/1/"
+      },
+      {
+        "name": "Salzburger Nachrichten: Größter Supermond des Jahres",
+        "url": "https://www.sn.at/panorama/wissen/eine-schoene-bescherung-weihnachten-bringt-den-groessten-supermond-des-jahres-2026-art-690679"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Das Rathaus macht Weihnachtsferien",
+          "unterzeile": "Ab heute bis zum 1. Januar ist die Stadtverwaltung geschlossen",
+          "text": "Die Stadtverwaltung in Mülheim ist von heute, Donnerstag, dem 24. Dezember, bis Freitag, dem 1. Januar, geschlossen. Das gilt auch für das Bürgeramt, die Bürgeragentur und das Technische Rathaus. Ab Montag, dem 4. Januar, ist alles wieder wie gewohnt geöffnet.\n\nFür dringende Fälle gibt es Notdienste. Das Jobcenter und das Sozialamt sind vom 28. bis 30. Dezember jeweils von 8 bis 13 Uhr da. Die Feuerwehr ist rund um die Uhr erreichbar. Die Friedhofsverwaltung am Hauptfriedhof kümmert sich an den Schließtagen nur um dringende Fälle, von 8 bis 14 Uhr.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim an der Ruhr",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/notdienste-eingerichtet-betriebsferien-bei-der-stadtverwaltung"
+            }
+          ]
+        },
+        {
+          "titel": "Mehr als 180 Pakete für Senioren",
+          "unterzeile": "„Gemeinsam statt einsam“ hilft Menschen, die allein sind",
+          "text": "Die Aktion „Gemeinsam statt einsam“ hat in Mülheim mehr als 180 Weihnachtspakete für alleinstehende Seniorinnen und Senioren gesammelt. Das sind mehr als dreimal so viele wie im letzten Jahr. Die Pakete werden bei einer Feier im Restaurant La Vetra verteilt. So bekommen viele Menschen an den Feiertagen eine kleine Freude.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim",
+              "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-23-dezember-2839378"
+            }
+          ]
+        },
+        {
+          "titel": "Wertstoffhof: Heute nur bis 12 Uhr",
+          "unterzeile": "Auch an Silvester gilt die kurze Zeit",
+          "text": "Der Wertstoffhof in Mülheim hat an Heiligabend und an Silvester nur von 8 bis 12 Uhr geöffnet. Danach gelten wieder die normalen Zeiten. Wenn du etwas wegbringen lassen willst, plane das also früh ein. Das Tierheim ist laut der Stadt vom 21. Dezember bis zum 3. Januar geschlossen. Für Fundtiere ist in dieser Zeit die Feuerwehr zuständig. Die Nummer lautet 0208 / 455-3790.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim",
+              "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-23-dezember-2839378"
+            },
+            {
+              "name": "Stadt Mülheim an der Ruhr",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/notdienste-eingerichtet-betriebsferien-bei-der-stadtverwaltung"
+            }
+          ]
+        },
+        {
+          "titel": "Der Weg am Kraftwerk Kahlenberg ist wieder frei",
+          "unterzeile": "Spazieren geht wieder zwischen Schleuseninsel und Ruhrinselweg",
+          "text": "Gute Nachricht für alle, die gern an der Ruhr spazieren gehen: Der Weg am Kraftwerk Kahlenberg ist wieder offen. Er war zuletzt gesperrt. Frei ist jetzt der Abschnitt zwischen der Schleuseninsel und dem Ruhrinselweg. Das ist ein schöner Platz für einen Gang nach dem Weihnachtsessen.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim",
+              "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-23-dezember-2839378"
+            }
+          ]
+        },
+        {
+          "titel": "Land übernimmt Musikkosten für Umzüge",
+          "unterzeile": "Vereine sparen ab Januar Geld",
+          "text": "Ab Januar übernimmt das Land Nordrhein-Westfalen die Kosten für die Musiklizenzen bei Festumzügen. Dazu zählen zum Beispiel Karnevals- und Schützenumzüge. Die Vereine müssen gemeinnützig oder kirchlich sein. Sie müssen außerdem ihre Musikliste rechtzeitig bei der GEMA anmelden. Das ist die Stelle, die die Rechte für Musik verwaltet.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim",
+              "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-23-dezember-2839378"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Notdienste im Rathaus (28. bis 30. Dezember)",
+        "punkte": [
+          "Jobcenter: 8 bis 13 Uhr",
+          "Sozialamt: 8 bis 13 Uhr",
+          "Jugendamt: 9 bis 15 Uhr, Telefon 0175 / 29 64 967",
+          "Feuerwehr: rund um die Uhr",
+          "Danach wieder normal ab Montag, 4. Januar"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim an der Ruhr",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/notdienste-eingerichtet-betriebsferien-bei-der-stadtverwaltung"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Gottesdienste an Heiligabend",
+          "unterzeile": "Krippenfeiern für die Kleinen, Christmetten am Abend",
+          "text": "In den katholischen Gemeinden in Mülheim gibt es heute viele Gottesdienste. In Christ König ist um 15 Uhr eine Kinderkrippenfeier. Um 17 Uhr folgt dort die Familienchristmette. In Mariä Himmelfahrt in Saarn beginnt um 15 Uhr die Krippenfeier. Um 18 Uhr ist dort die Christmette. In Dümpten gibt es um 16 Uhr eine Familienvigil. Auch an der Zeppelinstraße ist um 18 Uhr eine Christmette. Die evangelischen Gemeinden haben ebenfalls Gottesdienste. Bitte schau vorher bei deiner Gemeinde nach der genauen Uhrzeit.",
+          "quellen": [
+            {
+              "name": "Bistum Essen: Weihnachtsgottesdienste",
+              "url": "https://www.bistum-essen.de/service/weihnachtsgottesdienste"
+            },
+            {
+              "name": "Evangelischer Kirchenkreis An der Ruhr",
+              "url": "https://kirche-muelheim.de/?etID=141084"
+            }
+          ]
+        },
+        {
+          "titel": "Die Weihnachtsmärkte sind vorbei",
+          "unterzeile": "Ein kleiner Rückblick",
+          "text": "Die Mülheimer Weihnachtsmärkte sind für dieses Jahr zu Ende. Der Altstadt-Adventsmarkt lief vom 27. November bis zum 13. Dezember. Der Weihnachtstreff am Forum auf der Schloßstraße hatte bis gestern, den 23. Dezember, geöffnet. Auf der Schleuseninsel gab es im November die Schiffsweihnacht. Die Broicher Schlossweihnacht fand an einzelnen Wochenenden im Dezember statt. Im nächsten Jahr gibt es wieder Glühwein und Lichterglanz.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Weihnachtsmärkte",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/gluehwein-lichterglanz-weihnachtszauber-entdecken-sie"
+            },
+            {
+              "name": "alle-weihnachtsmaerkte.de: Mülheim",
+              "url": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/muelheim-an-der-ruhr/"
+            }
+          ]
+        },
+        {
+          "titel": "Für Kinder und für die Silvesternacht",
+          "unterzeile": "Ein Blick in den Ringlokschuppen und die Stadthalle",
+          "text": "Laut einem Veranstaltungskalender läuft heute um 12 Uhr im Ringlokschuppen ein Kinderstück. Es heißt „Nulli und Priesemut“. Das sind zwei Freunde, ein Frosch und ein Hase. Für Silvester ist im Ringlokschuppen eine Party geplant. In der Stadthalle läuft noch bis April eine ABBA-Show namens „Dancing Queen“. Genaue Termine für die Tage nach Weihnachten haben wir nicht gefunden. Bitte schau auf die Seiten der Häuser nach.",
+          "quellen": [
+            {
+              "name": "musik-dresden.de: Ringlokschuppen Mülheim",
+              "url": "https://www.musik-dresden.de/muelheim-an-der-ruhr/ringlokschuppen/"
+            },
+            {
+              "name": "mvp.de: Veranstaltungen in Mülheim",
+              "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Heute, 24.12., 15 Uhr: Krippenfeier in Christ König und in Saarn",
+          "Heute, 17 Uhr: Familienchristmette in Christ König",
+          "Heute, 18 Uhr: Christmette in Saarn und an der Zeppelinstraße",
+          "Heute, 12 Uhr: Kinderstück im Ringlokschuppen",
+          "31.12.: Silvesterparty im Ringlokschuppen"
+        ],
+        "quellen": [
+          {
+            "name": "Bistum Essen",
+            "url": "https://www.bistum-essen.de/service/weihnachtsgottesdienste"
+          },
+          {
+            "name": "musik-dresden.de: Ringlokschuppen",
+            "url": "https://www.musik-dresden.de/muelheim-an-der-ruhr/ringlokschuppen/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Steinmeiers letzte Weihnachtsansprache",
+          "unterzeile": "Der Bundespräsident wirbt für Dankbarkeit",
+          "text": "Bundespräsident Frank-Walter Steinmeier hat in diesem Jahr zum letzten Mal eine Weihnachtsansprache gehalten. Seine Amtszeit endet im März.\n\nDas Thema ist Dankbarkeit. Er sagt, sie sei ein Mittel gegen Hass und Wut. Als Gründe für Dankbarkeit nennt er die Familie, Freundschaften und Menschen, auf die man sich verlassen kann. Er dankt auch allen, die sich für andere einsetzen. Sie sollen das weiter tun, ganz gleich, wer regiert.\n\nDer Text wurde schon vorab veröffentlicht. Im Fernsehen läuft die Ansprache laut Programmhinweis am 25. Dezember ab 19.08 Uhr im ZDF. Die ARD zeigt sie etwa eine Stunde später.",
+          "quellen": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/weihnachtsansprache-steinmeier-wuerdigt-vielfalt-und-ermutigt-zur-dankbarkeit/100280073.html"
+            },
+            {
+              "name": "Joyn: Sendezeiten",
+              "url": "https://newstime.joyn.de/themen/politik/steinmeiers-weihnachtsansprache2026-hier-laeuft-sie-live-im-tv-236390"
+            },
+            {
+              "name": "NEWZS",
+              "url": "https://newzs.de/2026/12/24/gegenmittel-zu-hass-und-wut-steinmeier-ermutigt-zur-dankbarkeit/"
+            }
+          ]
+        },
+        {
+          "titel": "Mindestlohn steigt im Januar",
+          "unterzeile": "Wer wenig verdient, bekommt mehr",
+          "text": "Am 1. Januar steigt der Mindestlohn von 13,90 Euro auf 14,60 Euro pro Stunde. Das ist der Betrag vor Abzug der Steuern. Auch die Grenze für Minijobs steigt. Sie liegt dann bei 633 Euro im Monat. Bisher waren es 603 Euro. Diese Grenze ist an den Mindestlohn gekoppelt.",
+          "quellen": [
+            {
+              "name": "buerger-geld.org: Was ändert sich 2027",
+              "url": "https://www.buerger-geld.org/was-aendert-sich/"
+            },
+            {
+              "name": "finanzen.net: Neuerungen 2027",
+              "url": "https://www.finanzen.net/nachricht/aktien/neuerungen-und-gesetze-verbraucher-aufgepasst-das-aendert-sich-ab-2027-bei-steuern-strom-und-rente-16122172"
+            }
+          ]
+        },
+        {
+          "titel": "Das Deutschlandticket wird teurer",
+          "unterzeile": "Ab Januar 66,80 Euro im Monat",
+          "text": "Wer das Deutschlandticket hat, zahlt ab Januar mehr. Es kostet dann 66,80 Euro im Monat. Bisher waren es 63 Euro. Das Ticket gilt für Busse und Bahnen im Nahverkehr in ganz Deutschland. Der Preis soll in Zukunft jedes Jahr über eine Berechnung angepasst werden.",
+          "quellen": [
+            {
+              "name": "buerger-geld.org: Was ändert sich 2027",
+              "url": "https://www.buerger-geld.org/was-aendert-sich/"
+            },
+            {
+              "name": "Biallo: Geld-Neuerungen im Januar 2027",
+              "url": "https://www.biallo.de/verbraucherschutz/news/das-aendert-sich-ab-januar-2027-alle-geld-neuerungen-im-ueberblick/"
+            }
+          ]
+        },
+        {
+          "titel": "Mütterrente: Mehr Geld, aber später",
+          "unterzeile": "Die Neuerung gilt ab 2027, ausgezahlt wird 2028",
+          "text": "Die sogenannte Mütterrente III soll ab dem 1. Januar 2027 gelten. Sie betrifft Mütter und Väter, die Kinder erzogen haben. Nach einem Bericht von Utopia wird das Geld aber erst 2028 ausgezahlt. Wer schon Rente bekommt, soll die Nachzahlung für 2027 im Januar 2028 erhalten. Fachleute sagen, es geht um rund zehn Millionen Menschen. Einzelheiten unterscheiden sich in den Berichten. Frag im Zweifel bei der Rentenversicherung nach.",
+          "quellen": [
+            {
+              "name": "Utopia: Das ändert sich 2027",
+              "url": "https://utopia.de/news/neue-eu-bargeldgrenze-und-mehr-das-aendert-sich-2027-v4-2_953662/"
+            },
+            {
+              "name": "Biallo",
+              "url": "https://www.biallo.de/verbraucherschutz/news/das-aendert-sich-ab-januar-2027-alle-geld-neuerungen-im-ueberblick/"
+            }
+          ]
+        },
+        {
+          "titel": "Weniger Gäste auf den Weihnachtsmärkten",
+          "unterzeile": "Der Regen hat vielen Händlern das Geschäft verdorben",
+          "text": "Das ZDF berichtet von einem Besucherrückgang auf Weihnachtsmärkten. Die Bilanz der Budenbesitzer sei verregnet. Aus Schleswig-Holstein hören wir, dass die Händler in Neumünster zehn bis 20 Prozent weniger verkauft haben als im Vorjahr. Besonders Familien mit Kindern seien weggeblieben. In Kiel sprechen Händler dagegen von einem stabilen Geschäft. Eine Bilanz für ganz Deutschland gibt es noch nicht.",
+          "quellen": [
+            {
+              "name": "ZDFheute: heute in Deutschland, 23.12.",
+              "url": "https://www.zdfheute.de/video/heute-in-deutschland/heute---in-deutschland-vom-23-dezember-2026-100.html"
+            },
+            {
+              "name": "Headtopics (Lübeck/Neumünster)",
+              "url": "https://de.headtopics.com/news/weihnachtsmarkte-2026-regen-schreckt-viele-besucher-ab-90977381"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Das ändert sich am 1. Januar",
+        "punkte": [
+          "Mindestlohn: 14,60 Euro pro Stunde",
+          "Minijob-Grenze: 633 Euro im Monat",
+          "Deutschlandticket: 66,80 Euro im Monat",
+          "Mütterrente III: gilt ab 2027, Auszahlung laut Bericht erst 2028"
+        ],
+        "quellen": [
+          {
+            "name": "buerger-geld.org",
+            "url": "https://www.buerger-geld.org/was-aendert-sich/"
+          },
+          {
+            "name": "Utopia",
+            "url": "https://utopia.de/news/neue-eu-bargeldgrenze-und-mehr-das-aendert-sich-2027-v4-2_953662/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Mehr als zwei Milliarden feiern Weihnachten",
+          "unterzeile": "Auf der ganzen Welt ist heute ein besonderer Abend",
+          "text": "Über zwei Milliarden Christinnen und Christen auf der Welt feiern heute und morgen die Geburt von Jesus. Auch die orthodoxe Kirche in der Ukraine feiert seit der Umstellung des Kalenders im Jahr 2023 am 24. und 25. Dezember. So sitzen heute Abend sehr viele Menschen in sehr vielen Ländern unter einem Weihnachtsbaum. Das ist ein schöner Gedanke.\n\nDie Zahlen stammen vom Religionsportal des ORF, dem österreichischen Rundfunk.",
+          "quellen": [
+            {
+              "name": "religion.ORF.at",
+              "url": "https://religion.orf.at/stories/3238727/"
+            }
+          ]
+        },
+        {
+          "titel": "Stürme in den USA vor Heiligabend",
+          "unterzeile": "Der Bundesstaat New Jersey ruft den Notstand aus",
+          "text": "In Teilen der USA werden vor Heiligabend Stürme und Überschwemmungen befürchtet. Der Bundesstaat New Jersey hat deshalb ab Mittwochabend den Notstand erklärt. So kann schneller Hilfe geschickt werden, wenn es nötig ist. In Texas hat ein mutmaßlicher Wirbelsturm Häuser beschädigt. Eine Person ist dabei ums Leben gekommen.",
+          "quellen": [
+            {
+              "name": "Volksstimme (dpa)",
+              "url": "https://www.volksstimme.de/panorama/usa-uberschwemmungen-und-sturm-an-heiligabend-befurchtet-4379245"
+            }
+          ]
+        },
+        {
+          "titel": "Geschenke zeigen im Netz? Viele finden das angeberisch",
+          "unterzeile": "Eine Umfrage zu Weihnachten",
+          "text": "Fast die Hälfte der Deutschen findet Beiträge über Weihnachtsgeschenke im Netz angeberisch. Das zeigt eine Umfrage der Nachrichtenagentur dpa. Bei den Menschen ab 65 Jahren sind es sogar 52 Prozent. Etwa ein Drittel der Nutzer (32 Prozent) wird beim Anblick fremder Geschenke oft neidisch. Jüngere teilen solche Einblicke öfter.",
+          "quellen": [
+            {
+              "name": "Freie Presse (dpa)",
+              "url": "https://www.freiepresse.de/nachrichten/panorama/posts-ueber-weihnachtsgeschenke-finden-viele-angeberisch-artikel14531772"
+            }
+          ]
+        },
+        {
+          "titel": "Billige Geschenke halten oft nicht lange",
+          "unterzeile": "Kleine Lampen und Handwärmer sind schnell kaputt",
+          "text": "Viele kleine, billige Geräte landen unterm Weihnachtsbaum. Zum Beispiel LED-Lampen oder Handwärmer. Sie halten aber oft nur Wochen oder Monate. Im Jahr 2025 wurden fast sechs Milliarden solcher Geräte nach Deutschland gebracht. Das sind gut ein Viertel mehr als im Jahr davor. Wenn du ein Gerät verschenkst, lohnt es sich, auf gute Qualität zu achten.",
+          "quellen": [
+            {
+              "name": "news.de (dpa)",
+              "url": "https://www.news.de/panorama/860285584/tech-fuer-ein-paar-euro-der-preis-der-kurzen-lebensdauer-weihnachten-news-der-dpa-aktuell-zu-jahreswechsel-wissenschaft-und-umwelt/1/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Ganz oben ist es eng",
+          "unterzeile": "Leverkusen führt vor Freiburg, Dortmund und Bayern",
+          "text": "Nach dem 14. Spieltag steht Bayer Leverkusen mit 31 Punkten an der Spitze. Dahinter folgen der SC Freiburg und Borussia Dortmund mit je 30 Punkten. Der FC Bayern München hat 29 Punkte. Die vier Mannschaften liegen also nur zwei Punkte auseinander. Das verspricht eine spannende Rückrunde.\n\nDie Zahlen stammen von der Seite bundesligatipps.net, die sich auf die offizielle Tabelle bezieht. Andere Tabellen im Netz sind nicht immer auf dem gleichen Stand.",
+          "quellen": [
+            {
+              "name": "bundesligatipps.net: Bundesliga 2026/27",
+              "url": "https://bundesligatipps.net/bundesliga/"
+            }
+          ]
+        },
+        {
+          "titel": "Bayern und Dortmund patzen, Leverkusen nutzt es",
+          "unterzeile": "Der Winterkönig steht fest",
+          "text": "Leverkusen hat sich zum Jahresende die Tabellenspitze geholt. Das berichten mehrere Seiten. Bayern und Dortmund hatten zuletzt nicht gewonnen. So konnte Leverkusen vorbeiziehen. Leverkusen geht damit als Tabellenführer in die Weihnachtstage.",
+          "quellen": [
+            {
+              "name": "Livescore",
+              "url": "https://www.livescore.com/en/news/football/bundesliga/leverkusen-crowned-winter-champions-in-germany-as-bayern-falter-and-dortmund-slip-up-goal/"
+            },
+            {
+              "name": "Volksstimme (dpa)",
+              "url": "https://www.volksstimme.de/panorama/plotzlich-wintermeister-die-grunde-fur-leverkusens-erfolg-4377236"
+            }
+          ]
+        },
+        {
+          "titel": "Winterpause bis Anfang Januar",
+          "unterzeile": "Dann geht es weiter",
+          "text": "Das letzte Bundesliga-Spiel des Jahres war am Sonntag, dem 20. Dezember. Danach ist Pause. Die Quellen nennen unterschiedliche Tage für den Neustart. Eine nennt den 7. Januar als letzten Tag der Pause, eine andere den 8. Januar. Auf jeden Fall geht es in der ersten Januarwoche weiter. Bis dahin können sich die Spieler erholen und Weihnachten feiern.",
+          "quellen": [
+            {
+              "name": "ligadaily.de: Bundesliga-Termine 2026/27",
+              "url": "https://ligadaily.de/bundesliga-termine-2026-27/"
+            },
+            {
+              "name": "DFB: Rahmenterminkalender",
+              "url": "https://www.dfb.de/rahmenterminkalender"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Tabellenspitze nach dem 14. Spieltag",
+        "punkte": [
+          "1. Bayer Leverkusen: 31 Punkte",
+          "2. SC Freiburg: 30 Punkte",
+          "3. Borussia Dortmund: 30 Punkte",
+          "4. FC Bayern München: 29 Punkte"
+        ],
+        "quellen": [
+          {
+            "name": "bundesligatipps.net",
+            "url": "https://bundesligatipps.net/bundesliga/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten und Region",
+      "artikel": [
+        {
+          "titel": "Vierschanzentournee: So läuft der Start in Oberstdorf",
+          "unterzeile": "Zum ersten Mal gibt es zwei getrennte Wertungen",
+          "text": "Die 75. Vierschanzentournee läuft vom 28. Dezember bis zum 6. Januar. Zum ersten Mal gibt es eine Gesamtwertung für die Frauen und eine für die Männer.\n\nIn Oberstdorf beginnt es am Sonntag, dem 27. Dezember, mit einer Eröffnungsfeier um 19 Uhr im Kurpark. Am Montag, dem 28. Dezember, springen die Frauen: Qualifikation um 13.30 Uhr, Wettkampf um 15.15 Uhr. Danach folgt die Qualifikation der Männer um 17.45 Uhr. Das Auftaktspringen der Männer ist am Dienstag, dem 29. Dezember. Die Uhrzeit wird in den Quellen unterschiedlich genannt. Am besten schaust du kurz vorher ins Programm.",
+          "quellen": [
+            {
+              "name": "Ruhr Nachrichten: Zeitplan",
+              "url": "https://www.ruhrnachrichten.de/service/vierschanzentournee-2026-2027-oberstdorf-bischofshofen-garmisch-partenkirchen-innsbruck-w1284274-2002332976"
+            },
+            {
+              "name": "Oberallgäu.info",
+              "url": "https://oberallgaeu.info/veranstaltungen-im-oberallg%C3%A4u/vierschanzentournee-2026-2027-skispringen-in-oberstdorf"
+            },
+            {
+              "name": "Sky Sport",
+              "url": "https://sport.sky.de/wintersport/artikel/vierschanzentournee-live-termine-qualifikation-und-tv-uebertragung-alle-infos/12771178/35558"
+            }
+          ]
+        },
+        {
+          "titel": "Die vier Stationen der Tournee",
+          "unterzeile": "Oberstdorf, Garmisch, Innsbruck und Bischofshofen",
+          "text": "Die Tournee macht an vier Orten Halt. Nach Oberstdorf geht es nach Garmisch-Partenkirchen. Dort wird am 31. Dezember gesprungen, also an Silvester. Am 2. Januar folgt das Springen am Bergisel in Innsbruck. Das Finale ist in Bischofshofen. Zum Dreikönigstag am 6. Januar endet die Tournee.",
+          "quellen": [
+            {
+              "name": "Ruhr Nachrichten: Zeitplan",
+              "url": "https://www.ruhrnachrichten.de/service/vierschanzentournee-2026-2027-oberstdorf-bischofshofen-garmisch-partenkirchen-innsbruck-w1284274-2002332976"
+            },
+            {
+              "name": "Berkutschi: Termine",
+              "url": "https://berkutschi.com/de/front/news/12163-vierschanzentournee-2026-27-termine-live-ticker-tv-zeiten"
+            }
+          ]
+        },
+        {
+          "titel": "Rot-Weiss Essen schlägt den MSV Duisburg",
+          "unterzeile": "Das Derby in der 3. Liga ging 2:1 aus",
+          "text": "Am 12. Dezember hat Rot-Weiss Essen das Ruhrgebiets-Derby gegen den MSV Duisburg mit 2:1 gewonnen. Laut einem Bericht sprang Essen damit auf den zweiten Platz. Die Quellen zur Tabelle sind aber nicht einig. Das nächste Heimspiel von Essen ist erst am 16. Januar 2027 gegen den VfB Stuttgart II. Bis dahin ist Winterpause.",
+          "quellen": [
+            {
+              "name": "Rot-Weiss Essen",
+              "url": "https://www.rot-weiss-essen.de/schedule/rot-weiss-essen-msv-duisburg-4/"
+            },
+            {
+              "name": "Reviersport",
+              "url": "https://www.reviersport.de/fussball/3liga/a633055---rot-weiss-essen-muesel-bis-huening-sind-essens-winter-volltreffer.html"
+            },
+            {
+              "name": "Weltfussball: Liveticker",
+              "url": "https://www.weltfussball.de/spielbericht/co4/deutschland-3-liga/ma12242743/rot-weiss-essen_msv-duisburg/liveticker/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Helene Fischer und ihre Gäste",
+          "unterzeile": "Die Weihnachtsshow läuft am 25. Dezember im ZDF",
+          "text": "Helene Fischer ist mit ihrer großen Weihnachtsshow zurück. Sie läuft am Freitag, dem 25. Dezember, um 20.15 Uhr im ZDF. Im letzten Jahr gab es die Show nicht. Die Aufzeichnung war in der Messe Düsseldorf.\n\nZu Gast sind laut mehreren Berichten unter anderem Roland Kaiser, Giovanni Zarrella und Nina Chuba. Weitere Namen werden genannt. Die Listen in den Berichten sind nicht ganz gleich. Eine endgültige Liste gibt der Sender bekannt.",
+          "quellen": [
+            {
+              "name": "TV Movie",
+              "url": "https://www.tvmovie.de/news/helene-fischer-show-2026-gaeste-welche-teilnehmer-sind-dabei-162256"
+            },
+            {
+              "name": "deineschlagerwelt.de",
+              "url": "https://www.deineschlagerwelt.de/radio/news/posts/helene-fischer-show-weihnachten-duesseldorf-stars.php"
+            },
+            {
+              "name": "schlagerprofis.de",
+              "url": "https://schlagerprofis.de/helene-fischer-show-2026-tickets-aufzeichnung/"
+            }
+          ]
+        },
+        {
+          "titel": "Das Traumschiff fährt am zweiten Feiertag an den Nil",
+          "unterzeile": "Florian Silbereisen ist wieder Kapitän",
+          "text": "Am 26. Dezember zeigt das ZDF um 20.15 Uhr die Weihnachtsreise vom „Traumschiff“. Florian Silbereisen spielt Kapitän Max Parger. Diesmal geht die Reise an den Nil. Das ist ein schöner Film für den Abend nach den Feiertagen.",
+          "quellen": [
+            {
+              "name": "Yahoo Nachrichten / Programmübersicht",
+              "url": "https://de.nachrichten.yahoo.com/tv-weihnachtsshows-2026-diese-musikstars-183018820.html"
+            },
+            {
+              "name": "fernsehserien.de: ZDF Weihnachten",
+              "url": "https://www.fernsehserien.de/news/special/weihnachten-silvester-und-neujahr-2026-27-was-laeuft-im-zdf-und-in-zdfneo"
+            }
+          ]
+        },
+        {
+          "titel": "Dschungelcamp 2027: Der Start steht fest",
+          "unterzeile": "Die Namen sind noch Gerüchte",
+          "text": "Die 20. Staffel von „Ich bin ein Star – Holt mich hier raus!“ startet am 28. Januar 2027 um 20.15 Uhr bei RTL. Das Finale ist am 14. Februar. Die Stars will RTL laut Berichten am 7. Januar vorstellen. Bis dahin ist offiziell niemand bestätigt. Einzelne Zeitungen nennen schon Namen. Das sind aber nur Gerüchte.",
+          "quellen": [
+            {
+              "name": "Ruhr Nachrichten: Dschungelcamp 2027",
+              "url": "https://www.ruhrnachrichten.de/service/dschungelcamp-2027-start-sendetermine-kandidaten-infos-jubilaeumsstaffel-stunde-danach-reveal-event-w1286720-2002337672/"
+            },
+            {
+              "name": "TV Movie",
+              "url": "https://www.tvmovie.de/news/dschungelcamp-2027-kandidaten-ibes-promi-teilnehmer-staffel-20-162117"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "König Charles spricht morgen aus Highgrove",
+          "unterzeile": "Die Weihnachtsfeier der Royals ist in Sandringham",
+          "text": "König Charles hält seine Weihnachtsansprache dieses Jahr nicht in einer Kapelle. Er spricht aus seinem Privathaus Highgrove in Gloucestershire. Es ist seine fünfte Weihnachtsansprache als König. Sie wird am Freitag, dem 25. Dezember, um 15 Uhr in Großbritannien gesendet.\n\nGefeiert wird mit der Familie in Sandringham. Es gibt einen Gottesdienst am Morgen und ein Mittagessen im kleinen Kreis. Prinz Harry wird laut Berichten nicht dabei sein. Der Inhalt der Rede ist noch nicht bekannt.",
+          "quellen": [
+            {
+              "name": "Royal Central",
+              "url": "https://royalcentral.co.uk/royal-news/kings-christmas-speech-220135/"
+            },
+            {
+              "name": "Yahoo: King Charles Christmas Address",
+              "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/king-charles-makes-major-change-165134054.html"
+            },
+            {
+              "name": "Hello!",
+              "url": "https://www.hellomagazine.com/royalty/941899/king-charles-concern-emotional-christmas-speech-windsor-castle/"
+            }
+          ]
+        },
+        {
+          "titel": "Harry und Meghan schicken ihre Weihnachtskarte",
+          "unterzeile": "Das Foto zeigt Archie und Lilibet am Fenster",
+          "text": "Prinz Harry und Meghan haben am 15. Dezember ihre Weihnachtskarte gezeigt. Darauf sind ihre Kinder Archie und Lilibet zu sehen. Laut Berichten schauen sie durch ein Fenster ihres Zuhauses in Großbritannien. Gestern haben wir noch von einem Fest in Kalifornien gesprochen. Neuere Berichte nennen nun Großbritannien. Was stimmt, ist für uns nicht sicher. Das Paar soll außerdem Geld für Tafeln in den USA und in Großbritannien gespendet haben.",
+          "quellen": [
+            {
+              "name": "Newsweek",
+              "url": "https://newsweek.com/prince-harry-meghan-markle-christmas-card-uk-life-archie-princess-lilibet-12826509"
+            },
+            {
+              "name": "Hello!",
+              "url": "https://www.hellomagazine.com/royalty/940829/prince-harry-meghan-markle-2026-christmas-card-archie-lilibet/"
+            },
+            {
+              "name": "Stuttgarter Zeitung",
+              "url": "https://www.stuttgarter-zeitung.de/panorama/weihnachts-gruss-harry-und-meghan-teilen-weihnachtsfoto-mit-archie-und-lilibet-r21041926-79863197.html"
+            }
+          ]
+        },
+        {
+          "titel": "Silvester im Fernsehen",
+          "unterzeile": "Dinner for One und der Schlagerbooom",
+          "text": "Am 31. Dezember zeigt das Erste laut einer Übersicht um 18.10 Uhr „Dinner for One“. Um 20.15 Uhr folgt live der „Silvester-Schlagerbooom“ mit Florian Silbereisen. Andere Quellen nennen für „Dinner for One“ weitere Sendezeiten im NDR. Die Zeiten können sich ändern. Schau am besten vorher in die Programmzeitschrift.",
+          "quellen": [
+            {
+              "name": "Ruhr Nachrichten: TV an Silvester",
+              "url": "https://www.ruhrnachrichten.de/service/tv-programm-silvester-2026-neujahr-2027-fernsehen-sender-ard-zdf-rtl-prosieben-sat1-vox-kabel-eins-w1290583-2002347656/"
+            },
+            {
+              "name": "web.de: Dinner for One",
+              "url": "https://web.de/magazine/unterhaltung/tv-shows/same-procedure-silvester-siehst-dinner-one-tv-stream-32089534"
+            }
+          ]
+        },
+        {
+          "titel": "Heiligabend im Fernsehen",
+          "unterzeile": "Klassiker und Märchen für den Abend",
+          "text": "Am Heiligabend gibt es viele Filme für die ganze Familie. Auf Sat.1 läuft „Kevin – Allein zu Haus“. Im ZDF gibt es einen Weihnachtsabend von „Bares für Rares“ mit Horst Lichter. Bei VOX läuft „Charlie und die Schokoladenfabrik“. Die Märchenfilme für Kinder laufen schon am Tag. Die Zeiten unterscheiden sich in den Übersichten. Prüfe sie bitte bei deinem Sender.",
+          "quellen": [
+            {
+              "name": "rtv.de: TV an Weihnachten",
+              "url": "https://www.rtv.de/tv-an-weihnachten-2026/"
+            },
+            {
+              "name": "Zattoo: Weihnachtsfilme",
+              "url": "https://zattoo.com/ch/tv-tipps/streamingtipps-zu-weihnachten"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend (24.12.)",
+        "punkte": [
+          "20.15 Uhr, Sat.1: Kevin – Allein zu Haus",
+          "20.15 Uhr, ZDF: Bares für Rares, Weihnachtsabend",
+          "20.15 Uhr, VOX: Charlie und die Schokoladenfabrik",
+          "Morgen, 25.12., 20.15 Uhr, ZDF: Helene Fischer Show",
+          "Zeiten können abweichen"
+        ],
+        "quellen": [
+          {
+            "name": "rtv.de",
+            "url": "https://www.rtv.de/tv-an-weihnachten-2026/"
+          },
+          {
+            "name": "Zattoo",
+            "url": "https://zattoo.com/ch/tv-tipps/streamingtipps-zu-weihnachten"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Reste vom Festessen richtig aufbewahren",
+          "unterzeile": "Zwei Stunden sind die Grenze",
+          "text": "Vom Festessen bleibt oft etwas übrig. Das ist gut, denn so gibt es morgen noch etwas Leckeres. Wichtig ist die Zwei-Stunden-Regel. Stelle Reste nicht länger als zwei Stunden bei Zimmerwärme ab. Danach gehören sie gut abgedeckt in den Kühlschrank. Gekochte Kartoffeln und Rotkohl halten sich nach Angaben von Öko-Test etwa drei bis vier Tage im Kühlschrank. Fleisch und Fisch kannst du direkt nach dem Abkühlen luftdicht einfrieren.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Festessen planen und Reste vermeiden",
+              "url": "https://www.verbraucherzentrale.de/faq/lebensmittel/festessen-planen-und-reste-vermeiden-92199"
+            },
+            {
+              "name": "Öko-Test: Reste vom Weihnachtsfest",
+              "url": "https://www.oekotest.de/essen-trinken/reste-vom-weihnachtsfest-was-sie-vom-festessen-einfrieren-und-weiter-verwerten-koennen_12334_1.html"
+            }
+          ]
+        },
+        {
+          "titel": "Der Baum darf weiterleben",
+          "unterzeile": "Tipps der Verbraucherzentrale",
+          "text": "Die Verbraucherzentrale gibt Tipps für einen umweltfreundlichen Baum. Ein Baum im Topf kann nach dem Fest in den Garten gepflanzt werden. Man kann ihn auch mieten und zurückgeben. Auch ein alter Kunststoffbaum vom Dachboden ist umweltfreundlicher als ein neuer Baum. Eine schöne Idee ist eine große Vase mit Tannenzweigen.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Nachhaltige Weihnachten",
+              "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/nachhaltigkeit/nachhaltige-weihnachten-20-tipps-vom-baum-bis-zum-weihnachtsessen-89847"
+            }
+          ]
+        },
+        {
+          "titel": "Blutspenden: Auch an den Feiertagen wird Blut gebraucht",
+          "unterzeile": "Das Rote Kreuz bittet um Hilfe",
+          "text": "Das Deutsche Rote Kreuz sagt, dass über Weihnachten und zum Jahreswechsel oft weniger Menschen Blut spenden. Dabei werden in Deutschland jeden Tag mehr als 15.000 Spenden gebraucht. Das DRK bittet gesunde Menschen, an die Patienten zu denken, die die Feiertage im Krankenhaus verbringen. Wer krank ist, darf nicht spenden. Nach einer Erkältung oder Grippe muss man einige Zeit warten. Termine findest du auf blutspende.de.",
+          "quellen": [
+            {
+              "name": "blutspende.de: Weihnachten und Jahreswechsel",
+              "url": "https://blutspende.de/en/node/1401"
+            },
+            {
+              "name": "Pharmazeutische Zeitung",
+              "url": "https://www.pharmazeutische-zeitung.de/drk-ruft-zu-blutspenden-auf-171471/"
+            }
+          ]
+        },
+        {
+          "titel": "Grippe: Impfen geht auch jetzt noch",
+          "unterzeile": "Das sagt das Robert Koch-Institut",
+          "text": "Die Grippewelle deutet sich an. In der Woche vom 7. bis 13. Dezember hat das RKI 7.140 Grippe-Fälle gemeldet. In der Woche davor waren es 3.605. Die Zahl der Atemwegs-Infekte steigt ebenfalls. Das Robert Koch-Institut sagt: Eine Impfung ist auch jetzt noch möglich. Der Schutz baut sich etwa 10 bis 14 Tage nach der Spritze auf. Besonders wichtig ist sie für ältere Menschen, Schwangere und chronisch Kranke. Sprich am besten mit deiner Hausärztin oder deinem Hausarzt.",
+          "quellen": [
+            {
+              "name": "finanzen.net: RKI zur Grippewelle",
+              "url": "https://www.finanzen.net/nachricht/aktien/rki-beginn-der-grippewelle-deutet-sich-an-16122471"
+            },
+            {
+              "name": "ms-aktuell.de: Grippewelle und Impfung",
+              "url": "https://ms-aktuell.de/welt/grippewelle-rki-impfung-18-12-2026/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Der Abend, an dem die Kerzen länger brannten",
+    "text": "Else saß am Küchenfenster und sah in den Regen. Auf dem Herd summte der Topf mit dem Kartoffelsalat. Im Flur roch es nach Tannenzweigen. Heute Abend sollten alle kommen, aber noch war es ganz still im Haus. Else holte die alte Schachtel mit den Kerzen aus dem Schrank. Eine Kerze war schon halb abgebrannt. Sie stammte von dem Weihnachtsfest, an dem Elses Enkel zum ersten Mal ein Lied auf der Flöte gespielt hatte. Else lächelte und stellte die Kerze in die Mitte des Tisches. Dann klingelte es an der Tür. Der Enkel stand draußen, nass bis auf die Mütze, mit seiner Flöte unter dem Arm. „Ich dachte, wir spielen das Lied noch einmal“, sagte er. Da wurde es im Haus warm, und der Regen störte niemanden mehr. Am Ende brannten die Kerzen länger als gedacht. Keiner wollte sie auspusten."
+  }
+}
