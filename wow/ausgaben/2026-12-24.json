@@ -1,0 +1,528 @@
+{
+ "gruss": "Guten Morgen, Abenteurer, und frohe Weihnachten! Zum Heiligabend gibt es einen neuen Hotfix für Pets, frische Marktzahlen und einen Ausblick auf die Winter-Veil-Gifts.",
+ "aufmacher": {
+  "rubrik": "Hotfixes & Patches",
+  "titel": "Pets skalieren neu: Hotfix für Hunter und Warlocks",
+  "unterzeile": "Dazu: Herb-Preise im Keller und Geschenke ab morgen",
+  "text": "Ein neuer Hotfix vom 23. Dezember lässt Hunter-Pets, Warlock-Pets und den Hawk aus Summon Hawk die Attack Power ihres Meisters gegen mehrere Creature Types teilen. Laut der Fan-Seite foreverchanges.pro war er in den US-Realms ab 01:15 UTC und in der EU ab 04:48 UTC live; Blizzard hat keine eigenen Notes veröffentlicht.\n\nDie Herbalism-Änderung vom 17. Dezember zeigt derweil ihre Folgen: Die meisten Herb-Preise sind um 40 bis 71 % gefallen, und Raid-Consumables sind laut Marktbericht über 40 % günstiger. Morgen öffnen außerdem die Winter-Veil-Gifts in Ironforge und Orgrimmar.",
+  "quellen": [
+   {
+    "name": "foreverchanges.pro (Fan-Seite, aus Client-Dateien)",
+    "url": "https://foreverchanges.pro/patch-notes"
+   },
+   {
+    "name": "timesaver.gg: Herb Prices (Fan-Seite)",
+    "url": "https://timesaver.gg/blog/wow-forever-herb-prices"
+   },
+   {
+    "name": "Warcraft Tavern: Feast of Winter Veil",
+    "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Pets und Hawk teilen jetzt den Attack Power ihres Meisters gegen Creature Types",
+     "unterzeile": "Hotfix vom 23. Dezember: Hunter und Warlock profitieren",
+     "text": "Ein neuer Hotfix, der in den US-Realms laut Fan-Seite ab 01:15 UTC und in den EU-Realms ab 04:48 UTC live war, ändert, wie Pets skalieren. Hunter-Pets, Warlock-Pets und der Hawk aus Summon Hawk teilen demnach die Attack Power ihres Meisters gegen acht Creature Types, etwa Beasts (Beastslayer) und Undead (Argent Avenger).\n\nWarlock-Pets übernehmen zusätzlich den Spell Damage des Meisters gegen Creature Types, zum Beispiel über Blessed Wizard Oil. Für diesen Hotfix hat Blizzard laut der Quelle keine eigenen Patch Notes veröffentlicht; die Angaben stammen aus Client- und Cache-Daten. Behandle Details also als nicht offiziell bestätigt.\n\nBuild-Nummer gibt es für den Hotfix keine, er kam serverseitig.",
+     "quellen": [
+      {
+       "name": "foreverchanges.pro (Fan-Seite, aus Client-Dateien)",
+       "url": "https://foreverchanges.pro/patch-notes"
+      }
+     ]
+    },
+    {
+     "titel": "Build 1.60.1.71619: 36 Soul Shards im Felblood Soul Bag und „Prefer TCP“",
+     "unterzeile": "Client-Update vom 22. Dezember, ohne Blizzard-Notes",
+     "text": "Laut foreverchanges.pro ist Build 1.60.1.71619 der aktuelle Client. Er faltet die Server-Hotfixes vom 18. bis 22. Dezember ein, darunter die Mage-Schadenserhöhungen und mehr Heilung bei Dreamless Sleep und Lily Root. Neu ist eine Netzwerk-Option „Prefer TCP“. Das Felblood Soul Bag fasst jetzt 36 statt 30 Soul Shards. Auch Zockify meldet beim Vergleich der Builds 1.60.1.71542 und 1.60.1.71619 den Sprung von 30 auf 36 Slots. Blizzard hat dazu keine Notes gepostet; die Infos stammen aus den Client-Dateien.",
+     "quellen": [
+      {
+       "name": "foreverchanges.pro (Fan-Seite, aus Client-Dateien)",
+       "url": "https://foreverchanges.pro/patch-notes"
+      },
+      {
+       "name": "Zockify: WoW Forever",
+       "url": "https://www.zockify.com/forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Sniper Shot: alle drei Ränge teilen sich einen 15-Sekunden-Cooldown",
+     "unterzeile": "Hunter-Nerf im Hotfix vom 22. Dezember",
+     "text": "Im Hotfix vom 22. Dezember wurde Sniper Shot (Hunter, Marksmanship) angepasst: Alle drei Ränge nutzen jetzt einen gemeinsamen Cooldown von 15 Sekunden. Zusätzlich treffen Volley und Blizzard nur noch Gegner, die in Sichtlinie zur Mitte des Gebiets stehen. Die Angaben stammen von einer Fan-Seite, die Änderungen aus den Spieldaten liest.",
+     "quellen": [
+      {
+       "name": "foreverchanges.pro (Fan-Seite, aus Client-Dateien)",
+       "url": "https://foreverchanges.pro/patch-notes"
+      }
+     ]
+    },
+    {
+     "titel": "Magic Candle und Sprouted Frond zaubern jetzt eigene Spells",
+     "unterzeile": "Item-Fixes aus dem Hotfix vom 22. Dezember",
+     "text": "Laut foreverchanges.pro wirkt Magic Candle nun einen eigenen Fireball statt des Mage-Fireballs Rang 1. Ein Suchergebnis nennt 15 bis 23 Feuerschaden. Sprouted Frond zaubert ein eigenes Lesser Heal. Im selben Hotfix wurde laut der Seite die Mana-Wiederherstellung mehrerer Getränke und Speisen um 25 % erhöht, etwa bei Bottled Alterac Spring Water (919 über 30 Sekunden) und Morning Glory Dew (611).",
+     "quellen": [
+      {
+       "name": "foreverchanges.pro (Fan-Seite, aus Client-Dateien)",
+       "url": "https://foreverchanges.pro/patch-notes"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Stand der Builds",
+    "punkte": [
+     "Live-Client: 1.60.1.71619 (22.12., laut Fan-Seite)",
+     "PTR: 1.60.2.71567 (19.12.)",
+     "23.12.: Pet-Skalierung gegen Creature Types (Hotfix)",
+     "22.12.: Sniper Shot 15 s gemeinsamer CD",
+     "22.12.: Soul Bag 36 Slots"
+    ],
+    "quellen": [
+     {
+      "name": "foreverchanges.pro (Fan-Seite, aus Client-Dateien)",
+      "url": "https://foreverchanges.pro/patch-notes"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Hyjal-Logs: Subtlety Rogue vorn, dahinter ein enges Feld",
+     "unterzeile": "Auswertung bis 23. Dezember, 902 Kills, 11.906 Parses",
+     "text": "Die Seite timesaver.gg wertet öffentliche Logs der 20er-Raids in Hyjal Summit aus (Stand 23. Dezember, 11:19 UTC, 194 Reports). Subtlety Rogue führt mit einem Score von 123,7 (S-Tier), gefolgt von Assassination Rogue (109,7), Affliction Warlock (103,6), Enhancement Shaman (102,3), Elemental Shaman (102,0) und Survival Hunter (101,7).\n\nDie Seite warnt selbst, dass kleine Unterschiede keine echte Stärkelücke belegen. Gemessen wird nur Schaden, keine Utility, kein Überleben. Destruction Warlock hat noch keine auswertbaren Daten. Der frühere Arms-Vorsprung sei mit mehr Kills verschwunden.",
+     "quellen": [
+      {
+       "name": "timesaver.gg: Hyjal Summit DPS (Fan-Seite)",
+       "url": "https://timesaver.gg/guides/wow-forever/tier-list/dps/hyjal-summit"
+      }
+     ]
+    },
+    {
+     "titel": "Andere Listen sehen Sub Rogue ebenfalls oben",
+     "unterzeile": "Enhancement Shaman und Fury Warrior folgen",
+     "text": "Eine Warcraft-Logs-basierte Liste (Stand 22. Dezember, Median der Top 100 je Spezialisierung über Onyxia, Hyjal Summit und Barrow Deeps) sieht Subtlety Rogue bei etwa 1.072 DPS vorn, vor Enhancement Shaman und Fury Warrior. Eine zweite Quelle kommt auf ähnliche Werte. Uneinig sind die Listen bei Survival Hunter: Eine verschob ihn nach dem Patch vom 17. Dezember von S nach A. Alle Listen sind Fan-Auswertungen.",
+     "quellen": [
+      {
+       "name": "mythicsim.com: DPS Tier List (Fan-Seite)",
+       "url": "https://mythicsim.com/wow-forever/tier-list"
+      },
+      {
+       "name": "kami-labs.fr: Tier List (Fan-Seite)",
+       "url": "https://kami-labs.fr/en/tier-list-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Pets sind stärker: Was der Hotfix für Hunter und Warlocks bedeutet",
+     "unterzeile": "Einordnung, keine Wertung der Logs",
+     "text": "Mit dem Hotfix vom 23. Dezember teilen Pets die Attack Power ihres Meisters gegen Creature Types. Das betrifft vor allem Setups, in denen Consumables oder Set-Boni gegen bestimmte Typen wirken. Wie stark sich das in Raid-Logs zeigt, lässt sich nach wenigen Stunden noch nicht sagen; aussagekräftige Zahlen kommen frühestens mit den nächsten Logs. Beachte, dass die Quelle für den Hotfix eine Fan-Seite ist.",
+     "quellen": [
+      {
+       "name": "foreverchanges.pro (Fan-Seite, aus Client-Dateien)",
+       "url": "https://foreverchanges.pro/patch-notes"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Hyjal-Score (timesaver.gg)",
+    "punkte": [
+     "Sub Rogue 123,7",
+     "Assassination Rogue 109,7",
+     "Affliction Warlock 103,6",
+     "Enhancement Shaman 102,3",
+     "Elemental Shaman 102,0",
+     "Survival Hunter 101,7"
+    ],
+    "quellen": [
+     {
+      "name": "timesaver.gg: Hyjal Summit DPS (Fan-Seite)",
+      "url": "https://timesaver.gg/guides/wow-forever/tier-list/dps/hyjal-summit"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Barrow Deeps: POLAR holt den Weltersten inklusive Umbrinoth",
+     "unterzeile": "Alliance-Gilde von US-PvP vor ripbozo",
+     "text": "Laut Warcraft Tavern hat die Alliance-Gilde POLAR (US-PvP) Barrow Deeps als erste komplett geräumt, einschließlich des Bonus-Bosses Umbrinoth. Sie war auch die erste Gilde, die den ursprünglichen Endboss Sonya Darkhallow besiegte. Die Horde-Gilde ripbozo lag dicht dahinter.\n\nDie letzten vier Bosse waren erst nach dem Reset zugänglich, weil Top-Gilden zuerst Ruf farmen mussten, um die zweite Raid-Hälfte freizuschalten. Den Artikel datiert die Quelle auf den 17. Dezember.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: POLAR World First Barrow Deeps",
+       "url": "https://www.warcrafttavern.com/forever/news/polar-claims-world-first-barrow-deeps-in-wow-forever"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal Summit: Vexillum klärte das Rennen zuerst",
+     "unterzeile": "20er-Raid, 13 Bosse",
+     "text": "Wowhead berichtet, dass Vexillum Hyjal Summit als Weltererste komplett geräumt hat. Die Race-Seite wowforeverprogress.com führt die Kills mit „13/13“ für den 20-Spieler-Raid. Der Streit um den Titel „Weltersten“ ist nicht offiziell geklärt, Blizzard hat laut den Quellen keinen Sieger gekürt.",
+     "quellen": [
+      {
+       "name": "Wowhead: World First Hyjal Summit (Vexillum)",
+       "url": "https://www.wowhead.com/forever/news/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever-384174"
+      },
+      {
+       "name": "wowforeverprogress.com: Race",
+       "url": "https://wowforeverprogress.com/en/race"
+      }
+     ]
+    },
+    {
+     "titel": "Raid-Überblick: Drei Raids seit dem 9. Dezember",
+     "unterzeile": "Onyxia’s Lair, Hyjal Summit und Barrow Deeps",
+     "text": "Wowheads Compendium und die Blizzard-Ankündigung beschreiben die drei Raids, die am 9. Dezember öffneten. Laut Server-Status-Seite startete die Öffnung um 23:00 UTC, der erste Onyxia-Kill folgte neun Minuten später. Für Raid-Neulinge ist das Compendium ein guter Einstieg in Bosse und Zugänge.",
+     "quellen": [
+      {
+       "name": "Wowhead: Forever Raid Compendium",
+       "url": "https://www.wowhead.com/forever/news/forever-raid-compendium-barrow-deeps-onyxias-lair-and-hyjal-summit-384159"
+      },
+      {
+       "name": "Blizzard News: Forever Raids Now Live",
+       "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live"
+      },
+      {
+       "name": "wowforeverprogress.com: Server Status (Fan-Seite)",
+       "url": "https://wowforeverprogress.com/en/news/wow-forever-server-status-rulesets-ptr"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Winter Veil: Gifts öffnen ab dem 25. Dezember",
+     "unterzeile": "Feast of Winter Veil läuft bis 2. Januar",
+     "text": "Das Event läuft in Forever vom 15. Dezember bis 2. Januar. Die Gifts unter den Bäumen in Ironforge und Orgrimmar lassen sich vom 25. Dezember bis 2. Januar öffnen. Das Gently Shaken Gift (Level 1) enthält Roast oder Eggnog, das Carefully Wrapped Present (Level 1) Cookies, das Festive Gift (ab Level 10) eine Wand of Holiday Cheer.\n\nDas Gaily Wrapped Present (ab Level 20) kann Non-Combat-Pets enthalten, das Ticking Present (ab Level 40) einen Mechanical Greench, 5 Preserved Holly oder Rezepte.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Feast of Winter Veil",
+       "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+      }
+     ]
+    },
+    {
+     "titel": "Winter-Veil-Questkette: Wer wann starten darf",
+     "unterzeile": "Level 10, 30 und 40",
+     "text": "Die Kette beginnt ab Level 10 mit Greatfather Winter. „Stolen Winter Veil Treats“ und „You’re a Mean One…“ gibt es ab Level 30: Der Abominable Greench (Level 36 Elite) steht laut Guide in Alterac Mountains. Ab Level 40 folgt Metzen the Reindeer in Searing Gorge oder Tanaris, Belohnung 5 Preserved Holly und 200 Ruf bei den Goblin-Fraktionen.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Feast of Winter Veil",
+       "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+      }
+     ]
+    },
+    {
+     "titel": "Mount Hyjal 55–60: Grobe Route",
+     "unterzeile": "Guides sind sich beim Einstiegslevel nicht einig",
+     "text": "Ein Guide schlägt vor: Tainted Foothills bei 55–56, Felblood Scar und Lower Hyjal bei 56–57, Barkskin Burrow und Elderwild bei 57–58, dann Dae’gun und Summit of Eternity bei 59–60. Die Staff-of-the-Mountain-Kette gilt als Schlüssel für den Schluss. Manche Guides nennen Level 54 als Start, andere 56 bis 60. Prüfe aktuelle Routen, da die Guides unterschiedlich alt sind.",
+     "quellen": [
+      {
+       "name": "WoW-Pro: Mount Hyjal 54-60",
+       "url": "https://www.wow-pro.com/mount-hyjal-leveling-guide-wow-forever/"
+      },
+      {
+       "name": "Bind on Forever: Mount Hyjal",
+       "url": "https://bindonforever.com/zones/mount-hyjal"
+      }
+     ]
+    },
+    {
+     "titel": "18-Slot-Bag aus Hyjal ab Level 56",
+     "unterzeile": "Kurze Questkette mit Run-Speed-Trinket",
+     "text": "Eine kurze Questkette in Mount Hyjal belohnt laut Guide eine 18-Slot-Tasche und ein Trinket mit Lauftempo. Du brauchst Level 56 und sprichst mit der Wirtin Sebelia im Summit of Eternity (Quest „Mending Communications“).",
+     "quellen": [
+      {
+       "name": "WoW-Pro: Mount Hyjal 54-60",
+       "url": "https://www.wow-pro.com/mount-hyjal-leveling-guide-wow-forever/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Winter Veil",
+    "punkte": [
+     "Event bis 2. Januar",
+     "Gifts: 25.12.–2.1.",
+     "Greench-Kette ab Level 30",
+     "Metzen ab Level 40"
+    ],
+    "quellen": [
+     {
+      "name": "Warcraft Tavern: Feast of Winter Veil",
+      "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "Herbs nach dem Hotfix: Prices fallen um 40–71 %",
+     "unterzeile": "Doppelte Ausbeute, aber mehr Angebot",
+     "text": "Laut Blizzards Hotfix-Notes wurde die durchschnittliche Zahl geernteter Herbs pro Node um 100 % erhöht; neun hochstufige Herbs bekamen zudem 1 bis 3 % Chance auf Black Lotus. Timesaver-Scans zeigen: Die Preise fielen ab dem 18. Dezember (01:00 bis 03:00 UTC) stark. Die meisten Herbs verloren bis zum 19. Dezember 40–71 %, Mountain Silversage in den USA und Arthas’ Tears in der EU je 71 %.\n\nBlack Lotus sank in den USA um 44 % (von 16,39 auf 9,25 Gold), in der EU um 47 %. Die Daten sind ein Mittagssnapshot, die Preise drifteten weiter nach unten.",
+     "quellen": [
+      {
+       "name": "timesaver.gg: Herb Prices (Fan-Seite)",
+       "url": "https://timesaver.gg/blog/wow-forever-herb-prices"
+      }
+     ]
+    },
+    {
+     "titel": "Per-Node-Rechnung: Wo sich Herbalism noch lohnt",
+     "unterzeile": "Modellierte Schätzung",
+     "text": "Timesaver rechnet: Dreamfoil, Plaguebloom und Gromsblood liegen pro Node ungefähr auf Break-even gegenüber dem 16. Dezember, Grave Moss und Stranglekelp liegen vorn. Kingsblood, Arthas’ Tears und Mountain Silversage sind etwa ein Drittel bis zwei Fünftel weniger wert. Die Werte sind modellierte Schätzungen, keine gemessenen Verkäufe.",
+     "quellen": [
+      {
+       "name": "timesaver.gg: Herb Prices (Fan-Seite)",
+       "url": "https://timesaver.gg/blog/wow-forever-herb-prices"
+      }
+     ]
+    },
+    {
+     "titel": "Woche 51: Dark Iron Ore teurer, Dreamfoil billiger",
+     "unterzeile": "Marktbericht 14.–20. Dezember",
+     "text": "Der Marktbericht von umbralmarket.com meldet für EU-PvE-Alliance: größter Markt Mooncloth (rund 18.700 Gold pro Tag), größter Anstieg Dark Iron Ore (+42,1 %), größter Fall Dreamfoil (−45,0 %). In den USA: Black Lotus als größter Markt (rund 7.900 Gold pro Tag), Dark Iron Ore +55,1 %, Dreamfoil −50,1 %.",
+     "quellen": [
+      {
+       "name": "umbralmarket.com: Woche 51 (Fan-Seite)",
+       "url": "https://umbralmarket.com/forever/market/report/2026-w51"
+      }
+     ]
+    },
+    {
+     "titel": "Raid-Consumables über 40 % günstiger",
+     "unterzeile": "Flasks fallen mit den Herbs",
+     "text": "Der Warenkorb für eine Melee-DPS-Raid-Nacht fiel laut umbralmarket in der EU um 41,9 % (von 18g 3s auf 10g 47s) und in den USA um 44,5 %. Timesaver nennt für Flask of the Titans einen Rückgang von 32,95 auf 19,79 Gold in den USA (−40 %).",
+     "quellen": [
+      {
+       "name": "umbralmarket.com: Woche 51 (Fan-Seite)",
+       "url": "https://umbralmarket.com/forever/market/report/2026-w51"
+      },
+      {
+       "name": "timesaver.gg: Herb Prices (Fan-Seite)",
+       "url": "https://timesaver.gg/blog/wow-forever-herb-prices"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Preise (US, Timesaver)",
+    "punkte": [
+     "Black Lotus: 16,39 g → 9,25 g (−44 %)",
+     "Flask of the Titans: 32,95 g → 19,79 g",
+     "Stand: 19. Dezember"
+    ],
+    "quellen": [
+     {
+      "name": "timesaver.gg: Herb Prices (Fan-Seite)",
+      "url": "https://timesaver.gg/blog/wow-forever-herb-prices"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Vier Rulesets, Hardcore folgt",
+     "unterzeile": "Server-Status Stand 18. Dezember",
+     "text": "Forever läuft auf Ruleset-Servern: Normal (PvE), PvP, Roleplaying und Roleplay-PvP. Gruppen können Rulesets nicht mischen. Laut wowforeverprogress.com stehen 1.731 PvP-, 1.233 Normal-, 73 Roleplay-PvP- und 36 Roleplay-Gilden in der Liste, die jedoch stark Raid-Gilden bevorzugt. Hardcore wird als Ruleset später ergänzt.",
+     "quellen": [
+      {
+       "name": "wowforeverprogress.com: Server Status (Fan-Seite)",
+       "url": "https://wowforeverprogress.com/en/news/wow-forever-server-status-rulesets-ptr"
+      }
+     ]
+    },
+    {
+     "titel": "PvP-Queues: Solo-Horde bis zu drei Stunden",
+     "unterzeile": "Einzelne Streamer-Clips",
+     "text": "Eine Zusammenstellung von Streamer-Clips berichtet, dass solo Horde-Spieler bis zu drei Stunden auf ein Schlachtfeld warteten, 5er-Gruppen aber in etwa fünf Minuten drin waren. Das ist eine einzelne Quelle und kein offizieller Wert.",
+     "quellen": [
+      {
+       "name": "kami-labs.fr: PvP-Queues (Streamer-Clips)",
+       "url": "https://kami-labs.fr/en/wow-forever/files-d-attente-jcj-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Launch: „größter in der WoW-Geschichte“",
+     "unterzeile": "Peak-Spielerzahl laut Blizzard",
+     "text": "Laut einem Suchergebnis nannte Blizzard den Start am 7. November den größten in der Geschichte von WoW, gemessen an der Peak-Online-Zahl. Offizielle Spielerzahlen gibt es nicht. Hinweis: Details stammen aus einer Zusammenfassung ohne Primärquelle.",
+     "quellen": [
+      {
+       "name": "WoW Forever Population (chaosboost.com)",
+       "url": "https://www.chaosboost.com/articles/wow-forever-population-realms-queues-and-faction-balance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Weekly-Check: Hotfix-Folgen für Consumables",
+     "unterzeile": "Raid-Nächte sind billiger",
+     "text": "Wer raidet, kann Flasks und Elixiere derzeit deutlich günstiger bekommen als vor der Herb-Änderung. Umbralmarket sieht den Melee-DPS-Warenkorb bei rund 10 Gold statt 18. Kauf nur, was du brauchst, und vergleiche die Preise in deinem Auktionshaus.",
+     "quellen": [
+      {
+       "name": "umbralmarket.com: Woche 51 (Fan-Seite)",
+       "url": "https://umbralmarket.com/forever/market/report/2026-w51"
+      },
+      {
+       "name": "timesaver.gg: Herb Prices (Fan-Seite)",
+       "url": "https://timesaver.gg/blog/wow-forever-herb-prices"
+      }
+     ]
+    },
+    {
+     "titel": "Instanz-Limit nicht mit Outage verwechseln",
+     "unterzeile": "Fünf Dungeons pro Stunde",
+     "text": "Seit einem Hotfix im November dürfen Accounts laut Server-Status-Seite fünf Dungeon-Instanzen pro Stunde betreten. Die Meldung „too many instances“ ist also keine Störung.",
+     "quellen": [
+      {
+       "name": "wowforeverprogress.com: Server Status (Fan-Seite)",
+       "url": "https://wowforeverprogress.com/en/news/wow-forever-server-status-rulesets-ptr"
+      }
+     ]
+    },
+    {
+     "titel": "Wartung: Dienstag Americas, Mittwoch Europa",
+     "unterzeile": "Hotfixes oft ohne Downtime",
+     "text": "Die wöchentliche Wartung liegt laut Fan-Seite meist am Dienstagmorgen (Americas) und Mittwochmorgen (Europa). Hotfixes kommen oft ohne Downtime, manche brauchen einen kurzen Restart mit In-Game-Hinweis.",
+     "quellen": [
+      {
+       "name": "wowforeverprogress.com: Server Status (Fan-Seite)",
+       "url": "https://wowforeverprogress.com/en/news/wow-forever-server-status-rulesets-ptr"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Hardcore-Ruleset auf dem 1.60.2-PTR",
+     "unterzeile": "Blizzard-Post vom 16. Dezember",
+     "text": "Community Manager Kaivax schrieb am 16. Dezember im Forum, das Hardcore-Ruleset sei auf dem PTR für erste Tests aktiviert. Der PTR sei im frühen Playtesting-Zustand und könne jederzeit, auch ohne Ankündigung, offline gehen. Bugs sollen per In-Game-Reporter gemeldet werden; mit F6 über einem NPC, Item oder Spell wird der Report vorausgefüllt.\n\nEin Live-Datum nennt der Post nicht.",
+     "quellen": [
+      {
+       "name": "Blizzard-Forum: PTR Patch 1.60.2 Development Notes",
+       "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136"
+      },
+      {
+       "name": "Blue Tracker (warcraftmaps.com)",
+       "url": "https://warcraftmaps.com/bluetracker/eu-651768/ptr-patch-1602-development-notes"
+      }
+     ]
+    },
+    {
+     "titel": "Datamine: Hardcore Legacy und Skyborne-Druid-Formen",
+     "unterzeile": "Datamining, nicht offiziell",
+     "text": "Ein Datamine-Artikel auf foreverdb.net nennt für 1.60.2 ein Hardcore-Legacy mit eigenen Belohnungen und Achievements sowie neue Skyborne-Druid-Formen. Blizzard hat dazu keine Patch Notes veröffentlicht; alles kann sich ändern oder nie live gehen. Fan-Roadmaps nennen Hardcore-Termine im Februar, Blizzard nicht.",
+     "quellen": [
+      {
+       "name": "foreverdb.net: PTR-1.60.2-Datamine (Datamining)",
+       "url": "https://foreverdb.net/article/wow-forever-ptr-1-60-2-datamine"
+      },
+      {
+       "name": "goldgoblin.net: Hardcore PTR",
+       "url": "https://classic.goldgoblin.net/en/wow-forever-hardcore-ptr-testing/"
+      }
+     ]
+    },
+    {
+     "titel": "Mage-Tuning „auf Basis vorläufiger Daten“",
+     "unterzeile": "Blue-Tracker-Eintrag",
+     "text": "Laut Blue-Tracker-Suchergebnis steht das jüngste Blue-Post-Thema „Mage Tuning Incoming“ von Kaivax mit Schadensanhebungen für Pyroblast und Fire Blast auf Basis vorläufiger Daten. Das genaue Datum ist in den Quellen uneinheitlich.",
+     "quellen": [
+      {
+       "name": "Wowhead Blue Tracker (Forever)",
+       "url": "https://www.wowhead.com/forever/blue-tracker"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Weihnachten in Azeroth: Winter-Veil-Gifts am 25. Dezember",
+     "unterzeile": "Event bis 2. Januar",
+     "text": "Morgen, am 25. Dezember, kannst du die Presents unter den Bäumen in Ironforge und Orgrimmar öffnen. Das Event läuft insgesamt bis 2. Januar. Das Ticking Present erfordert Level 40.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Feast of Winter Veil",
+       "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+      }
+     ]
+    },
+    {
+     "titel": "Reset: Europa Mittwoch, Americas Dienstag",
+     "unterzeile": "Wöchentlicher Rhythmus",
+     "text": "Die Wartung liegt laut Fan-Seite meist am Dienstag (Americas) und Mittwoch (Europa) früh am Morgen. Im Feiertagszeitraum kann sich das verschieben; achte auf In-Game-Hinweise.",
+     "quellen": [
+      {
+       "name": "wowforeverprogress.com: Server Status (Fan-Seite)",
+       "url": "https://wowforeverprogress.com/en/news/wow-forever-server-status-rulesets-ptr"
+      }
+     ]
+    },
+    {
+     "titel": "PTR 1.60.2: Hardcore im Test, kein Live-Termin",
+     "unterzeile": "Wichtig für Hardcore-Fans",
+     "text": "Der 1.60.2-PTR läuft seit 16. Dezember. Laut Server-Status-Seite ist für Live-Gang noch kein Datum bekannt, und der Patch soll ein längeres Wartungsfenster bringen. Das ist eine Fan-Einschätzung.",
+     "quellen": [
+      {
+       "name": "wowforeverprogress.com: Server Status (Fan-Seite)",
+       "url": "https://wowforeverprogress.com/en/news/wow-forever-server-status-rulesets-ptr"
+      },
+      {
+       "name": "Blizzard-Forum: PTR Patch 1.60.2 Development Notes",
+       "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Merkzettel",
+    "punkte": [
+     "25.12.: Winter-Veil-Gifts öffnen",
+     "2.1.: Winter Veil endet",
+     "PTR 1.60.2: ohne Live-Datum"
+    ],
+    "quellen": [
+     {
+      "name": "Warcraft Tavern: Feast of Winter Veil",
+      "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+     },
+     {
+      "name": "wowforeverprogress.com: Server Status (Fan-Seite)",
+      "url": "https://wowforeverprogress.com/en/news/wow-forever-server-status-rulesets-ptr"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages",
+  "text": "Heute Abend lohnt sich ein Blick ins Auktionshaus: Wenn du Flasks oder Elixiere für die Raids brauchst, sind sie nach dem Herb-Preisrutsch deutlich günstiger. Außerdem: Plane für morgen etwas Platz in den Taschen ein, damit du die Winter-Veil-Gifts entspannt öffnen kannst."
+ }
+}
