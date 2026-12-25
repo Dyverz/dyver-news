@@ -1,0 +1,677 @@
+{
+ "gruss": "Frohe Weihnachten, Held von Azeroth! Die Gifts liegen unter dem Baum – und im Hintergrund wartet schon Hardcore.",
+ "aufmacher": {
+  "rubrik": "Blizzard",
+  "titel": "Hardcore kommt am 4. Februar – Self-Found, Titel und eigene Legacy Points",
+  "unterzeile": "Der Test läuft schon auf dem PTR 1.60.2, live ist Hyjal weiterhin das Ziel",
+  "text": "Blizzard hat das Hardcore-Ruleset für WoW: Forever auf den 4. Februar 2027 um 15 Uhr Pacific terminiert. Permadeath ist die Kernregel; wer Level 60 erreicht, erhält den Titel „the Undying“, im Self-Found-Modus „the Lone Survivor“. Zum Start bestätigt sind 12 Hardcore-exklusive Legacy Points, die nur dort verdient und ausgegeben werden.\n\nSelf-Found sperrt Handel, Post und Auktionshaus und lässt sich nur bei der Charaktererstellung wählen. Ein toter Charakter kann in ein anderes Ruleset wechseln, aber nie zurück. Auf dem PTR 1.60.2 ist Hardcore seit dem 16. Dezember testbar, ein Tod kostet dort nichts.\n\nUnd heute? Winter Veil läuft bis 2. Januar, die Gifts öffnen sich am 25. Dezember. Offizielle Hotfix-Listen gibt es zum Fest nicht neu; der Live-Stand ist laut Fan-Quelle Build 71619.",
+  "quellen": [
+   {
+    "name": "Blizzard News",
+    "url": "https://news.blizzard.com/en-us/article/24319210"
+   },
+   {
+    "name": "Warcraft Tavern",
+    "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules/"
+   },
+   {
+    "name": "Icy Veins",
+    "url": "https://www.icy-veins.com/wow-forever/news/titles-legacy-rules-dungeon-lockouts-and-grouping-official-hardcore-ruleset-preview/"
+   },
+   {
+    "name": "WoW Forever: Hardcore on PTR",
+    "url": "https://wowforever.be/news/hardcore-is-now-open-on-the-ptr/"
+   }
+  ]
+ },
+ "seiten": [
+  {
+   "titel": "Hotfixes & Patches",
+   "artikel": [
+    {
+     "titel": "Live-Stand zu Weihnachten: Client 1.60.1, Build 71619",
+     "unterzeile": "Seit dem 22. Dezember unverändert",
+     "text": "Zum Weihnachtsmorgen findet sich keine neue offizielle Hotfix-Liste von Blizzard. Die jüngste offizielle Sammlung in den Suchergebnissen stammt vom 18. Dezember. Als Live-Version nennt eine Quelle den Client 1.60.1 (Build 71619), aktiv seit dem 22. Dezember um 14:01 Uhr Pacific.\n\nFan-Seiten wie Timesaver.gg führen ihre Hotfix-Tabellen zwar mit Stand 24. Dezember, die letzten Einträge dort sind aber vom 22. und 23. Dezember. Wer Details braucht, sollte also die Blizzard-Seite selbst prüfen; die Angaben der Fan-Seiten widersprechen sich teils.",
+     "quellen": [
+      {
+       "name": "Blizzard: WoW Forever Hotfixes",
+       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-8-2026"
+      },
+      {
+       "name": "Timesaver.gg Patch Notes",
+       "url": "https://timesaver.gg/guides/wow-forever/patch-notes"
+      },
+      {
+       "name": "Conquest Capped: PTR",
+       "url": "https://conquestcapped.com/guides/wow-forever/ptr/"
+      }
+     ]
+    },
+    {
+     "titel": "Arcanum of Rapidity gibt Castern Spell Haste",
+     "unterzeile": "Hotfix vom 22. Dezember (Fan-Tracker)",
+     "text": "Laut dem Hotfix-Tracker von Gamingcy gibt das Enchant Arcanum of Rapidity Castern seit dem 22. Dezember Spell Haste. Für den 21. Dezember listet derselbe Tracker außerdem einen Hotfix gegen eine Mage-Gold-Farm. Das ist eine Fan-Seite; die offizielle Liste nennt dazu womöglich andere Formulierungen.",
+     "quellen": [
+      {
+       "name": "Gamingcy Hotfix-Tracker",
+       "url": "https://gamingcy.com/blog/wow-forever-hotfixes"
+      }
+     ]
+    },
+    {
+     "titel": "Bug-Fix-Schwerpunkt am 18. Dezember: Camping-Buffs und Dungeon-Loot",
+     "unterzeile": "Rückblick auf den letzten offiziellen Hotfix-Eintrag",
+     "text": "Der offizielle Hotfix-Eintrag vom 18. Dezember war laut PlayerAuctions vor allem ein Bugfix-Paket. Genannt werden die Funktionsweise der Camping-Buffs und das Loot-Verhalten in Dungeons. Die Zusammenfassung stammt von einem Händler-Blog; die genauen Änderungen stehen im Blizzard-Beitrag.",
+     "quellen": [
+      {
+       "name": "PlayerAuctions Patch Notes",
+       "url": "https://www.playerauctions.com/wow-forever-guide/tips-guides/patch-notes/"
+      },
+      {
+       "name": "Blizzard: Hotfixes 18. Dezember",
+       "url": "http://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-23-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Wo du alle Patch-Notes findest",
+     "unterzeile": "Service",
+     "text": "Blizzard pflegt die Hotfixes in einem laufend aktualisierten Beitrag auf worldofwarcraft.blizzard.com. Wowhead sammelt Forever-Meldungen auf einer eigenen Hub-Seite, und für den Test-Server gibt es einen separaten PTR-Bereich. Fan-Tracker sind bequem, hinken aber teils hinterher.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever"
+      },
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever-ptr"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Stand der Builds",
+    "punkte": [
+     "Live: Client 1.60.1, Build 71619 (seit 22.12., laut Fan-Quelle)",
+     "PTR: 1.60.2 mit Hardcore-Ruleset",
+     "Letzter offizieller Hotfix-Eintrag in den Suchergebnissen: 18.12."
+    ],
+    "quellen": [
+     {
+      "name": "Conquest Capped: PTR",
+      "url": "https://conquestcapped.com/guides/wow-forever/ptr/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Klassen & Balance",
+   "artikel": [
+    {
+     "titel": "Subtlety Rogue bleibt Konsens-Platz 1 – darunter streiten die Listen",
+     "unterzeile": "Tier-Lists im Vergleich",
+     "text": "Die meisten Tier-Lists sehen Subtlety Rogue als stärkste DPS-Spec. Wowhead führt sie als S-Tier und nennt sie den stärksten Single-Target-DPS; Timesaver.gg und Boosting Market sehen es ähnlich, Letztere mit Raid-Logs vom 22. Dezember.\n\nDahinter wird es uneinig: Häufig genannt werden Enhancement Shaman und Assassination Rogue, auch Fury Warrior und Affliction Warlock tauchen weit oben auf. Simulationsbasierte Listen wie Foreverupgrades sehen dagegen Beast Mastery Hunter vorn. Viele Daten stammen noch von vor den Buffs der letzten Tage.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings"
+      },
+      {
+       "name": "Timesaver.gg Tier List",
+       "url": "https://timesaver.gg/guides/wow-forever/tier-list"
+      },
+      {
+       "name": "Foreverupgrades",
+       "url": "https://foreverupgrades.com/news-article.html?a=wow-forever-tier-list-dps-tier-list-december-2026"
+      }
+     ]
+    },
+    {
+     "titel": "Healer-Tuning vom 15. Dezember: Holy Paladin und Resto Shaman im Fokus",
+     "unterzeile": "Rückblick",
+     "text": "Blizzard hat laut Wowhead große Buffs für Holy Paladin und Restoration Shaman angekündigt, die mit der Wartung vom 15. Dezember (Europa 16. Dezember) live gingen. Ziel war es, die Heilung dreier zurückgefallener Klassen in Gruppeninhalten zu verbessern.\n\nBeim Holy Paladin heilt Holy Shock laut Lore Forever doppelt so viel vor Spell Power; Oath of Light gibt 600 statt 345 und kostet kein Mana mehr. Restoration Shaman bekommen einen kürzeren Riptide-Cooldown und 25 % mehr Mana durch Mana Tide Totem. Auch Discipline Priest wurde angepasst.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/holy-paladin-and-restoration-shaman-buffs-coming-next-week-upcoming-wow-forever-384207"
+      },
+      {
+       "name": "Lore Forever",
+       "url": "https://loreforeverwow.com/guides/wow-forever-class-buffs-next-week-holy-paladin-resto-shaman"
+      },
+      {
+       "name": "WoW Forever (Fan-News)",
+       "url": "https://wowforever.be/news/three-healers-and-warriors-get-buffs-on-15-december/"
+      }
+     ]
+    },
+    {
+     "titel": "Warrior: Änderungen an allen drei Specs, vor allem für PvP",
+     "unterzeile": "Nach dem Tuning",
+     "text": "Die Änderungen vom 15. Dezember betrafen auch alle drei Warrior-Specs. Eine Zusammenfassung nennt Anpassungen an Spearing Strike und Mortal Strike bei Arms, einen Enrage-Tweak bei Fury und eine Talent-Änderung (Iron Will) bei Protection. Die Zahlen stammen aus einer einzelnen Fan-Quelle.",
+     "quellen": [
+      {
+       "name": "WoW Forever (Fan-News)",
+       "url": "https://wowforever.be/news/healer-buffs-and-warrior-changes-are-now-live/"
+      },
+      {
+       "name": "MMOHuts",
+       "url": "https://mmohuts.com/news/wow-forever-class-tuning-buffs-paladin-priest-shaman-and-warrior-on-december-15"
+      }
+     ]
+    },
+    {
+     "titel": "Sim oder Logs? So liest du Tier-Lists richtig",
+     "unterzeile": "Einordnung",
+     "text": "Simulationsbasierte Rankings (etwa MythicSim, Forever Upgrades) und Log-Rankings (Warcraft Logs, Timesaver) kommen oft zu unterschiedlichen Ergebnissen. Logs spiegeln auch wider, wie gut eine Spec tatsächlich gespielt wird und wie viele Spieler sie wählen. Prüfe vor der Respec-Entscheidung, auf welcher Methode die Liste beruht und wie aktuell sie ist.",
+     "quellen": [
+      {
+       "name": "Timesaver.gg Tier List",
+       "url": "https://timesaver.gg/guides/wow-forever/tier-list"
+      },
+      {
+       "name": "Foreverupgrades",
+       "url": "https://foreverupgrades.com/news-article.html?a=wow-forever-tier-list-dps-tier-list-december-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Dungeons & Raids",
+   "artikel": [
+    {
+     "titel": "Hyjal Summit: So läuft der Raid mit 13 Bossen",
+     "unterzeile": "Routenüberblick",
+     "text": "Hyjal Summit ist ein 20-Spieler-Raid mit 13 Bossen und seit dem 9. Dezember offen. Mehrere Guides starten mit Bandalar. Danach lassen sich Verdant Labyrinth, Undergrove und der verschneite Flügel in beliebiger Reihenfolge clearen; erst wenn alle drei fertig sind, öffnet sich die Rootspire mit Council of Thorns, Nythus und The Wild King.\n\nDie Guides widersprechen sich teils bei Namen und Reihenfolge (ein Guide nennt Old Gloomlurker als weiteren Einstieg, ein anderer den Endboss Valdrus Blackthorne statt The Wild King). Gleiche die Route mit dem Encounter Journal ab.",
+     "quellen": [
+      {
+       "name": "Method: The Wild King",
+       "url": "https://www.method.gg/wow-forever/raids/hyjal-summit/the-wild-king"
+      },
+      {
+       "name": "MMONerds Hyjal Summit",
+       "url": "https://mmonerds.com/guides/hyjal-summit-raid-guide-wow-forever/"
+      },
+      {
+       "name": "Forevermeta",
+       "url": "https://forevermeta.me/en/guides/wow-forever-hyjal-summit-raid-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Bandalar und Ancient of Decay: Positionierung entscheidet",
+     "unterzeile": "Taktik-Notizen aus Guides",
+     "text": "Bei Bandalar raten Guides, ihn vom Raid wegzudrehen, weil Wild Slash ein Frontkegel ist; die ersten Treants sollten nach etwa 15 Sekunden an die Flanke gezogen werden. Beim Ancient of Decay dreht sich alles um Mycosis: Betroffene laufen zu einem festen Dispel-Punkt, denn jede Heilung hinterlässt ein Pilzfeld am Standort.",
+     "quellen": [
+      {
+       "name": "MMONerds Hyjal Summit",
+       "url": "https://mmonerds.com/guides/hyjal-summit-raid-guide-wow-forever/"
+      },
+      {
+       "name": "Mobalytics: Ancient of Decay",
+       "url": "https://mobalytics.gg/wow-forever/raids/ancient-of-decay-boss-guide"
+      },
+      {
+       "name": "Hyjal Summit Guide",
+       "url": "https://wowhandbook.com/raids/hyjal-summit/"
+      }
+     ]
+    },
+    {
+     "titel": "Minderel, Kathris, Stillwind: Die Stolperfallen",
+     "unterzeile": "Taktik-Notizen aus Guides",
+     "text": "Bei Elder Minderel müssen die Huntresses getrennt bleiben; bei 50 % wirkt sie Lunar Rage, dann wird sofort zur anderen Huntress gewechselt. Kathris the Haunted: Shriek unterbrechen, Soul-Rip-Kopien stunnen und töten, und die Heiler sollten den Raid kurz vor 40 % hochziehen. Tracker Stillwind tankst du in der Plattformmitte, sonst droht der Absturz vom Rand.",
+     "quellen": [
+      {
+       "name": "Mobalytics: Elder Minderel",
+       "url": "https://mobalytics.gg/wow-forever/raids/elder-minderel-boss-guide"
+      },
+      {
+       "name": "MMONerds Hyjal Summit",
+       "url": "https://mmonerds.com/guides/hyjal-summit-raid-guide-wow-forever/"
+      }
+     ]
+    },
+    {
+     "titel": "Council of Thorns und The Wild King",
+     "unterzeile": "Das Finale",
+     "text": "Der Council of Thorns besteht aus vier Druiden-Councilors mit gemeinsamem Lebenspool; Guides empfehlen, den Treant-Beschwörer wegzukiten und Tranquility zu unterbrechen. Beim Wild King bleibt der Boss bei 45 % in der Raidmitte (wegen Assimilation), bei Dire Laceration wird der Tank getauscht, und Wild Spirits werden getötet, wenn sie am Boss vorbeikommen.",
+     "quellen": [
+      {
+       "name": "Method: The Wild King",
+       "url": "https://www.method.gg/wow-forever/raids/hyjal-summit/the-wild-king"
+      },
+      {
+       "name": "MMONerds Hyjal Summit",
+       "url": "https://mmonerds.com/guides/hyjal-summit-raid-guide-wow-forever/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Quests, Leveln & Gebiete",
+   "artikel": [
+    {
+     "titel": "Mount Hyjal: Level 55–60 und der Weg hinein",
+     "unterzeile": "Zonen-Überblick",
+     "text": "Die meisten Quellen führen Mount Hyjal als Zone für die Level 55 bis 60, laut Group Finder. Du erreichst sie zu Fuß von Winterspring über Darkwhisper Gorge; Boot oder Attunement brauchst du nicht. Manche Guides sehen den Quest-Schwerpunkt bei 56–60, einer nennt erste Quests schon ab 54.\n\nBlizzard bezeichnet Hyjal als Finale der Leveling-Reise. Die Raids Hyjal Summit (20 Spieler) und Barrow Deeps (10 Spieler, 8 Bosse) öffnen von hier aus.",
+     "quellen": [
+      {
+       "name": "Timesaver: Mount Hyjal",
+       "url": "https://timesaver.gg/blog/wow-forever-mount-hyjal-zone-guide"
+      },
+      {
+       "name": "Wowlevelingguide",
+       "url": "https://www.wowlevelingguide.com/wow-forever-mount-hyjal-guide/"
+      },
+      {
+       "name": "Bytetavern",
+       "url": "https://bytetavern.com/wow-forever-mount-hyjal/"
+      }
+     ]
+    },
+    {
+     "titel": "Grobe Route durch Hyjal",
+     "unterzeile": "Vorschlag eines Fan-Guides",
+     "text": "Eine Route sieht so aus: Level 55–57 in Tainted Foothills und Felblood Scar, 57–58 in Barkskin Burrow, 58–59 in Cradle of Tranquility und 59–60 in Dae'gun sowie Summit of Eternity. Die Reihenfolge ist ein Vorschlag, andere Guides empfehlen, bei Level 55–57 anzukommen.",
+     "quellen": [
+      {
+       "name": "Leprestore: Hyjal Leveling",
+       "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-mount-hyjal-leveling-guide/"
+      },
+      {
+       "name": "Vi.ki Leveling",
+       "url": "https://wowforever.vi.ki/leveling-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Winter Veil: Event bis 2. Januar, Geschenke ab dem 25.",
+     "unterzeile": "Aktueller Stand",
+     "text": "Die Feast of Winter Veil läuft laut mehreren Quellen vom 15. Dezember bis 2. Januar. Heute, am 25. Dezember, liegen Geschenke unter den Bäumen. Die Greench-Dailys („You're a Mean One…“) starten ab Level 30; ein Guide nennt dafür 3.300 XP. Die genaue Uhrzeit des Event-Endes ist nicht belegt.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Winter Veil",
+       "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+      },
+      {
+       "name": "Leprestore Winter Veil",
+       "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-winter-veil-guide/"
+      },
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever-ptr/quests/world-events/winter-veil"
+      }
+     ]
+    },
+    {
+     "titel": "Mehr Gold aus Quests seit dem 10. November",
+     "unterzeile": "Hintergrund",
+     "text": "Laut Conquest Capped zahlen seit einem Hotfix am 10. November die meisten Quests ab Level 48 zusätzlich Gold. Daher listet der Stratholme-Guide die Gold-Belohnungen nicht einzeln. Bei Scholomance fallen nur 15 Gold für Krinkle und zwei Thorium Bars als Kosten an.",
+     "quellen": [
+      {
+       "name": "Conquest Capped: Stratholme",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-stratholme-quests/"
+      },
+      {
+       "name": "Conquest Capped: Scholomance",
+       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-scholomance-quests/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Berufe, Gold & Auktionshaus",
+   "artikel": [
+    {
+     "titel": "Welche Crafts sich laut Timesaver gerade lohnen",
+     "unterzeile": "Stand 24. Dezember",
+     "text": "Das Profit-Tool von Timesaver nennt für den 24. Dezember Demonheart Spaulders (Tailoring, +183 g), Hyper Deluxe Sniper Rifle Mk XVII (Engineering, +159 g) und Greenhammer (Blacksmithing, +101 g) als Top-Crafts nach Abzug der Gebühr. Timesaver verkauft selbst Gold-Services; die Zahlen sind Momentaufnahmen.",
+     "quellen": [
+      {
+       "name": "Timesaver: Profit-Tool",
+       "url": "https://timesaver.gg/tools/wow-forever/professions/profit"
+      },
+      {
+       "name": "Timesaver: Gold-Guide",
+       "url": "https://timesaver.gg/blog/wow-forever-gold-farming-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Auktionshaus-Gebühren: 5 % vs. 15 %",
+     "unterzeile": "Grundlagen",
+     "text": "Laut Raiddex behält das Auktionshaus deiner Fraktion 5 % des Verkaufspreises, die neutralen Goblin-Auktionshäuser verlangen 15 %. Wer teure Items verkauft, spart mit dem Fraktions-AH also spürbar.",
+     "quellen": [
+      {
+       "name": "Raiddex: Gold Farming",
+       "url": "https://raiddex.com/en/wow-forever/guides/gold-farming"
+      }
+     ]
+    },
+    {
+     "titel": "Farm-Ranglisten widersprechen sich",
+     "unterzeile": "Vorsicht bei Gold/h",
+     "text": "Metabot nennt Dust Stormer in Silithus mit rund 111 g pro Stunde als besten Level-60-Spot, Rankedboost führt den Dire-Maul-North-Solo-Rogue-Tribute-Run mit etwa 124 g/h. Für Letzteren berichtet Wowhead allerdings von einem Hotfix, der Solo-Rogue-Runs sehr schwer macht. Die Hersteller dieser Listen sind meist Gold-Händler.",
+     "quellen": [
+      {
+       "name": "Metabot",
+       "url": "https://metabot.gg/en/wow-forever/gold-farming"
+      },
+      {
+       "name": "Rankedboost",
+       "url": "https://rankedboost.com/world-of-warcraft/forever/gold-farming/"
+      },
+      {
+       "name": "Wowhead: Rogue DMT nerfed",
+       "url": "https://wowhead.com/forever/news/another-solo-farm-bites-the-dust-rogue-dmt-nerfed-384327"
+      }
+     ]
+    },
+    {
+     "titel": "Preis-Beispiele vom 16. Dezember",
+     "unterzeile": "Kräuter und Erze",
+     "text": "Epiccarry meldete für den 16. Dezember Dreamfoil bei 62 s 16 c (US) und 59 s 12 c (EU), Mithril Ore bei 9 s 41 c (US) und 10 s 14 c (EU). Preise schwanken stark, nutze sie nur als Anhaltspunkt.",
+     "quellen": [
+      {
+       "name": "Epiccarry",
+       "url": "https://epiccarry.com/blogs/wow-forever-gold-farming/"
+      }
+     ]
+    },
+    {
+     "titel": "Mining als verlässlichster Gold-Beruf?",
+     "unterzeile": "Einschätzung",
+     "text": "Timesaver sieht Mining mit 47 bis 70 Gold pro gespielter Stunde als verlässlichsten Sammelberuf. Foreverstacks empfiehlt dagegen Alchemy, Tailoring und Leatherworking wegen der Cooldown-Crafts, mit Herbalism als Zulieferer für Alchemy.",
+     "quellen": [
+      {
+       "name": "Timesaver",
+       "url": "https://timesaver.gg/blog/wow-forever-gold-farming-guide"
+      },
+      {
+       "name": "Foreverstacks",
+       "url": "https://foreverstacks.com/blog/best-professions-for-gold-wow-forever/"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Zahlen",
+    "punkte": [
+     "AH-Gebühr: 5 % Fraktion / 15 % Goblin",
+     "Dreamfoil 16.12.: ca. 62 s (US), 59 s (EU)",
+     "Mithril Ore 16.12.: ca. 9 s (US), 10 s (EU)"
+    ],
+    "quellen": [
+     {
+      "name": "Raiddex",
+      "url": "https://raiddex.com/en/wow-forever/guides/gold-farming"
+     },
+     {
+      "name": "Epiccarry",
+      "url": "https://epiccarry.com/blogs/wow-forever-gold-farming/"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Community: Rekorde, Gilden, Streamer, Server",
+   "artikel": [
+    {
+     "titel": "Vier Rulesets statt Realms",
+     "unterzeile": "Wie Forever Spieler sortiert",
+     "text": "In Forever ersetzen Rulesets die klassischen Realms. Blizzard hat vier Rulesets vorgestellt; Hardcore stößt zum Start im Februar dazu. Das Konzept erklärt Icy Veins im Überblick.",
+     "quellen": [
+      {
+       "name": "Icy Veins: Rulesets",
+       "url": "https://www.icy-veins.com/wow-forever/news/rulesets-replace-realms-in-wow-forever-heres-how-it-works/"
+      },
+      {
+       "name": "TweakTown",
+       "url": "https://tweaktown.com/news/113686/blizzard-reveals-four-rulesets-for-wow-forevers-realmless-design"
+      }
+     ]
+    },
+    {
+     "titel": "Hardcore auf dem PTR: Freiwillige Testtode",
+     "unterzeile": "Community testet",
+     "text": "Seit dem 16. Dezember ist das Hardcore-Ruleset auf dem PTR 1.60.2 offen. Ein Tod dort kostet nichts, Spieler testen Permadeath, Self-Found und das Duel to the Death. Der PTR kann jederzeit offline gehen.",
+     "quellen": [
+      {
+       "name": "WoW Forever: Hardcore on PTR",
+       "url": "https://wowforever.be/news/hardcore-is-now-open-on-the-ptr/"
+      },
+      {
+       "name": "Conquest Capped: PTR",
+       "url": "https://conquestcapped.com/guides/wow-forever/ptr/"
+      }
+     ]
+    },
+    {
+     "titel": "Wo die Szene diskutiert",
+     "unterzeile": "Service",
+     "text": "Wowhead bündelt Forever-News und Guides auf einer Hub-Seite, daneben gibt es Fan-Portale wie wowforever.news. Offizielles Feedback sammelt Blizzard in den Foren, etwa im Thread zur Ruleset-Wahl.",
+     "quellen": [
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever"
+      },
+      {
+       "name": "Forever News",
+       "url": "https://wowforever.news/"
+      },
+      {
+       "name": "Blizzard-Forum: Ruleset",
+       "url": "https://eu.forums.blizzard.com/en/wow/t/630507/1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Guides & Tipps",
+   "artikel": [
+    {
+     "titel": "Weekly Gold Quest: In Demand – Ancient Elven Curiosities",
+     "unterzeile": "Level 60, einmal pro Woche",
+     "text": "Laut einer Quelle gibt es eine wöchentliche Level-60-Quest, die Gold zahlt: „In Demand: Ancient Elven Curiosities“. Sie startet in Booty Bay und führt nach Dire Maul. Wowhead berichtet außerdem, dass die aktuelle Gold-Quest Stratholme und Scholomance verlangt – die Angaben unterscheiden sich, prüfe daher die Quest im Spiel.",
+     "quellen": [
+      {
+       "name": "Space4Games",
+       "url": "https://space4games.com/en/games-en/wow-forever-weekly-quest-level-60/"
+      },
+      {
+       "name": "Wowhead",
+       "url": "https://www.wowhead.com/forever/news/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever-384325"
+      }
+     ]
+    },
+    {
+     "titel": "Hyjal Summit vorbereiten",
+     "unterzeile": "Checkliste",
+     "text": "Lies vor dem Pull die Boss-Guides von Method oder Mobalytics, kläre den Dispel-Punkt für Ancient of Decay und verteile Interrupts für Kathris und den Council. Prüfe die Route in der Raidgruppe vorab, damit niemand die Rootspire zu früh betritt.",
+     "quellen": [
+      {
+       "name": "Method",
+       "url": "https://www.method.gg/wow-forever/raids/hyjal-summit/the-wild-king"
+      },
+      {
+       "name": "Mobalytics",
+       "url": "https://mobalytics.gg/wow-forever/raids/ancient-of-decay-boss-guide"
+      }
+     ]
+    },
+    {
+     "titel": "Hardcore-Vorbereitung",
+     "unterzeile": "Aus den Regeln",
+     "text": "Self-Found sperrt Handel, Post und Auktionshaus und lässt sich nur bei der Charaktererstellung wählen. Wer das Ruleset später am Händler abschaltet, kann nie zurück. Ein toter Hardcore-Charakter lässt sich in ein anderes Ruleset verschieben, aber nicht zurück nach Hardcore.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern",
+       "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules/"
+      },
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/titles-legacy-rules-dungeon-lockouts-and-grouping-official-hardcore-ruleset-preview/"
+      }
+     ]
+    },
+    {
+     "titel": "Profession-Leveling günstig planen",
+     "unterzeile": "Kosten",
+     "text": "Timesafers Rechner nennt für das US-Alliance-AH die günstigsten Routen von 1 bis 300: Cooking für etwa 2 g 98 s, First Aid ab 15 g 81 s, Alchemy ab 29 g 42 s. Preise variieren je nach Realm.",
+     "quellen": [
+      {
+       "name": "Timesaver: Professions",
+       "url": "https://timesaver.gg/tools/wow-forever/professions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Blizzard: Ankündigungen, Interviews, Entwickler-Aussagen",
+   "artikel": [
+    {
+     "titel": "Hardcore startet am 4. Februar um 15 Uhr Pacific",
+     "unterzeile": "Offizielle Ankündigung",
+     "text": "Blizzard hat angekündigt, dass das Hardcore-Ruleset von WoW: Forever am 4. Februar 2027 live geht, 15:00 Uhr Pacific (23:00 GMT). Permadeath ist die Kernmechanik. Zum Level-60-Titel gibt es „the Undying“, im Self-Found-Modus „the Lone Survivor\"; 12 Hardcore-exklusive Legacy Points sind zum Start bestätigt.",
+     "quellen": [
+      {
+       "name": "Blizzard News",
+       "url": "https://news.blizzard.com/en-us/article/24319210"
+      },
+      {
+       "name": "Warcraft Tavern",
+       "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules/"
+      },
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/titles-legacy-rules-dungeon-lockouts-and-grouping-official-hardcore-ruleset-preview/"
+      }
+     ]
+    },
+    {
+     "titel": "Legacy-Belohnungen bleiben getrennt",
+     "unterzeile": "Hardcore-Regeln",
+     "text": "Laut Warcraft Tavern sind die Legacy-Belohnungen im Hardcore-Ruleset getrennt: Punkte werden dort verdient und dort ausgegeben. Details zu Dungeon-Lockouts und Gruppenregeln fasst Icy Veins zusammen.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Legacy",
+       "url": "https://www.warcrafttavern.com/forever/news/legacy-rewards-will-be-separate-on-the-wow-forever-hardcore-ruleset/"
+      },
+      {
+       "name": "Icy Veins",
+       "url": "https://www.icy-veins.com/wow-forever/news/titles-legacy-rules-dungeon-lockouts-and-grouping-official-hardcore-ruleset-preview/"
+      }
+     ]
+    },
+    {
+     "titel": "Roadmap bis Sommer 2027",
+     "unterzeile": "BlizzCon-Folie, keine festen Daten",
+     "text": "Die BlizzCon-Roadmap reicht bis Sommer 2027. Fürs Frühjahr nennen Quellen zwei neue Raids (10 und 20 Spieler), zwei Dungeons, ein neues Gebiet und eine Legendary-Questreihe, im Sommer einen überarbeiteten Klassiker-Raid, einen weiteren Raid, zwei Dungeons und Updates für Berufe und Legacy. Feste Termine gibt es nicht; Blizzard behält sich Anpassungen vor.",
+     "quellen": [
+      {
+       "name": "GameSpot",
+       "url": "https://www.gamespot.com/articles/how-wow-forever-is-pushing-the-envelope-and-what-comes-after-launch/"
+      },
+      {
+       "name": "IGGM Roadmap",
+       "url": "https://www.iggm.com/news/wow-forever-roadmap-2026-2027-beta-launch-raids-hardcore-what-next"
+      },
+      {
+       "name": "Timesaver Roadmap",
+       "url": "https://timesaver.gg/blog/wow-forever-roadmap-after-launch"
+      }
+     ]
+    },
+    {
+     "titel": "Hinweis: Fan-Roadmaps gehen auseinander",
+     "unterzeile": "Einordnung",
+     "text": "Ob die Roadmap „2 neue Klassen-/Rassen-Kombinationen“ enthält, ist umstritten: Icy Veins listete sie, Blizzards Folie zeigt laut einer Quelle stattdessen eine neue Legendary-Questreihe. Nimm nur Bestätigtes ernst.",
+     "quellen": [
+      {
+       "name": "Forevermastery Roadmap",
+       "url": "https://forevermastery.com/en/guides/wow-forever-roadmap"
+      },
+      {
+       "name": "IGGM Roadmap",
+       "url": "https://www.iggm.com/news/wow-forever-roadmap-2026-2027-beta-launch-raids-hardcore-what-next"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Termine & Events",
+   "artikel": [
+    {
+     "titel": "Heute: Winter-Veil-Geschenke",
+     "unterzeile": "25. Dezember",
+     "text": "Heute erscheinen die Geschenke unter den Festbäumen. Das Event Feast of Winter Veil läuft noch bis zum 2. Januar. Event-Währung sind Enchanted Snowflakes.",
+     "quellen": [
+      {
+       "name": "Warcraft Tavern: Winter Veil",
+       "url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
+      },
+      {
+       "name": "Gfinity Esports",
+       "url": "https://www.gfinityesports.com/article/world-of-warcraft-forever-feast-of-winter-veil-dates-quests-rewards"
+      }
+     ]
+    },
+    {
+     "titel": "Hardcore: 4. Februar 2027",
+     "unterzeile": "Release-Termin",
+     "text": "Das Ruleset geht am 4. Februar 2027 um 15 Uhr Pacific live. Zum Testen steht der PTR 1.60.2 offen.",
+     "quellen": [
+      {
+       "name": "Blizzard News",
+       "url": "https://news.blizzard.com/en-us/article/24319210"
+      },
+      {
+       "name": "Conquest Capped: PTR",
+       "url": "https://conquestcapped.com/guides/wow-forever/ptr/"
+      }
+     ]
+    },
+    {
+     "titel": "Ausblick 2027",
+     "unterzeile": "Spring und Summer",
+     "text": "Für Frühjahr und Sommer 2027 hat Blizzard neue Raids, Dungeons und Quests angekündigt, jedoch ohne festes Datum.",
+     "quellen": [
+      {
+       "name": "GameSpot",
+       "url": "https://www.gamespot.com/articles/how-wow-forever-is-pushing-the-envelope-and-what-comes-after-launch/"
+      },
+      {
+       "name": "Timesaver Roadmap",
+       "url": "https://timesaver.gg/blog/wow-forever-roadmap-after-launch"
+      }
+     ]
+    }
+   ],
+   "kasten": {
+    "titel": "Kalender",
+    "punkte": [
+     "25.12.: Winter-Veil-Geschenke",
+     "2.1.2027: Winter Veil endet",
+     "4.2.2027, 15 Uhr PT: Hardcore live"
+    ],
+    "quellen": [
+     {
+      "name": "Blizzard News",
+      "url": "https://news.blizzard.com/en-us/article/24319210"
+     }
+    ]
+   }
+  }
+ ],
+ "zumSchluss": {
+  "titel": "Tipp des Tages",
+  "text": "Nutze die Feiertage, um vor dem Hyjal-Raid die Boss-Guides zu lesen und deine Route mit der Gruppe abzusprechen. Wer Hardcore plant, überlegt vorher, ob Self-Found zu seinem Spielstil passt: Die Wahl ist nur bei der Charaktererstellung möglich."
+ }
+}
