@@ -1,0 +1,689 @@
+{
+  "gruss": "Guten Morgen und frohe Weihnachten! Heute ist der erste Feiertag. Draußen ist es nass und mild. Mach es dir gemütlich. Hier kommen die Nachrichten für dich.",
+  "aufmacher": {
+    "rubrik": "Weihnachten",
+    "titel": "Nass draußen, schön drinnen: Dein Weihnachtstag",
+    "unterzeile": "Regen statt Schnee, dafür ein voller Fernsehabend mit Helene Fischer",
+    "text": "Weiße Weihnachten gibt es dieses Jahr nicht. Schnee fällt nur in den Alpen. Bei uns bringt Tief „Isabelle“ Regen und Wind. Die Temperaturen liegen bei etwa 5 bis 12 Grad.\n\nAm Nachmittag wartet die Weihnachtsansprache von König Charles. Sie läuft um 16 Uhr deutscher Zeit. Am Abend zeigt das ZDF um 20:15 Uhr die Helene Fischer Show. Wer lieber rät, findet bei RTL das Weihnachts-Special von „Wer wird Millionär?“.\n\nDie Läden sind heute zu. Auch der Bundespräsident hat zu Weihnachten gesprochen. Er dankt allen, die sich für andere einsetzen. Mehr dazu findest du auf den nächsten Seiten.",
+    "quellen": [
+      {
+        "name": "Kurier: Weihnachtswetter 2026",
+        "url": "https://www.kurierverlag.de/welt/weihnachtswetter-2026-regen-und-sturm-schnee-nur-in-den-alpen-zr-94653830.html"
+      },
+      {
+        "name": "rtv: TV an Weihnachten 2026",
+        "url": "https://www.rtv.de/tv-an-weihnachten-2026/"
+      },
+      {
+        "name": "Royal Central: Ansprache des Königs",
+        "url": "https://royalcentral.co.uk/royal-news/kings-christmas-speech-220135/"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Der Wasserbahnhof wird Stück für Stück wieder aufgebaut",
+          "unterzeile": "Erst kommt der Rückbau, dann die große Sanierung",
+          "text": "Der Wasserbahnhof an der Ruhr braucht noch viel Geduld. Nach dem Hochwasser ist vieles dort nicht mehr zu gebrauchen. Deshalb wird jetzt zuerst alles ausgebaut, was kaputt ist. Das betrifft vor allem die Strom-, Heizungs- und Lüftungstechnik.\n\nDie Stadt rechnet damit, dass dieser erste Schritt Ende Februar 2027 fertig ist. Anfang 2027 sollen weitere Arbeiten ausgeschrieben werden. Der eigentliche Wiederaufbau läuft dann 2027 und 2028.\n\nAuch neue Pächter werden gesucht. Damit will die Stadt in der ersten Hälfte von 2027 beginnen. Dann kommt hoffentlich bald wieder Leben an den Fluss.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Sanierung des Wasserbahnhofs startet",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/sanierung-des-muelheimer-wasserbahnhofs-startet"
+            }
+          ]
+        },
+        {
+          "titel": "Das dritte Kita-Jahr soll nichts mehr kosten",
+          "unterzeile": "Das Land NRW plant Entlastung für Familien",
+          "text": "Das Land Nordrhein-Westfalen möchte die Beiträge für den Kindergarten weiter senken. Künftig sollen die letzten drei Jahre vor der Schule kostenfrei sein. Für Familien in Mülheim wäre das ein Jahr mehr ohne Gebühren. Das soll ab dem 1. August 2027 gelten. Aber nur, wenn der Landtag das Gesetz beschließt. Dort wird der Entwurf noch beraten.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Kostenfreies drittes Kita-Jahr",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/kostenfreies-drittes-kita-jahr-entlastet-muelheimer-familien"
+            }
+          ]
+        },
+        {
+          "titel": "Das Tierheim sucht Hilfe für 109 Tiere",
+          "unterzeile": "Geldspenden und Futter sind willkommen",
+          "text": "Im städtischen Tierheim warten noch 109 Tiere auf ein neues Zuhause. Das Tierheim bittet deshalb um Spenden. Gern gesehen sind Geld, Futter oder Gutscheine von Futterhändlern. So kann das Team auch passendes Futter für Tiere mit Allergien kaufen. Sachspenden nimmt das Tierheim nicht an, weil der Platz zum Lagern fehlt. Anrufen kannst du montags, dienstags, donnerstags und freitags von 13 bis 16:30 Uhr unter 0208 / 372211. Besuche gibt es nur nach Termin.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Rathaus-Reporter zum Tierheim",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/dein-rathaus-reporter/dein-rathaus-reporter-muelheimer-tierheim-ermoeglicht-auch"
+            }
+          ]
+        },
+        {
+          "titel": "45 Millionen Euro für bezahlbares Wohnen",
+          "unterzeile": "Das Land hat 2026 viel Geld nach Mülheim gegeben",
+          "text": "Die Stadt zieht eine Bilanz für das Jahr 2026. Rund 45 Millionen Euro Landesgeld gab es für das Wohnen. Damit wurde der Bau von 130 Mietwohnungen auf den Weg gebracht. Die größte Baustelle ist an der Filchnerstraße mit 51 Wohnungen. Außerdem werden 64 Wohnungen modernisiert, damit sie weniger Energie brauchen. Auch im nächsten Jahr liegen schon neue Anträge vor.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Bilanz der Wohnbauförderung 2026",
+              "url": "https://cms.muelheim-ruhr.de/stadtraum/planen-und-bauen/service-bauen/bauberatung/stadt-zieht-fuer-2026-bilanz-45-millionen-euro"
+            }
+          ]
+        },
+        {
+          "titel": "Die Otto-Pankok-Schule ist fast fertig saniert",
+          "unterzeile": "Rund 1.000 Schüler lernen im neuen Haus",
+          "text": "Der Oberbürgermeister hat sich die Arbeiten an der Otto-Pankok-Schule angesehen. Das Hauptgebäude wird seit Ende der Sommerferien 2026 wieder genutzt. Es gibt einen Neubau mit 11 Unterrichtsräumen, 3 Musikräumen und 9 Räumen für Naturwissenschaften. Dazu kommt ein Forum mit rund 400 Plätzen. Die Kosten liegen bei etwa 42 Millionen Euro. Nur die Außenanlagen werden noch umgestaltet.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Sanierung der Otto-Pankok-Schule",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/sanierungs-und-erweiterungsmassnahmen-oberbuergermeister"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Gut zu wissen zwischen den Jahren",
+        "punkte": [
+          "Stadtverwaltung: Betriebsferien noch bis Freitag, 1. Januar. Ab Montag, 4. Januar, ist wieder normal geöffnet.",
+          "Notdienste vom 28. bis 30. Dezember: Jobcenter und Sozialamt von 8 bis 13 Uhr, Jugendamt bei Gefahr für Kinder von 9 bis 15 Uhr (Telefon 0175 / 29 64 967).",
+          "Fundtiere: Berufsfeuerwehr, Telefon 0208 / 455-3790.",
+          "Müllabfuhr: Der Freitag, 1. Januar, wird auf Samstag, 2. Januar, vorgezogen."
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Betriebsferien und Notdienste",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/notdienste-eingerichtet-betriebsferien-bei-der-stadtverwaltung"
+          },
+          {
+            "name": "Stadt Mülheim: Müllabfuhr verschiebt sich",
+            "url": "https://cms.muelheim-ruhr.de/leben-in-muelheim/natur-und-umwelt/abfallentsorgung-und-gebuehren/muellabfuhr-verschiebt-sich-an"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Picasso im Kunstmuseum: Nur noch bis 10. Januar",
+          "unterzeile": "Auch am zweiten Feiertag ist das Haus offen",
+          "text": "Im Kunstmuseum läuft die Ausstellung „Pablo Picasso. Beautiful Beast“. Sie ist nur noch bis zum 10. Januar 2027 zu sehen. Wer sie noch sehen will, hat über die Feiertage gute Gelegenheit.\n\nLaut Veranstaltungskalender der Stadt ist das Museum am 26. Dezember von 11 bis 18 Uhr geöffnet. Dort laufen außerdem „CHAOS“ und „Neuland in Sicht“ noch bis zum 31. Januar. Die Ausstellung „Tomas Kleiner. Im Wind“ bleibt sogar bis zum 29. März 2027.\n\nTipp: Ruf vorher kurz an oder schau auf die Seite der Stadt. Öffnungszeiten können sich an Feiertagen ändern.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Kunst & Kultur",
+              "url": "https://kultur.muelheim-ruhr.de/"
+            }
+          ]
+        },
+        {
+          "titel": "Drei Vereine bekommen den Heimat-Preis",
+          "unterzeile": "15.000 Euro für Menschen, die sich einsetzen",
+          "text": "Das Land NRW hat drei Mülheimer Gruppen mit dem Heimat-Preis ausgezeichnet. Den ersten Preis mit 6.000 Euro bekommt SUSI. Die Gruppe zeigt älteren Menschen, wie sie digitale Dinge nutzen, zum Beispiel Online-Banking. Den zweiten Preis mit 5.000 Euro bekommt der Verein SVLS. Er berät Menschen und hat einen offenen Treff am Regenbogenplatz. Den dritten Preis mit 4.000 Euro bekommt die Arbeitsgemeinschaft Mülheimer Künstlerinnen und Künstler. Sie organisiert zum Beispiel offene Ateliers.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Heimat-Preis 2026",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/politik/repraesentation-der-stadt/veranstaltungen-und-empfaenge/heimat-preis-2026-an-drei"
+            }
+          ]
+        },
+        {
+          "titel": "Kaputt? Im Repair-Café wird oft geholfen",
+          "unterzeile": "Am 9. Januar in der Stadtbibliothek",
+          "text": "Im Repair-Café helfen freiwillige Bastler beim Reparieren. Das nächste Treffen ist am Samstag, 9. Januar 2027, von 10:30 bis 13:30 Uhr in der Stadtbibliothek. Zur gleichen Zeit gibt es dort einen Linux-Treff. Vielleicht hast du ein Gerät, das nicht mehr will. Dann lohnt sich ein Versuch, bevor du es wegwirfst.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Kunst & Kultur",
+              "url": "https://kultur.muelheim-ruhr.de/"
+            }
+          ]
+        },
+        {
+          "titel": "Silvester feiern im Schilderhaus",
+          "unterzeile": "Eintritt frei, um Mitternacht gibt es Sekt",
+          "text": "Wer an Silvester tanzen möchte, kann ins Schilderhaus an der Südstraße 2 gehen. Die Party „Die Nacht des Jahres“ beginnt am 31. Dezember um 20 Uhr. Der Eintritt ist frei. Es gibt keinen Mindestverzehr und keinen Silvester-Aufschlag. Um Mitternacht gibt es ein Glas Sekt zum Anstoßen. In einem anderen Portal war die Veranstaltung als abgesagt eingetragen. Frag also lieber vorher nach.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Silvesterparty 2026",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/silvesterparty_2026_-_die_nacht_des_jahres/482714"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "26.12., 11 bis 18 Uhr: Kunstmuseum (Picasso, CHAOS, Neuland in Sicht)",
+          "31.12., 20 Uhr: Silvesterparty im Schilderhaus",
+          "4.1., 19 Uhr: Online-Anmeldung für Kunstkurse für Kinder und Jugendliche startet",
+          "9.1., 10:30 bis 13:30 Uhr: Repair-Café, Stadtbibliothek",
+          "15.1., 20 Uhr: Bundesjugendorchester in der Stadthalle (Debussy, Wagner, Berlioz)",
+          "18. und 19.1.: Tagung „Bildungsbauten als Museen?“ im Kunstmuseum, kostenlos"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Kunst & Kultur",
+            "url": "https://kultur.muelheim-ruhr.de/"
+          },
+          {
+            "name": "Stadt Mülheim: Bundesjugendorchester",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/das-bundesjugendorchester-zu-gast-in-der-stadthalle"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Steinmeier dankt allen, die anpacken",
+          "unterzeile": "In seiner letzten Weihnachtsansprache lobt er das Ehrenamt",
+          "text": "Der Bundespräsident hat zum letzten Mal als Staatsoberhaupt zu Weihnachten gesprochen. Sein Thema war Dankbarkeit. Er sagte, aus Dankbarkeit wachse auch der Wunsch, selbst etwas zu tun. Er dankte Lehrern, Polizisten, Feuerwehrleuten, Ärzten und Menschen in der Altenpflege. Auch den vielen Menschen im Ehrenamt galt sein Dank.\n\nSteinmeier sagte, die Demokratie sei stark, weil so viele sie tragen. Er sprach auch über Sorgen und schlechte Nachrichten. Er warnte vor Hass und ständiger Empörung. Sie vergifteten das Miteinander. Seine Amtszeit endet im März 2027.",
+          "quellen": [
+            {
+              "name": "Bundespräsident: Weihnachtsansprache 2026",
+              "url": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Frank-Walter-Steinmeier/Reden/2026/12/261225-Weihnachtsansprache.html"
+            },
+            {
+              "name": "t-online: Steinmeiers letzte Weihnachtsansprache",
+              "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101588888/weihnachtsansprache-steinmeier-warnt-vor-hass-und-dauerempoerung.html"
+            },
+            {
+              "name": "nbtimes: Dankbarkeit zum Abschied",
+              "url": "https://www.nbtimes.de/post/weihnachtsansprache-steinmeier-2026-dankbarkeit"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Brief kostet bald 1,15 Euro",
+          "unterzeile": "Was sich im Januar noch verändert",
+          "text": "Zum Jahreswechsel ändert sich einiges. Ein Standardbrief soll ab Januar 1,15 Euro kosten. Bisher sind es 95 Cent. Im Krankenhaus werden laut den Berichten 15 Euro pro Tag Zuzahlung fällig statt 10 Euro. Auch bei Medikamenten steigen die Zuzahlungen. Die Grenze für Minijobs steigt von 603 auf 633 Euro im Monat. Manche Punkte sind noch Pläne. Genaue Infos gibt die Verbraucherzentrale.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Änderungen 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            },
+            {
+              "name": "Berliner Kurier: Änderungen ab Januar 2027",
+              "url": "https://www.berliner-kurier.de/article/januar-2027-aenderungen-verbraucher-deutschland-10720788"
+            }
+          ]
+        },
+        {
+          "titel": "Riester ist bald Geschichte",
+          "unterzeile": "Neue Verträge gibt es ab 2027 nicht mehr",
+          "text": "Wer bisher einen Riester-Vertrag hat, behält ihn. Aber ab dem 1. Januar 2027 kann niemand mehr einen neuen abschließen. An seine Stelle tritt das sogenannte Altersvorsorgedepot. Das ist eine neue Form, fürs Alter zu sparen. Wenn du einen Riester-Vertrag hast, musst du nichts tun. Bei Fragen hilft die Verbraucherzentrale.",
+          "quellen": [
+            {
+              "name": "Biallo: Das ändert sich ab Januar 2027",
+              "url": "https://www.biallo.de/verbraucherschutz/news/das-aendert-sich-ab-januar-2027-alle-geld-neuerungen-im-ueberblick/"
+            },
+            {
+              "name": "finanzen.net: Neuerungen ab 2027",
+              "url": "https://www.finanzen.net/nachricht/aktien/neuerungen-und-gesetze-verbraucher-aufgepasst-das-aendert-sich-ab-2027-bei-steuern-strom-und-rente-16122172"
+            }
+          ]
+        },
+        {
+          "titel": "Wässrige statt weiße Weihnachten",
+          "unterzeile": "Tief „Isabelle“ bringt Regen und Wind",
+          "text": "Schnee gibt es nur in den Alpen. In den tieferen Lagen ist es mild. Der Deutsche Wetterdienst nennt etwa 5 bis 12 Grad. Dazu kommen Regen und Sturmböen. Ein Wetterexperte sprach von „wässrigen statt weißen Weihnachten“. Pack also einen Schirm ein, wenn du heute rausgehst. Genaue Werte für Mülheim findest du beim Wetterdienst.",
+          "quellen": [
+            {
+              "name": "Kurier: Weihnachtswetter 2026",
+              "url": "https://www.kurierverlag.de/welt/weihnachtswetter-2026-regen-und-sturm-schnee-nur-in-den-alpen-zr-94653830.html"
+            }
+          ]
+        },
+        {
+          "titel": "Heute sind die Supermärkte zu",
+          "unterzeile": "Der erste Weihnachtstag ist ein Feiertag",
+          "text": "Heute, am Freitag, 25. Dezember, bleiben die normalen Supermärkte geschlossen. Das gilt auch für die meisten Läden. Wenn dir noch etwas fehlt, gibt es vielleicht eine Tankstelle oder einen Bahnhofsladen in der Nähe. Morgen ist der zweite Feiertag. Auch dann sind viele Läden zu.",
+          "quellen": [
+            {
+              "name": "inFranken: Öffnungszeiten an Weihnachten",
+              "url": "https://www.infranken.de/ratgeber/verbraucher/langes-wochenende-oeffnungszeiten-von-aldi-lidl-und-co-an-weihnachten-art-6416673"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Zahlen zum Jahreswechsel",
+        "punkte": [
+          "Brief: 1,15 Euro statt 95 Cent",
+          "Minijob-Grenze: 633 statt 603 Euro",
+          "Deutschlandticket: 66,80 statt 63 Euro",
+          "Krankenhaus-Zuzahlung: 15 statt 10 Euro pro Tag"
+        ],
+        "quellen": [
+          {
+            "name": "Berliner Kurier: Änderungen ab Januar 2027",
+            "url": "https://www.berliner-kurier.de/article/januar-2027-aenderungen-verbraucher-deutschland-10720788"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Papst Leo ruft zu Frieden auf",
+          "unterzeile": "Weihnachtsgruß aus dem Vatikan",
+          "text": "Papst Leo XIV. feiert sein erstes Weihnachtsfest im Amt. Im Vatikan wird heute eine Messe im Petersdom gefeiert. Danach spendet er traditionell den Segen „Urbi et Orbi“. Das ist ein Segen für die Stadt Rom und die ganze Welt.\n\nBerichte sagen, er habe zu Frieden aufgerufen. Er sprach über Hoffnung in schweren Zeiten. Jeder Einzelne könne etwas dazu beitragen, dass Frieden wächst.",
+          "quellen": [
+            {
+              "name": "ZDF: Weihnachten in Rom",
+              "url": "https://www.zdf.de/video/gottesdienste/gottesdienste-104/weihnachten-in-rom-106"
+            },
+            {
+              "name": "Schwäbische: Friede von Weihnachten soll sich ausbreiten",
+              "url": "https://www.schwaebische.de/politik/papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten-5109841"
+            }
+          ]
+        },
+        {
+          "titel": "Weihnachtspause für die Waffen in der Ukraine",
+          "unterzeile": "Eine kurze, brüchige Feuerpause",
+          "text": "Seit Mittwochabend gilt in der Ukraine eine Weihnachts-Waffenruhe. Sie soll etwa zwei Tage dauern. Es ist die erste von drei geplanten Pausen in den nächsten zwei Wochen. Beide Seiten wollen sich daran halten. Sie sagen aber, dass sie antworten, wenn die andere Seite sie bricht. Kurz vor Beginn gab es noch schwere Angriffe. Viele hoffen, dass die Ruhe hält.",
+          "quellen": [
+            {
+              "name": "Euronews: Weihnachtswaffenruhe in der Ukraine",
+              "url": "https://de.euronews.com/2026/12/24/feuerpause-waffenruhe-ukraine-weihnachten-russland"
+            },
+            {
+              "name": "CRI: Weihnachtswaffenruhe",
+              "url": "https://german.cri.cn/2026/12/24/ARTI1798105829246307"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Zwergflusspferd-Baby im Zoo",
+          "unterzeile": "Kurz vor Weihnachten zur Welt gekommen",
+          "text": "Im Metro Richmond Zoo in den USA ist ein Zwergflusspferd geboren. Das Baby kam am Montag, 21. Dezember, zur Welt. Es wog bei der ersten Untersuchung 13 Pfund. Mutter Iris und ihr Junges sind in einem ruhigen Raum, weit weg von den Besuchern. Es ist ein Junge. Er hat eine große Schwester namens Poppy. Wann Besucher ihn sehen dürfen, steht noch nicht fest.",
+          "quellen": [
+            {
+              "name": "ABC News: Zwergflusspferd-Baby",
+              "url": "https://abcnews.com/US/pygmy-hippo-poppy-gets-new-baby-brother-christmas/story?id=139171200"
+            },
+            {
+              "name": "Metro Richmond Zoo",
+              "url": "https://metrorichmondzoo.com/newsroom/pygmy-hippo-poppy-gets-a-baby-brother-for-christmas/"
+            }
+          ]
+        },
+        {
+          "titel": "Ehrlicher Finder in Riedlingen",
+          "unterzeile": "Ein Umschlag mit mehreren hundert Euro",
+          "text": "Auf dem Parkplatz eines Supermarkts in Riedlingen lag ein Briefumschlag. Darin waren mehrere hundert Euro und eine Karte. Ein Mann fand ihn und gab ihn bei der Polizei und im Fundbüro ab. Die Polizei hofft, dass der Besitzer sich meldet. Eine schöne Geschichte zum Fest.",
+          "quellen": [
+            {
+              "name": "Schwäbische: Liveticker 24.12.",
+              "url": "https://www.schwaebische.de/panorama/eine-banale-frage-bei-der-man-sich-nicht-in-die-haare-kriegen-muss-5109327"
+            }
+          ]
+        },
+        {
+          "titel": "Baden bei drei Grad",
+          "unterzeile": "Im Senftenberger See wurde zu Weihnachten geschwommen",
+          "text": "Manche Menschen feiern anders. Im Senftenberger See gingen Badegäste bei nur drei Grad ins Wasser. Wigald Boning will dieses Jahr ebenfalls beim Weihnachtsschwimmen am Ammersee mitmachen. Wir bleiben lieber im Warmen.",
+          "quellen": [
+            {
+              "name": "Freie Presse: Panorama",
+              "url": "https://www.freiepresse.de/nachrichten/panorama"
+            },
+            {
+              "name": "Promiflash: Weihnachtspläne der Stars",
+              "url": "https://promiflash.de/news/2026/12/24/familientrubel-und-festfrust-die-weihnachtsplaene-der-stars.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Zoo Rostock: Gorilla-Dame Yene (25) erwartet ein Baby, geboren werden soll es im Dezember. Eine Geburtsmeldung gab es bis jetzt nicht."
+        ],
+        "quellen": [
+          {
+            "name": "Zoo Rostock",
+            "url": "https://www.zoo-rostock.de/presse/details/hoffnung-auf-gorilla-baby-im-dezember.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Winterpause: Am 8. Januar rollt der Ball wieder",
+          "unterzeile": "Der 15. Spieltag steht vor der Tür",
+          "text": "Die Bundesliga macht noch Pause. Die Winterpause dauert vom 21. Dezember bis zum 7. Januar. Der 15. Spieltag wird dann vom 8. bis 10. Januar gespielt.\n\nDie Mannschaften haben nach 14 Spieltagen schon viele Spiele hinter sich. Oben ist es sehr eng. Bayer Leverkusen führt mit 31 Punkten. Dahinter liegen Freiburg und Dortmund mit je 30 Punkten.",
+          "quellen": [
+            {
+              "name": "Spox: Winterpause und Herbstmeister",
+              "url": "https://www.spox.com/fussball/news/bundesliga-wie-lange-geht-die-winterpause-und-wann-steht-der-herbstmeister-fest-termin-datum-rueckrunde/bltec7e5d035a29dffb"
+            },
+            {
+              "name": "Wikipedia: Bundesliga 2026/27",
+              "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2026/27"
+            }
+          ]
+        },
+        {
+          "titel": "Wer wird Herbstmeister?",
+          "unterzeile": "Das steht erst Mitte Januar fest",
+          "text": "Oft heißt es schon vor Weihnachten, wer Herbstmeister ist. In dieser Saison ist das anders. Der Titel wird laut Spox erst nach dem 17. Spieltag vergeben. Das ist am 15. bis 17. Januar 2027. Leverkusen führt zwar, aber es ist noch nichts entschieden. In der letzten Ausgabe stand, Leverkusen sei schon Herbstmeister. Das war zu früh. Wir bitten um Entschuldigung.",
+          "quellen": [
+            {
+              "name": "Spox: Wann steht der Herbstmeister fest?",
+              "url": "https://www.spox.com/fussball/news/bundesliga-wie-lange-geht-die-winterpause-und-wann-steht-der-herbstmeister-fest-termin-datum-rueckrunde/bltec7e5d035a29dffb"
+            }
+          ]
+        },
+        {
+          "titel": "Die Rückrunde beginnt am 22. Januar",
+          "unterzeile": "Gleich zum Start: Bremen gegen Freiburg",
+          "text": "Die zweite Hälfte der Saison startet mit dem 18. Spieltag. Das ist am 22. Januar 2027. Zum Auftakt spielt Werder Bremen gegen den SC Freiburg. Bis dahin sind es noch ein paar Wochen. Zeit also, den Weihnachtsbraten zu verdauen.",
+          "quellen": [
+            {
+              "name": "Spox: Rückrundenstart",
+              "url": "https://www.spox.com/fussball/news/bundesliga-wie-lange-geht-die-winterpause-und-wann-steht-der-herbstmeister-fest-termin-datum-rueckrunde/bltec7e5d035a29dffb"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Tabelle nach 14 Spieltagen",
+        "punkte": [
+          "1. Bayer Leverkusen: 31 Punkte",
+          "2. SC Freiburg: 30",
+          "3. Borussia Dortmund: 30",
+          "4. FC Bayern München: 29",
+          "5. RB Leipzig: 25",
+          "6. FC Augsburg: 21"
+        ],
+        "quellen": [
+          {
+            "name": "Wikipedia: Bundesliga 2026/27",
+            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2026/27"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten und Region",
+      "artikel": [
+        {
+          "titel": "Vierschanzentournee: Wann springt wer?",
+          "unterzeile": "Zum ersten Mal sind auch die Frauen dabei",
+          "text": "Die 75. Vierschanzentournee beginnt in Oberstdorf. Die offizielle Eröffnung ist am Sonntag, 27. Dezember, um 19 Uhr im Kurpark. Am Montag, 28. Dezember, springen die Frauen. Die Qualifikation ist um 13:30 Uhr, der Wettkampf um 15:15 Uhr.\n\nDie Männer springen am Dienstag, 29. Dezember. Der Wettkampf beginnt um 16:30 Uhr. Danach geht es nach Garmisch-Partenkirchen, Innsbruck und Bischofshofen. Das Finale ist Anfang Januar. Das ZDF und Eurosport zeigen die Springen laut den Berichten.",
+          "quellen": [
+            {
+              "name": "Laola1: Zeitplan der Männer",
+              "url": "https://www.laola1.at/de/red/wintersport/skispringen/tournee/hintergrund/vierschanzen-tournee-2026-27---zeitplan-und-programm-der-maenner/"
+            },
+            {
+              "name": "Ruhr Nachrichten: Zeitplan und Übertragung",
+              "url": "https://www.ruhrnachrichten.de/service/vierschanzentournee-2026-2027-oberstdorf-bischofshofen-garmisch-partenkirchen-innsbruck-w1284274-2002332976"
+            }
+          ]
+        },
+        {
+          "titel": "Biathlon: Gute Plätze für die Deutschen",
+          "unterzeile": "Nawrath, Hettich-Walz und Kink überzeugen",
+          "text": "Im Biathlon-Weltcup gab es für die deutschen Starter schöne Erfolge. In Hochfilzen wurde Philipp Nawrath im Sprint Zweiter. Janina Hettich-Walz wurde in der Verfolgung Dritte. In Le Grand-Bornand lief Julia Kink im Sprint auf Platz fünf. Das ist ihr bestes Ergebnis im Weltcup. Weiter geht es mit dem Weltcup in Pokljuka in Slowenien vom 31. Dezember bis zum 3. Januar. Danach folgt Ruhpolding vom 4. bis 10. Januar.",
+          "quellen": [
+            {
+              "name": "snow-online: Weltcup Hochfilzen",
+              "url": "https://www.snow-online.de/skimagazin/biathlon-weltcup-hochfilzen-2026-ergebnisse.htm"
+            },
+            {
+              "name": "snow-online: Weltcup Le Grand-Bornand",
+              "url": "https://www.snow-online.de/skimagazin/biathlon-weltcup-grand-bornand-2026-ergebnisse.htm"
+            },
+            {
+              "name": "Wikipedia: Biathlon-Weltcup 2026/27",
+              "url": "https://de.wikipedia.org/wiki/Biathlon-Weltcup_2026/27"
+            }
+          ]
+        },
+        {
+          "titel": "Essen und Duisburg in der 3. Liga: So geht es weiter",
+          "unterzeile": "Die Rückrunde startet im Januar",
+          "text": "Die 3. Liga macht Pause. Die Rückrunde beginnt am 15. Januar. Rot-Weiss Essen spielt am 22. Januar gegen den 1. FC Saarbrücken. Vor dem Ruhrderby hatte Essen die beste Abwehr der Liga. Duisburg war auswärts am stärksten. Beide Mannschaften kämpfen um oben mit. Die Angaben zur Tabelle waren in den Berichten nicht ganz einheitlich.",
+          "quellen": [
+            {
+              "name": "liga3-news: Das Ruhrderby",
+              "url": "https://liga3-news.de/2026/11/13/rot-weiss-essen-msv-duisburg-derbytermin/"
+            },
+            {
+              "name": "RWE: Spielplan",
+              "url": "https://www.rot-weiss-essen.de/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "27.12., 19 Uhr: Eröffnung der Vierschanzentournee, Oberstdorf",
+          "28.12., 15:15 Uhr: Frauen-Wettkampf Oberstdorf",
+          "29.12., 16:30 Uhr: Männer-Wettkampf Oberstdorf",
+          "31.12. bis 3.1.: Biathlon-Weltcup in Pokljuka",
+          "4. bis 10.1.: Biathlon-Weltcup in Ruhpolding"
+        ],
+        "quellen": [
+          {
+            "name": "Laola1: Zeitplan",
+            "url": "https://www.laola1.at/de/red/wintersport/skispringen/tournee/hintergrund/vierschanzen-tournee-2026-27---zeitplan-und-programm-der-maenner/"
+          },
+          {
+            "name": "Wikipedia: Biathlon-Weltcup 2026/27",
+            "url": "https://de.wikipedia.org/wiki/Biathlon-Weltcup_2026/27"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Heute Abend: Die Helene Fischer Show",
+          "unterzeile": "Viele Stars zu Gast im ZDF",
+          "text": "Heute um 20:15 Uhr zeigt das ZDF die Helene Fischer Show. Aufgezeichnet wurde sie in der Messe Düsseldorf. Zu Gast sind laut den Berichten unter anderem Roland Kaiser, Nina Chuba und Ronan Keating. Auch Lang Lang, Josh Groban, Wincent Weiss und Unheilig sollen dabei sein.\n\nDie Berichte nennen nicht überall dieselben Namen. Schau am besten in das Programm des ZDF. Im letzten Jahr gab es keine Show. Umso größer ist die Freude auf den Abend.",
+          "quellen": [
+            {
+              "name": "Ruhr Nachrichten: Helene Fischer Show 2026",
+              "url": "https://www.ruhrnachrichten.de/service/helene-fischer-show-2026-gaeste-zdf-termin-tv-ausstrahlung-weihnachten-w1237106-2002192693/"
+            },
+            {
+              "name": "TV Movie: Gäste der Show",
+              "url": "https://www.tvmovie.de/news/helene-fischer-show-2026-gaeste-welche-teilnehmer-sind-dabei-162256"
+            }
+          ]
+        },
+        {
+          "titel": "So feiern die Promis Weihnachten",
+          "unterzeile": "Von ruhig bis kunterbunt",
+          "text": "Uschi Glas feiert zu Hause mit Kindern und Enkeln. Sie würde nicht verreisen, auch nicht für eine geschenkte Reise. Wayne und Annemarie Carpendale feiern trotz Trennung gemeinsam mit ihrem Sohn. Jana Ina und Giovanni Zarrella feiern mit der Familie und vier Hunden. Dabei mischen sie italienische, brasilianische und deutsche Bräuche. Wigald Boning geht zum Weihnachtsschwimmen am Ammersee.",
+          "quellen": [
+            {
+              "name": "Promiflash: Familientrubel und Festfrust",
+              "url": "https://promiflash.de/news/2026/12/24/familientrubel-und-festfrust-die-weihnachtsplaene-der-stars.html"
+            }
+          ]
+        },
+        {
+          "titel": "Die Weihnachtsrituale der Schlagerstars",
+          "unterzeile": "Karten spielen bei Andrea Berg",
+          "text": "Auch Schlagerstars haben feste Bräuche. Bei Andrea Berg gibt es Kartenrunden. Auch Ireen Sheer, DJ Ötzi und Andreas Gabalier haben ihre Rituale. Gabalier feiert nach Berichten im Kreis seiner ganzen Familie. Bei Jürgen Drews sind seine Kinder an Heiligabend in Österreich.",
+          "quellen": [
+            {
+              "name": "Promiflash: Weihnachtsrituale der Schlagerstars",
+              "url": "https://www.promiflash.de/news/2026/12/13/diese-weihnachtsrituale-sind-den-schlagerstars-heilig.html"
+            },
+            {
+              "name": "Abendzeitung: Wie die Promis Weihnachten feiern",
+              "url": "https://abendzeitung-muenchen.de/promis/gabalier-neubauer-soeder-tochter-wie-die-promis-weihnachten-feiern-art-1181129"
+            }
+          ]
+        },
+        {
+          "titel": "Neue Weihnachtslieder in diesem Jahr",
+          "unterzeile": "Joy Denalane, Alanis Morissette und mehr",
+          "text": "Dieses Jahr bringen mehrere Stars neue Weihnachtsalben heraus. Dazu zählen Joy Denalane, Alanis Morissette und Dick Brave. Die Sängerin Pia-Sophie singt mit dem Chor The Golden Voices of Gospel das Lied „O du fröhliche“ neu.",
+          "quellen": [
+            {
+              "name": "freenet: Weihnachtsalben 2026",
+              "url": "https://mail.freenet.de/unterhaltung/promis/joy-denalane-und-mehr-diese-stars-liefern-die-weihnachtsalben-2026-40522422.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Vormerken",
+        "punkte": [
+          "Heute, 20:15 Uhr, ZDF: Die Helene Fischer Show",
+          "31.12., 20:15 Uhr, ARD: Silvester-Schlagerbooom mit Florian Silbereisen",
+          "28.1., 20:15 Uhr, RTL: Start des Dschungelcamps"
+        ],
+        "quellen": [
+          {
+            "name": "Ruhr Nachrichten: Helene Fischer Show 2026",
+            "url": "https://www.ruhrnachrichten.de/service/helene-fischer-show-2026-gaeste-zdf-termin-tv-ausstrahlung-weihnachten-w1237106-2002192693/"
+          },
+          {
+            "name": "netzwelt: Dschungelcamp 2027",
+            "url": "https://www.netzwelt.de/news/262088-dschungelcamp-2027-rtl-enthuellt-ueberraschenden-starttermin-laengste-staffel-aller-zeiten.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "König Charles spricht heute um 16 Uhr",
+          "unterzeile": "Seine Weihnachtsansprache kommt wohl aus Highgrove",
+          "text": "Die Weihnachtsansprache des Königs läuft heute um 15 Uhr britischer Zeit. Bei uns ist es dann 16 Uhr. Es ist seine fünfte Ansprache als König. Nach Berichten spricht er aus seinem Haus Highgrove. Der Palast hat dazu keine Einzelheiten genannt. Auch zum Inhalt ist nichts bekannt.\n\nDie Königsfamilie feiert traditionell in Sandringham. Dort gehen die Royals zum Gottesdienst in die Kirche. Danach gibt es ein Familienessen.",
+          "quellen": [
+            {
+              "name": "Promiflash: König Charles und die Tradition",
+              "url": "https://www.promiflash.de/news/2026/12/24/koenig-charles-bricht-mit-royaler-weihnachtstradition.html"
+            },
+            {
+              "name": "Royal Central: Ort der Ansprache",
+              "url": "https://royalcentral.co.uk/royal-news/kings-christmas-speech-220135/"
+            }
+          ]
+        },
+        {
+          "titel": "William und Kate: Die Weihnachtskarte",
+          "unterzeile": "Die Familie sucht einen Baum aus",
+          "text": "William und Kate haben ihre Weihnachtskarte gezeigt. Sie veröffentlichten sechs Fotos mit ihren drei Kindern. Die Bilder entstanden im Windsor Great Park. Man sieht George, Charlotte und Louis beim Aussuchen des Baums. Auf einem Foto trägt William den Baum. Die Fotos wirken locker und fröhlich. Sie kamen am 20. Dezember auf Instagram.",
+          "quellen": [
+            {
+              "name": "The National: Weihnachtskarte 2026",
+              "url": "https://www.thenationalnews.com/lifestyle/2026/12/21/prince-william-and-kate-share-six-new-family-photos-for-2026-christmas-card/"
+            },
+            {
+              "name": "ABC News: Familienfotos",
+              "url": "https://abcnews.com/GMA/Culture/prince-william-kate-share-family-christmas-photos/story?id=139079166"
+            }
+          ]
+        },
+        {
+          "titel": "Das läuft heute Abend im Fernsehen",
+          "unterzeile": "Quiz, Musik und große Filme",
+          "text": "Um 20:15 Uhr läuft im Ersten der Zweiteiler „Ein Ort, der sich Zuhause nennt“. Er erzählt von Frauen aus drei Generationen. Im ZDF kommt die Helene Fischer Show. Bei RTL gibt es „Wer wird Millionär? – Das Weihnachts-Special“. Wer Filme mag, findet „Titanic“ bei VOX und „Kevin – Allein in New York“ bei Sat.1. Kurz davor spricht der Bundespräsident im Ersten. Die Zeit wird in den Quellen unterschiedlich genannt, nämlich 20:10 oder 20:15 Uhr.",
+          "quellen": [
+            {
+              "name": "rtv: TV an Weihnachten 2026",
+              "url": "https://www.rtv.de/tv-an-weihnachten-2026/"
+            },
+            {
+              "name": "netzwelt: TV-Programm am 1. Weihnachtstag",
+              "url": "https://www.netzwelt.de/news/262109-tv-programm-1-weihnachtstag-2026-highlights-erwarten-euch-2512-tv.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend",
+        "punkte": [
+          "Das Erste, 20:15 Uhr: Ein Ort, der sich Zuhause nennt (Teil 2 um 21:45 Uhr)",
+          "ZDF, 20:15 Uhr: Die Helene Fischer Show",
+          "RTL, 20:15 Uhr: Wer wird Millionär? – Das Weihnachts-Special",
+          "Sat.1, 20:15 Uhr: Kevin – Allein in New York",
+          "VOX, 20:15 Uhr: Titanic",
+          "Kabel eins, 20:15 Uhr: Notting Hill"
+        ],
+        "quellen": [
+          {
+            "name": "rtv: TV an Weihnachten 2026",
+            "url": "https://www.rtv.de/tv-an-weihnachten-2026/"
+          },
+          {
+            "name": "netzwelt: TV-Programm am 1. Weihnachtstag",
+            "url": "https://www.netzwelt.de/news/262109-tv-programm-1-weihnachtstag-2026-highlights-erwarten-euch-2512-tv.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Fast jeder Zehnte ist erkältet",
+          "unterzeile": "Die Grippewelle fängt an",
+          "text": "Das Robert Koch-Institut meldet viele Atemwegs-Erkrankungen. Fast jeder Zehnte hat eine Erkältung. Die Grippefälle haben sich in einer Woche fast verdoppelt. Auch Corona-Fälle sind gestiegen. Die Zahlen können noch höher werden, weil später Fälle gemeldet werden.\n\nEin paar einfache Tipps helfen. Wasch dir oft die Hände. Lüfte die Wohnung mehrmals am Tag. Bleib zu Hause, wenn du krank bist. Bei Fragen ruf deine Hausärztin oder deinen Hausarzt an.",
+          "quellen": [
+            {
+              "name": "ZDFheute: RKI zur Grippewelle",
+              "url": "https://www.zdfheute.de/wissen/erkaeltung-grippe-welle-rki-110.html"
+            }
+          ]
+        },
+        {
+          "titel": "Der Weihnachtsbaum wird abgeholt",
+          "unterzeile": "Vom 7. bis 13. Januar in Mülheim",
+          "text": "Wenn die Feiertage vorbei sind, muss der Baum raus. In Mülheim wird er vom 7. bis zum 13. Januar 2027 abgeholt. Stell ihn am besten am Abend vorher an den Straßenrand. Alles Deko muss vorher ab. Der Müll vom 1. Januar kommt einen Tag später, am 2. Januar. Den Abfallkalender findest du in der MEG-App.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Müllabfuhr und Weihnachtsbäume",
+              "url": "https://cms.muelheim-ruhr.de/leben-in-muelheim/natur-und-umwelt/abfallentsorgung-und-gebuehren/muellabfuhr-verschiebt-sich-an"
+            }
+          ]
+        },
+        {
+          "titel": "Warum gehen die Straßenlaternen mal früher, mal später an?",
+          "unterzeile": "Es liegt nicht an der Uhr",
+          "text": "In Mülheim schalten sich die Straßenlampen nicht zu festen Uhrzeiten ein. Sensoren messen das Tageslicht. Wird es dunkler als 15 Lux, gehen die Lampen an. Wird es heller, gehen sie aus. Bei trüben Tagen oder einem Gewitter passiert das früher. Darum wirkt es von Woche zu Woche anders.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Rathaus-Reporter zu den Laternen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/dein-rathaus-reporter/dein-rathaus-reporter-wann-gehen-in-muelheim-die"
+            }
+          ]
+        },
+        {
+          "titel": "Weniger Strom-Steuer, mehr Spielraum?",
+          "unterzeile": "Was die Stromsteuer 2027 bedeuten soll",
+          "text": "Für Haushalte soll die Stromsteuer sinken. Sie soll auf den EU-Mindestsatz fallen. Das gilt laut den Berichten befristet bis Ende 2027. Statt 2,05 Cent je Kilowattstunde wären es dann 0,1 Cent. Nicht alle Berichte sagen, ob es sicher ist. Warte also die Abrechnung ab, bevor du dich freust.",
+          "quellen": [
+            {
+              "name": "finanzen.net: Neuerungen ab 2027",
+              "url": "https://www.finanzen.net/nachricht/aktien/neuerungen-und-gesetze-verbraucher-aufgepasst-das-aendert-sich-ab-2027-bei-steuern-strom-und-rente-16122172"
+            },
+            {
+              "name": "Biallo: Das ändert sich ab Januar 2027",
+              "url": "https://www.biallo.de/verbraucherschutz/news/das-aendert-sich-ab-januar-2027-alle-geld-neuerungen-im-ueberblick/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Der Morgen nach dem Fest",
+    "text": "Am Morgen nach dem Fest war es still im Haus. Draußen regnete es leise gegen die Fenster. Oma Lotte saß in ihrem Sessel und hielt eine warme Tasse in beiden Händen. Auf dem Tisch standen noch die Plätzchen vom Vortag. Eines davon hatte die kleine Mia ganz oben auf den Teller gelegt, damit es niemand findet. Lotte lächelte darüber. Sie dachte an den Abend zurück, an das Lachen und das Papier, das überall herumflog. Dann klingelte das Telefon. Es war ihr Sohn, und er fragte nur: „Mama, bist du gut aufgewacht?“ Sie sagte ja und dass sie sich freue. Sie erzählte ihm vom Regen und von den Plätzchen. Er lachte und sagte, bald komme er auf einen Kaffee vorbei. Als sie auflegte, war es ihr ganz warm ums Herz. Draußen sang eine Amsel im nassen Garten. Lotte stellte die Kerze noch einmal auf den Tisch und zündete sie an. Weihnachten war vorbei, aber das Licht blieb noch ein Weilchen."
+  }
+}
