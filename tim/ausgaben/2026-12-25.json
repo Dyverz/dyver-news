@@ -1,0 +1,553 @@
+{
+  "gruss": "Guten Morgen, Tim, und frohe Weihnachten! Heute: Krankenkassen-Wechselfrist, ein Apple-Notfall-Update und was in Mülheim zwischen den Feiertagen läuft.",
+  "aufmacher": {
+    "rubrik": "Deutschland: Verbraucher",
+    "titel": "Krankenkasse wird teurer? Du hast bis 31. Januar Zeit",
+    "unterzeile": "Neun Kassen erhöhen 2027 den Zusatzbeitrag, TK, DAK und Barmer bleiben stabil",
+    "text": "Neun gesetzliche Krankenkassen erhöhen 2027 ihren Zusatzbeitrag, darunter BKK Firmus (2,18 auf 2,48 Prozent), Krones BKK (2,65 Prozent), AOK Plus (3,38) und AOK Hessen (3,18). Bei 4.000 Euro brutto sind das bei der Firmus etwa 72 Euro mehr im Jahr, die du dir mit dem Arbeitgeber teilst.\n\nWenn deine Kasse erhöht, kannst du bis zum 31. Januar 2027 kündigen, auch ohne Brief von der Kasse. Die neue Mitgliedschaft beginnt am 1. April, bis dahin gilt der alte Beitrag. Unverändert bleiben TK (2,69 Prozent), DAK (3,20), Barmer (3,29) und AOK Nordost (3,5).\n\nDazu kommt zum Jahreswechsel einiges mehr: Kindergeld 267 Euro, höhere Zuzahlungen bei Medikamenten (mindestens 7,50 Euro) und das Aus für Homöopathie auf Kassenkosten. Mehr auf Seite 5.",
+    "quellen": [
+      {
+        "name": "Berliner Zeitung",
+        "url": "https://www.berliner-zeitung.de/article/neun-kassen-erhoehen-den-beitrag-wer-jetzt-bis-31-januar-wechseln-kann-10727480"
+      },
+      {
+        "name": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Messerangriff an der Bonnstraße: Das sucht die Polizei",
+          "unterzeile": "Täter etwa 40 Jahre alt, Opfer außer Lebensgefahr",
+          "text": "Nach dem Angriff in der Nacht zum Mittwoch (23. Dezember) gegen 0:45 Uhr laufen die Ermittlungen weiter. Ein 54-jähriger Mülheimer stand in seinem Garten an der Bonnstraße, als ein Unbekannter auf ihn zukam. Nach einem kurzen Gespräch soll der Mann auf ihn eingestochen haben. Das Opfer war zunächst in Lebensgefahr, ist inzwischen aber außer Lebensgefahr.\n\nGesucht wird ein Mann von etwa 40 Jahren, europäischer Erscheinung und dunkel gekleidet. Die Polizei Essen hat gemeinsam mit der Staatsanwaltschaft Duisburg eine Mordkommission eingerichtet und am Tatort umfangreiche Spuren gesichert. Die Hintergründe sind unklar.\n\nWer in der Nacht im Bereich Bonnstraße etwas Verdächtiges gesehen hat, soll sich bei der Polizei Essen melden: 0201/829-0 oder hinweise.essen@polizei.nrw.de.",
+          "quellen": [
+            {
+              "name": "Polizei Essen via Presseportal",
+              "url": "https://www.presseportal.de/blaulicht/pm/11562/6415722"
+            }
+          ]
+        },
+        {
+          "titel": "Ruhrbahn fährt in den Ferien nach Ferienfahrplan",
+          "unterzeile": "Änderungen montags bis freitags bis zum 7. Januar",
+          "text": "Die Ruhrbahn ändert in den Weihnachtsferien ihre Bus- und Bahnfahrpläne in Mülheim. Die Änderungen gelten montags bis freitags bis zum 7. Januar. Wer in den Tagen zwischen den Jahren pendelt oder Besuch abholt, schaut also besser vorher in die Fahrplanauskunft, statt sich auf die normalen Takte zu verlassen.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        },
+        {
+          "titel": "Galopprennbahn Raffelberg: Saisonfinale am 2. Weihnachtstag",
+          "unterzeile": "Sechs Rennen geplant",
+          "text": "Wer nach den Feiertagen Bewegung an der frischen Luft sucht: Die Galopprennbahn Raffelberg hält am 2. Weihnachtstag ihr traditionelles Saisonfinale ab. Geplant sind sechs Rennen.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Ruhrbahn: Ferienfahrplan Mo–Fr bis 7. Januar",
+          "Wertstoffhof Pilgerstraße: an Heiligabend und Silvester geänderte Öffnungszeiten",
+          "Polizei Essen, Hinweise zum Messerangriff: 0201/829-0"
+        ],
+        "quellen": [
+          {
+            "name": "Radio Mülheim: Nachrichten",
+            "url": "https://www.radiomuelheim.de/nachrichten"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Böllerverbot an Silvester: Bochum mit Zone, Dortmund und Essen ohne",
+          "unterzeile": "Was in NRW-Städten gilt",
+          "text": "Wer in den Ruhrgebietsstädten Silvester feiern will, sollte vorher nachschauen, wo geböllert werden darf. Bochum richtet eine zeitlich begrenzte Verbotszone in der Innenstadt ein, von 20 Uhr am Silvesterabend bis 4 Uhr in der Neujahrsnacht, unter anderem Brüderstraße und Kortumstraße. Düsseldorf sperrt die Altstadt von 20 bis 6 Uhr, Wunderkerzen bleiben dort erlaubt.\n\nDortmund und Essen verzichten laut Ruhr Nachrichten auf ausgewiesene Zonen und appellieren an die Vernunft. Bundesweit gilt zudem automatisch: Nicht in der Nähe von Kirchen, Krankenhäusern, Pflegeeinrichtungen und brandempfindlichen Gebäuden böllern.",
+          "quellen": [
+            {
+              "name": "Ruhr Nachrichten",
+              "url": "https://www.ruhrnachrichten.de/regionales/boellerverbotszonen-nrw-silvester-2026-raketen-verbot-dortmund-essen-bochum-aachen-muenster-w1123102-2001911695"
+            }
+          ]
+        },
+        {
+          "titel": "Kommunen in NRW: „Historische Finanzkrise“",
+          "unterzeile": "Städte und Gemeinden stehen mit dem Rücken zur Wand",
+          "text": "Den Städten und Gemeinden in NRW geht das Geld aus, so die Meldung aus dem Landtagsstudio. Für das Ruhrgebiet zeigt der Kommunalfinanzbericht des RVR: Die Kommunen schlossen 2024 mit einem Defizit von rund 1,38 Milliarden Euro ab, etwa 269 Euro pro Einwohner. Haupttreiber sind steigende Sozialausgaben. Das ist der Stand der Berichte, eine tagesaktuelle Zahl gibt es nicht.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            },
+            {
+              "name": "RVR: Städte und Kreise verzeichnen hohe Defizite",
+              "url": "https://www.rvr.ruhr/news/startseite-news/news/staedte-und-kreise-verzeichnen-hohe-defizite-neue-schuldenkrise-droht/"
+            }
+          ]
+        },
+        {
+          "titel": "NRW-Ermittler: Mutmaßlicher Kopf der Hackergruppe Qilin in U-Haft",
+          "unterzeile": "Schlag gegen russische Hackerbande",
+          "text": "Nordrhein-Westfalen ist laut Radio Mülheim ein Schlag gegen eine russische Hackerbande gelungen: Ein mutmaßlicher Kopf der Gruppe Qilin sitzt in Untersuchungshaft. Weitere Details nennt die Kurzmeldung nicht.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        },
+        {
+          "titel": "Steuerzahlerbund: 17 NRW-Fälle im Schwarzbuch",
+          "unterzeile": "Außerdem: DGB will Ausbildungsfonds",
+          "text": "Der Bund der Steuerzahler nennt im Schwarzbuch 17 Fälle aus NRW, in denen er Förderungen kritisiert. Der DGB NRW fordert zudem einen Ausbildungsfonds: Unternehmen zahlen ein, Betriebe, die ausbilden, bekommen Geld zurück.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "26.12.: Galopprennbahn Raffelberg, Saisonfinale mit sechs Rennen",
+          "Bis 30.12.: Weihnachtsstadt Dortmund",
+          "Bis Silvester: Castroper Weihnachtsdorf (mit Silvesterparty)",
+          "31.12.: Böllerverbotszone Bochum 20–4 Uhr, Düsseldorfer Altstadt 20–6 Uhr",
+          "Essen und Bochum: Weihnachtsmärkte sind seit dem 23.12. zu"
+        ],
+        "quellen": [
+          {
+            "name": "Radio Mülheim: Nachrichten",
+            "url": "https://www.radiomuelheim.de/nachrichten"
+          },
+          {
+            "name": "Antenne NRW",
+            "url": "https://antenne.nrw/nrw/weihnachtsmaerkte-im-ruhrgebiet-jetzt-noch-schnell-vorbeischauen/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "Merz räumt Versäumnisse bei der Rente ein",
+          "unterzeile": "„Hätten die Sommerpause nutzen müssen“",
+          "text": "Kanzler Friedrich Merz hat am 22. Dezember im Podcast „Machtwechsel“ eingeräumt, die Regierung hätte die parlamentarische Sommerpause nutzen müssen, um zügig einen Gesetzentwurf zur Rentenreform zu erarbeiten. Das große Paket kommt nach einem Krisengipfel im Kanzleramt erst 2027 ins Kabinett.\n\nDie Koalition will es als Gesamtpaket beschließen, inklusive Kapitalrente. Der Start zum 1. Januar 2028 soll gesichert bleiben. Merz sah die Verantwortung für die Verzögerung zuvor bei SPD-Sozialminister Alexander Schweitzer.",
+          "quellen": [
+            {
+              "name": "Infranken",
+              "url": "https://www.infranken.de/ratgeber/karriere-geld/rentenreform-verschoben-weihnachten-2026-2027-merz-wunsch-koalition-kapitalrente-art-6414057"
+            },
+            {
+              "name": "Abendzeitung",
+              "url": "https://www.abendzeitung-muenchen.de/politik/rentenpaket-wird-verschoben-erst-naechstes-jahr-im-kabinett-art-1178208"
+            }
+          ]
+        },
+        {
+          "titel": "Weihnachts-Waffenruhe: Selenskyj will Verlängerung",
+          "unterzeile": "Kreml bremst",
+          "text": "Die Weihnachts-Waffenruhe in der Ukraine soll bis Freitag gelten. Selenskyj will sie verlängern, der Kreml bremst laut Radio Mülheim. Außenminister Wadephul sagte, Moskau täusche Verhandlungsbereitschaft nur vor.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        },
+        {
+          "titel": "Steinmeier in der Weihnachtsansprache: Dank für Gemeinwohl",
+          "unterzeile": "Bundespräsident würdigt Vielfalt",
+          "text": "Bundespräsident Frank-Walter Steinmeier hat in seiner Weihnachtsansprache die Vielfalt gewürdigt und Menschen gedankt, die sich für das Gemeinwohl einsetzen.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        },
+        {
+          "titel": "Knapp vereitelter Brandanschlag auf Rüstungsfirmen",
+          "unterzeile": "Zwei Männer sollen Brandsätze deponiert haben",
+          "text": "Zwei Männer sollen Brandsätze nahe einer Firma für Drohnenkomponenten deponiert haben. Der Anschlag wurde laut Radio Mülheim knapp vereitelt. Zu Ort und Hintergründen gibt die Kurzmeldung nichts her.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Nachrichten",
+              "url": "https://www.radiomuelheim.de/nachrichten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Krankenkasse 2027: Neun Kassen erhöhen, Wechsel bis 31. Januar",
+          "unterzeile": "Gesetzlich Versicherte sollten jetzt Post prüfen",
+          "text": "Neun Krankenkassen erhöhen 2027 ihren Zusatzbeitrag, darunter BKK Firmus (2,18 auf 2,48 Prozent), Krones BKK (2,65 Prozent, plus 0,45 Punkte), AOK Plus (3,38) und AOK Hessen (3,18). Bei 4.000 Euro brutto kostet die Firmus-Erhöhung etwa 72 Euro im Jahr, geteilt mit dem Arbeitgeber.\n\nWer betroffen ist, kann bis zum 31. Januar 2027 kündigen, auch ohne Schreiben der Kasse. Die neue Mitgliedschaft beginnt am 1. April, bis dahin zahlst du den alten Beitrag. TK (2,69), DAK (3,20), Barmer (3,29) und AOK Nordost (3,5) bleiben unverändert, die Knappschaft will von 4,30 auf 3,50 Prozent senken, sofern die Aufsicht zustimmt.",
+          "quellen": [
+            {
+              "name": "Berliner Zeitung",
+              "url": "https://www.berliner-zeitung.de/article/neun-kassen-erhoehen-den-beitrag-wer-jetzt-bis-31-januar-wechseln-kann-10727480"
+            }
+          ]
+        },
+        {
+          "titel": "Kindergeld steigt auf 267 Euro",
+          "unterzeile": "Plus 8 Euro, später automatische Auszahlung",
+          "text": "Das Kindergeld steigt 2027 auf 267 Euro pro Kind und Monat, 8 Euro mehr als 2026. Ab Frühjahr 2027 soll es bei Neugeborenen mit Geschwisterkind automatisch ausgezahlt werden, Ende 2027 auch bei Erstgeborenen. Die Minijob-Grenze wächst mit dem Mindestlohn von 603 auf 633 Euro im Monat.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Neue Gesetze 2027",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+            }
+          ]
+        },
+        {
+          "titel": "Zuzahlungen steigen: Medikamente mindestens 7,50 Euro",
+          "unterzeile": "Auch Krankenhaus und Kur werden teurer",
+          "text": "Bei Medikamenten steigt der Mindestbetrag der Zuzahlung von 5 auf 7,50 Euro, der Höchstbetrag von 10 auf 15 Euro. Für Krankenhaus und Kur steigt die Zuzahlung von 10 auf 15 Euro pro Tag.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Neue Gesetze 2027",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+            }
+          ]
+        },
+        {
+          "titel": "Keine Homöopathie mehr auf Kassenkosten",
+          "unterzeile": "Ab 1. Januar 2027",
+          "text": "Gesetzliche Krankenkassen dürfen ab dem 1. Januar 2027 keine Homöopathie mehr bezahlen. Bisher boten viele sie als freiwillige Leistung an, insgesamt rund 40 Millionen Euro.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Neue Gesetze 2027",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+            }
+          ]
+        },
+        {
+          "titel": "Energieausweis und vernetzte Geräte: Neue Regeln",
+          "unterzeile": "Wahlfreiheit 2027, Update-Pflicht ab Dezember 2027",
+          "text": "Eigentümer sehr schlecht bewerteter Ein- und Zweifamilienhäuser können ab 1. Januar 2027 zwischen Bedarfs- und Verbrauchsausweis wählen, der Verbrauchsausweis muss mindestens zwei Jahre umfassen.\n\nAb dem 11. Dezember 2027 müssen vernetzte Geräte EU-weite Sicherheitsanforderungen erfüllen: in der Regel mindestens fünf Jahre Updates, keine Standardpasswörter wie „admin“, und die Update-Dauer muss vor dem Kauf erkennbar sein.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Neue Gesetze 2027",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Pflegeneuordnungsgesetz: Das steckt drin",
+          "unterzeile": "Pflegeberatung, digitaler Pflegekompass, Prävention",
+          "text": "Der Bundestag hat das Pflegeneuordnungsgesetz (PNOG) am 11. Dezember beschlossen, der Bundesrat ließ es am 18. Dezember passieren. Laut Bundesgesundheitsministerium soll es die Versorgung ab 1. Januar 2027 sichern und den allgemeinen Beitragssatz stabil halten.\n\nNeu sind eine individuelle Pflegeberatung für die häusliche Pflege und ein digitales Pflegecockpit, das Leistungen und Angebote zeigt. Prävention und Rehabilitation sollen deutlich ausgebaut werden, Leistungen sollen ab 2029 regelmäßig an die Inflation angepasst werden. Außerdem soll es keine Abstriche bei der Rente für pflegende Angehörige geben.",
+          "quellen": [
+            {
+              "name": "Bundesgesundheitsministerium",
+              "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-pflegeneuordnungsgesetz"
+            },
+            {
+              "name": "netz-trends.de: Bundesrat lässt Gesetz passieren",
+              "url": "https://www.netz-trends.de/pflegereform-bundesrat-passiert-dezember-2026/"
+            }
+          ]
+        },
+        {
+          "titel": "Übergangsregeln: Was für laufende Anträge gilt",
+          "unterzeile": "Stichtag 31. Dezember",
+          "text": "Laut Ratgeberseiten fallen Anträge, die bis 31. Dezember 2026 eingehen, noch unter altes Recht. Wer bereits Pflegegrad 1 hat, soll bestimmte Leistungen bis 30. Juni 2028 behalten. Die Angaben stammen aus Ratgebern, nicht aus dem Gesetzestext, und decken sich nur teilweise. Verbindlich ist das Bundesgesetzblatt. Wer kurz vor einem Antrag steht, fragt am besten bei der Pflegekasse nach.",
+          "quellen": [
+            {
+              "name": "Deutscher Pflegebeistand",
+              "url": "https://www.deutscherpflegebeistand.de/pflegereform-2027-bestandsschutz/"
+            },
+            {
+              "name": "pflege.de: PNOG",
+              "url": "https://www.pflege.de/pflegegesetz-pflegerecht/pflegeneuordnungsgesetz-pnog/"
+            }
+          ]
+        },
+        {
+          "titel": "Mehr Beitrag für Kinderlose, Defizit bleibt?",
+          "unterzeile": "Nur teils bestätigt",
+          "text": "Mehrere Berichte nennen einen höheren Beitragszuschlag für Kinderlose und höhere Beiträge für Besserverdienende ab Januar 2027. Ein Bericht spricht außerdem von einem Defizit der Pflegeversicherung von rund 7,5 Milliarden Euro 2027 und vom Ende der kostenlosen Familienversicherung für Ehepartner ab 2028. Diese Punkte stehen nur in einzelnen Quellen. Prüfe sie vor Planungen im Gesetzestext.",
+          "quellen": [
+            {
+              "name": "Die Techniker: Pflegereform 2027",
+              "url": "https://www.tk.de/techniker/pflegeversicherung/ueberblick-pflegeleistungen-pflegegrade/pflegereform-2027-ueberblick-2221228"
+            },
+            {
+              "name": "Infranken",
+              "url": "https://www.infranken.de/ratgeber/karriere-geld/bundestag-entscheidet-ueber-pflegereform-das-soll-sich-ab-2027-aendern-art-6399971"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "WIdO-Studie: Kliniken ziehen Pflegekräfte, Heime verlieren",
+          "unterzeile": "Stand Februar 2026, aber weiter aktuell",
+          "text": "Laut Wissenschaftlichem Institut der AOK (WIdO) stieg die Zahl der Vollzeit-Pflegekräfte in Krankenhäusern von 2019 bis 2024 um mehr als 50.000 auf rund 350.600. Seit Einführung des Pflegebudgets wuchs das Personal dort um 3,4 Prozent im Jahr, davor um 0,7 Prozent.\n\nIn Pflegeheimen und ambulanten Diensten wuchsen die Vollkräfte dagegen nur noch um 0,8 Prozent jährlich, zuvor waren es 2,6 Prozent in Heimen und 5,4 Prozent bei ambulanten Diensten. Die Zahl der Pflegefachkräfte in Heimen sank. Das Pflegebudget stieg von 19,4 Milliarden Euro (2020) auf 26,1 Milliarden (2024). Die AOK fordert einen Kostenstopp.",
+          "quellen": [
+            {
+              "name": "Altenheim: Studie Pflegebudget",
+              "url": "https://www.altenheim.net/studie-mehr-personal-in-kliniken-heime-haben-das-nachsehen/"
+            }
+          ]
+        },
+        {
+          "titel": "Jede fünfte Altenpflegekraft kommt aus dem Ausland",
+          "unterzeile": "IAB-Studie",
+          "text": "Laut einer IAB-Studie kommt fast jede fünfte Pflegekraft in der Altenpflege aus dem Ausland. Seit 2022 trägt allein die ausländische Beschäftigung das Wachstum, während die Zahl deutscher Pflegekräfte sinkt. Viele ausländische Kräfte starten zunächst auf Helferniveau.",
+          "quellen": [
+            {
+              "name": "Carevor9",
+              "url": "https://www.carevor9.de/inside/auslaendische-pflegekraefte-sichern-betrieb-in-altenheimen"
+            }
+          ]
+        },
+        {
+          "titel": "ifo: Höhere Löhne, aber nicht mehr Fachkräfte",
+          "unterzeile": "Tarifbindung in der Altenpflege",
+          "text": "Eine ifo-Studie zur Tarifbindung ab 2022 fand einen Lohnanstieg von über 15 Prozent in der Altenpflege. Kurzfristig kamen aber keine zusätzlichen Fachkräfte dazu, die Zahl der Vollzeitbeschäftigten blieb nahezu unverändert.",
+          "quellen": [
+            {
+              "name": "eu-schwerbehinderung.eu",
+              "url": "https://www.eu-schwerbehinderung.eu/index.php/33-aktuelles/31950-studie-trotz-hoeherer-loehne-keine-zusaetzlichen-fachkraefte-in-der-altenpflege"
+            }
+          ]
+        },
+        {
+          "titel": "Ratgeber Demenz: Worauf es bei der Heimwahl ankommt",
+          "unterzeile": "Praxis-Tipps, Stand Ratgeberseiten",
+          "text": "Ratgeber empfehlen, mehrere Heime anzusehen, auch am Nachmittag oder frühen Abend, wenn Unruhe typischerweise zunimmt. Nach der Nachtbesetzung sollte man gezielt fragen. Gelobt werden Wohngruppen mit vier bis sechs Bewohnern und Konzepte wie Validation, Biografiearbeit, Musik und Bewegung. Zum Einzug helfen vertraute Gegenstände. Betreuungsschlüssel nennen die Seiten sehr unterschiedlich, es sind keine offiziellen Leitlinien.",
+          "quellen": [
+            {
+              "name": "PflegeKompass",
+              "url": "https://pflegekompass.de/magazin/ratgeber/pflegeheim-demenz"
+            },
+            {
+              "name": "Pflegeheim-Vergleich",
+              "url": "https://www.pflegeheim-vergleichen.de/ratgeber/demenz-pflegeheim/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "Steam Awards 2026: Abstimmung bis 2. Januar",
+          "unterzeile": "14 Kategorien, neu: Hall of Fame",
+          "text": "Die Abstimmung zu den Steam Awards läuft seit dem 17. Dezember und endet am 2. Januar 2027 um 10 Uhr PT, die Gewinner folgen direkt danach. Es ist die 10. Ausgabe mit 14 Kategorien. Neu ist die „Hall of Fame“, in der frühere Spiel-des-Jahres-Gewinner antreten.",
+          "quellen": [
+            {
+              "name": "Outsider Gaming",
+              "url": "https://outsidergaming.com/steam-winter-sale/"
+            }
+          ]
+        },
+        {
+          "titel": "Winter Sale: So funktioniert er dieses Jahr",
+          "unterzeile": "Keine 24-Stunden-Blitzangebote mehr",
+          "text": "Der Winter Sale läuft bis 4. Januar 2027, 19 Uhr MEZ. Steam hat keine 24-Stunden-Blitzangebote mehr, die Angebote rotieren. Bei Wunschlisten-Spielen kommt ab 20 Prozent Rabatt eine Benachrichtigung. Steam-Deck-verifiziert unter 10 Dollar gibt es etwa Vampire Survivors (3,74 $), Control Ultimate Edition und Death's Door (je 3,99 $). Hades II und Clair Obscur: Expedition 33 sind auf Steam günstiger als bei Epic. Preise: US-Store, Stand 24. Dezember.",
+          "quellen": [
+            {
+              "name": "Outsider Gaming",
+              "url": "https://outsidergaming.com/steam-winter-sale/"
+            }
+          ]
+        },
+        {
+          "titel": "Epic verschenkt weiter, nächster Steam-Sale im März",
+          "unterzeile": "Holiday Sale bis 7. Januar",
+          "text": "Epics Holiday Sale läuft bis 7. Januar 2027 und verschenkt Spiele, zuletzt Sea of Stars: Sunset Edition. Der nächste große Steam-Sale ist der Spring Sale vom 18. bis 25. März 2027.",
+          "quellen": [
+            {
+              "name": "Outsider Gaming",
+              "url": "https://outsidergaming.com/steam-winter-sale/"
+            }
+          ]
+        },
+        {
+          "titel": "Januar-Releases: Danganronpa 2x2, Stranger Than Heaven, Armatus",
+          "unterzeile": "Termine laut Kalendern, bitte Store-Seite prüfen",
+          "text": "Armatus, ein Roguelite-Shooter im dämonenverseuchten Paris, erscheint am 7. Januar. Danganronpa 2x2 ist laut Spike Chunsoft für den 14. Januar geplant, Stranger Than Heaven von RGG Studio laut Steam für den 14. Januar (andere Quellen nennen den 15.). BrokenLore: Ascend kommt am 14. Januar mit kostenloser Demo, der Forza-Horizon-6-Zusatz Racers Paradise am 21. Januar. Dark Heresy und der Rest folgen später im Monat. Die Termine unterscheiden sich je nach Quelle und können sich verschieben.",
+          "quellen": [
+            {
+              "name": "Pixel Herald: Januar 2027",
+              "url": "https://pixelherald.com/every-game-releasing-in-january-2027-the-complete-list/"
+            },
+            {
+              "name": "PC Gamer: Kalender 2027",
+              "url": "https://www.pcgamer.com/games/new-pc-games-2027/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "2.1., 10 Uhr PT: Steam Awards, Abstimmung endet",
+          "4.1., 19 Uhr MEZ: Winter Sale endet",
+          "7.1.: Epic Holiday Sale endet",
+          "18.–25.3.: Steam Spring Sale"
+        ],
+        "quellen": [
+          {
+            "name": "Outsider Gaming",
+            "url": "https://outsidergaming.com/steam-winter-sale/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Inazuma Eleven Re verschiebt sich auf 2027",
+          "unterzeile": "Level-5 zieht den Termin zurück",
+          "text": "Level-5 hat Inazuma Eleven Re, das auch für die Switch 2 erscheint, auf 2027 verschoben. Ursprünglich war das Spiel für 2026 geplant.",
+          "quellen": [
+            {
+              "name": "Nintendo Everything",
+              "url": "https://nintendoeverything.com/inazuma-eleven-re-will-also-be-released-on-nintendo-switch-2-new-trailer"
+            }
+          ]
+        },
+        {
+          "titel": "Spyro: A Realm Beyond kommt am 2. April 2027 auf die Switch 2",
+          "unterzeile": "Vorbestellungen laufen",
+          "text": "Spyro: A Realm Beyond erscheint laut Nintendo-Wochenüberblick am 2. April 2027 auf der Switch 2. Resident Evil Veronica soll 2027 ebenfalls für die Switch 2 erscheinen.",
+          "quellen": [
+            {
+              "name": "Netto's Game Room",
+              "url": "https://www.nettosgameroom.com/2026/12/new-this-week-at-nintendo-spyro-pre.html"
+            },
+            {
+              "name": "Nintendo Everything",
+              "url": "https://nintendoeverything.com/inazuma-eleven-re-will-also-be-released-on-nintendo-switch-2-new-trailer"
+            }
+          ]
+        },
+        {
+          "titel": "Switch 2 knackt 26 Millionen, Hardware-Absatz aber rückläufig",
+          "unterzeile": "Stand: Nintendo-Quartalszahlen bis September",
+          "text": "Laut Nintendo Life hat die Switch 2 nach den jüngsten Quartalszahlen 26 Millionen verkaufte Einheiten überschritten, der Hardware-Absatz lag aber 37,4 Prozent unter dem Vorjahr. Nintendo erwartet für das Geschäftsjahr FY27 sinkende Stückzahlen, auch wegen einer Preiserhöhung im September. Mario Kart World ist der meistverkaufte Titel: 14,70 Millionen bis März 2026, spätere Berichte nennen 15,39 Millionen.",
+          "quellen": [
+            {
+              "name": "Nintendo Life",
+              "url": "https://nintendolife.com/news/2026/11/switch-2-surpasses-26-million-units-sold-hardware-sales-down-by-37-4percent"
+            },
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/05/switch-2-worldwide-sales-top-19-86-million-switch-tops-155-92-million"
+            }
+          ]
+        },
+        {
+          "titel": "PlayStation Store: Am 31. Dezember fallen acht Spiele raus",
+          "unterzeile": "Online-Dienste und Gratis-DLC betroffen",
+          "text": "Der PlayStation Store entfernt zum 31. Dezember laut Screen Rant acht Spiele oder deren Dienste, darunter die Online-Services von NBA 2K25 und kostenloser DLC für Dave the Diver. Wenn du eines davon willst, schlag vorher zu.",
+          "quellen": [
+            {
+              "name": "Screen Rant",
+              "url": "https://screenrant.com/playstation-store-december-31-removals-delistings"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Neue Spiele der Woche (eShop)",
+        "punkte": [
+          "Switch 2: Big Hops Together, Caves of Qud (Switch-2-Edition), Dragon Spira (Switch-2-Edition), EA Sports FC 27 Team of the Year Edition, RollerCoaster Tycoon 3 Complete Edition, drei Arcade Archives 2",
+          "Switch: Battle Toy Cars und Lumi: A Cat in the Mist (25.12.), Power Racing Bundle 4 (25.12.), Blightstone und Orpheus: To Hell and Back (28.12.), DISCOPUP (29.12.)"
+        ],
+        "quellen": [
+          {
+            "name": "My Nintendo News: Nintendo Download 24.12.",
+            "url": "https://mynintendonews.com/2026/12/24/us-nintendo-download-for-24th-december-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "Apple 27.3.1: Lücke wird schon ausgenutzt",
+          "unterzeile": "Update jetzt einspielen",
+          "text": "Apple hat am 22. Dezember iOS, iPadOS, macOS, visionOS, tvOS und watchOS 27.3.1 veröffentlicht. Die schwerste Lücke steckt in MobileBackup: Eine manipulierte SQLite-Datenbank kann zu beliebiger Codeausführung führen. Apple sagt, sie sei gegen „spezifische Zielpersonen“ ausgenutzt worden, gemeldet hat sie Citizen Lab.\n\nZudem schließt das Update eine Zertifikatsprüfung in boringssl und eine WebKit-Lücke, mit der sich iCloud Private Relay umgehen ließ. Ob die Lücke auf älteren Systemen wie iOS 18.7.13 geschlossen ist, geht aus den Release Notes nicht hervor.",
+          "quellen": [
+            {
+              "name": "heise online",
+              "url": "https://heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html"
+            }
+          ]
+        },
+        {
+          "titel": "Keycloak: Kritische Lücke (CVSS 9,6) mit öffentlichem Exploit",
+          "unterzeile": "Konto-Übernahme inklusive Admins",
+          "text": "In Keycloak speichert das System nach dem Login nicht, zu welchem Konto die Sitzung gehört. Wer ein verknüpftes externes Konto hat, kann so den aktiven Nutzer manipulieren und sich als beliebiger lokaler Nutzer einloggen, auch als Realm-Admin, ohne Passwort oder MFA. Ein öffentlicher Proof-of-Concept existiert. Voraussetzung: der Benutzername des Opfers und aktivierte „Passwort vergessen“-Funktion. Behoben in 26.8.3, empfohlen ist 26.8.4. Bei Red Hat: Keycloak 26.4.19 und RH-SSO 7.6.15.",
+          "quellen": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html"
+            }
+          ]
+        },
+        {
+          "titel": "Neue Datenlecks: Booking-Partner, Trivago Deals, Flaconi, Douglas",
+          "unterzeile": "Phishing-Welle möglich",
+          "text": "Laut heise könnten bei einem Partner von Booking.com Ausweisdaten in fremde Hände gelangt sein. Bei Trivago Deals gab es einen IT-Vorfall, Kunden erhalten nun Phishing-Nachrichten zu Hotelbuchungen. Auch Flaconi, Douglas und Hostelworld haben Datenlecks gemeldet, teils über Dienstleister. Sei bei Mails zu Buchungen misstrauisch und klick keine Links.",
+          "quellen": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/thema/Datenleck"
+            }
+          ]
+        },
+        {
+          "titel": "Aktiv angegriffen: Mitel, Acronis, Barracuda, Drupal, SonicWall",
+          "unterzeile": "Patches einspielen",
+          "text": "Laut heise werden derzeit Lücken in Mitel MiCollab, Acronis Backup, Barracuda ESG, Drupal, PingAM und SonicWall aktiv angegriffen. Wer solche Systeme betreibt, sollte die Updates sofort einspielen.",
+          "quellen": [
+            {
+              "name": "heise online: Sicherheitslücken",
+              "url": "https://www.heise.de/thema/Sicherheitsl%C3%BCcken"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Updates zwischen den Jahren",
+    "text": "Die Feiertage sind ein guter Moment für den Update-Rundgang: iPhone, Mac, Router und alles, was im Heimnetz hängt, einmal auf den neuesten Stand bringen. Dauert zehn Minuten und schließt Lücken, die gerade ausgenutzt werden."
+  }
+}
