@@ -1,0 +1,534 @@
+{
+  "gruss": "Guten Morgen, Tim, und einen schönen zweiten Weihnachtstag! Heute schauen wir auf die begonnene Grippewelle, auf Ersatzbusse im Ruhrgebiet und auf frische Software-Updates. Auch für die Tage zwischen den Jahren gibt es ein paar praktische Hinweise.",
+  "aufmacher": {
+    "rubrik": "Altenpflege: Praxis",
+    "titel": "Grippewelle ist da – und andere Atemwegsviren zirkulieren ebenfalls",
+    "unterzeile": "RKI-Wochenbericht vom 23. Dezember hält die Atemwegsaktivität in der Bevölkerung auf sehr hohem Niveau",
+    "text": "Das Robert Koch-Institut hat den jüngsten Bericht über akute Atemwegserkrankungen vorgelegt. Die Grippewelle begann nach seiner Definition bereits in der Kalenderwoche 50. In der folgenden Woche vom 14. bis 20. Dezember blieb die Aktivität in der Bevölkerung auf einem sehr hohen Niveau. In ambulanten und stationären Bereichen wurde sie dagegen weiterhin als moderat eingeordnet.\n\nIn den untersuchten Stichproben spielt Influenza inzwischen eine besonders wichtige Rolle, doch auch weitere Atemwegserreger sind im Umlauf. Für die Altenpflege heißt das: Die Situation im eigenen Haus aufmerksam beobachten und bei Infektionen nach den dort geltenden Hygiene- und Meldeverfahren vorgehen. Die Zahlen und weitere Praxis-Themen findest du auf Seite 7.",
+    "quellen": [
+      {
+        "name": "Robert Koch-Institut: ARE-Wochenbericht KW 51",
+        "url": "https://edoc.rki.de/items/57138b4c-58b6-4538-ab99-1e5d79713ad8"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Rathaus macht Pause – diese Stellen helfen trotzdem",
+          "unterzeile": "Notdienste vom 28. bis 30. Dezember, regulärer Dienst ab 4. Januar",
+          "text": "Die Stadtverwaltung hat über den Jahreswechsel Betriebsferien. Bürgeramt, Bürgeragentur und Technisches Rathaus bleiben geschlossen. Wer einen gewöhnlichen Behördengang plant, sollte sich deshalb auf Januar einstellen.\n\nFür dringende Anliegen sind aber Vorkehrungen getroffen: Jobcenter und Sozialamt richten vom 28. bis 30. Dezember jeweils von 8 bis 13 Uhr Notdienste ein. Der normale Dienstbetrieb beginnt nach Angaben der Stadt am 4. Januar. Die Feuerwehr ist weiterhin rund um die Uhr im Einsatz. Die Details zu den einzelnen Anlaufstellen findest du bei der Stadt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Betriebsferien",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/notdienste-eingerichtet-betriebsferien-bei-der-stadtverwaltung"
+            }
+          ]
+        },
+        {
+          "titel": "Stinnes-Hochhaus: Plan für neues Leben am RRZ",
+          "unterzeile": "Frühzeitige Beteiligung läuft bis 20. Januar",
+          "text": "Die Stadt will die Voraussetzungen schaffen, das leerstehende Hochhaus am Rhein-Ruhr-Zentrum umzunutzen. Die Planung sieht unter anderem rund 170 Wohnungen vor, ergänzt durch Büros, Handel, Gastronomie und möglicherweise ein Hotel. Noch geht es um die Änderung des Bebauungsplans, nicht um fertig beschlossene Bauarbeiten. Bis einschließlich 20. Januar können Interessierte die Unterlagen einsehen und Stellung nehmen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Bauleitplanung",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/oeffentlichkeitsbeteiligungen-in-der-bauleitplanung"
+            }
+          ]
+        },
+        {
+          "titel": "Warum Straßenlaternen nicht jeden Tag gleich schalten",
+          "unterzeile": "Rathaus erklärt Sensoren und Dämmerung",
+          "text": "In der dunklen Jahreszeit fällt es besonders auf: Mülheims Straßenbeleuchtung orientiert sich nicht nur an einer festen Uhrzeit. Die Stadt erklärt, dass Sensoren das vorhandene Tageslicht berücksichtigen und bei starker Verdunkelung, etwa durch ein Gewitter, auch früher reagieren können. Defekte Lampen lassen sich bei Westenergie melden. Eine möglichst genaue Adresse hilft dabei, die richtige Leuchte zu finden.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Rathaus-Reporter",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/dein-rathaus-reporter/dein-rathaus-reporter-wann-gehen-in-muelheim-die"
+            }
+          ]
+        },
+        {
+          "titel": "Tonne am Neujahrstag? Erst Samstag rausstellen",
+          "unterzeile": "Müllabfuhr und Weihnachtsbäume im Januar",
+          "text": "Die regulär für Freitag, den 1. Januar, angesetzte Abfuhr wird laut Stadt auf Samstag, den 2. Januar, verlegt. Weihnachtsbäume werden zwischen dem 7. und 13. Januar eingesammelt. Damit du deinen persönlichen Leerungstermin nicht verpasst, lohnt sich ein Blick in den digitalen MEG-Abfallkalender.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Abfalltermine",
+              "url": "https://cms.muelheim-ruhr.de/leben-in-muelheim/natur-und-umwelt/abfallentsorgung-und-gebuehren/muellabfuhr-verschiebt-sich-an"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Zwischen den Jahren",
+        "punkte": [
+          "Kunstmuseum: 26. und 27.12., 11–18 Uhr",
+          "Touristinfo: 28.–30.12., 9–18 Uhr",
+          "Stadtbibliotheken: bis einschließlich 2.1. geschlossen"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Betriebsferien",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/notdienste-eingerichtet-betriebsferien-bei-der-stadtverwaltung"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Baustelle auf der Ruhrgebietsachse: Ersatzbusse statt Züge",
+          "unterzeile": "Oberhausen–Gelsenkirchen seit gestern Abend betroffen",
+          "text": "Wer zwischen den Feiertagen weiter durchs Revier oder Richtung Münster fahren will, muss genauer auf den Fahrplan schauen. DB InfraGO hat für die Strecke Oberhausen–Gelsenkirchen seit gestern Abend bis zum 22. Januar, 21 Uhr, umfangreiche Bauarbeiten angesetzt. Dabei werden 2,3 Kilometer Gleis, sieben Weichen und Lager einer Eisenbahnbrücke erneuert.\n\nIm Nahverkehr werden unter anderem die RE 2, RE 42, RE 3, RB 32 und S 2 teilweise durch Busse ersetzt. Die RB 35 ist ab 28. Dezember betroffen; auch einige ICE-Züge fahren nicht über Essen Hbf. Die genauen Umsteigepunkte stehen in den digitalen Fahrplänen der Bahn – vor einer Reise lieber dort die aktuelle Verbindung prüfen.",
+          "quellen": [
+            {
+              "name": "Deutsche Bahn: Bauarbeiten",
+              "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Oberhausen-Gelsenkirchen-DB-InfraGO-arbeitet-an-Gleisen-Weichen-und-Eisenbahnbruecke-14110450"
+            }
+          ]
+        },
+        {
+          "titel": "Zollverein öffnet heute wieder",
+          "unterzeile": "Eisbahn und Ruhr Museum am zweiten Weihnachtstag",
+          "text": "Nach zwei Schließtagen ist die Industriekultur in Essen wieder ein Ausflugsziel. Die Stiftung Zollverein nennt den heutigen Feiertag ausdrücklich als Tag mit geöffneten Angeboten. Im Ruhr Museum kannst du von 10 bis 18 Uhr unter anderem die Sonderausstellung zur Eiszeit besuchen, die bis zum 10. Januar läuft. Die Eisbahn an der Kokerei ist ebenfalls Teil des Feiertagsprogramms.",
+          "quellen": [
+            {
+              "name": "Stiftung Zollverein",
+              "url": "https://www.zollverein.de/news/oeffnungszeiten-waehrend-der-feiertage-auf-dem-unesco-welterbe-zollverein/"
+            }
+          ]
+        },
+        {
+          "titel": "Mythos Wald im Gasometer",
+          "unterzeile": "Auch an den beiden Ferienmontagen geöffnet",
+          "text": "In Oberhausen öffnet der Gasometer nach Heiligabend und erstem Weihnachtstag wieder für Besucher. Die Ausstellung Mythos Wald ist laut Betreiber von 10 bis 18 Uhr zu sehen. Anders als gewöhnlich ist auch an den Montagen 28. Dezember und 4. Januar geöffnet. Tipp für den Besuch: Im ehemaligen Industriebau kann es ähnlich kalt wie draußen sein.",
+          "quellen": [
+            {
+              "name": "Gasometer Oberhausen",
+              "url": "https://www.gasometer.de/de/infos/oeffnungszeiten"
+            },
+            {
+              "name": "Gasometer: Aktuelles",
+              "url": "https://www.gasometer.de/de/aktuelles/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "26.12.: Ruhr Museum und Eisbahn Zollverein öffnen wieder",
+          "28.12. und 4.1.: Gasometer auch montags geöffnet",
+          "31.12.: Silvesterlauf auf Zollverein",
+          "2.1.: Eisdisco auf Zollverein"
+        ],
+        "quellen": [
+          {
+            "name": "Stiftung Zollverein",
+            "url": "https://www.zollverein.de/news/oeffnungszeiten-waehrend-der-feiertage-auf-dem-unesco-welterbe-zollverein/"
+          },
+          {
+            "name": "Gasometer Oberhausen",
+            "url": "https://www.gasometer.de/de/infos/oeffnungszeiten"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "UN-Ausschuss fordert Familienzusammenführung am Münchner Flughafen",
+          "unterzeile": "Mutter und Kind aus Syrien sollen Transitbereich verlassen dürfen",
+          "text": "Der UN-Kinderrechtsausschuss hat Deutschland aufgefordert, einer seit mehreren Wochen am Münchner Flughafen untergebrachten Frau und ihrem Kind vorläufig die Einreise zu ermöglichen. Der Asylantrag der Frau war zuvor abgelehnt worden. Der in Deutschland lebende Vater des Kindes soll nach dem Ersuchen mit der Familie zusammenkommen können.\n\nDer Ausschuss will die Lage während der Prüfung einer Beschwerde absichern. Eine Stellungnahme der zuständigen deutschen Bundesbehörden lag dem Deutschlandfunk am 25. Dezember zunächst nicht vor. Das heißt: Die Aufforderung der UN ist belegt; ob und wann die Behörden sie umsetzen, ist zu diesem Stand offen.",
+          "quellen": [
+            {
+              "name": "Deutschlandfunk, 25.12.",
+              "url": "https://www.deutschlandfunk.de/seit-wochen-am-flughafen-muenchen-gestrandet-uno-fordert-einreise-fuer-mutter-und-kind-nach-deutschl-102.html"
+            },
+            {
+              "name": "Deutschlandfunk, 24.12.",
+              "url": "https://www.deutschlandfunk.de/uno-kinderrechtsausschuss-frau-und-tochter-aus-syrien-sollen-flughafen-muenchen-verlassen-duerfen-104.html"
+            }
+          ]
+        },
+        {
+          "titel": "Bund-Länder-Gruppe zur AfD: Kanzler lehnt Vorschlag ab",
+          "unterzeile": "Bundesratsbeschluss vom 18. Dezember sorgt für Widerspruch",
+          "text": "Die Länderkammer hat eine gemeinsame Arbeitsgruppe mit dem Bund vorgeschlagen, die ergebnisoffen den verfassungsrechtlichen Umgang mit der AfD prüfen soll. Kanzler Friedrich Merz hat sich laut dpa gegen diese Idee ausgesprochen. Der Beschluss ist noch kein Antrag auf ein Parteiverbot. Ein Verbot wäre eine Entscheidung des Bundesverfassungsgerichts und nicht der Bundesregierung.",
+          "quellen": [
+            {
+              "name": "Bundesrat: 1071. Sitzung",
+              "url": "https://bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
+            },
+            {
+              "name": "Welt/dpa: Reaktion des Kanzlers",
+              "url": "https://www.welt.de/article6b29e9429418357c2b2fc0d3"
+            }
+          ]
+        },
+        {
+          "titel": "Wirtschaftsministerin drängt auf Reformen",
+          "unterzeile": "Reiche erwartet mehr Tempo von der Politik",
+          "text": "Bundeswirtschaftsministerin Katherina Reiche hat im Weihnachtsinterview mit der dpa die Erwartungen an die Bundesregierung für das kommende Jahr betont. Sie verweist auf Maßnahmen einzelner Unternehmen sowie ihrer Tarifpartner zur Verbesserung der Wettbewerbsfähigkeit. Nun müsse nach ihrer Auffassung auch die Politik an den Rahmenbedingungen arbeiten. Damit formuliert sie eine politische Forderung – noch keine neue beschlossene Reform.",
+          "quellen": [
+            {
+              "name": "Welt/dpa: Interview mit Reiche",
+              "url": "https://www.welt.de/article6b2df96a5a25007e0a36ab69"
+            }
+          ]
+        },
+        {
+          "titel": "Rhein will weniger Koalitionsstreit nach außen",
+          "unterzeile": "Hessens Ministerpräsident fordert bessere Abstimmung",
+          "text": "Boris Rhein, CDU-Regierungschef in Hessen, kritisiert laut einem dpa-Interview den öffentlichen Umgang innerhalb der Bundesregierung. Er wünscht sich, dass die Koalition Alltagsfragen stärker in den Vordergrund rückt und sich intern verständigt, bevor sie mit Vorhaben an die Öffentlichkeit geht. Seine Aussagen zeigen die unterschiedlichen Erwartungen innerhalb der Union an die Arbeit der schwarz-roten Regierung. Beschlossene Maßnahmen ergeben sich aus dem Interview nicht.",
+          "quellen": [
+            {
+              "name": "Welt/dpa: Interview mit Boris Rhein",
+              "url": "https://www.welt.de/regionales/hessen/article6b2dddc25a25007e0a36aab5/rhein-fordert-bessere-kommunikation-in-bundeskoalition.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Mehr Umsatz, weniger Gewinn: Die großen deutschen Konzerne",
+          "unterzeile": "EY-Analyse der ersten neun Monate 2026",
+          "text": "Die 100 nach Umsatz größten börsennotierten Unternehmen in Deutschland steigerten laut EY ihre Erlöse von Januar bis September 2026 um drei Prozent auf etwa 1,57 Billionen Euro. Der Betriebsgewinn vor Zinsen und Steuern sank trotzdem leicht um 0,4 Prozent. Banken und Versicherungen sind in dieser Auswertung nicht enthalten.\n\nBesonders deutlich ist der Unterschied zwischen den Branchen. Während Handel und mehrere Industriegruppen mehr umsetzten, ging der Gewinn der Automobilkonzerne im Ranking um rund ein Drittel zurück. Die veröffentlichten Zahlen sind also keine Bilanz sämtlicher deutscher Unternehmen, sondern ein Blick auf die großen Börsenkonzerne. Ein Umsatzplus allein sagt noch nicht, ob der Gewinn oder die Beschäftigung ebenfalls wächst.",
+          "quellen": [
+            {
+              "name": "EY: Analyse der Top 100",
+              "url": "https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-top-100-unternehmen-deutschland-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Geschenk passt nicht? Umtausch und Reklamation sind nicht dasselbe",
+          "unterzeile": "Was dir bei einem ungeliebten Weihnachtsgeschenk hilft",
+          "text": "Ein Laden muss einen mangelfreien Artikel nicht allein deshalb zurücknehmen, weil er nicht gefällt. Ein freiwilliges Umtauschversprechen ist etwas anderes. Bei Onlinekäufen haben Verbraucher in der Regel 14 Tage für den Widerruf ab Erhalt der Ware; bei früh bestellten Geschenken kann diese Frist schon verstrichen sein. Ist das Geschenk tatsächlich defekt, gelten dagegen die gesetzlichen Mängelrechte. Die Verbraucherzentrale erklärt die Unterschiede im Detail.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Geschenke umtauschen",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498"
+            }
+          ]
+        },
+        {
+          "titel": "Gutscheine aus der Schublade holen",
+          "unterzeile": "Der Jahreswechsel ist ein guter Zeitpunkt zum Prüfen",
+          "text": "Bei gewöhnlichen gekauften Gutscheinen gilt laut Verbraucherzentrale meist die gesetzliche Verjährungsfrist von drei Jahren, gerechnet ab Ende des Kaufjahrs. Befristungen können im Einzelfall wirksam sein, etwa wenn die Leistung zeitlich gebunden ist. Einen Anspruch auf Auszahlung in bar hast du normalerweise nicht. Schau deshalb nach Kaufdatum, Bedingungen und Restguthaben, bevor ein älterer Gutschein übersehen wird.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Gutscheine",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gutscheine-als-geschenk-so-lange-sind-sie-gueltig-13861"
+            }
+          ]
+        },
+        {
+          "titel": "Weihnachtsmärkte: Keine einheitliche Erfolgsbilanz",
+          "unterzeile": "Schausteller berichten von unterschiedlichen Besucherzahlen",
+          "text": "Der Deutsche Schaustellerbund sieht laut Deutschlandfunk das Interesse an Weihnachtsmärkten ungefähr auf Vorjahresniveau. Ein weiterer Branchenverband geht dagegen von etwas weniger Besuchern aus und nennt das teils regnerische Wetter als Grund. Einzelne Städte melden ebenfalls sehr unterschiedliche Zahlen. Die bundesweite Bilanz bleibt damit ein gemischtes Bild; für ein endgültiges Urteil fehlen noch die vollständigen Zahlen der Saison.",
+          "quellen": [
+            {
+              "name": "Deutschlandfunk: Weihnachtsmarkt-Bilanz",
+              "url": "https://www.deutschlandfunk.de/viele-weihnachtsmaerkte-schliessen-manche-bleiben-bis-nach-neujahr-offen-schausteller-mit-durchwachs-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Einheitliche Pflegefachassistenz: Ab Januar kann es losgehen",
+          "unterzeile": "Neue Ausbildung soll die bisherigen Landesmodelle zusammenführen",
+          "text": "Zum Jahreswechsel steht für den Nachwuchs eine wichtige Änderung an. Ab 1. Januar 2027 können die Bundesländer eine bundesweit nach einheitlichen Vorgaben gestaltete Ausbildung für die Pflegefachassistenz anbieten. Das Bundesgesundheitsministerium nennt die Vergütung während der Ausbildung und die Ablösung der bisherigen 27 unterschiedlichen Landesangebote als wesentliche Ziele.\n\nDie Fachkommission hat im Juni die Rahmenpläne für Unterricht und praktische Ausbildung vorgelegt. Einheitliche Regeln sollen es den ausgebildeten Assistenzkräften leichter machen, sich zwischen Bundesländern und Versorgungsbereichen zu bewegen. Wann ein konkreter Kurs vor Ort startet, muss man bei der jeweiligen Schule oder dem Träger nachfragen.",
+          "quellen": [
+            {
+              "name": "BMG: Neuerungen 2027",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+            },
+            {
+              "name": "BMG: Rahmenlehr- und Ausbildungspläne",
+              "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/uebergabe-rahmenplaene-fachkommission-nach-pflegeberufegesetz-30-06-26"
+            }
+          ]
+        },
+        {
+          "titel": "Advanced Practice Nurse: Ein neues Berufsbild in Vorbereitung",
+          "unterzeile": "Mehr eigenverantwortliche Aufgaben für akademisch qualifizierte Pflege",
+          "text": "Das BMG zählt ein geplantes Gesetz für Advanced Practice Nurses zu den kommenden Pflegevorhaben. Gemeint sind Pflegefachpersonen mit einem Masterabschluss, die künftig auch bestimmte ärztliche Aufgaben eigenständig übernehmen sollen. Das Ministerium verbindet damit die Hoffnung auf eine bessere Versorgung und weniger unnötige Arztkontakte. Welche Aufgaben genau umfasst sein werden und wann die Regelungen praktisch greifen, bleibt vom weiteren Gesetzgebungsverfahren abhängig.",
+          "quellen": [
+            {
+              "name": "BMG: Neuerungen 2027",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+            },
+            {
+              "name": "BMG: Deutscher Pflegetag 2026",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/deutscher-pflegetag-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Pflegestrukturkommission soll im Januar Vorschläge liefern",
+          "unterzeile": "Langfristige Finanzierung steht noch auf der Agenda",
+          "text": "Die im Herbst eingerichtete Pflegestrukturkommission soll bis Ende Januar 2027 Vorschläge zur künftigen Versorgung und Finanzierung vorlegen. In ihr wirken unter anderem Pflegefachleute, Forschende und Fachleute aus Wirtschaft und Recht zusammen. Sie soll die Ausgabenentwicklung betrachten und Empfehlungen für die nächsten Reformschritte erarbeiten. Ein Kommissionsbericht ist noch kein Gesetz; politische Entscheidungen folgen erst danach.",
+          "quellen": [
+            {
+              "name": "BMG: Arbeit der Pflegestrukturkommission",
+              "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/pflegestrukturkommission-nimmt-arbeit-auf"
+            }
+          ]
+        },
+        {
+          "titel": "Wenn Angehörige plötzlich Pflege brauchen",
+          "unterzeile": "Service: kurzfristige Freistellung bei einer akuten Pflegesituation",
+          "text": "Beschäftigte können bei einer unerwartet eingetretenen Pflegesituation eines nahen Angehörigen bis zu zehn Arbeitstage der Arbeit fernbleiben, wenn sie die Versorgung organisieren müssen. Unter bestimmten Voraussetzungen kann die Pflegeversicherung dafür Pflegeunterstützungsgeld leisten. Der Anspruch auf diese Lohnersatzleistung ist pro pflegebedürftiger naher Person und Kalenderjahr begrenzt. Informationen zum Vorgehen und den weiteren Freistellungsmöglichkeiten stellt das BMG bereit.",
+          "quellen": [
+            {
+              "name": "BMG: Pflege und Beruf",
+              "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/leistungen-im-ueberblick/wie-wird-die-vereinbarkeit-von-pflege-und-beruf-gefoerdert"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "RKI: Grippewelle hat begonnen",
+          "unterzeile": "Atemwegsinfektionen liegen in der Bevölkerung auf sehr hohem Niveau",
+          "text": "Der am 23. Dezember veröffentlichte Wochenbericht des Robert Koch-Instituts ordnet das Infektionsgeschehen für den Zeitraum vom 14. bis 20. Dezember ein. Nach den RKI-Kriterien begann die Grippewelle bereits in der 50. Kalenderwoche. In der 51. Woche blieb die Aktivität akuter Atemwegserkrankungen auf Bevölkerungsebene hoch; in den Arztpraxen und Kliniken bewertet das Institut die Lage als moderat.\n\nIn 27 Prozent der eingesandten Stichproben des nationalen Referenzzentrums wurden Influenzaviren nachgewiesen. Das ist keine Infektionsquote für alle Einwohner, zeigt aber, welche Erreger derzeit besonders häufig in der Surveillance auftauchen. Auch andere Atemwegsviren zirkulieren. Für Einrichtungen ist der Bericht ein wichtiger Anlass, die für sie geltenden Hygiene- und Ausbruchskonzepte aufmerksam im Blick zu behalten.",
+          "quellen": [
+            {
+              "name": "Robert Koch-Institut: ARE-Wochenbericht KW 51",
+              "url": "https://edoc.rki.de/items/57138b4c-58b6-4538-ab99-1e5d79713ad8"
+            }
+          ]
+        },
+        {
+          "titel": "Was digitale Technik Pflegekräften wirklich bringt",
+          "unterzeile": "Charité-Projekt befragt die Beschäftigten selbst",
+          "text": "Im Pflegepraxiszentrum Berlin untersucht eine Arbeitsgruppe der Charité, wie Pflegende die Digitalisierung im Berufsalltag erleben. Eine bundesweite Befragung soll unter anderem aufzeigen, welche Hürden sie sehen und welche Schulungen ihnen fehlen. Das Forschungsprojekt will die Einführung neuer Technik stärker an den tatsächlichen Bedürfnissen der Praxis ausrichten. Ergebnisse der Befragung stehen in der Projektmeldung nicht; ausgewertet werden sollen erst die Erfahrungen der Beteiligten.",
+          "quellen": [
+            {
+              "name": "Cluster Zukunft der Pflege: Aktuelles",
+              "url": "https://www.cluster-zukunft-der-pflege.de/index.php/aktuelles/"
+            }
+          ]
+        },
+        {
+          "titel": "Mundpflege gehört in den Pflegeprozess",
+          "unterzeile": "ZQP: Auf Zuständigkeiten und Fortbildung achten",
+          "text": "Das Zentrum für Qualität in der Pflege weist darauf hin, dass gute Mundpflege mehr umfasst als Zähneputzen. Medikamente, Einschränkungen oder Erkrankungen können die Gesundheit im Mund beeinflussen. Bei professioneller Pflege empfiehlt die Stiftung klare Abläufe dafür, wer Veränderungen beobachtet und bei Schwierigkeiten reagiert. Regelmäßige Schulungen der Beschäftigten und die Zusammenarbeit mit zahnärztlichen Praxen können die Umsetzung unterstützen.",
+          "quellen": [
+            {
+              "name": "ZQP: Mundgesundheit",
+              "url": "https://www.zqp.de/thema/mundpflege/"
+            }
+          ]
+        },
+        {
+          "titel": "Auch beim Festessen an die individuelle Trinkmenge denken",
+          "unterzeile": "Praxiswissen: Vorlieben, Hilfestellung und Einschränkungen beachten",
+          "text": "Pflegebedürftige ältere Menschen können aus unterschiedlichen Gründen zu wenig trinken oder essen, etwa durch Schluckprobleme, weniger Appetit oder mangelnde Orientierung. Das ZQP empfiehlt, die Unterstützung an den vorhandenen Fähigkeiten auszurichten und bei Unsicherheit fachlichen Rat einzuholen. Wichtig ist, dass ärztlich verordnete Einschränkungen der Trinkmenge beachtet werden. Pauschale Mengenempfehlungen passen deshalb nicht zu jedem einzelnen Bewohner.",
+          "quellen": [
+            {
+              "name": "ZQP: Essen und Trinken",
+              "url": "https://www.zqp.de/thema/essen-trinken/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "SteamOS 3.10.3: Valve testet die nächste große Aktualisierung",
+          "unterzeile": "Beta mit neuer Desktop-Oberfläche und Verbesserungen bei VRR",
+          "text": "Valve hat die nächste größere SteamOS-Version in den Betakanal gebracht. Unter den Änderungen sind die Aktualisierung der KDE-Plasma-Oberfläche auf 6.8.2, Korrekturen für Bildschirmflackern bei variabler Bildwiederholrate sowie Verbesserungen an der Unterstützung mancher externer Displays. Auch die Firmware des Steam Deck Docks erhält Änderungen für DisplayPort-Verbindungen ohne angeschlossenes Netzteil.\n\nDie Neuerungen sind interessant für Handhelds und SteamOS-Rechner. Es handelt sich aber um einen Teststand, nicht um die für alle Nutzer freigegebene stabile Version. Wer über die Feiertage vor allem spielen möchte, kann daher sinnvollerweise bei Stable bleiben. Dort gibt es bereits Version 3.9.10 mit Korrekturen für unnötige Langsam-Ladegerät-Meldungen und bestimmte Victrix-Controller.",
+          "quellen": [
+            {
+              "name": "Valve: Steam Deck News",
+              "url": "https://www.steamdeck.com/en/news"
+            }
+          ]
+        },
+        {
+          "titel": "Proton Experimental: Linux-Kompatibilität erneut erweitert",
+          "unterzeile": "Valve dokumentiert Änderungen vom 22. Dezember",
+          "text": "Die offizielle Änderungsliste für Proton Experimental enthält nach dem Stand vom 22. Dezember neue kompatible Spiele, darunter ArcheAge Chronicles und Crown Trick. Für Steam Frame sind unter anderem Hänger in Age of Empires II: Definitive Edition und Darstellungsprobleme in Quake Live als behoben aufgeführt. Die Testversion behebt außerdem ein Startproblem von Hogwarts Legacy auf ARM64-Systemen. Experimental ist eine alternative Kompatibilitätsschicht zum Ausprobieren; daraus folgt keine Garantie, dass jedes Spiel auf jeder Hardware fehlerfrei läuft.",
+          "quellen": [
+            {
+              "name": "Valve: Proton-Changelog",
+              "url": "https://github.com/ValveSoftware/Proton/wiki/Changelog"
+            }
+          ]
+        },
+        {
+          "titel": "Steam räumt bei Workshop und Overlay auf",
+          "unterzeile": "Client-Update korrigiert Probleme beim Laden von Mods",
+          "text": "Valve hat in seinen jüngsten Client-Änderungen ein Problem mit Steam-Workshop-Inhalten korrigiert. Unter bestimmten Umständen wurden vorhandene Downloads fälschlich mit null Byte angezeigt, erneut geladen oder von Spielen nicht gefunden. Laut Valve gab es dabei Wechselwirkungen mit Drittanbieterprogrammen, die eine interne Cache-Datei nicht korrekt behandelten. Auch ein Anzeigeproblem des Steam-Overlays in älteren DirectDraw-Spielen wurde bearbeitet.",
+          "quellen": [
+            {
+              "name": "Valve: Steam-Client-Update",
+              "url": "https://store.steampowered.com/news/app/593110/?emclan=103582791457287600&emgid=760708993051002418&patchnotes=true"
+            }
+          ]
+        },
+        {
+          "titel": "Forza Horizon 6: Legend Island bekommt Nachschub",
+          "unterzeile": "Legendary Explorers startet am 31. Dezember",
+          "text": "Playground Games hat für die letzte Woche des Jahres eine neue Festivalserie angekündigt. Auf Legend Island gibt es weitere Aufgaben und Inhalte rund um die Erkundung Japans, darunter ein Schatzauto und eine zusätzliche Straßenrennstrecke. Die Entwickler wollen diese Inhalte auch nach Ende der Serie verfügbar halten. Das ist der Vorlauf zur Erweiterung Racers Paradise, die für den 21. Januar 2027 angekündigt ist.",
+          "quellen": [
+            {
+              "name": "Playground Games: Legendary Explorers",
+              "url": "https://forza.net/de-DE/news/forza-horizon-6-series-9"
+            },
+            {
+              "name": "Forza: Festtagsserie",
+              "url": "https://forza.net/news/forza-horizon-6-series-8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Nintendo ist auch heute noch erreichbar",
+          "unterzeile": "Feiertagsservice von 10 bis 15 Uhr am 26. Dezember",
+          "text": "Wer gestern eine neue Switch oder Switch 2 unter dem Baum hatte, muss bei einem Problem nicht unbedingt bis Montag warten. Nintendo Deutschland hat am 24. Dezember seine Servicezeiten für die Weihnachtsfeiertage bekanntgegeben. Am heutigen zweiten Weihnachtstag ist der Service von 10 bis 15 Uhr erreichbar.\n\nDie offizielle Seite verweist auch auf die Hilfebereiche für die Konsolen. Bei Einrichtungsfragen, einem nicht funktionierenden Download oder anderen Problemen empfiehlt sich zunächst der Blick in die entsprechenden Anleitungen. Bei offenen Fragen kann man sich während der genannten Zeit an den Nintendo-Service wenden.",
+          "quellen": [
+            {
+              "name": "Nintendo Deutschland: Feiertagsservice",
+              "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Unser-Servi-ce-Angebot-an-den-Feiertagen-3271243.html"
+            }
+          ]
+        },
+        {
+          "titel": "Gratis ausprobieren statt gleich kaufen",
+          "unterzeile": "Nintendo stellt Demos und Free-to-Play-Titel zusammen",
+          "text": "Wer über die Feiertage neue Spiele ausprobieren möchte, findet in Nintendos Übersicht vom Dezember einige kostenlose Einstiege. Darunter sind Pikmin 4 in der Switch-2-Fassung mit Dandori-Akademie und ein Friend's Pass für das Koop-Abenteuer Orbitals. Die Zusammenstellung unterscheidet Testversionen von dauerhaft spielbaren Free-to-Play-Titeln. Schau vor dem Download auf die jeweilige Produktseite, ob für bestimmte Online-Funktionen weitere Voraussetzungen gelten.",
+          "quellen": [
+            {
+              "name": "Nintendo Deutschland: Demos",
+              "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Sieh-dir-diese-kostenlosen-Demos-und-Free-To-Play-Spiele-fur-Nintendo-Switch-2-und-Nintendo-Switch-an--3267451.html"
+            }
+          ]
+        },
+        {
+          "titel": "PlayStation Plus: Gemeinsam auf der Couch spielen",
+          "unterzeile": "Dezemberkatalog enthält LEGO Party! und Marvel Cosmic Invasion",
+          "text": "Der Dezember-Spielekatalog für PlayStation Plus umfasst laut Sony eine bunte Mischung. Neben Astro Bot und der Mass Effect-Sammlung stehen unter anderem LEGO Party! und Marvel Cosmic Invasion auf der Liste. Für Retro-Fans führt Sony Tetris Forever im Premium-Angebot auf. Da der Spielekatalog vom gewählten Abo und teilweise von der Region abhängt, solltest du ihn im Store deiner Konsole prüfen.",
+          "quellen": [
+            {
+              "name": "PlayStation Blog Deutschland: Dezemberkatalog",
+              "url": "https://blog.de.playstation.com/2026/12/09/playstation-plus-spielekatalog-fuer-dezember-2026/"
+            }
+          ]
+        },
+        {
+          "titel": "Xbox-Weihnachtswoche: Angeln, Rätseln und Aufbauen",
+          "unterzeile": "Microsoft listet Indie-Neuzugänge vom 21. bis 25. Dezember",
+          "text": "Die offizielle Xbox-Wochenvorschau enthält diesmal eher kleinere Spiele als große Blockbuster. Zur Auswahl gehört Cast n Chill, ein gemütliches Angelspiel, sowie die Definitive Edition von Gold Mining Simulator mit den zuvor veröffentlichten Erweiterungen. Wer lieber Rätsel löst, kann sich Just a Stupid Room mit 30 voneinander unabhängigen Räumen ansehen. Die angekündigten Termine und die Store-Verfügbarkeit können sich je nach Land unterscheiden.",
+          "quellen": [
+            {
+              "name": "Xbox Wire: Neuerscheinungen der Woche",
+              "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Neue Spiele der Woche – europäischer eShop",
+        "punkte": [
+          "Seit 25.12. laut Wochenliste: Doctor Odd Duck, Football Legends 2026, Formula Racing Pro 2027",
+          "Für 26.12. gelistet: Climb The Tsunami Obby, Egypt Farm, Scrapyard Baron Tycoon",
+          "Termine vor dem Kauf im europäischen eShop prüfen"
+        ],
+        "quellen": [
+          {
+            "name": "Nintendo Insider: 24.12. – Europa",
+            "url": "https://www.nintendo-insider.com/nintendo-eshop-update-europe-24-december-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "Niederländisches Gericht stoppt Verkauf von Metas Kamerabrillen",
+          "unterzeile": "Eilverfahren in Amsterdam: Datenschutz steht im Mittelpunkt",
+          "text": "Am 24. Dezember hat das Bezirksgericht Amsterdam den weiteren Verkauf der in dem Verfahren betroffenen Meta-Kamerabrillen in den Niederlanden untersagt. Nach Einschätzung des Gerichts schaffen die unauffälligen Kameras das Risiko, dass Personen ohne ihr Wissen aufgenommen werden. In den entschiedenen Fällen sah es keine ausreichenden Schutzvorkehrungen für die Privatsphäre.\n\nDie Entscheidung betrifft außerdem die Verarbeitung bestimmter mit den Brillen angefertigter Aufnahmen von Menschen, die in den Niederlanden leben. Meta hat nach Angaben des Deutschlandfunks Rechtsmittel angekündigt. Für Deutschland ergibt sich aus dem niederländischen Verkaufsverbot nicht automatisch ein Verbot, aber die Frage nach der Zulässigkeit solcher Geräte bleibt auch hier relevant.",
+          "quellen": [
+            {
+              "name": "Bezirksgericht Amsterdam: Mitteilung vom 24.12.",
+              "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+            },
+            {
+              "name": "Deutschlandfunk: Entscheidung",
+              "url": "https://www.deutschlandfunk.de/amsterdamer-gericht-verbietet-verkauf-von-meta-kamerabrille-in-den-niederlanden-104.html"
+            }
+          ]
+        },
+        {
+          "titel": "Debian meldet manipulierte Anacron-Pakete",
+          "unterzeile": "Offizieller Security-Tracker listet betroffene Versionen",
+          "text": "Im Sicherheitstracker von Debian ist eine absichtlich eingeschleuste Sicherheitslücke in bestimmten Versionen des Aufgabenplaners Anacron dokumentiert. Die regulären Debian-Versionen Bookworm und Trixie sind laut Tracker nicht von dem eingeschleusten Code betroffen; die korrigierte Paketversion für die neueren Zweige lautet 2.3-53.1. Auch eine Ausgabe des Pakets für Ubuntu 26.10 ist erfasst. Wer eine betroffene Distribution betreibt, sollte die für diese Version bereitgestellten Sicherheitsinformationen und Updates seines Anbieters prüfen. Details dazu finden sich in den offiziellen Sicherheitstrackern.",
+          "quellen": [
+            {
+              "name": "Debian Security Tracker: CVE-2026-159651",
+              "url": "https://security-tracker.debian.org/tracker/CVE-2026-159651"
+            },
+            {
+              "name": "Ubuntu Security: CVE-Übersicht",
+              "url": "https://ubuntu.com/security/cves?version=resolute"
+            }
+          ]
+        },
+        {
+          "titel": "W3C: Passwörter nach Sicherheitsvorfall zurückgesetzt",
+          "unterzeile": "Webstandards-Organisation informiert über Vorfall vom 19. und 20. Dezember",
+          "text": "Das World Wide Web Consortium meldet einen Einbruch in Teile seiner internen IT-Infrastruktur. Unter anderem waren interne Daten und Zugangsinformationen betroffen. Die Organisation hat nach eigenen Angaben die Kontopasswörter vorsorglich zurückgesetzt und empfiehlt den Inhabern betroffener Konten auch, mehrfach verwendete Kennwörter zu ändern. Sie hat bislang keine Manipulation veröffentlichter Webstandards festgestellt. Der HTML-Validator bleibt laut Statusseite bis zur sicheren Wiederherstellung vorerst abgeschaltet.",
+          "quellen": [
+            {
+              "name": "W3C: Bericht zum Vorfall",
+              "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+            },
+            {
+              "name": "W3C: Status",
+              "url": "https://status.w3.org/"
+            }
+          ]
+        },
+        {
+          "titel": "WhatsApp plant Schritte zur quantensicheren Verschlüsselung",
+          "unterzeile": "Meta will Umstellung beschleunigen",
+          "text": "Meta hat angesichts möglicher künftiger Fortschritte beim Angriff auf traditionelle Verschlüsselungsverfahren einen schnelleren Umstieg angekündigt. Der Konzern beginnt nach eigenen Angaben bereits damit, verschiedene Verschlüsselungsverfahren für die Ende-zu-Ende-geschützte Einzelkommunikation auf WhatsApp zu kombinieren. Die ersten zusätzlichen Schutzmechanismen werden für mobile Geräte und Webanwendungen eingeführt; weitere Einsatzbereiche sollen 2027 folgen. Das ist eine Vorsorgemaßnahme: Daraus folgt nicht, dass heutige Quantencomputer WhatsApp-Nachrichten bereits entschlüsseln können.",
+          "quellen": [
+            {
+              "name": "Meta Engineering: Kryptografie-Umstellung",
+              "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/?share=mastodon"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Die Gutscheinschublade",
+    "text": "Nimm dir in den freien Tagen fünf Minuten für die Gutscheine und Geschenkkarten, die sich über das Jahr angesammelt haben. Such dir einen heraus, auf den du wirklich Lust hast, und leg ihn gut sichtbar hin. Macht mehr Spaß als eine weitere To-do-Liste."
+  }
+}
