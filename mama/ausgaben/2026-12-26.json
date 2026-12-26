@@ -1,0 +1,620 @@
+{
+  "gruss": "Guten Morgen, liebe Mama! Heute ist Samstag, der zweite Weihnachtstag. Ich wünsche dir einen schönen, gemütlichen Morgen. Vielleicht ist heute ein guter Tag für einen kleinen Spaziergang. In der Zeitung findest du Ausflugstipps, Sport und ein paar schöne Nachrichten aus aller Welt.",
+  "aufmacher": {
+    "rubrik": "Mülheim erleben",
+    "titel": "Heute öffnen sich die Tore im Arche-Park wieder",
+    "unterzeile": "Ein Ausflug in den Witthausbusch am zweiten Weihnachtstag",
+    "text": "Nach all den Weihnachtstagen tut ein wenig frische Luft vielleicht gut. Der Arche-Park im Witthausbusch ist heute laut Stadt wieder von 11 bis 17 Uhr geöffnet. Das gilt auch für Sonntag sowie Dienstag und Mittwoch. Am Montag ist Ruhetag.\n\nWer heute lieber zu Hause bleiben möchte, hat ebenfalls Auswahl. Am frühen Abend gibt es im Ersten ein Wiedersehen mit Hape Kerkeling in einer Dokumentation über sein Leben. Später warten bekannte und neue Filme. Auf den nächsten Seiten findest du die Termine und noch viele weitere kleine Meldungen.",
+    "quellen": [
+      {
+        "name": "Stadt Mülheim: Feiertagszeiten",
+        "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/notdienste-eingerichtet-betriebsferien-bei-der-stadtverwaltung"
+      },
+      {
+        "name": "ARD-Text: Hape Kerkeling, 26.12.",
+        "url": "https://gcp.ard-text.de/mobil/352"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Das alte Hochhaus am Rhein-Ruhr-Zentrum könnte neues Leben bekommen",
+          "unterzeile": "Die Stadt stellt ihre Pläne vor",
+          "text": "Kennst du noch das frühere Stinnes-Hochhaus am Rhein-Ruhr-Zentrum? Es steht seit Jahren leer. Nun gibt es Pläne, wie das Gebäude wieder genutzt werden könnte. Etwa 170 Wohnungen könnten dort entstehen.\n\nDie Stadt möchte in dem Haus auch Platz für Geschäfte, Büros und vielleicht ein Hotel schaffen. Noch ist das nicht endgültig entschieden. Bis zum 20. Januar können sich Interessierte die Pläne anschauen und ihre Meinung dazu sagen. Die Stadt hat die Unterlagen auf ihrer Internetseite bereitgestellt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Bauleitplanung",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/oeffentlichkeitsbeteiligungen-in-der-bauleitplanung"
+            }
+          ]
+        },
+        {
+          "titel": "Zwei Menschen, die sich für Mülheim einsetzen",
+          "unterzeile": "Stadt ehrt Frank Lenz und Inge Maischak",
+          "text": "In der Rückschau auf den Dezember gibt es auch eine schöne Nachricht. Mülheim hat Frank Lenz und Inge Maischak für ihren langjährigen Einsatz für andere ausgezeichnet. Frank Lenz engagierte sich unter anderem im Lions-Hilfswerk, Inge Maischak beim Roten Kreuz. Bei der Verleihung im Dezember sorgten junge Musiker der Mülheimer Musikschule für den musikalischen Rahmen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Ehrenspangen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/politik/repraesentation-der-stadt/veranstaltungen-und-empfaenge/zwei-ehrenspangen-verliehen"
+            }
+          ]
+        },
+        {
+          "titel": "Die Bücher müssen noch ein paar Tage zu Hause bleiben",
+          "unterzeile": "Stadtbibliothek öffnet am 4. Januar wieder",
+          "text": "Die Bibliothek im MedienHaus hat über die Feiertage geschlossen. Auch der Rückgabeautomat im Eingangsbereich ist erst am 4. Januar ab 8 Uhr wieder nutzbar. Die vier Stadtteil- und Schulbibliotheken öffnen laut Stadt am 5. Januar. Prüfe bei ausgeliehenen Büchern am besten die Rückgabefrist in deinem Bibliothekskonto.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Feiertagszeiten",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/notdienste-eingerichtet-betriebsferien-bei-der-stadtverwaltung"
+            }
+          ]
+        },
+        {
+          "titel": "Bahnreisende brauchen im Revier mehr Zeit",
+          "unterzeile": "Seit gestern Abend wird zwischen Oberhausen und Gelsenkirchen gebaut",
+          "text": "Die Bahn erneuert auf der Strecke Gleise und Brückenteile. Die Arbeiten sind bis zum 22. Januar geplant. Einige Züge fahren dann andere Wege, für mehrere Nahverkehrsverbindungen gibt es Ersatzbusse. So können Umstiege länger dauern. Wenn du in den nächsten Tagen eine Bahnreise vorhast, schau vorher nach der aktuellen Verbindung.",
+          "quellen": [
+            {
+              "name": "Deutsche Bahn: Baustelle",
+              "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Oberhausen-Gelsenkirchen-DB-InfraGO-arbeitet-an-Gleisen-Weichen-und-Eisenbahnbruecke-14110450"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Ein kleiner Spaziergang zu den Tieren",
+          "unterzeile": "Der Arche-Park im Witthausbusch ist heute wieder geöffnet",
+          "text": "Wer nach den festlichen Tagen etwas frische Luft schnuppern möchte, kann heute in den Witthausbusch gehen. Der Arche-Park hat nach den Weihnachtsschließtagen wieder auf. Die Stadt nennt für heute die Zeit von 11 bis 17 Uhr.\n\nAuch morgen und am 29. und 30. Dezember kannst du den Park in diesem Zeitraum besuchen. Am Montag ist Ruhetag, an Silvester und Neujahr ist geschlossen. Wenn du Lust auf einen kleinen Ausflug hast, ist das eine schöne Möglichkeit, den Feiertag in Ruhe ausklingen zu lassen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Feiertagszeiten",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/notdienste-eingerichtet-betriebsferien-bei-der-stadtverwaltung"
+            }
+          ]
+        },
+        {
+          "titel": "Ein besonderer Abend im Theater",
+          "unterzeile": "Lenz – Jahrmarkt der Verlorenen um 18 Uhr",
+          "text": "Das Theater an der Ruhr lädt heute zu einem Stück rund um das Leben und die Werke des Schriftstellers Georg Büchner ein. Auch die Schauspielerin Eva Mattes wirkt mit. In der Ankündigung heißt es, dass nach den Vorstellungen Gelegenheit zum Gespräch angeboten wird. Die heutige Vorstellung ist für 18 Uhr angekündigt; ob es noch Karten gibt, erfährst du beim Theater.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Theatertermin",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/lenz_-_jahrmarkt_der_verlorenen_am_26.12.2026/483601"
+            }
+          ]
+        },
+        {
+          "titel": "Pferderennen zum Jahresausklang",
+          "unterzeile": "Heute findet das Saisonfinale am Raffelberg statt",
+          "text": "Auf der Mülheimer Galopprennbahn endet heute die Rennsaison. Laut Radio Mülheim ist das letzte Rennen für 12.45 Uhr geplant. Im Anschluss werden noch die deutschen Meister des Galopprennsports geehrt. Der Veranstalter bietet auch etwas Unterhaltung und Verpflegung für die Besucher an.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Rennbahn Raffelberg",
+              "url": "https://www.radiomuelheim.de/artikel/muelheim-saisonfinale-auf-galopprennbahn-2839954"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Ausflug in den Wald – mitten im Gasometer",
+          "unterzeile": "Ausstellung in Oberhausen ist heute wieder zugänglich",
+          "text": "Der Gasometer öffnet am zweiten Weihnachtstag von 10 bis 18 Uhr. Dort ist die Ausstellung Mythos Wald zu sehen. Auch die beiden Ferienmontage am 28. Dezember und 4. Januar sind geöffnet. Weil es in der früheren Industriehalle frisch werden kann, empfiehlt es sich, etwas Warmes anzuziehen.",
+          "quellen": [
+            {
+              "name": "Gasometer Oberhausen: Öffnungszeiten",
+              "url": "https://www.gasometer.de/de/infos/oeffnungszeiten"
+            },
+            {
+              "name": "Gasometer Oberhausen: Aktuelles",
+              "url": "https://www.gasometer.de/de/aktuelles/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "26.12., 11–17 Uhr: Arche-Park im Witthausbusch",
+          "26.12., 12.45 Uhr: geplantes letztes Pferderennen am Raffelberg",
+          "26.12., 18 Uhr: Lenz im Theater an der Ruhr",
+          "28.12. und 4.1., 10–18 Uhr: Gasometer Oberhausen geöffnet"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Feiertagszeiten",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/notdienste-eingerichtet-betriebsferien-bei-der-stadtverwaltung"
+          },
+          {
+            "name": "Radio Mülheim: Rennbahn Raffelberg",
+            "url": "https://www.radiomuelheim.de/artikel/muelheim-saisonfinale-auf-galopprennbahn-2839954"
+          },
+          {
+            "name": "Stadt Mülheim: Theatertermin",
+            "url": "https://www1.muelheim-ruhr.de/veranstaltungen/lenz_-_jahrmarkt_der_verlorenen_am_26.12.2026/483601"
+          },
+          {
+            "name": "Gasometer Oberhausen: Öffnungszeiten",
+            "url": "https://www.gasometer.de/de/infos/oeffnungszeiten"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Große deutsche Firmen nehmen wieder etwas mehr Geld ein",
+          "unterzeile": "Bei den Autokonzernen läuft es weiterhin schwierig",
+          "text": "Eine neue Untersuchung der Beratungsgesellschaft EY zeigt, wie es 100 großen deutschen Firmen an der Börse geht. In den ersten neun Monaten dieses Jahres nahmen sie zusammen drei Prozent mehr Geld durch Verkäufe ein als im selben Zeitraum davor.\n\nDas bedeutet aber nicht, dass die Firmen auch mehr Gewinn gemacht haben. Insgesamt ging der Gewinn vor Zinsen und Steuern ein wenig zurück. Vor allem die großen Autounternehmen hatten Schwierigkeiten. Die Zahlen beziehen sich nur auf die untersuchten Unternehmen – nicht auf alle Betriebe in Deutschland.",
+          "quellen": [
+            {
+              "name": "EY: Untersuchung der großen Unternehmen",
+              "url": "https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-top-100-unternehmen-deutschland-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Was tun, wenn ein Geschenk nicht passt?",
+          "unterzeile": "Worauf man beim Umtausch achten sollte",
+          "text": "Wenn dir ein Geschenk nicht gefällt oder ein Kleidungsstück zu klein ist, muss ein Ladengeschäft es nicht unbedingt zurücknehmen. Viele Läden machen das freiwillig. Bei Käufen im Internet gibt es in der Regel eine Frist von 14 Tagen ab Lieferung, in der der Kauf rückgängig gemacht werden kann. Sie kann bei früh gekauften Weihnachtsgeschenken schon vorbei sein. Für kaputte Ware gelten andere Regeln, erklärt die Verbraucherzentrale.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Geschenke umtauschen",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498"
+            }
+          ]
+        },
+        {
+          "titel": "Alte Geschenkgutscheine nicht vergessen",
+          "unterzeile": "Zum Jahreswechsel lohnt sich ein Blick in die Schublade",
+          "text": "Viele gewöhnliche Geschenkgutscheine können bis zum Ende des dritten Jahres nach dem Kauf eingelöst werden. Es gibt allerdings Ausnahmen. Manche Gutscheine für besondere Veranstaltungen sind zum Beispiel nur begrenzte Zeit gültig. Die Verbraucherzentrale rät dazu, die Bedingungen zu prüfen, bevor man einen älteren Gutschein einlösen möchte.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Gültigkeit von Gutscheinen",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gutscheine-als-geschenk-so-lange-sind-sie-gueltig-13861"
+            }
+          ]
+        },
+        {
+          "titel": "Ein neuer Ausbildungsweg für Menschen in der Pflege",
+          "unterzeile": "Ab Januar gelten bundesweit einheitliche Regeln für die Pflegefachassistenz",
+          "text": "Wer in der Pflege helfen möchte, soll künftig in Deutschland leichter eine passende Ausbildung finden. Bislang gab es viele verschiedene Regelungen in den Bundesländern. Nun können die Länder ab Januar eine einheitlich geregelte Ausbildung für Pflegeassistenten anbieten, bei der die Auszubildenden auch bezahlt werden. Damit sollen unter anderem Wechsel zwischen Bundesländern leichter werden.",
+          "quellen": [
+            {
+              "name": "Bundesgesundheitsministerium: Pflege 2027",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+            },
+            {
+              "name": "Bundesgesundheitsministerium: Pflegefachassistenz",
+              "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-verabschiedet-gesetz-zur-einfuehrung-eines-neuen-berufsbildes-pflegefachassistenz-pm-09-10-2025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Bär Bruno entdeckt Schnee zum ersten Mal",
+          "unterzeile": "Tierfreunde in Armenien schenken ihm eine neue Zukunft",
+          "text": "Eine besonders anrührende Weihnachtsnachricht kommt aus einer Auffangstation für Bären in Armenien. Der Braunbär Bruno lebt dort seit seiner Rettung vor wenigen Wochen. Die Tierschutzorganisation International Animal Rescue zeigte an Heiligabend ein Video von ihm, wie er zum ersten Mal Schnee unter seinen Tatzen spürt.\n\nEr steckt vorsichtig die Nase in den Schnee und erkundet dann neugierig seine Umgebung. Bruno und seine Gefährtin Bella brauchen laut der Organisation noch viel Zeit, um sich an ihr neues Leben zu gewöhnen. Doch dieser erste Ausflug ins Freie ist ein schöner Schritt.",
+          "quellen": [
+            {
+              "name": "International Animal Rescue: Bruno im Schnee",
+              "url": "https://www.internationalanimalrescue.org/news/bruno-sees-snow-for-the-first-time/"
+            },
+            {
+              "name": "International Animal Rescue: Rettung",
+              "url": "https://www.internationalanimalrescue.org/news/bruno-and-bella-rescued-after-more-than-a-decade-in-captivity/"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Eselfohlen als Weihnachtsüberraschung",
+          "unterzeile": "Zwei Tierschutzvereine halfen der Mutter",
+          "text": "In Großbritannien ist einer geretteten Eselstute kurz vor Weihnachten Nachwuchs geboren worden. Die britische Fachzeitschrift Horse & Hound berichtet, dass die Eselin Pineapple nach ihrer Aufnahme zunächst in einem anderen Tierheim untergebracht wurde, weil kein Platz frei war. Mittlerweile geht es Mutter und Fohlen nach Angaben der Tierhelfer gut. Die Unterstützer der Organisation dürfen sogar Vorschläge für den Namen des Fohlens machen.",
+          "quellen": [
+            {
+              "name": "Horse & Hound: Weihnachten für Eselmutter und Fohlen",
+              "url": "https://www.horseandhound.co.uk/industry-news/little-donkey-newborn-foal-safe-home-christmas"
+            }
+          ]
+        },
+        {
+          "titel": "Weihnachten mit Weihnachtsgeschenken im Londoner Zoo",
+          "unterzeile": "Auch für die Tiere gab es etwas Besonderes",
+          "text": "Im Londoner Zoo haben die Tierpfleger die Feiertage genutzt, um den Tieren kleine Überraschungen zu bereiten. Ein Nachrichtenbericht zeigt, dass unter anderem Löwen und Pinguine festliche Futtergeschenke bekamen. Solche Beschäftigung ist laut den Pflegern gut, um die Tiere neugierig und in Bewegung zu halten. Auch für die Besucher bietet der Zoo noch bis Anfang Januar ein weihnachtliches Programm an.",
+          "quellen": [
+            {
+              "name": "SWNS: Weihnachtsgeschenke für die Tiere",
+              "url": "https://discover.swns.com/2026/12/lions-and-penguins-tear-open-their-christmas-presents-at-london-zoo/"
+            },
+            {
+              "name": "London Zoo: Festtagsprogramm",
+              "url": "https://www.londonzoo.org/plan-your-visit/events/magic-of-christmas"
+            }
+          ]
+        },
+        {
+          "titel": "Ein ganz besonderer Arbeitstag im Weltall",
+          "unterzeile": "Zwei Astronauten mussten an Heiligabend hinaus",
+          "text": "Weihnachten verbringen auch Menschen auf der Internationalen Raumstation, hoch über der Erde. Zwei Astronauten sind dort an Heiligabend ausgestiegen, um die Reparatur einer Kühlanlage vorzubereiten. Die NASA berichtet, dass ein Teil der Arbeiten schwieriger war als gedacht. Die Besatzung ist sicher; eine zweite Kühlanlage funktioniert. Der nächste Einsatz soll frühestens am Sonntag stattfinden.",
+          "quellen": [
+            {
+              "name": "NASA: Arbeiten an Heiligabend",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+            },
+            {
+              "name": "NASA: Neuer Termin",
+              "url": "https://www.nasa.gov/blogs/general-blog/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Viele Tore machen die Bundesliga spannend",
+          "unterzeile": "Im Durchschnitt fallen 3,5 Treffer je Spiel",
+          "text": "In der Winterpause ist Zeit, auf die ersten 14 Spieltage zurückzublicken. Die Bundesliga hat ihre Zahlen dazu veröffentlicht. Insgesamt sind bereits 441 Tore gefallen. Das ergibt im Durchschnitt etwa dreieinhalb Treffer pro Spiel.\n\nBesonders erfreulich: Auch die eingewechselten Spieler haben in dieser Spielzeit oft entscheidende Tore erzielt. Gleichzeitig wurden weniger Fouls als in vielen früheren Spielzeiten gezählt. Für die Zuschauer gibt es also viel zu sehen – und noch jede Menge Fußball im neuen Jahr.",
+          "quellen": [
+            {
+              "name": "Bundesliga: Zahlen und Trends zur Pause",
+              "url": "https://www.bundesliga.com/de/bundesliga/news/bundesliga-saison-2026-27-winterpause-bisherige-trends-40519"
+            }
+          ]
+        },
+        {
+          "titel": "Finn Porath verlässt Schalke",
+          "unterzeile": "Der Mittelfeldspieler wechselt zum VfL Osnabrück",
+          "text": "Schalke 04 hat kurz vor Weihnachten den Wechsel von Finn Porath bekanntgegeben. Er war seit dem Sommer 2025 bei den Königsblauen und kam in der Aufstiegssaison auf 18 Ligaspiele. Sein neuer Verein spielt in der zweiten Bundesliga. Die Schalker bedankten sich bei ihm für seine Verdienste beim Aufstieg und wünschten ihm alles Gute.",
+          "quellen": [
+            {
+              "name": "Schalke 04: Mitteilung vom 23. Dezember",
+              "url": "https://medien.schalke04.de/pressreleases/finn-porath-wechselt-zum-vfl-osnabrueck-3491136"
+            }
+          ]
+        },
+        {
+          "titel": "Wann die Fußballer wieder trainieren",
+          "unterzeile": "Einige Mannschaften gehen schon vor Silvester auf den Platz",
+          "text": "Die Vereine nutzen die kurze Winterpause ganz unterschiedlich. Mainz will laut offizieller Bundesliga-Übersicht am 28. Dezember wieder mit dem Training anfangen. Frankfurt plant den Start am 1. Januar, Freiburg und Leipzig am 2. Januar. Hoffenheim will sich Anfang Januar für einige Tage in Spanien vorbereiten.",
+          "quellen": [
+            {
+              "name": "Bundesliga: Winterpause der Vereine",
+              "url": "https://www.bundesliga.com/en/bundesliga/news/winter-break-plans-2026-27-bayern-munich-dortmund-training-camp-friendlies-40472"
+            }
+          ]
+        },
+        {
+          "titel": "Elversberg: Ein kleiner Verein mit einer großen Überraschung",
+          "unterzeile": "Trainer Vincent Wagner spricht über die bisherige Saison",
+          "text": "Der Aufsteiger SV Elversberg steht nach seiner ersten Bundesliga-Phase auf dem siebten Platz. Trainer Vincent Wagner erzählte in einem Weihnachtsinterview, wie viel Spaß und Arbeit der Sprung in die höchste Spielklasse bedeutet. Seine Mannschaft überraschte bereits zum Auftakt der Saison mit einem Sieg gegen Bayer Leverkusen. Der Trainer findet, dass sein Team aus jedem Spiel etwas Neues lernen kann.",
+          "quellen": [
+            {
+              "name": "Welt: Interview mit Vincent Wagner",
+              "url": "https://www.welt.de/article6b2cca9a16c90d2e17131848"
+            },
+            {
+              "name": "Bundesliga: Tabelle",
+              "url": "https://www.bundesliga.com/de/bundesliga/tabelle/2026-2027"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Tabellenspitze – weiterhin Stand vor der Pause",
+        "punkte": [
+          "1. Bayer Leverkusen: 31 Punkte",
+          "2. Freiburg: 30",
+          "3. Borussia Dortmund: 30",
+          "4. Bayern München: 29",
+          "5. RB Leipzig: 25"
+        ],
+        "quellen": [
+          {
+            "name": "Bundesliga: Vereine und Tabelle",
+            "url": "https://www.bundesliga.com/de/bundesliga/clubs/bayer-04-leverkusen/stats"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten und Region",
+      "artikel": [
+        {
+          "titel": "In Mülheim rollt morgen wieder der Ball in der Halle",
+          "unterzeile": "15 Mannschaften bei der Stadtmeisterschaft",
+          "text": "Die Mülheimer Hallenstadtmeisterschaft beginnt morgen um 14 Uhr in der Westenergie-Sporthalle. Laut FuPa sind insgesamt 15 Mannschaften aus Mülheim dabei. Gleich zum Auftakt treffen der VfB Speldorf und TuSpo Saarn aufeinander.\n\nAm Montag geht es um 18 Uhr mit der dritten Vorrundengruppe weiter. Die besten acht Mannschaften spielen dann am 2. Januar um den Titel. Blau-Weiß Mintard ist der Titelverteidiger. Ein schönes Wiedersehen für die Fans der Mülheimer Stadtteilvereine.",
+          "quellen": [
+            {
+              "name": "FuPa: Hallenstadtmeisterschaft",
+              "url": "https://www.fupa.net/news/endlich-wieder-halle-in-muelheim-die-stadtmeisterschaft-2627-steht-an-3238299"
+            }
+          ]
+        },
+        {
+          "titel": "Eishockey an Weihnachten in Dortmund",
+          "unterzeile": "Eisadler spielen heute gegen die Bulldogs aus Lüttich",
+          "text": "Heute Abend steht im Eissportzentrum Westfalen ein internationales Freundschaftsduell an. Die Eisadler Dortmund erwarten die Bulldogs aus Belgien. Spielbeginn ist um 19 Uhr. Morgen treten beide Mannschaften noch einmal in Lüttich gegeneinander an; die Tore aus beiden Begegnungen entscheiden über den Weihnachtspokal.",
+          "quellen": [
+            {
+              "name": "Eisadler Dortmund: Weihnachts-Pokal",
+              "url": "https://www.eisadler.com/blog/internationaler-x-mas-cup-am-2612/"
+            }
+          ]
+        },
+        {
+          "titel": "Darts-WM geht morgen weiter",
+          "unterzeile": "Nach drei Ruhetagen beginnen die nächsten Runden",
+          "text": "Auch die Dartsspieler haben über Weihnachten eine kleine Pause. Die nächste Runde der Weltmeisterschaft in London startet morgen. Mit dabei sind weiterhin mehrere deutsche Teilnehmer, darunter Martin Schindler und Niko Springer. Das Finale ist für den 3. Januar angesetzt.",
+          "quellen": [
+            {
+              "name": "PDC: Spielplan der Weltmeisterschaft",
+              "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info"
+            },
+            {
+              "name": "SPORT1: Deutsche Spieler und nächste Runde",
+              "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-spielplan-der-dritten-runde-mit-schindler-springer-hopp-steht-fest"
+            }
+          ]
+        },
+        {
+          "titel": "Badminton: Ein großer Termin für Mülheim im Februar",
+          "unterzeile": "Die German Open finden vom 23. bis 28. Februar statt",
+          "text": "Der Deutsche Badminton-Verband hat die nächsten German Open in Mülheim angekündigt. Im Jahr 2027 wird das Turnier erstmals in einer höheren Wettbewerbskategorie ausgetragen. Gespielt wird vom 23. bis 28. Februar in der Westenergie-Sporthalle. Für das sportliche Wochenende gibt es diesmal auch eine kombinierte Karte für Samstag und Sonntag.",
+          "quellen": [
+            {
+              "name": "Deutscher Badminton-Verband: German Open",
+              "url": "https://www.badminton.de/news/badminton/yonex-german-open-2027-zahlreiche-neuerungen-kartenvorverkauf-laeuft/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Sport-Termine",
+        "punkte": [
+          "26.12., 19 Uhr: Eishockey Weihnachtspokal Dortmund",
+          "27.12., 14 Uhr: Mülheimer Hallenstadtmeisterschaft",
+          "28.12., 18 Uhr: weitere Vorrunde in Mülheim",
+          "2.1., 14 Uhr: Endrunde der Stadtmeisterschaft",
+          "23.–28.2.: Badminton German Open in Mülheim"
+        ],
+        "quellen": [
+          {
+            "name": "Eisadler Dortmund: Weihnachts-Pokal",
+            "url": "https://www.eisadler.com/blog/internationaler-x-mas-cup-am-2612/"
+          },
+          {
+            "name": "FuPa: Hallenstadtmeisterschaft",
+            "url": "https://www.fupa.net/news/endlich-wieder-halle-in-muelheim-die-stadtmeisterschaft-2627-steht-an-3238299"
+          },
+          {
+            "name": "Deutscher Badminton-Verband: German Open",
+            "url": "https://www.badminton.de/news/badminton/yonex-german-open-2027-zahlreiche-neuerungen-kartenvorverkauf-laeuft/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Ein Wiedersehen mit Hape Kerkeling",
+          "unterzeile": "Heute gibt es ein Porträt des Komikers im Ersten",
+          "text": "Hape Kerkeling hat schon viele Menschen zum Lachen gebracht. Am 9. Dezember 2024 wurde er 60 Jahre alt. Zu diesem Anlass entstand ein Film über sein Leben. Heute zeigt das Erste die Dokumentation noch einmal um 18.30 Uhr.\n\nDer Film erinnert an seinen Weg vom Ruhrgebiet ins Fernsehen, seine vielen Rollen und an seine Reise auf dem Jakobsweg. Auch Freunde und Wegbegleiter kommen zu Wort. Vielleicht ist das heute genau das Richtige, um es sich auf dem Sofa gemütlich zu machen.",
+          "quellen": [
+            {
+              "name": "ARD-Text: Hape Kerkeling, 26.12.",
+              "url": "https://gcp.ard-text.de/mobil/352"
+            },
+            {
+              "name": "ARD-Mediathek: Dokumentation",
+              "url": "https://www.ardmediathek.de/tv-programm/6afaf407ee552d07baf8ed75"
+            }
+          ]
+        },
+        {
+          "titel": "Zwei Weihnachtskinder mit runden Geburtstagen",
+          "unterzeile": "Johannes Oerding wird 45, Jörg Schüttauf 65",
+          "text": "Sänger Johannes Oerding ist am 26. Dezember 1981 in Münster geboren. Heute wird er 45 Jahre alt. Auch der aus dem Frankfurter Tatort bekannte Schauspieler Jörg Schüttauf hat Geburtstag und wird 65. Viel Musik und viele Fernseherinnerungen verbinden sich mit den beiden Namen.",
+          "quellen": [
+            {
+              "name": "dpa-Kalenderblatt: 26. Dezember",
+              "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/kalenderblatt/article6b2ef4e5a11b8fcd31849129/was-geschah-am-26-dezember.html"
+            },
+            {
+              "name": "Munzinger: Johannes Oerding",
+              "url": "https://www.munzinger.de/register/portrait/biographien/Johannes%20Oerding/02/1832"
+            }
+          ]
+        },
+        {
+          "titel": "Die Prinzen sagen im kommenden Jahr Tschüss",
+          "unterzeile": "Nach vielen gemeinsamen Jahren ist eine Abschiedstour angekündigt",
+          "text": "Die Sänger der Leipziger Gruppe Die Prinzen haben angekündigt, Ende 2027 ihre gemeinsame Zeit auf der Bühne zu beenden. Im kommenden Jahr wollen sie sich noch einmal bei ihren Fans verabschieden. Die Tour führt durch viele Städte, darunter Köln am 2. November. Ihre vielen bekannten Lieder bleiben uns natürlich erhalten, auch wenn die gemeinsame Bühnenzeit endet.",
+          "quellen": [
+            {
+              "name": "Die Prinzen: Ankündigung der Abschiedstour",
+              "url": "https://www.dieprinzen.de/tschuessi-machts-gut-die-prinzen-gehen-auf-abschiedstournee/"
+            },
+            {
+              "name": "Die Prinzen: Termin Köln",
+              "url": "https://www.dieprinzen.de/termine/02-11-27-koeln/"
+            }
+          ]
+        },
+        {
+          "titel": "Jan Hofer schickt einen Weihnachtsgruß in drei Sprachen",
+          "unterzeile": "Der ehemalige Tagesschau-Sprecher zeigt sich im Schlafanzug",
+          "text": "Jan Hofer hat seinen Fans in diesem Jahr einen besonders gemütlichen Weihnachtsgruß geschickt. Wie Promiflash berichtet, posierte er mit seiner Familie in dunkelblauen Schlafanzügen für ein öffentlich geteiltes Foto. Seine Grüße richtete er in deutscher, englischer und spanischer Sprache an seine Leser. So geht Weihnachten offenbar auch bei bekannten Fernsehgesichtern ganz entspannt.",
+          "quellen": [
+            {
+              "name": "Promiflash: Weihnachtsfotos vom 25. Dezember",
+              "url": "https://www.promiflash.de/news/2026/12/25/promis-zeigen-ihre-schoensten-familienfotos-zu-weihnachten.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "George Michael: Seine Musik ist geblieben",
+          "unterzeile": "Vor zehn Jahren starb der britische Sänger an Weihnachten",
+          "text": "Seine Stimme gehört bis heute für viele Menschen zur Weihnachtszeit. George Michael wurde mit dem Duo Wham! weltberühmt und später ein erfolgreicher Solosänger. Die Tagesschau hat am 25. Dezember an den Künstler erinnert, der vor genau zehn Jahren starb.\n\nDer Bericht erzählt, wie früh er angefangen hat, eigene Lieder zu schreiben. Schon als Jugendlicher entstanden Ideen für spätere Erfolge. Auch seine Arbeit mit Musikern unterschiedlicher Stilrichtungen wird beleuchtet. Viele Menschen verbinden noch heute Erinnerungen mit seinen Songs.",
+          "quellen": [
+            {
+              "name": "Tagesschau: Rückblick auf George Michael",
+              "url": "https://www.tagesschau.de/kultur/george-michael-214.html"
+            }
+          ]
+        },
+        {
+          "titel": "Die Royals begrüßen Menschen vor der Kirche",
+          "unterzeile": "Weihnachtsgottesdienst in Sandringham",
+          "text": "König Charles, Prinz William und weitere Mitglieder der britischen Königsfamilie gingen gestern zum traditionellen Gottesdienst in Sandringham. Anschließend begrüßten sie die Menschen, die draußen auf sie gewartet hatten. Königin Camilla blieb laut einer Mitteilung des Palastes wegen einer Grippe zu Hause. Sie hoffte, später an Teilen der privaten Feier teilnehmen zu können.",
+          "quellen": [
+            {
+              "name": "AP: Weihnachtsgottesdienst in Norfolk",
+              "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/25/uk-royal-family-expected-to-attend-christmas-service-before-king-charles-iiis-annual-broadcast"
+            },
+            {
+              "name": "Reuters: Bericht vom 25. Dezember",
+              "url": "https://www.reuters.com/world/uk/britains-queen-camilla-miss-christmas-church-service-she-recovers-flu-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Musical-Film zum zweiten Weihnachtstag",
+          "unterzeile": "Wicked mit Cynthia Erivo und Ariana Grande im Fernsehen",
+          "text": "Sat.1 zeigt heute um 20.15 Uhr den ersten Teil des Musicalfilms Wicked. Die Geschichte führt in das märchenhafte Land Oz. Cynthia Erivo und Ariana Grande spielen junge Frauen, die sich mit Zauberei und ihren eigenen Wünschen auseinandersetzen müssen. Der Film erzählt unter anderem von Freundschaft und davon, wie ungerecht es sein kann, Menschen nach ihrem Aussehen zu beurteilen.",
+          "quellen": [
+            {
+              "name": "Filmdienst: Wicked im Fernsehen",
+              "url": "https://www.filmdienst.de/artikel/83701/wicked-tv-programm"
+            },
+            {
+              "name": "RND: TV-Programm 26. Dezember",
+              "url": "https://www.rnd.de/medien/tv-programm-morgen-am-2-weihnachtstag-26-12-2026-wer-zeigt-was-sender-und-uhrzeiten-ML2IO7T4DVA2TCLVM3BO4WJ7OI.html"
+            }
+          ]
+        },
+        {
+          "titel": "Reisegeschichten und Quiz am Abend",
+          "unterzeile": "Nach dem Traumschiff geht es nach Sardinien",
+          "text": "Wer heute Abend gern mit dem ZDF in die Ferne reist, kann um 20.15 Uhr einschalten. Nach dem bereits angekündigten Traumschiff auf dem Nil folgt um 21.45 Uhr Kreuzfahrt ins Glück mit einer Reise nach Sardinien. Bei RTL kann man zeitgleich beim Quiz mit Günther Jauch mitraten. Und auch wer es spannend mag, findet im Ersten einen neuen Tatort.",
+          "quellen": [
+            {
+              "name": "ZDF: Das Traumschiff – Nil",
+              "url": "https://presseportal.zdf.de/trailer/trailer/das-traumschiff-nil"
+            },
+            {
+              "name": "RND: TV-Programm 26. Dezember",
+              "url": "https://www.rnd.de/medien/tv-programm-morgen-am-2-weihnachtstag-26-12-2026-wer-zeigt-was-sender-und-uhrzeiten-ML2IO7T4DVA2TCLVM3BO4WJ7OI.html"
+            },
+            {
+              "name": "ARD-Text: Fernsehprogramm",
+              "url": "https://cdn-stage.ard-text.de/mobil/307"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend",
+        "punkte": [
+          "18.30 Uhr, Das Erste: Hape Kerkeling – Total normal",
+          "19.15 Uhr, ZDF: Album 2026 – Bilder eines Jahres",
+          "20.15 Uhr, Das Erste: Tatort – Die guten Leute",
+          "20.15 Uhr, ZDF: Das Traumschiff – Nil",
+          "20.15 Uhr, RTL: Wer wird Millionär? – Weihnachtsspecial",
+          "20.15 Uhr, Sat.1: Wicked",
+          "21.45 Uhr, ZDF: Kreuzfahrt ins Glück"
+        ],
+        "quellen": [
+          {
+            "name": "ARD-Text: Hape Kerkeling, 26.12.",
+            "url": "https://gcp.ard-text.de/mobil/352"
+          },
+          {
+            "name": "ZDF: Das Traumschiff – Nil",
+            "url": "https://presseportal.zdf.de/trailer/trailer/das-traumschiff-nil"
+          },
+          {
+            "name": "RND: TV-Programm 26. Dezember",
+            "url": "https://www.rnd.de/medien/tv-programm-morgen-am-2-weihnachtstag-26-12-2026-wer-zeigt-was-sender-und-uhrzeiten-ML2IO7T4DVA2TCLVM3BO4WJ7OI.html"
+          },
+          {
+            "name": "Ruhr Nachrichten: Festtagsprogramm",
+            "url": "https://www.ruhrnachrichten.de/service/tv-programm-weihnachten-2026-sender-fernsehen-ard-zdf-rtl-prosieben-heiligabend-w971855-2001476294/"
+          },
+          {
+            "name": "ARD-Text: Fernsehprogramm",
+            "url": "https://cdn-stage.ard-text.de/mobil/307"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Wenn du am Feiertag ärztliche Hilfe brauchst",
+          "unterzeile": "Die 116 117 hilft bei dringenden Beschwerden außerhalb der Sprechzeiten",
+          "text": "Auch heute haben viele Arztpraxen geschlossen. Wenn du Beschwerden hast, die nicht bis zum nächsten Tag warten können, hilft der ärztliche Bereitschaftsdienst unter der Telefonnummer 116 117. Der Anruf ist kostenlos.\n\nDie Mitarbeiter können dir erklären, wo du passende ärztliche Hilfe bekommst. Wenn es jedoch um einen lebensbedrohlichen Notfall geht, ist die richtige Nummer die 112. Diese beiden Nummern kannst du dir für die Feiertage gut merken.",
+          "quellen": [
+            {
+              "name": "116117: Ärztlicher Bereitschaftsdienst",
+              "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz die Fenster öffnen – auch im Winter",
+          "unterzeile": "Frische Luft hilft, Feuchtigkeit aus der Wohnung zu bekommen",
+          "text": "Die Verbraucherzentrale empfiehlt im Winter regelmäßiges Lüften. Nach dem Kochen oder Duschen kannst du die Fenster kurz weit öffnen. Danach sollten sie wieder geschlossen werden, damit die Wohnung nicht unnötig auskühlt. Lass außerdem die Wärme der Heizung frei in den Raum strömen, statt den Heizkörper mit Möbeln zu verdecken.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Heizen und Lüften",
+              "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/heizen-und-lueften-so-gehts-richtig-10426"
+            },
+            {
+              "name": "Verbraucherzentrale: Alltagstipps",
+              "url": "https://www.verbraucherzentrale.de/energiebildung-fuer-ukrainerinnen/heizen-lueften-schimmel"
+            }
+          ]
+        },
+        {
+          "titel": "Kleine Gäste am Futterhäuschen",
+          "unterzeile": "Meisen, Finken und Amseln im Winter beobachten",
+          "text": "Wenn du gern Vögel beobachtest, kann eine saubere Futterstelle im Winter Freude machen. Der NABU empfiehlt Futterspender, in denen das Futter nicht leicht nass oder schmutzig wird. Finken und Meisen nehmen beispielsweise Sonnenblumenkerne an. Futterhäuschen solltest du regelmäßig reinigen, und bei kranken Vögeln an der Futterstelle vorerst nicht weiterfüttern.",
+          "quellen": [
+            {
+              "name": "NABU: Winterfütterung",
+              "url": "https://www.nabu.de/aktiv-werden/tieren-helfen/tipps-zur-vogelfuetterung"
+            },
+            {
+              "name": "NABU: Saubere und sichere Fütterung",
+              "url": "https://baden-wuerttemberg.nabu.de/aktiv-werden/tieren-helfen/vogelfuetterung/tipps-zur-vogelfuetterung-im-winter"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Der rote Faden – eine kleine erfundene Weihnachtsgeschichte",
+    "text": "Martha fand am zweiten Weihnachtstag in einer Schublade ein Knäuel roter Wolle. Sie hatte es vor langer Zeit gekauft und wusste den Grund schon gar nicht mehr. Am Vormittag setzte sie sich an den Tisch und begann daraus einen kleinen Schal zu stricken. Als sie nach einer Weile an die frische Luft ging, steckte sie den Schal in ihre Manteltasche. Vor dem Haus stand eine Nachbarin, die einen kleinen Hund an der Leine hielt. Martha fragte sie, ob er wohl einen roten Schal tragen würde. Die Nachbarin lachte und hielt ihn dem Hund vorsichtig an den Hals. Er sah darin so feierlich aus, dass beide Frauen lachen mussten. Sie gingen gemeinsam ein Stück den Weg entlang. An der Haustür verabredeten sie sich für einen Tee am nächsten Nachmittag. Martha nahm den Schal nicht mehr mit nach oben. Aber als sie später die Schublade öffnete, war ihr, als hätte das rote Knäuel seinen richtigen Platz gefunden."
+  }
+}
