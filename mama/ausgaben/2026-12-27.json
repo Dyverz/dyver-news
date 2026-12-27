@@ -1,0 +1,557 @@
+{
+  "gruss": "Guten Morgen! Ich wünsche dir einen schönen und ruhigen Sonntag nach Weihnachten. Heute gibt es eine erfreuliche Geschichte aus Mülheim, Ideen für einen Ausflug und viele kleine Nachrichten für einen gemütlichen Tag.",
+  "aufmacher": {
+    "rubrik": "Aus Mülheim",
+    "titel": "Ein Sonntag am Wasser",
+    "unterzeile": "Der Ruhrinselweg lädt wieder zum Spazieren ein",
+    "text": "Vielleicht hast du heute Lust, eine kleine Runde draußen zu drehen. Seit kurz vor Weihnachten kannst du wieder über den erneuerten Ruhrinselweg spazieren. Die Stadt hat dort mehr Platz geschaffen, und auch der Steg beim Kraftwerk Kahlenberg ist wieder offen.\n\nDu musst nicht gleich einen langen Weg gehen. Wenn du lieber drinnen bleibst, wartet im Rio-Kino eine Geschichte über eine Freundschaft zwischen zwei ganz unterschiedlichen Menschen. Schau einfach, worauf du heute Lust hast. Auf den nächsten Seiten findest du die Termine.",
+    "quellen": [
+      {
+        "name": "Stadt Mülheim: Ruhrinselweg",
+        "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/iga-projekt-gruener-stadtring-mehr-platz-und-komfort-auf-dem"
+      },
+      {
+        "name": "Stadt Mülheim: Lieblingsmenschen",
+        "url": "https://www1.muelheim-ruhr.de/veranstaltungen/lieblingsmenschen_am_27.12.2026/490712"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "So viele Geschenke wie noch nie",
+          "unterzeile": "Mülheimer helfen älteren Menschen",
+          "text": "Mehr als 180 Päckchen haben die Menschen aus Mülheim in diesem Jahr für ältere Mitbürger gepackt. Radio Mülheim berichtete kurz vor Weihnachten, dass etwa dreimal so viele Geschenke zusammengekommen sind wie vor einem Jahr.\n\nDie Aktion GeMHeinsam statt einsaMH hatte für Heiligabend auch ein gemeinsames Essen in Speldorf organisiert. Einen Teil der vielen Geschenke wollte die Initiative an den CVJM weitergeben, der ebenfalls ein Angebot für Menschen hatte, die Weihnachten sonst allein verbringen. Es ist schön zu sehen, wie viele Menschen in unserer Stadt an andere gedacht haben.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Rekordspenden",
+              "url": "https://www.radiomuelheim.de/artikel/muelheim-rekordspenden-fuer-senioren-2838991"
+            }
+          ]
+        },
+        {
+          "titel": "Der Weg am Wasser ist wieder frei",
+          "unterzeile": "Neue Spaziermöglichkeit an der Ruhr",
+          "text": "Der Ruhrinselweg ist frisch hergerichtet und seit dem 23. Dezember wieder offen. An engen Stellen ist er nun etwa einen Meter breiter. Auch der Steg am Kraftwerk Kahlenberg kann wieder benutzt werden. Über die Feiertage ruhen die Arbeiten am Walzenwehr, sodass du bis nach Saarn durchlaufen kannst.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Ruhrinselweg",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/iga-projekt-gruener-stadtring-mehr-platz-und-komfort-auf-dem"
+            }
+          ]
+        },
+        {
+          "titel": "Mit dem Bus bald direkt nach Duisburg",
+          "unterzeile": "Der neue Fahrplan kommt am 7. Januar",
+          "text": "Die Ruhrbahn verlängert die Buslinie 136 nach Duisburg. So gibt es eine neue direkte Verbindung über die Stadtgrenze hinweg. Auch einige Nachtbusse fahren künftig anders. Wenn du im Januar unterwegs bist, schau lieber noch einmal in den Fahrplan.",
+          "quellen": [
+            {
+              "name": "Ruhrbahn: Fahrplanwechsel am 7. Januar",
+              "url": "https://www.ruhrbahn.de/muelheim/aktuelles/meldung/fahrplanwechsel-in-muelheim-an-der-ruhr-am-7-januar-2027"
+            }
+          ]
+        },
+        {
+          "titel": "Eine Erleichterung für Vereine",
+          "unterzeile": "Musik bei Umzügen soll günstiger werden",
+          "text": "Radio Mülheim berichtet, dass das Land NRW ab Januar für bestimmte ehrenamtliche Festumzüge die Kosten für Musiklizenzen übernimmt. Gemeinnützige und kirchliche Vereine können davon profitieren. Die Musik muss dafür rechtzeitig angemeldet werden. Gerade für kleine Vereine kann die Regelung eine schöne Hilfe sein.",
+          "quellen": [
+            {
+              "name": "Radio Mülheim: Der Tag am 23. Dezember",
+              "url": "https://www.radiomuelheim.de/artikel/der-tag-bei-uns-am-23-dezember-2839378"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Ein Kino-Nachmittag über Freundschaft",
+          "unterzeile": "Katharina Thalbach spielt eine ganz besondere Berlinerin",
+          "text": "Heute zeigt das Rio-Kino um 13.15 Uhr den Film Lieblingsmenschen. Darin zieht ein junger Mann aus dem Iran bei einer 101 Jahre alten Frau ein. Die beiden könnten auf den ersten Blick kaum unterschiedlicher sein.\n\nDoch aus der Wohngemeinschaft entsteht eine echte Freundschaft. Der Film wurde von einer wahren Begebenheit angeregt. Wenn du nach den Feiertagen Lust auf etwas Herzerwärmendes hast, könnte das eine schöne Wahl sein.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Lieblingsmenschen",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/lieblingsmenschen_am_27.12.2026/490712"
+            }
+          ]
+        },
+        {
+          "titel": "Fallschirme in einem Museum",
+          "unterzeile": "Die Ausstellung IM WIND ist heute geöffnet",
+          "text": "Der Künstler Tomas Kleiner hat aus Fallschirmen ungewöhnliche Kunstwerke geschaffen. Er beschäftigt sich damit, wie Wind Dinge bewegt und verändert. Heute ist die Ausstellung im Kunstmuseum von 11 bis 18 Uhr geöffnet. Du kannst sie noch bis März besuchen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: IM WIND",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/tomas_kleiner._im_wind_am_27.12.2026/474404"
+            }
+          ]
+        },
+        {
+          "titel": "Erinnerungen an die Achtziger",
+          "unterzeile": "Französische Komödie am Nachmittag",
+          "text": "Um 16.45 Uhr steht im Rio heute Nur geträumt auf dem Programm. Im Mittelpunkt steht ein Junge, der 1985 mit seiner Familie in einem Pariser Vorort lebt. Zwischen Streit zu Hause, viel Musik und der ersten Liebe entdeckt er, dass auch Erwachsene nicht auf alles eine Antwort haben. Die Regisseure sind die Macher von Ziemlich beste Freunde.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Nur geträumt",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/nur_getraeumt_am_27.12.2026/490722"
+            }
+          ]
+        },
+        {
+          "titel": "Tänzer und Artisten in Bochum",
+          "unterzeile": "Eine Show für die Tage zwischen den Jahren",
+          "text": "Urbanatix ist mit einem neuen Programm zu Gast im RuhrCongress Bochum. Tanz, Musik, Fahrradartistik und Akrobatik treffen aufeinander. Die Showreihe läuft noch bis Silvester. Auf der Internetseite der Veranstalter findest du die Termine und den Kartenverkauf.",
+          "quellen": [
+            {
+              "name": "Urbanatix: Show 2026",
+              "url": "https://urbanatix.com/show-2026/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine heute",
+        "punkte": [
+          "11–18 Uhr: IM WIND, Kunstmuseum",
+          "13.15 Uhr: Lieblingsmenschen, Rio",
+          "16.45 Uhr: Nur geträumt, Rio",
+          "Urbanatix: RuhrCongress Bochum"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: IM WIND",
+            "url": "https://www1.muelheim-ruhr.de/veranstaltungen/tomas_kleiner._im_wind_am_27.12.2026/474404"
+          },
+          {
+            "name": "Stadt Mülheim: Lieblingsmenschen",
+            "url": "https://www1.muelheim-ruhr.de/veranstaltungen/lieblingsmenschen_am_27.12.2026/490712"
+          },
+          {
+            "name": "Stadt Mülheim: Kino",
+            "url": "https://www1.muelheim-ruhr.de/veranstaltungen/nur_getraeumt_am_27.12.2026/490722"
+          },
+          {
+            "name": "Urbanatix: Show 2026",
+            "url": "https://urbanatix.com/show-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Mehr Kindererziehungszeit für die Rente",
+          "unterzeile": "Was die neue Mütterrente bedeutet",
+          "text": "Eine wichtige Änderung steht für Eltern an, deren Kinder vor 1992 zur Welt kamen. Mit der Mütterrente III sollen künftig auch für diese Kinder bis zu drei Jahre Erziehungszeit bei der Rente angerechnet werden.\n\nDas Gesetz tritt 2027 in Kraft. Auf dem Konto kommt die Änderung aber erst 2028 an. Dann soll das Geld rückwirkend ausgezahlt werden. Wer wissen möchte, ob und wie viel ihm persönlich zusteht, kann sich bei der Deutschen Rentenversicherung beraten lassen.",
+          "quellen": [
+            {
+              "name": "Bundesregierung: Änderungen ab Januar",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+            }
+          ]
+        },
+        {
+          "titel": "Pflege wird für immer mehr Menschen wichtig",
+          "unterzeile": "Neue Zahlen aus ganz Deutschland",
+          "text": "Ende 2025 zählten die Statistiker rund 6,4 Millionen Menschen, die Leistungen der Pflegeversicherung beanspruchen können. Zwei Jahre zuvor waren es rund 740.000 weniger. Die allermeisten werden zu Hause versorgt. Die Zahlen zeigen, wie wichtig die Arbeit von Angehörigen und Pflegekräften ist.",
+          "quellen": [
+            {
+              "name": "Statistisches Bundesamt: Pflegestatistik",
+              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_444_224.html"
+            }
+          ]
+        },
+        {
+          "titel": "Mehr Lohn ab Neujahr",
+          "unterzeile": "Der gesetzliche Mindestlohn erhöht sich",
+          "text": "Ab 1. Januar beträgt der gesetzliche Mindestlohn 14,60 Euro je Stunde. Bisher waren es 13,90 Euro. Nach Angaben der Bundesregierung könnten bis zu sieben Millionen Menschen davon profitieren. Ob jemand tatsächlich mehr bekommt, hängt davon ab, wie viel er bisher verdient hat.",
+          "quellen": [
+            {
+              "name": "Bundesregierung: Mindestlohn",
+              "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/mindestlohn-steigt-2391010?trk=public_post_comment-text"
+            }
+          ]
+        },
+        {
+          "titel": "Blutspenden sind auch nach Weihnachten gefragt",
+          "unterzeile": "Das Deutsche Rote Kreuz erinnert an die Versorgung",
+          "text": "Blutpräparate sind nicht unbegrenzt haltbar. Deshalb werden auch während der Feiertage und zum Jahreswechsel regelmäßig Spenden gebraucht. Die Blutspendedienste des Deutschen Roten Kreuzes führen Termine in der Region auf. Wer spenden möchte, kann vorher prüfen, ob die gesundheitlichen Voraussetzungen erfüllt sind.",
+          "quellen": [
+            {
+              "name": "DRK: Blutspendetermine",
+              "url": "https://www.drk-blutspende.de/blutspendetermine/termine?term=45479+M%C3%BClheim+an+der+Ruhr"
+            },
+            {
+              "name": "DRK: Weihnachtsaktion",
+              "url": "https://www.drk-blutspende.de/blutspendetermine/termine/393378"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Ein kleiner seltener Schweinenachwuchs",
+          "unterzeile": "Der Zoo in Denver freut sich über ein besonderes Jungtier",
+          "text": "Im Zoo von Denver in den USA ist am 11. Dezember zum ersten Mal ein Hirscheber geboren worden. Es ist ein Weibchen. Seine Mutter Garland darf sich zunächst in Ruhe um das Kleine kümmern.\n\nHirscheber stammen aus Indonesien. Ihr wildlebender Bestand ist stark gefährdet, berichtet der britische Zoo Chester. Die Zoos arbeiten deshalb zusammen, um diese ungewöhnlichen Tiere besser zu schützen. Auch wenn ein einziges Jungtier die Art nicht retten kann, ist seine Geburt ein erfreulicher Schritt.",
+          "quellen": [
+            {
+              "name": "Denver Zoo: Neuigkeiten",
+              "url": "https://denverzoo.org/page/3/"
+            },
+            {
+              "name": "Chester Zoo: Schutz der Hirscheber",
+              "url": "https://www.chesterzoo.org/news/pig-on-a-mission-to-safeguard-his-species"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Name für das junge Tier in Tokio",
+          "unterzeile": "Die kleine Hagi wird älter",
+          "text": "Im japanischen Inokashira-Zoo kam im September ein Japanischer Serau zur Welt. Diese Tiere sind mit Ziegen und Gämsen verwandt. Am zweiten Weihnachtstag hat der Zoo seine Mitteilung ergänzt: Das Weibchen heißt Hagi. Mutter Suzuna und ihr Junges werden von den Tierpflegern aufmerksam betreut.",
+          "quellen": [
+            {
+              "name": "Inokashira Park Zoo: Nachwuchs",
+              "url": "https://www.tokyo-zoo.net/en/inokashira/news/13247/"
+            }
+          ]
+        },
+        {
+          "titel": "Aus alten Eimern werden Trommeln",
+          "unterzeile": "Musik schenkt Kindern in Venezuela Freude",
+          "text": "Das Kinderhilfswerk UNICEF berichtet zum Jahresende über Menschen, die Hoffnung geben. Eine seiner Geschichten erzählt von Damián in Venezuela und davon, wie aus Eimern Trommeln werden. Musik lässt sich eben auch mit ganz einfachen Dingen machen. In der Sammlung findest du weitere Berichte über Unterstützung für Kinder in verschiedenen Ländern.",
+          "quellen": [
+            {
+              "name": "UNICEF: Gute Nachrichten",
+              "url": "https://www.unicef.de/informieren/aktuelles/blog/-/gute-nachrichten/273462"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Patrik Schick führt die Torjägerliste an",
+          "unterzeile": "Wer bisher am häufigsten getroffen hat",
+          "text": "Auch in der Winterpause lohnt sich ein Blick auf die Zahlen der Fußball-Bundesliga. Der Leverkusener Patrik Schick hat nach Angaben der Liga bereits 14 Tore erzielt. Damit steht er vor Niclas Füllkrug mit elf Treffern.\n\nPhillip Tietz folgt mit neun Toren. Gleich mehrere Spieler haben acht Treffer auf dem Konto. Noch liegt viel von der Saison vor den Mannschaften, und die Reihenfolge kann sich im neuen Jahr schnell ändern.",
+          "quellen": [
+            {
+              "name": "Bundesliga: Torstatistik",
+              "url": "https://www.bundesliga.com/de/bundesliga/statistiken/spieler/tore"
+            }
+          ]
+        },
+        {
+          "titel": "Freiburg bleibt lange ohne Niederlage",
+          "unterzeile": "Eine starke Serie endet nicht mit Weihnachten",
+          "text": "Der SC Freiburg hat die letzten 13 Pflichtspiele vor der Pause nicht verloren. Elf davon gewann die Mannschaft, meldet die Bundesliga. So lange war der Verein seit rund 20 Jahren nicht mehr ungeschlagen. Für die Fans ist das ein schöner Grund, sich auf die zweite Saisonhälfte zu freuen.",
+          "quellen": [
+            {
+              "name": "Bundesliga: Zahlen des 14. Spieltags",
+              "url": "https://www.bundesliga.com/de/bundesliga/news/zahlen-14-spieltag-rekorde-jubilaen-serien-statistiken-40494"
+            }
+          ]
+        },
+        {
+          "titel": "Schnee statt Rasen",
+          "unterzeile": "So verbringen Fußballer ihre freien Tage",
+          "text": "Leipzigs Kapitän David Raum nutzt seine Pause für einen Aufenthalt in den Dolomiten. Schalkes Hee Chan Hwang hat mit Freunden unter anderem Prag besucht. Das berichtet die Bundesliga in einem kleinen Urlaubsrückblick. Ein paar Tage Abwechslung vom Fußball tun auch den Profis gut.",
+          "quellen": [
+            {
+              "name": "Bundesliga: Winterurlaub der Spieler",
+              "url": "https://www.bundesliga.com/de/bundesliga/news/winterpause-urlaub-bundesliga-stars-2026-2027-tah-davies-karius-40553"
+            }
+          ]
+        },
+        {
+          "titel": "Weihnachtsgesang beim FC Bayern",
+          "unterzeile": "Ein musikalischer Gruß der Mannschaft",
+          "text": "Die Spieler des FC Bayern haben ihren Anhängern an Heiligabend ein kleines Ständchen geschickt. Auf der Vereinsseite gibt es die Weihnachtsgrüße mit einer Gesangseinlage. Damit bedankt sich der Verein bei den Menschen, die ihn über das Jahr unterstützt haben. Das ist einmal eine ganz andere Aufgabe als das Tore schießen.",
+          "quellen": [
+            {
+              "name": "FC Bayern: Weihnachtsgrüße",
+              "url": "https://fcbayern.com/de/news/2026/12/der-fc-bayern-wuenscht-frohe-weihnachten"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Torjäger vor der Winterpause",
+        "punkte": [
+          "Patrik Schick: 14 Tore",
+          "Niclas Füllkrug: 11 Tore",
+          "Phillip Tietz: 9 Tore",
+          "Christopher Nkunku und weitere: 8 Tore"
+        ],
+        "quellen": [
+          {
+            "name": "Bundesliga: Torstatistik",
+            "url": "https://www.bundesliga.com/de/bundesliga/statistiken/spieler/tore"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten und Region",
+      "artikel": [
+        {
+          "titel": "Auf Schalke wird es bald winterlich",
+          "unterzeile": "Zwei deutsche Teams treten am Mittwoch an",
+          "text": "In drei Tagen verwandelt sich die Arena in Gelsenkirchen wieder in einen Wintersportort. Zehn Zweierteams aus neun Ländern sind für den großen Biathlon-Wettkampf angekündigt. Deutschland ist mit zwei Teams dabei.\n\nJanina Hettich-Walz und Justus Strelow wollen ihren Sieg vom vergangenen Jahr verteidigen. Vanessa Voigt und Philipp Nawrath bilden die zweite deutsche Mannschaft. Rund um die Arena ist auch wieder ein Winterdorf geplant.",
+          "quellen": [
+            {
+              "name": "Biathlon auf Schalke: Teams",
+              "url": "https://www.biathlon-aufschalke.de/weltklasse-im-koenigsblauen-wohnzimmer-dieses-starterfeld-kommt-nach-schalke"
+            },
+            {
+              "name": "Biathlon auf Schalke: Deutsches Aufgebot",
+              "url": "https://www.biathlon-aufschalke.de/vanessa-voigt-und-philipp-nawrath-bilden-team-deutschland-2"
+            }
+          ]
+        },
+        {
+          "titel": "Kölner Haie wechseln den Trainer",
+          "unterzeile": "Manuel Kofler übernimmt vorerst",
+          "text": "Die Kölner Haie haben sich am Mittwoch von ihrem Cheftrainer Thomas Berglund und seinem Assistenten Henrik Stridh getrennt. Der Verein begründet die Entscheidung mit den wechselhaften Leistungen in dieser Saison. Bis auf Weiteres übernimmt der bisherige Co-Trainer Manuel Kofler die Mannschaft. Heute Abend um 19 Uhr spielt Köln bei den Löwen Frankfurt.",
+          "quellen": [
+            {
+              "name": "Kölner Haie: Trainerwechsel",
+              "url": "https://www.haie.de/news/die-koelner-haie-stellen-thomas-berglund-und-henrik-stridh-frei/"
+            },
+            {
+              "name": "Kölner Haie: Spielplan",
+              "url": "https://www.haie.de/saison/spielplan/"
+            }
+          ]
+        },
+        {
+          "titel": "Eishockey in den Schweizer Bergen",
+          "unterzeile": "Spengler Cup in Davos hat begonnen",
+          "text": "Zum Start des traditionellen Turniers in Davos gewannen die SCL Tigers aus der Schweiz mit 4:2 gegen Adler Mannheim. Insgesamt treten sechs Mannschaften an. Das Turnier dauert bis zum 31. Dezember. Dann wird am Mittag der Sieger ermittelt.",
+          "quellen": [
+            {
+              "name": "Spengler Cup: Ergebnisse",
+              "url": "https://www.spenglercup.ch/de"
+            },
+            {
+              "name": "Spengler Cup: Spiele und Tabellen",
+              "url": "https://www.spenglercup.ch/de/das-turnier/spiele-tabellen"
+            }
+          ]
+        },
+        {
+          "titel": "Schnee liegt für die Jubiläumstournee bereit",
+          "unterzeile": "In Oberstdorf geht es heute los",
+          "text": "Die Veranstalter haben bestätigt, dass alle vier Schanzen ausreichend Schnee haben. Heute Abend um 19 Uhr ist die offizielle Eröffnung der 75. Vierschanzentournee geplant. Zum ersten Mal kämpfen auch die Frauen bei allen vier Stationen um den Tourneesieg. Morgen ist in Oberstdorf ihr erster Wettkampf vorgesehen.",
+          "quellen": [
+            {
+              "name": "Vierschanzentournee: Schnee und Programm",
+              "url": "https://www.vierschanzentournee.com/news/grunes-licht-fur-die-jubilaumstournee/"
+            },
+            {
+              "name": "Vierschanzentournee: Jubiläumsprogramm",
+              "url": "https://www.vierschanzentournee.com/news/a-massive-schedule-and-record-prize-money/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Sport zum Vormerken",
+        "punkte": [
+          "Heute, 19 Uhr: Löwen Frankfurt gegen Kölner Haie",
+          "Heute, 19 Uhr: Eröffnung der Vierschanzentournee",
+          "30.12.: Biathlon auf Schalke",
+          "31.12.: Finale Spengler Cup"
+        ],
+        "quellen": [
+          {
+            "name": "Kölner Haie: Spielplan",
+            "url": "https://www.haie.de/saison/spielplan/"
+          },
+          {
+            "name": "Vierschanzentournee: Programm",
+            "url": "https://www.vierschanzentournee.com/news/a-massive-schedule-and-record-prize-money/"
+          },
+          {
+            "name": "Biathlon auf Schalke: Teams",
+            "url": "https://www.biathlon-aufschalke.de/weltklasse-im-koenigsblauen-wohnzimmer-dieses-starterfeld-kommt-nach-schalke"
+          },
+          {
+            "name": "Spengler Cup: Spielplan",
+            "url": "https://www.spenglercup.ch/de/das-turnier/spiele-tabellen"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Ina Müller einmal ganz nah",
+          "unterzeile": "Ein Porträt im Ersten heute um 19 Uhr",
+          "text": "Ina Müller kennt man von ihren abendlichen Gesprächen in einer kleinen Hamburger Kneipe. Heute zeigt das Erste das Porträt Ina Müller – laut und leise. Es ist Gelegenheit, die Sängerin und Moderatorin einmal abseits ihrer üblichen Sendung zu erleben.\n\nIhre Mischung aus Musik, eigenen Sprüchen und Gesprächen mit Gästen hat Inas Nacht zu einer festen Größe im Fernsehen gemacht. Schon im Sommer berichtete die ARD über neue Erfolge der Sendung. Heute steht Ina selbst im Mittelpunkt.",
+          "quellen": [
+            {
+              "name": "Das Erste: Programm am 27. Dezember",
+              "url": "https://www.ardmediathek.de/daserste/programm/2026-12-27"
+            },
+            {
+              "name": "ARD: Inas Nacht, Staffelauftakt",
+              "url": "https://www.ard.de/die-ard/ard-programmdirektion/programmpresse/pressemeldungen/20260714-inas-nacht-pm-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Sofa mit vielen Erinnerungen",
+          "unterzeile": "Bettina Tietjen und Kollegen blicken zurück",
+          "text": "Seit 35 Jahren gibt es DAS! im NDR. Im Laufe der Zeit wurden rund 12.000 Gäste aus ganz unterschiedlichen Bereichen empfangen. Bettina Tietjen, Inka Schneider und Hinnerk Baumgarten gehören zu den vertrauten Gesichtern der Sendung. Die Jubiläumsdokumentation öffnet heute das Fernseharchiv und zeigt einige der schönsten Erinnerungen.",
+          "quellen": [
+            {
+              "name": "NDR: 35 Jahre DAS!",
+              "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/35-jahre-das-ab-aufs-rote-sofa%2Csendung-5151092.html"
+            }
+          ]
+        },
+        {
+          "titel": "Sebastian Ströbel möchte wieder nach Teneriffa",
+          "unterzeile": "Der Schauspieler erzählt von den Dreharbeiten",
+          "text": "Für den Film Vulkanherzen stand Sebastian Ströbel auf Teneriffa vor der Kamera. Im Interview mit dem ZDF schwärmt er von der Landschaft und dem Meer. Der Dreh auf dem Vulkan erinnerte ihn allerdings daran, dass es auch auf einer Urlaubsinsel ganz schön kühl werden kann. Heute Abend kannst du ihn in dem neuen Film sehen.",
+          "quellen": [
+            {
+              "name": "ZDF: Vulkanherzen",
+              "url": "https://presseportal.zdf.de/pressemappe/vulkanherzen"
+            }
+          ]
+        },
+        {
+          "titel": "Heino Ferch in einer neuen Serie",
+          "unterzeile": "Morgen geht es auf einen Reiterhof",
+          "text": "Der Schauspieler gehört zur Besetzung der ZDF-Serie Die falsche Tochter. Auch die Autorin Juli Zeh ist an der Geschichte beteiligt und hat zusammen mit Lukas Becker die Drehbücher geschrieben. Ein Reiterhof bildet den Mittelpunkt der Handlung, in der es um Familie und Geheimnisse geht. Morgen und übermorgen zeigt das ZDF ab 20.15 Uhr jeweils drei Folgen.",
+          "quellen": [
+            {
+              "name": "ZDF: Die falsche Tochter",
+              "url": "https://presseportal.zdf.de/pressemappe/die-falsche-tochter"
+            },
+            {
+              "name": "ZDF: Ausstrahlungstermine",
+              "url": "https://presseportal.zdf.de/pressemappe/o-toene-fuer-radiosender-und-audio-medien"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "Servus, Moritz und Bibi",
+          "unterzeile": "Das Wiener Tatort-Duo verabschiedet sich",
+          "text": "Für viele Krimifans gehört der Wiener Tatort seit Jahren zum Sonntagabend. Heute läuft im Ersten die Folge Dann sind wir Helden. Sie ist der Abschied von Harald Krassnitzer und Adele Neuhauser in ihren vertrauten Rollen.\n\nWer noch mehr über die gemeinsame Zeit der beiden erfahren möchte, kann um 23.35 Uhr die Dokumentation Servus Moritz und Bibi schauen. Das Erste hat sie eigens zum Abschied ins Programm genommen.",
+          "quellen": [
+            {
+              "name": "Das Erste: Programm am 27. Dezember",
+              "url": "https://www.ardmediathek.de/daserste/programm/2026-12-27"
+            },
+            {
+              "name": "ARD: Tatort-Pressedossiers",
+              "url": "https://www.ard.de/die-ard/ard-programmdirektion/programmpresse/pressedossiers"
+            }
+          ]
+        },
+        {
+          "titel": "König Charles und Camilla bedanken sich",
+          "unterzeile": "Ein Empfang für Helfer gegen Einsamkeit",
+          "text": "Am 16. Dezember haben König Charles und Königin Camilla Menschen auf Schloss Windsor empfangen, die sich gegen Einsamkeit einsetzen. Das steht im offiziellen Terminkalender des Königshauses. Die Arbeit dieser Helfer wurde damit besonders gewürdigt. Es ist ein schönes Zeichen dafür, dass solche Aufgaben auch außerhalb der Feiertage wichtig sind.",
+          "quellen": [
+            {
+              "name": "Britisches Königshaus: Court Circular",
+              "url": "https://www.royal.uk/media-centre/court-circulars?date%5Bmax%5D=&date%5Bmin%5D=&id=&mrf=11&mrfs=11&page=0&text="
+            }
+          ]
+        },
+        {
+          "titel": "Abenteuer unter südlicher Sonne",
+          "unterzeile": "Vulkanherzen heute im ZDF",
+          "text": "Ein Forscher bekommt plötzlich eine Nachricht aus seiner Vergangenheit und reist nach Teneriffa. Dort sucht er gemeinsam mit seiner früheren Liebe nach einer verschwundenen jungen Frau. Laura Osswald und Sebastian Ströbel spielen die beiden Hauptrollen. Der Film beginnt heute um 20.15 Uhr im ZDF.",
+          "quellen": [
+            {
+              "name": "ZDF: Vulkanherzen",
+              "url": "https://presseportal.zdf.de/pressemappe/vulkanherzen"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend",
+        "punkte": [
+          "19.00 Uhr, Das Erste: Ina Müller – laut und leise",
+          "20.15 Uhr, Das Erste: Tatort – Dann sind wir Helden",
+          "20.15 Uhr, ZDF: Vulkanherzen",
+          "23.35 Uhr, Das Erste: Servus Moritz und Bibi"
+        ],
+        "quellen": [
+          {
+            "name": "Das Erste: Programm am 27. Dezember",
+            "url": "https://www.ardmediathek.de/daserste/programm/2026-12-27"
+          },
+          {
+            "name": "ZDF: Vulkanherzen",
+            "url": "https://presseportal.zdf.de/pressemappe/vulkanherzen"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Was bleibt vom Festessen übrig?",
+          "unterzeile": "Reste richtig aufbewahren und genießen",
+          "text": "Vielleicht stehen noch ein paar Dosen mit Resten vom Weihnachtsessen im Kühlschrank. Die Verbraucherzentrale empfiehlt, übrige Speisen gleich nach dem Essen gut zu verpacken und kühl aufzubewahren. Wenn du sie nicht bald verzehren kannst, ist Einfrieren eine Möglichkeit, sofern sie bis dahin sicher gelagert wurden.\n\nSchokolade, die übrig geblieben ist, kannst du zum Beispiel später zum Backen verwenden. Frische Kräuter lassen sich klein gehackt einfrieren. Bei leicht verderblichen Speisen solltest du im Zweifel auf Nummer sicher gehen und sie nicht mehr essen.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Weihnachtsessen und Reste",
+              "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/weihnachtsessen-planen-wie-viel-pro-person-und-wohin-mit-resten-11231"
+            }
+          ]
+        },
+        {
+          "titel": "Ein ruhiges Plätzchen für Haustiere",
+          "unterzeile": "Jetzt schon an Silvester denken",
+          "text": "Der Deutsche Tierschutzbund rät, Hunden und Katzen für die Silvesternacht einen geschützten Rückzugsort einzurichten. Geschlossene Fenster und Rollläden können den Lärm von draußen etwas dämpfen. Ein vertrautes Körbchen oder ruhige Alltagsgeräusche können ebenfalls hilfreich sein. Hunde sollten bei Spaziergängen rund um Silvester sicher angeleint bleiben.",
+          "quellen": [
+            {
+              "name": "Deutscher Tierschutzbund: Tiere an Silvester schützen",
+              "url": "https://www.tierschutzbund.de/ueber-uns/aktuelles/presse/meldung/tiere-an-silvester-schuetzen/"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Blick in die Vorratskammer",
+          "unterzeile": "So wird das Neue nicht vergessen",
+          "text": "Das Bundeszentrum für Ernährung empfiehlt, beim Einräumen neuer Vorräte die älteren Lebensmittel nach vorn zu stellen. Dann fallen sie dir beim nächsten Kochen eher ins Auge. Angebrochene trockene Lebensmittel kannst du in gut schließende Gefäße füllen. Eine kleine Bestandsaufnahme spart später auch unnötige Einkäufe.",
+          "quellen": [
+            {
+              "name": "Bundeszentrum für Ernährung: Richtig lagern",
+              "url": "https://www.bzfe.de/kueche-und-alltag/kochen/lebensmittel-richtig-lagern"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Das kleine Fensterlicht – eine erfundene Sonntagsgeschichte",
+    "text": "Elisabeth hatte die Weihnachtssterne noch nicht abgenommen. Einer hing im Küchenfenster, genau dort, wo sie jeden Morgen ihren Kaffee trank. Als sie am Sonntag hinausblickte, entdeckte sie am Fenster gegenüber einen kleinen Papierstern. Darunter stand auf einem Zettel ein gemaltes Herz. Elisabeth musste lächeln und holte ein Blatt aus ihrer Schublade. Sie malte ebenfalls ein Herz darauf und stellte es neben ihren Stern. Beim Einkaufen am nächsten Morgen traf sie die Nachbarin auf der Treppe. Die Frau erzählte ihr, dass sich ihr Enkel den Spaß mit den Sternen ausgedacht hatte. Die beiden blieben noch eine Weile stehen und unterhielten sich. Schließlich lud Elisabeth die Nachbarin für den Nachmittag auf eine Tasse Tee ein. Den Stern ließ sie noch bis Neujahr im Fenster hängen. Manchmal braucht ein freundlicher Gruß keine einzigen Worte."
+  }
+}
