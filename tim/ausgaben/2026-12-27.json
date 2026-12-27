@@ -1,0 +1,484 @@
+{
+  "gruss": "Guten Morgen, Tim! Einen entspannten Sonntag zwischen den Jahren. Heute geht es um neue Zahlen zur Pflege, einen wieder geöffneten Weg an der Ruhr, ein paar Änderungen ab Januar und den Start des Chaos Communication Congress.",
+  "aufmacher": {
+    "rubrik": "Altenpflege",
+    "titel": "Deutschland zählt inzwischen 6,4 Millionen Pflegebedürftige",
+    "unterzeile": "Neue Statistik macht das Ausmaß der häuslichen Versorgung sichtbar",
+    "text": "Die jüngste Pflegestatistik des Statistischen Bundesamts zeigt, wie stark die Pflegebedürftigkeit in Deutschland zunimmt. Ende 2025 waren gut 6,4 Millionen Menschen im Sinne der Pflegeversicherung pflegebedürftig. Das sind rund 740.000 mehr als Ende 2023.\n\nBesonders auffällig ist der Unterschied zwischen den Versorgungsformen: 87 Prozent der Betroffenen wurden zu Hause versorgt. Die Zahl der dort versorgten Personen stieg um 15 Prozent, die der vollstationär versorgten Menschen dagegen um ein Prozent. Hinter diesen Zahlen steckt eine große Aufgabe für Angehörige, Fachkräfte und ambulante Dienste. Wie sich die einzelnen Pflegegrade entwickelt haben, liest du auf Seite 7.",
+    "quellen": [
+      {
+        "name": "Statistisches Bundesamt: Pflegestatistik 2025",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_444_224.html"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Mehr Platz am Ruhrinselweg",
+          "unterzeile": "Ein Stück des Grünen Stadtrings ist wieder geöffnet",
+          "text": "Wer nach den Weihnachtstagen ein bisschen Bewegung gebrauchen kann, hat am Wasser eine neue alte Strecke zur Auswahl. Die Stadt meldete am 23. Dezember die Wiederöffnung des Ruhrinselwegs. Der Weg ist Teil der Arbeiten für den Grünen Stadtring zur Internationalen Gartenausstellung 2027.\n\nDie Maßnahmen sollen das gemeinsame Unterwegssein zu Fuß und auf dem Rad angenehmer machen. Auch die Querung beim Wasserkraftwerk Kahlenberg ist wieder zugänglich. Der Ausbau gehört zu mehreren Projekten, mit denen Mülheim seine grünen Wege besser miteinander verbinden will.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Grüner Stadtring",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/iga-projekt-gruener-stadtring-mehr-platz-und-komfort-auf-dem"
+            }
+          ]
+        },
+        {
+          "titel": "45 Millionen Euro für geförderten Wohnraum",
+          "unterzeile": "Die Stadt zieht ihre Jahresbilanz",
+          "text": "Die Stadt beziffert die 2026 eingeworbenen Landesfördermittel für den Wohnungsbau auf 45 Millionen Euro. Damit wurden nach ihren Angaben unter anderem 130 preisgebundene Mietwohnungen auf den Weg gebracht. Darunter fällt die nächste Bauphase an der Filchnerstraße mit 51 Wohnungen. Eine Bewilligung ist allerdings nicht gleichbedeutend mit dem Einzug: Die Projekte müssen erst umgesetzt werden.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Wohnraumförderung 2026",
+              "url": "https://cms.muelheim-ruhr.de/stadtraum/planen-und-bauen/service-bauen/bauberatung/stadt-zieht-fuer-2026-bilanz-45-millionen-euro"
+            }
+          ]
+        },
+        {
+          "titel": "Heimatpreis würdigt drei lokale Initiativen",
+          "unterzeile": "15.000 Euro für Engagement in der Stadt",
+          "text": "Mülheim hat seinen diesjährigen Heimatpreis an drei Projekte vergeben. Insgesamt stehen dafür 15.000 Euro aus einem NRW-Förderprogramm zur Verfügung. Unter den ausgezeichneten Beiträgen sind auch Angebote, die ältere Menschen beim Zugang zur digitalen Welt unterstützen. So geht es beim Preis nicht nur um Tradition, sondern auch darum, wer in der Stadt am Alltag teilhaben kann.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Heimat-Preis 2026",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/politik/repraesentation-der-stadt/veranstaltungen-und-empfaenge/heimat-preis-2026-an-drei"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Sonntagsidee",
+        "punkte": [
+          "Eine Runde über den Ruhrinselweg",
+          "Kunstmuseum: Ausstellung IM WIND, 11–18 Uhr"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Grüner Stadtring",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/iga-projekt-gruener-stadtring-mehr-platz-und-komfort-auf-dem"
+          },
+          {
+            "name": "Stadt Mülheim: Veranstaltung am 27. Dezember",
+            "url": "https://www1.muelheim-ruhr.de/veranstaltungen/tomas_kleiner._im_wind_am_27.12.2026/474404"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Fallschirme werden zu Kunst",
+          "unterzeile": "Heute kannst du IM WIND im Kunstmuseum besuchen",
+          "text": "Die Ausstellung von Tomas Kleiner im Mülheimer Kunstmuseum ist heute von 11 bis 18 Uhr geöffnet. Der Künstler arbeitet unter anderem mit Material von Fallschirmen. Im Museum werden daraus Objekte, die nicht mehr dem ursprünglichen Zweck des Materials dienen, sondern einen ganz eigenen Umgang mit Raum und Bewegung zeigen.\n\nFalls du dir nach den Feiertagen etwas anderes als Weihnachtsprogramm gönnen willst, ist die Ausstellung eine Möglichkeit direkt vor der Haustür. Sie läuft noch bis Ende März 2027. Für heute bestätigt der städtische Veranstaltungskalender die Öffnung.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Veranstaltung am 27. Dezember",
+              "url": "https://www1.muelheim-ruhr.de/veranstaltungen/tomas_kleiner._im_wind_am_27.12.2026/474404"
+            }
+          ]
+        },
+        {
+          "titel": "Schalke wird zur Winter-Sportarena",
+          "unterzeile": "Biathlon World Team Challenge am Mittwoch",
+          "text": "Am 30. Dezember treffen in Gelsenkirchen internationale Biathlon-Teams aufeinander. Rund um die Arena ist erneut ein Winterdorf geplant, bevor der sportliche Teil beginnt. Der städtische Kalender nennt 14.30 Uhr als Veranstaltungsbeginn. Die Veranstalter informieren über das Tagesprogramm und die Anreise.",
+          "quellen": [
+            {
+              "name": "Stadt Gelsenkirchen: Biathlon WTC",
+              "url": "https://www.gelsenkirchen.de/de/_meta/veranstaltungskalender/94191-bett1de-biathlon-wtc-2026"
+            },
+            {
+              "name": "Veranstalter: Biathlon auf Schalke",
+              "url": "https://www.biathlon-aufschalke.de/"
+            }
+          ]
+        },
+        {
+          "titel": "Parkour trifft auf Zirkus",
+          "unterzeile": "Urbanatix bespielt den RuhrCongress Bochum",
+          "text": "Die neue Show IN THE AIR TONIGHT verbindet Tanz, akrobatische Bewegung, Streetart und Musik. Das Ensemble bringt lokale Street-Artists und internationale Künstler zusammen. Die Reihe läuft zwischen Weihnachten und Silvester in Bochum; heute stehen Aufführungen auf dem Programm. Schau vor der Anreise in den Ticketkalender, ob noch Plätze verfügbar sind.",
+          "quellen": [
+            {
+              "name": "Urbanatix: Show 2026",
+              "url": "https://urbanatix.com/show-2026/"
+            },
+            {
+              "name": "Urbanatix: Veranstaltungsinformationen",
+              "url": "https://urbanatix.com/wp-content/uploads/2026/09/Factsheet-2026.pdf#page=1"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "Heute: IM WIND im Kunstmuseum Mülheim",
+          "27.–31.12.: Urbanatix in Bochum",
+          "30.12.: Biathlon auf Schalke"
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Veranstaltung am 27. Dezember",
+            "url": "https://www1.muelheim-ruhr.de/veranstaltungen/tomas_kleiner._im_wind_am_27.12.2026/474404"
+          },
+          {
+            "name": "Urbanatix: Show 2026",
+            "url": "https://urbanatix.com/show-2026/"
+          },
+          {
+            "name": "Stadt Gelsenkirchen: Biathlon WTC",
+            "url": "https://www.gelsenkirchen.de/de/_meta/veranstaltungskalender/94191-bett1de-biathlon-wtc-2026"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "Innenministerium bestätigt Rückflug nach Syrien",
+          "unterzeile": "Nach UN-Appell gibt es eine neue Entwicklung am Münchner Flughafen",
+          "text": "Das Bundesinnenministerium hat am Samstag bestätigt, dass zwei Personen nach Syrien zurückgeflogen wurden. Nach Angaben des Anwalts handelt es sich um die syrische Mutter und ihre Tochter, um deren Aufnahme sich zuvor auch das UN-Flüchtlingshilfswerk bemüht hatte. Der Flug sei in Damaskus angekommen, berichtete der Bayerische Rundfunk.\n\nDie Entscheidung wird von Vertretern der SPD und der Linken kritisiert. Der konkrete Fall wirft Fragen zur Schutzprüfung bei einer Zurückweisung am Flughafen auf. Die politische Diskussion dürfte damit nicht beendet sein.",
+          "quellen": [
+            {
+              "name": "BR: Bestätigung des Rückflugs",
+              "url": "https://www.br.de/nachrichten/meldung/innenministerium-bestaetigt-rueckflug-von-syrischer-mutter-und-kind%2C3008383d5"
+            },
+            {
+              "name": "Deutschlandfunk: Reaktionen",
+              "url": "https://www.deutschlandfunk.de/spd-und-linke-kritisieren-die-zurueckweisung-einer-syrischen-mutter-und-tochter-110.html"
+            }
+          ]
+        },
+        {
+          "titel": "Der Zoll soll sich neu aufstellen",
+          "unterzeile": "Kabinett plant Umbau der Verwaltung",
+          "text": "Die Bundesregierung hat einen Entwurf für ein Zollfinanzgerechtigkeitsgesetz vorgelegt. Unter anderem sollen Aufgaben der Hauptzollämter und Ermittlungsbereiche regional stärker gebündelt werden. Das soll die Zusammenarbeit und die Bekämpfung von Finanzkriminalität verbessern. Die geplante Neuordnung ist ein Gesetzesvorhaben, also noch keine vollständig vollzogene Umstellung.",
+          "quellen": [
+            {
+              "name": "Bundesregierung: Zollfinanzgerechtigkeitsgesetz",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/zollfinanzgerechtigkeitsgesetz-2449398"
+            }
+          ]
+        },
+        {
+          "titel": "Stromnetze und erneuerbare Energien besser abstimmen",
+          "unterzeile": "Bundestag beschließt Änderungen an der Förderung",
+          "text": "Der Bundestag hat nach Angaben der Bundesregierung Änderungen am Erneuerbare-Energien-Gesetz und ein Netzpaket beschlossen. Neue Regeln sollen den Ausbau der Erzeugung und die Kapazitäten der Stromnetze besser zusammenbringen. Auch die Bedingungen für kleine Photovoltaikanlagen sind Teil der Reform. Wer eine Anlage plant, sollte die endgültige Gesetzesfassung und die konkreten Anschlussbedingungen abwarten.",
+          "quellen": [
+            {
+              "name": "Bundesregierung: EEG-Novelle und Netzpaket",
+              "url": "https://www.bundesregierung.de/breg-de/suche/eeg-novelle-netzpaket-strom-2448636"
+            }
+          ]
+        },
+        {
+          "titel": "Kritik an der Arbeit des Nationalen Sicherheitsrats",
+          "unterzeile": "Grünen-Politiker von Notz fordert stärkere Nutzung",
+          "text": "Konstantin von Notz hält die Arbeit des Nationalen Sicherheitsrats der Bundesregierung für unzureichend. Der Grünen-Politiker kritisierte laut Deutschlandfunk, das Gremium werde nicht ausreichend genutzt. Dabei geht es auch um die Abstimmung unterschiedlicher Zuständigkeiten. Das ist zunächst seine politische Bewertung, keine unabhängige Bilanz der Arbeit des Rats.",
+          "quellen": [
+            {
+              "name": "Deutschlandfunk: von Notz zum Sicherheitsrat",
+              "url": "https://www.deutschlandfunk.de/von-notz-regierung-nutzt-gremium-nicht-ausreichend-102.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Deutschlandticket kostet ab Januar mehr",
+          "unterzeile": "Monatspreis steigt auf 66,80 Euro",
+          "text": "Ab dem 1. Januar erhöht sich der Preis des Deutschlandtickets von 63 auf 66,80 Euro pro Monat. Auf zwölf Monate gerechnet sind das 45,60 Euro mehr, wenn du das Ticket durchgehend zum regulären Preis nutzt. Der grundlegende Geltungsbereich im öffentlichen Nahverkehr bleibt bestehen.\n\nWenn du bereits ein Abo hast, schau in die Mitteilung deines Verkehrsunternehmens und stimme der Änderung zu, falls es dich dazu auffordert. Insbesondere bei Jobtickets und anderen vergünstigten Angeboten kann der tatsächlich gezahlte Betrag abweichen. Die FAQ der Bundesregierung fasst die wichtigsten Regeln zusammen.",
+          "quellen": [
+            {
+              "name": "Bundesregierung: Deutschlandticket",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074"
+            }
+          ]
+        },
+        {
+          "titel": "Mindestlohn steigt in fünf Tagen",
+          "unterzeile": "14,60 Euro pro Stunde ab Neujahr",
+          "text": "Zum Jahreswechsel steigt der gesetzliche Mindestlohn auf 14,60 Euro brutto pro Stunde. Die Bundesregierung verweist auf Berechnungen des Statistischen Bundesamts, wonach bis zu sieben Millionen Menschen von der Anpassung profitieren könnten. Ob tatsächlich mehr Geld auf der Abrechnung steht, hängt unter anderem davon ab, wie hoch der bisherige Stundenlohn war. Auch die Minijob-Grenze steigt auf 633 Euro brutto im Monatsdurchschnitt.",
+          "quellen": [
+            {
+              "name": "Bundesregierung: Mindestlohn",
+              "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/mindestlohn-steigt-2391010?trk=public_post_comment-text"
+            }
+          ]
+        },
+        {
+          "titel": "Betriebsrenten sollen leichter zugänglich werden",
+          "unterzeile": "Mehr Förderung bei kleinen Einkommen",
+          "text": "Mit den neuen Regeln zur betrieblichen Altersversorgung sollen unter anderem Beschäftigte mit niedrigem Einkommen leichter erreicht werden. Der maximale staatliche Förderbetrag für entsprechende Arbeitgeberbeiträge steigt von 288 auf 360 Euro jährlich. Das ist kein automatisch ausgezahlter Bonus für Arbeitnehmer. Ob und wie ein Betrieb eine betriebliche Altersversorgung anbietet, solltest du deshalb direkt beim Arbeitgeber prüfen.",
+          "quellen": [
+            {
+              "name": "Bundesregierung: Betriebsrenten",
+              "url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-2027-2467604"
+            }
+          ]
+        },
+        {
+          "titel": "Erzeugerpreise im November deutlich gestiegen",
+          "unterzeile": "Energie treibt die Preise auf der Produktionsstufe",
+          "text": "Die gewerblichen Erzeugerpreise lagen im November laut Destatis 8,5 Prozent über dem Vorjahresmonat. Gegenüber Oktober betrug der Anstieg 0,4 Prozent. Energie war mit einem Plus von 19,5 Prozent gegenüber dem Vorjahr ein besonders wichtiger Faktor. Erzeugerpreise messen jedoch nicht unmittelbar deinen Einkauf im Supermarkt; sie beschreiben die Preise auf einer früheren Wirtschaftsstufe.",
+          "quellen": [
+            {
+              "name": "Destatis: Erzeugerpreise November",
+              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "100.000-Euro-Grenze beim Elternunterhalt bleibt",
+          "unterzeile": "Verfassungsbeschwerden von Kommunen ohne Erfolg",
+          "text": "Das Bundesverfassungsgericht hat Beschwerden von Kommunen gegen die Regelung zur Heranziehung von Angehörigen zu Sozialhilfekosten nicht zum Erfolg verholfen. Für Kinder von Pflegebedürftigen bleibt damit die Entlastung grundsätzlich bestehen: Beim sozialhilferechtlichen Rückgriff ist die Grenze von mehr als 100.000 Euro jährlichem Gesamteinkommen relevant.\n\nDie Kommunen hatten unter anderem die mit der Regelung verbundenen finanziellen Belastungen beanstandet. Das Gericht sah darin keine Verletzung der kommunalen Selbstverwaltung durch die angegriffene Bundesregelung. Die Entscheidung sagt allerdings nicht, wie jeder einzelne Unterhaltsfall ausgeht; hierfür bleiben die jeweiligen Voraussetzungen maßgeblich.",
+          "quellen": [
+            {
+              "name": "Bundesverfassungsgericht: Pressemitteilung",
+              "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2026/bvg26-083.html?nn=148438"
+            }
+          ]
+        },
+        {
+          "titel": "Pflegegrade: Neue Bewertung ab Januar",
+          "unterzeile": "Bestandsschutz für bisherige Einstufungen",
+          "text": "Bei neuen Pflegebegutachtungen ändert sich die Bewertungssystematik zum Jahreswechsel. Das Bundesgesundheitsministerium nennt insbesondere Anpassungen der Schwellenwerte bei den Pflegegraden 1 bis 3. Wer bereits nach dem bis Ende 2026 geltenden Recht eingestuft wurde, verliert allein wegen dieser Systemänderung nicht seinen anerkannten Pflegegrad. Bei Fragen zu einem konkreten Bescheid ist die Pflegekasse die richtige erste Anlaufstelle.",
+          "quellen": [
+            {
+              "name": "Bundesgesundheitsministerium: Pflege 2027",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+            }
+          ]
+        },
+        {
+          "titel": "Überbrückungsbetrag löst gemeinsamen Jahresbetrag ab",
+          "unterzeile": "Bis zu 3.539 Euro für Pflegegrade 2 bis 5",
+          "text": "Ab Januar gelten neue Regeln für die bisher gemeinsam finanzierten Leistungen der Kurzzeit- und Verhinderungspflege. Der Überbrückungsbetrag beträgt laut Gesundheitsministerium bis zu 3.539 Euro pro Jahr. Er kann vollständig für Kurzzeitpflege oder ambulante Dienste in akuten Pflegesituationen eingesetzt werden. Für selbst organisierte Verhinderungspflege steht je nach Pflegegrad ein Teilbetrag zur Verfügung.",
+          "quellen": [
+            {
+              "name": "Bundesgesundheitsministerium: Pflege 2027",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+            }
+          ]
+        },
+        {
+          "titel": "Entlastungsbetrag wird quartalsweise betrachtet",
+          "unterzeile": "Neue Abrechnung statt monatlicher Beträge",
+          "text": "Für Pflegegrade 2 bis 5 sieht die Neuregelung bis zu 393 Euro pro Kalendervierteljahr statt bislang bis zu 131 Euro monatlich vor. Nach den neuen Regeln lassen sich ungenutzte Beträge nicht mehr in spätere Zeiträume übertragen. Für neu in Pflegegrad 1 eingestufte Menschen besteht laut Ministerium kein Anspruch mehr auf den Entlastungsbetrag. Bestehende Fälle und Übergangsregeln sollten individuell mit der Pflegekasse geklärt werden.",
+          "quellen": [
+            {
+              "name": "Bundesgesundheitsministerium: Pflege 2027",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "Pflegebedarf wächst vor allem bei den unteren Pflegegraden",
+          "unterzeile": "Destatis zeigt, wie unterschiedlich sich die Gruppen entwickeln",
+          "text": "Ein Blick in die neue Pflegestatistik zeigt, dass sich nicht alle Pflegegrade gleich entwickeln. Zwischen Ende 2023 und Ende 2025 nahm die Zahl der Menschen in Pflegegrad 1 um 18 Prozent zu, in Pflegegrad 2 um 14 Prozent und in Pflegegrad 3 um 15 Prozent.\n\nIn Pflegegrad 4 lag der Anstieg bei sechs Prozent, in Pflegegrad 5 änderte sich die Zahl kaum. Damit wächst insbesondere die Gruppe, für die Unterstützung zur Aufrechterhaltung der Selbstständigkeit wichtig sein kann. Die Zahlen bilden die Einstufungen ab, nicht unmittelbar die Zahl verfügbarer Pflegekräfte oder den individuellen Aufwand einer Versorgung.",
+          "quellen": [
+            {
+              "name": "Statistisches Bundesamt: Pflegestatistik 2025",
+              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_444_224.html"
+            }
+          ]
+        },
+        {
+          "titel": "Medikamente zu Hause: Jeder zweite befragte Angehörige meldet Probleme",
+          "unterzeile": "Eine ZQP-Studie macht Fehlerquellen in der Angehörigenpflege sichtbar",
+          "text": "Das Zentrum für Qualität in der Pflege befragte 2026 insgesamt 1.012 pflegende Angehörige. Bei jedem zweiten Teilnehmer war es nach eigenen Angaben im halben Jahr vor der Befragung zu einer fehlerhaften oder unterbliebenen Medikamentengabe gekommen. Die Angaben sind Selbstauskünfte zur häuslichen Pflege älterer Menschen und nicht auf Pflegeheime übertragbar. Die Untersuchung unterstreicht, wie wichtig nachvollziehbare Medikationspläne und die Abstimmung mit Fachpersonal sind.",
+          "quellen": [
+            {
+              "name": "ZQP: Sicherheitsstudie Oktober 2026",
+              "url": "https://www.zqp.de/presse/studie-praevention-sicherheit-haeusliche-pflege/"
+            }
+          ]
+        },
+        {
+          "titel": "Demenz: Wenn die Feiertage zu viel waren",
+          "unterzeile": "Ruhe und Vertrautheit können beim Ankommen helfen",
+          "text": "Besuch, wechselnde Abläufe und viele Gespräche können für Menschen mit Demenz anstrengend sein. Die Deutsche Alzheimer Gesellschaft empfiehlt in ihrer Orientierungshilfe unter anderem eine verständliche, wertschätzende Kommunikation. Kleine, vertraute Aktivitäten und Zeit für Antworten sind oft hilfreicher als Fragen, die das Gedächtnis abprüfen. Entscheidend bleibt, die Reaktion der jeweiligen Person zu beachten, statt ein festes Beschäftigungsprogramm durchzuziehen.",
+          "quellen": [
+            {
+              "name": "Deutsche Alzheimer Gesellschaft: Umgang und Kommunikation",
+              "url": "https://www.deutsche-alzheimer.de/mit-demenz-leben/umgang-und-kommunikation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "Warframe: Zwischen Tau und Tennobaum",
+          "unterzeile": "Die neuen Inhalte und die Feiertagsaktionen im Überblick",
+          "text": "Digital Extremes hat am 24. Dezember zusammengefasst, was zum Jahresende in Warframe ansteht. Mit dem Dezember-Update Tau kam unter anderem eine neue Sternenkarte außerhalb des Origin-Systems, eine filmisch erzählte Quest und ein weiterer Warframe hinzu. Wer die Erweiterung noch nicht angegangen ist, kann sich in Ruhe mit den neuen Inhalten beschäftigen.\n\nDaneben läuft das Tennobaum-Communityevent weiter. Die bereits erreichten gemeinschaftlichen Ziele sollen am 6. Januar mit Belohnungen per Ingame-Post gewürdigt werden. Für zeitlich beschränkte Aktionen und deren Uhrzeiten ist die offizielle Übersicht die beste Anlaufstelle.",
+          "quellen": [
+            {
+              "name": "Digital Extremes: Warframe over the Holidays",
+              "url": "https://www.warframe.com/en/news/warframe-over-the-holidays-zh-hant"
+            }
+          ]
+        },
+        {
+          "titel": "Path of Exile 2: Ein kostenloses kosmetisches Geschenk",
+          "unterzeile": "Grinding Gear Games hat eine Feiertagsaktion gestartet",
+          "text": "Der Entwickler hat eine kostenlose Mystery Box für bereits vor der Ankündigung angelegte Accounts angekündigt. Sie wird beim Besuch des Ingame-Shops von Path of Exile 2 dem Account gutgeschrieben, einmal pro Account. Dabei geht es um kosmetische Inhalte, nicht um bessere Ausrüstung für deinen Charakter. Kaufen musst du für diese Aktion nichts.",
+          "quellen": [
+            {
+              "name": "Grinding Gear Games: Steam-Ankündigungen",
+              "url": "https://steamcommunity.com/games/2694490/announcements"
+            }
+          ]
+        },
+        {
+          "titel": "OpenTTD 16.0 ist erschienen",
+          "unterzeile": "Die kostenlose Transport-Simulation bekommt neue Möglichkeiten",
+          "text": "Die stabile Version 16.0 wurde am 19. Dezember veröffentlicht. Neu ist unter anderem, dass entsprechend ausgestattete Züge rückwärts ohne das bisherige Geschwindigkeitslimit fahren können. Hinzu kommen Verbesserungen beim Bauen und beim Organisieren bevorzugter zusätzlicher Spielobjekte. Der Quellcode und die Installationsdateien liegen auf der offiziellen Projektseite.",
+          "quellen": [
+            {
+              "name": "OpenTTD: Release 16.0",
+              "url": "https://www.openttd.org/news/2026/12/19/openttd-16-0?=0"
+            }
+          ]
+        },
+        {
+          "titel": "Schedule I bekommt deutsche Texte",
+          "unterzeile": "Update 0.4.8 erweitert die Sprachauswahl",
+          "text": "Mit der am 24. Dezember veröffentlichten Version 0.4.8 gibt es zusätzliche Übersetzungen für die Simulation Schedule I. Neben Deutsch werden unter anderem Französisch, Spanisch und Japanisch unterstützt. Neu ist außerdem eine standardmäßig deaktivierte Option für Bewegungsunschärfe. Die Anpassungen sind in den offiziellen Steam-News aufgeführt.",
+          "quellen": [
+            {
+              "name": "Schedule I: Entwickler-Ankündigungen",
+              "url": "https://steamcommunity.com/app/3164500/allnews/?l=danish"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Zusammen spielen, ohne jedes Spiel doppelt zu kaufen",
+          "unterzeile": "Nintendo erinnert an GameShare auf Switch 2",
+          "text": "Gerade wenn zwischen den Jahren Besuch da ist, kann GameShare sinnvoll sein: Besitzer einer Switch 2 können unterstützte Spiele vorübergehend mit anderen Konsolen teilen, auch wenn dort kein eigenes Exemplar vorhanden ist. Nintendo hat in dieser Woche eine Auswahl kompatibler Titel zusammengestellt, darunter Orbitals und die neue Version von Pikmin 4.\n\nDas Feature funktioniert je nach Spiel lokal; über GameChat ist bei geeigneten Titeln auch gemeinsames Online-Spiel möglich, mit den dafür geltenden Voraussetzungen. Das empfangene Spiel gehört dir dadurch nicht dauerhaft, sondern steht während der Freigabesitzung zur Verfügung. Welche Kombinationen funktionieren, zeigt Nintendos Liste.",
+          "quellen": [
+            {
+              "name": "Nintendo: GameShare-Spiele",
+              "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Teile-den-Spielspass-mit-GameShare--3271009.html"
+            },
+            {
+              "name": "Nintendo: GameShare FAQ",
+              "url": "https://www.nintendo.com/de-de/Support/Nintendo-Switch-2/GameShare-Uberblick-und-haufig-gestellte-Fragen-2843843.html"
+            }
+          ]
+        },
+        {
+          "titel": "The Duskbloods für März vorgemerkt",
+          "unterzeile": "FromSoftwares Online-Actionspiel hat einen Termin",
+          "text": "Der nächste große Switch-2-exklusive Titel von FromSoftware ist für den 18. März 2027 angekündigt. Anders als bei einem klassischen reinen Einzelspielerabenteuer stehen Online-Partien mit bis zu acht Spielern im Mittelpunkt. Die deutsche Produktseite führt bereits verschiedene Editionen auf. Wenn du das Spiel auf dem Zettel hast, musst du dich also noch einige Monate gedulden.",
+          "quellen": [
+            {
+              "name": "Nintendo DE: The Duskbloods",
+              "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-2-Spiele/The-Duskbloods-2789410.html"
+            },
+            {
+              "name": "Nintendo: Neuerscheinungen",
+              "url": "https://www.nintendo.com/de-de/Spiele/Spiele-durchstobern/Demnachst-erhaltlich/Neuerscheinungen-622129.html"
+            }
+          ]
+        },
+        {
+          "titel": "Xbox: Was sich 2026 an der Oberfläche getan hat",
+          "unterzeile": "Offizieller Podcast zieht Bilanz",
+          "text": "Microsoft hat in einem Podcast am 21. Dezember auf die Änderungen der Xbox-Benutzeroberfläche zurückgeblickt. Dazu gehören zusätzliche Möglichkeiten, die Startseite zu organisieren und anzupassen. Ein weiteres Beispiel ist der Einstieg in geeignete Spiele per Cloud Gaming während eines laufenden Downloads oder Updates. Ob das klappt, hängt von den Cloud-Voraussetzungen und der Internetverbindung ab.",
+          "quellen": [
+            {
+              "name": "Xbox Wire: Console Experience Wrap Up",
+              "url": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/?noamp=mobile"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Neue Spiele der Woche",
+        "punkte": [
+          "Die in the Dungeon – Xbox, Würfel-Deckbuilder",
+          "Gold Mining Simulator – Xbox, Definitive Edition",
+          "Angekündigt laut Xbox-Veröffentlichungskalender; Termine können abweichen."
+        ],
+        "quellen": [
+          {
+            "name": "Xbox Wire: Neuheiten 21.–25.12.",
+            "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "Heute startet der Chaos Communication Congress",
+          "unterzeile": "Vier Tage Technik und Netzpolitik in Hamburg",
+          "text": "Der Chaos Computer Club eröffnet heute seinen 40. Chaos Communication Congress. Unter dem Motto Model Citizens kommen bis zum 30. Dezember Menschen aus Technik, Wissenschaft, Kunst und Netzpolitik in der Hamburg Messe zusammen. Neben technischen Vorträgen geht es auch darum, wie digitale Systeme das gesellschaftliche Leben beeinflussen.\n\nDie Eröffnung ist für 11 Uhr geplant. Auf dem heutigen Programm stehen unter anderem digitale Brieftaschen und europäischer Datenschutz. Wenn du nicht vor Ort bist, kannst du über das angekündigte Streaming-Angebot und später die veröffentlichten Aufzeichnungen viele Inhalte verfolgen.",
+          "quellen": [
+            {
+              "name": "CCC: Kongressinformationen",
+              "url": "https://events.ccc.de/congress/2026/infos/index.de/"
+            },
+            {
+              "name": "CCC: Fahrplan",
+              "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
+            }
+          ]
+        },
+        {
+          "titel": "Linux 7.4 ist da, ältere Kernel gepflegt",
+          "unterzeile": "Auch stabile und langfristige Zweige bekamen Aktualisierungen",
+          "text": "Die offiziellen Kernel-Archive führen seit dem 20. Dezember Version 7.4 als aktuelle Hauptversion. Am 23. Dezember folgten unter anderem 7.3.11 und der langfristig gepflegte Kernel 6.18.71. Das bedeutet nicht, dass Nutzer aller Distributionen manuell auf 7.4 wechseln müssen. Die Updateverwaltung der eigenen Distribution ist in der Regel der passende Weg, Korrekturen für den verwendeten Kernel zu erhalten.",
+          "quellen": [
+            {
+              "name": "Linux Kernel Archives",
+              "url": "https://www.kernel.org/"
+            }
+          ]
+        },
+        {
+          "titel": "Europas nächster Wettersatellit muss warten",
+          "unterzeile": "MetOp-SG-B1 soll nun Anfang Januar starten",
+          "text": "Die Europäische Weltraumorganisation ESA hat den Start des Wettersatelliten MetOp-SG-B1 auf Anfang Januar verschoben. Grund ist laut ESA ein technisches Ereignis im Bereich der Bodenausrüstung des Trägers. Der Satellit soll später mit seinem bereits im All befindlichen Partner Daten zu Atmosphäre und Umwelt liefern. Die Messungen sollen unter anderem Wettervorhersagen und die Klimabeobachtung unterstützen.",
+          "quellen": [
+            {
+              "name": "ESA: Aktualisierung zum Start",
+              "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Ein Sonntagsmoment ohne Liste",
+    "text": "Such dir für heute eine Sache aus, auf die du wirklich Lust hast. Ein Spaziergang, ein Spiel oder einfach ein Kaffee in Ruhe. Der Rest muss nicht in dieser einen Woche erledigt werden."
+  }
+}
