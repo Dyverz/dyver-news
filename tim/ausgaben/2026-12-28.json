@@ -1,0 +1,543 @@
+{
+  "gruss": "Guten Morgen, Tim! Willkommen in der letzten Woche des Jahres. Heute im Kurier: wichtige Änderungen bei der Pflege und beim Strompreis, Ferienverkehr im Ruhrgebiet, ein Blick auf das neue Spielejahr und spannende Neuigkeiten zur Raumfahrt.",
+  "aufmacher": {
+    "rubrik": "Deutschland: Wirtschaft & Verbraucher",
+    "titel": "Am Stromzähler beginnt das neue Jahr",
+    "unterzeile": "Eine niedrigere Stromsteuer kann Haushalte 2027 entlasten – die Abrechnung bleibt wichtig",
+    "text": "Mit dem Jahreswechsel kommt eine konkrete Entlastung für viele Stromkunden: Die Verbraucherzentrale hat vorgerechnet, dass der abgesenkte Steuersatz einschließlich Mehrwertsteuer bei voller Weitergabe rund 2,32 Cent je verbrauchter Kilowattstunde ausmacht. Bei einem Haushalt mit 2.000 kWh Jahresverbrauch wären es etwa 46 Euro.\n\nAndere Preisbestandteile können sich gleichzeitig ändern, und bei absoluten Preisgarantien gelten Besonderheiten. Deshalb ist ein Zählerfoto zum Jahreswechsel eine unkomplizierte Vorbereitung für die nächste Abrechnung. Auf Seite 5 findest du die aktuellen Zahlen zu Importpreisen und die neuen Pläne für Netzentgelte.",
+    "quellen": [
+      {
+        "name": "Verbraucherzentrale: Stromsteuersenkung",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/stromsteuersenkung-wie-viel-sparen-haushalte-wirklich-127336"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Mit dem Ferienfahrplan in den Montag",
+          "unterzeile": "Linie 102 fährt morgens seltener – auch für Silvester gibt es Sonderfahrten",
+          "text": "Für die Fahrt zur Arbeit oder zum Einkaufen lohnt sich heute ein Blick in die Fahrplanauskunft. Die Ruhrbahn hat das Angebot während der Weihnachtsferien vom 23. Dezember bis zum 7. Januar 2027 angepasst. Bei der Mülheimer Tram 102 entfällt in beiden Richtungen zwischen 6.45 Uhr und 10 Uhr die Verdichtung auf zehn Minuten.\n\nFür Silvester und Neujahr hat der Betreiber einen eigenen Sonderfahrplan veröffentlicht. Gerade bei Umstiegen nach Essen oder in eine Nachbarstadt solltest du die Rückfahrt mitprüfen. Bei der Planung hilft der Verbindungscheck am jeweiligen Tag, statt sich auf gewohnte Abfahrtszeiten zu verlassen.",
+          "quellen": [
+            {
+              "name": "Ruhrbahn: Ferienfahrplan",
+              "url": "https://www.ruhrbahn.de/muelheim/aktuelles/meldung/fahrplan-in-den-weihnachtsferien"
+            },
+            {
+              "name": "Ruhrbahn: Silvesterfahrplan",
+              "url": "https://www.ruhrbahn.de/muelheim/aktuelles/meldung/weihnachts-und-silvesterfahrplan-2"
+            }
+          ]
+        },
+        {
+          "titel": "Bibliothek geschlossen? E-Books bleiben erreichbar",
+          "unterzeile": "Die digitale Ausleihe ist eine Alternative zu den Schließzeiten",
+          "text": "Bis einschließlich 3. Januar bleiben das MedienHaus und die Stadtteilbibliotheken geschlossen. Wer bereits einen Bibliotheksausweis besitzt, kann die digitale Onleihe auch von zu Hause aus nutzen. Die Stadt verweist auf die neue Onleihe-3-App für Smartphones und Tablets sowie auf den Zugang über die Website. Kontrolliere bei ausgeliehenen Medien die Rückgabefrist, bevor du dich ausschließlich auf die Erinnerungs-E-Mail verlässt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Stadtbibliothek",
+              "url": "https://kultur.muelheim-ruhr.de/index.php/stadtbibliothek"
+            },
+            {
+              "name": "Stadt Mülheim: Nutzungsbedingungen",
+              "url": "https://kultur.muelheim-ruhr.de/stadtbibliothek/informationen-nutzungsbedingungen-stadtbibliothek/36035"
+            }
+          ]
+        },
+        {
+          "titel": "Kunst auf dem Campus",
+          "unterzeile": "Das museum_lab verbindet Hochschule und Museum",
+          "text": "Wer Kunst gern außerhalb eines klassischen Museumsraums entdeckt, kann sich das museum_lab@HRW vormerken. Kunstmuseum und Hochschule Ruhr West zeigen im Foyer am Standort Parkstadt an der Wissollstraße gemeinsam zeitgenössische Arbeiten. Das Projekt läuft bis 30. April 2027. Vor einem Besuch zwischen den Jahren empfiehlt sich eine Nachfrage zu den Ferienöffnungszeiten des Campus.",
+          "quellen": [
+            {
+              "name": "Kunstmuseum Mülheim: museum_lab@HRW",
+              "url": "https://kultur.muelheim-ruhr.de/kunstmuseum/2026-museumlabhrw/36062"
+            }
+          ]
+        },
+        {
+          "titel": "Trainingshallen machen Ferien",
+          "unterzeile": "Städtische Sportstätten veröffentlichen eine Übersicht",
+          "text": "Auch der Vereinsbetrieb hat in diesen Tagen teilweise Pause. Die Stadt stellt eine Liste mit Schließzeiten ihrer Sportstätten bereit, darunter der Mehrzweckbereich im Untergeschoss vom 22. Dezember bis 3. Januar. Die Verwaltung ist regulär wieder ab 4. Januar erreichbar. Prüfe deshalb mit deinem Verein, ob eine angesetzte Einheit tatsächlich stattfindet.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Sportanlagen",
+              "url": "https://cms.muelheim-ruhr.de/leben-in-muelheim/sport-und-freizeit/sportraeume/sportanlagen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Kino-Klassiker mit live gespieltem Soundtrack",
+          "unterzeile": "Heute kommt Aschenbrödel ins Metronom Theater Oberhausen",
+          "text": "Ein festlicher Kulturtermin nach Weihnachten: Im Oberhausener Metronom Theater wird der Märchenfilm Drei Haselnüsse für Aschenbrödel heute mit Orchesterbegleitung gezeigt. Das Besondere ist die Kombination aus dem bekannten Originalfilm auf der Leinwand und live gespielter Filmmusik.\n\nDer Veranstalter nennt zwei Vorstellungen, um 16 Uhr und um 19.30 Uhr. Falls du spontan noch hinmöchtest, prüfe aktuelle Restplätze und die Anreise zur Neuen Mitte. Zwischen den Jahren ist ein solcher Nachmittag eine schöne Abwechslung vom heimischen Fernseher.",
+          "quellen": [
+            {
+              "name": "Semmel Concerts: 16-Uhr-Vorstellung",
+              "url": "https://semmel.de/concert-info/concert-alias/2026-12-28-16-00-veranstaltungen-tickets-drei-haselnuesse-fuer-aschenbroedel-oberhausen.html"
+            },
+            {
+              "name": "Eventim: 19.30-Uhr-Vorstellung",
+              "url": "https://www.eventim.de/event/drei-haselnuesse-fuer-aschenbroedel-der-originalfilm-mit-live-orchester-metronom-theater-21140228/"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Abend unter künstlichen Sternen",
+          "unterzeile": "Bochumer Planetarium bietet ein abwechslungsreiches Ferienprogramm",
+          "text": "Das Zeiss Planetarium in Bochum hat heute mehrere Veranstaltungen angesetzt. Um 18.45 Uhr geht es in der Show Aurora um Polarlichter, um 20 Uhr folgt Traumzeit und um 21.15 Uhr eine weitere Musikshow. Auch tagsüber stehen Astronomie- und Familienprogramme auf dem Plan. Die Verfügbarkeit von Karten lässt sich direkt beim Planetarium prüfen.",
+          "quellen": [
+            {
+              "name": "Planetarium Bochum: Programm und Termine",
+              "url": "https://planetarium-bochum.de/de_DE/calendar/aurora-wunderbares-polarlicht.1208505?event_date=18021162"
+            },
+            {
+              "name": "Planetarium Bochum: Traumzeit",
+              "url": "https://planetarium-bochum.de/de_DE/calendar/traumzeit.1064164"
+            }
+          ]
+        },
+        {
+          "titel": "Industriekultur ohne Eintrittskarte",
+          "unterzeile": "Ausflugstipp: Landschaftspark Duisburg-Nord",
+          "text": "Der Landschaftspark bietet mit einstigen Hüttenanlagen, Gärten und Wegen einen spannenden Kontrast zur hektischen Innenstadt. Das Parkgelände ist nach Angaben der Stadt rund um die Uhr zugänglich und kostenlos. Besucherzentrum und einzelne Angebote haben eigene Öffnungszeiten, die Lichtinstallation läuft nicht zwingend jeden Abend. Für einen Winterspaziergang sind warme Schuhe und der Blick auf die aktuellen Hinweise sinnvoll.",
+          "quellen": [
+            {
+              "name": "Stadt Duisburg: Landschaftspark",
+              "url": "https://www.duisburg.de/tourismus/stadt_erleben/industriekultur/landschaftspark-duisburg-nord"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine für heute",
+        "punkte": [
+          "16.00 / 19.30 Uhr: Aschenbrödel, Metronom Theater Oberhausen.",
+          "18.45 Uhr: Polarlicht-Show, Planetarium Bochum.",
+          "20.00 Uhr: Traumzeit, Planetarium Bochum."
+        ],
+        "quellen": [
+          {
+            "name": "Semmel Concerts",
+            "url": "https://semmel.de/concert-info/concert-alias/2026-12-28-16-00-veranstaltungen-tickets-drei-haselnuesse-fuer-aschenbroedel-oberhausen.html"
+          },
+          {
+            "name": "Planetarium Bochum",
+            "url": "https://planetarium-bochum.de/de_DE/calendar/traumzeit.1064164"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "Kretschmer mahnt Union und SPD",
+          "unterzeile": "Sachsens Ministerpräsident fordert mehr sichtbare Ergebnisse",
+          "text": "Michael Kretschmer hat am Wochenende vor einem weiteren Vertrauensverlust der Bundesregierung gewarnt. Der CDU-Politiker sagte in einem Interview, die Koalition müsse sich 2027 stärker auf die aus Sicht der Bevölkerung dringenden Probleme konzentrieren. Einen Bruch des Regierungsbündnisses hält er in der gegenwärtigen Lage für hochriskant.\n\nEine Minderheitsregierung unter Führung der Union beschrieb er nicht als unmittelbar bevorstehende Entscheidung. Das ist zunächst eine politische Einschätzung des sächsischen Regierungschefs, keine Ankündigung eines Koalitionswechsels. Die eigentliche Bewährungsprobe wird für Schwarz-Rot im kommenden Jahr sein, ob angekündigte Veränderungen bei den Menschen ankommen.",
+          "quellen": [
+            {
+              "name": "Deutschlandfunk: Meldung vom 27. Dezember",
+              "url": "https://www.deutschlandfunk.de/kretschmer-koalitionsbruch-im-bund-waere-harakiri-102.html"
+            }
+          ]
+        },
+        {
+          "titel": "Bundestag beschließt IP-Speicherpflicht",
+          "unterzeile": "Parlament hat am 18. Dezember eine dreimonatige Speicherung beschlossen",
+          "text": "Der Bundestag stimmte einem Gesetz zur Speicherung von IP-Adressen zu. Internetzugangsanbieter sollen die vergebenen Adressen für drei Monate aufbewahren, damit berechtigte Ermittlungsstellen nötigenfalls einen Anschlussinhaber ermitteln können. Die Koalition stimmte für die geänderte Vorlage, die Oppositionsfraktionen dagegen. Eine Zustimmung des Bundestages ist nicht automatisch mit dem Inkrafttreten gleichzusetzen; den Verfahrensstand zeigt das parlamentarische Informationssystem.",
+          "quellen": [
+            {
+              "name": "Bundestag: Gesetzesbeschluss",
+              "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
+            },
+            {
+              "name": "DIP: Gesetzgebungsverfahren",
+              "url": "https://dip.bundestag.de/vorgang/gesetz-zur-einf%C3%BChrung-einer-ip-adressspeicherung-und-weiterentwicklung-der-befugnisse-zur/334474?ctx=a&f.deskriptor=IT-Kriminalit%C3%A4t&pos=4&rows=25"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Blick zurück ins Parlamentsjahr",
+          "unterzeile": "Der Bundestag ordnet wichtige Beschlüsse von 2026 ein",
+          "text": "Der Bundestag hat einen Jahresrückblick vorgelegt. Unter den dort aufgeführten Beschlüssen sind das Kritis-Dachgesetz zum Schutz wichtiger Versorgungsstrukturen sowie die im November beschlossene Reform zur Cybersicherheit. Auch zahlreiche sozialpolitische Entscheidungen prägten das Jahr. Für einen Überblick jenseits der Tagespolitik bietet der Rückblick eine Sammlung der ursprünglichen Parlamentsdokumente.",
+          "quellen": [
+            {
+              "name": "Bundestag: Jahresrückblick 2026",
+              "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw53-jahresrueckblick-1239258"
+            }
+          ]
+        },
+        {
+          "titel": "Kassenbons sollen digitaler werden",
+          "unterzeile": "Die Bundesregierung plant Änderungen für 2028",
+          "text": "Das Kabinett will die Pflicht zur Ausgabe eines Papierbons ab 2028 abschaffen. Stattdessen sollen Kundinnen und Kunden Belege beispielsweise über einen QR-Code oder ein Kundenkonto abrufen können. Zugleich ist eine elektronische Kassenpflicht ab 100.000 Euro Jahresumsatz vorgesehen. Das Vorhaben soll nach Angaben der Regierung auch die Bekämpfung von Steuerhinterziehung verbessern; es handelt sich um geplante Regelungen, nicht um eine bereits heute geltende Pflicht.",
+          "quellen": [
+            {
+              "name": "Bundesregierung: Digitale Belege",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/abschaffung-bonpflicht-2453568?trk=public_post_comment-text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Energie lässt die Importpreise steigen",
+          "unterzeile": "November-Einfuhrpreise liegen 11,3 Prozent über Vorjahr",
+          "text": "Destatis hat am 23. Dezember die Einfuhrpreisstatistik für November veröffentlicht. Die Preise importierter Waren lagen 11,3 Prozent über dem Vorjahresmonat. Besonders stark verteuerte sich eingeführte Energie, mit einem Plus von 68,1 Prozent gegenüber November 2025.\n\nAuch ohne Energie gab es einen Preisanstieg um 5,9 Prozent. Die Zahlen beziehen sich auf die vertraglichen Einkaufspreise von Unternehmen, nicht unmittelbar auf die Preise im Supermarkt oder deinen eigenen Stromvertrag. Im Vergleich zum Vormonat gingen die Preise für importierte Energie im Durchschnitt um 2,6 Prozent zurück, ein vorsichtiger Hinweis darauf, wie unterschiedlich Monats- und Jahresvergleich ausfallen können.",
+          "quellen": [
+            {
+              "name": "Destatis: Importpreise November 2026",
+              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html"
+            }
+          ]
+        },
+        {
+          "titel": "Was die Stromsteuersenkung für 2027 bringt",
+          "unterzeile": "Zählerstand zum Jahreswechsel festhalten",
+          "text": "Für private Haushalte sinkt nach Angaben der Verbraucherzentrale die Stromsteuer ab Januar 2027 auf 0,1 Cent pro Kilowattstunde. Bei voller Weitergabe entspricht das einschließlich Mehrwertsteuer einer Entlastung von rund 2,32 Cent pro Kilowattstunde. Bei 2.000 kWh wären das ungefähr 46 Euro im Jahr, sofern die übrigen Preisbestandteile gleich bleiben. Absolute Preisgarantien können eine Ausnahme bilden. Fotografiere den Zählerstand zum Jahreswechsel und prüfe später die Abrechnung.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Stromsteuersenkung",
+              "url": "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/stromsteuersenkung-wie-viel-sparen-haushalte-wirklich-127336"
+            }
+          ]
+        },
+        {
+          "titel": "Neue Regeln für Kosten des Stromnetzes",
+          "unterzeile": "Bundesnetzagentur beschließt AgNes",
+          "text": "Die Bundesnetzagentur hat am 23. Dezember ihre Festlegung zur neuen Netzentgeltsystematik erläutert. Ein Ziel besteht darin, Netzkosten fairer zwischen den verschiedenen Nutzern zu verteilen, gerade wenn Haushalte selbst Solarstrom erzeugen. Die Umsetzung wird in den kommenden Jahren schrittweise vorbereitet, ab Januar 2027 beginnen Arbeitsgruppen mit Netzbetreibern. Das ist keine Aussage darüber, wie hoch der individuelle Strompreis schon im nächsten Monat ausfällt.",
+          "quellen": [
+            {
+              "name": "Bundesnetzagentur: AgNes",
+              "url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html"
+            }
+          ]
+        },
+        {
+          "titel": "Bauaufträge erholen sich im Oktober",
+          "unterzeile": "Die Auftragszahlen im Tiefbau steigen im Dreimonatsvergleich",
+          "text": "Das Bauhauptgewerbe hat im Oktober preisbereinigt 1,1 Prozent mehr Aufträge als im September erhalten. Von August bis Oktober lag der Auftragseingang 4,4 Prozent über dem der vorangegangenen drei Monate; dabei war die Zunahme im Tiefbau mit 7,2 Prozent deutlich stärker als im Hochbau. Destatis erfasst in dieser Monatsstatistik größere Betriebe des Bauhauptgewerbes. Auftragszahlen zeigen die Nachfrage, aber noch nicht, wann die betreffenden Bauprojekte tatsächlich fertig werden.",
+          "quellen": [
+            {
+              "name": "Destatis: Auftragseingang Bauhauptgewerbe",
+              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_456_441.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Mehr Beratung direkt nach der Einstufung",
+          "unterzeile": "2027 sollen neu Pflegebedürftige der Grade 1 bis 3 zusätzliche Besuche nutzen können",
+          "text": "Die beschlossene Pflege-Neuordnung bringt zum Jahresanfang eine neue Beratungsregel. Nach der vom Bundesgesundheitsministerium am 22. Dezember veröffentlichten Übersicht können Menschen mit Pflegegrad 1, 2 oder 3 in den ersten drei Monaten nach ihrer erstmaligen Einstufung bis zu zwei zusätzliche Beratungsbesuche in Anspruch nehmen.\n\nDiese frühzeitige Unterstützung soll den Einstieg in eine oft zunächst unübersichtliche Versorgung erleichtern. Die auf Prävention ausgerichtete neue Pflegebegleitung beginnt dagegen erst im Juli 2028. Für Angehörige lohnt sich deshalb der Blick auf die aktuell geltenden Voraussetzungen und auf Angebote vor Ort.",
+          "quellen": [
+            {
+              "name": "BMG: Neuerungen 2027",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+            },
+            {
+              "name": "Bundestag: Pflegeneuordnungsgesetz",
+              "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524"
+            }
+          ]
+        },
+        {
+          "titel": "Verbrauchspflegehilfsmittel: Anspruch wird enger",
+          "unterzeile": "Separate Leistung künftig auf unter 25-Jährige begrenzt",
+          "text": "Ein Einschnitt bei der Versorgung zu Hause betrifft die zum Verbrauch bestimmten Pflegehilfsmittel. Nach der Übersicht des Gesundheitsministeriums wird die eigenständige Leistung ab Januar auf Pflegebedürftige unter 25 Jahren konzentriert. Für ältere Pflegebedürftige entfällt dieser Anspruch; das bedeutet nicht, dass allgemein jeder Anspruch auf Hilfsmittel wegfällt. Bei einer individuellen Frage zu laufenden Lieferungen oder zur Finanzierung sollte die Pflegekasse die konkrete Regelung prüfen.",
+          "quellen": [
+            {
+              "name": "BMG: Änderungen bei der Pflege",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+            },
+            {
+              "name": "Pflegekammer NRW: Stellungnahme",
+              "url": "https://www.pflegekammer-nrw.de/mogelpackung-pflegereform-wer-pflegebeduerftig-wird-muss-auf-entlastung-warten-2/"
+            }
+          ]
+        },
+        {
+          "titel": "Pflegebeiträge ändern sich zum Januar",
+          "unterzeile": "Die Bemessungsgrenze und der Kinderlosenzuschlag steigen",
+          "text": "Der allgemeine Beitragssatz der sozialen Pflegeversicherung bleibt laut Gesundheitsministerium stabil. Der Zuschlag für Kinderlose soll ab Januar 0,9 statt 0,6 Prozentpunkte betragen. Gleichzeitig steigt die Beitragsbemessungsgrenze analog zur gesetzlichen Krankenversicherung. Wer seine Gehaltsabrechnung im Januar mit derjenigen vom Dezember vergleicht, sollte diese beiden Faktoren auseinanderhalten.",
+          "quellen": [
+            {
+              "name": "BMG: Finanzierung der sozialen Pflegeversicherung 2027",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+            }
+          ]
+        },
+        {
+          "titel": "Medizinregister sollen besser zusammenarbeiten",
+          "unterzeile": "Bundestag stimmt neuem Rechtsrahmen zu",
+          "text": "Das Parlament hat am 18. Dezember einem Gesetz zur Verbesserung der Medizinregister zugestimmt. Es soll unter anderem die Qualität und Vergleichbarkeit der Daten verbessern, sodass Informationen aus Behandlungs- und Krankheitsverläufen für Forschung und Qualitätssicherung nutzbar werden. Beim Bundesinstitut für Arzneimittel und Medizinprodukte ist dafür ein neues Zentrum für Medizinregister vorgesehen. Der Datenzugang ist an rechtliche und datenschutzbezogene Voraussetzungen gebunden; nicht jede Patientendokumentation wird automatisch zu einem frei zugänglichen Datensatz.",
+          "quellen": [
+            {
+              "name": "Bundestag: Medizinregistergesetz",
+              "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-medizinregister-1244640"
+            },
+            {
+              "name": "DIP: Gesetzgebungsstand",
+              "url": "https://dip.bundestag.de/vorgang/gesetz-zur-staerkung-von-medizinregistern-und-zur-verbesserung-der-medizinregist/333130"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "Wer pflegt die Pflegenden von morgen?",
+          "unterzeile": "Neuer Kurzfilm der Pflegekammer NRW setzt die Rentenwelle ins Bild",
+          "text": "Die Pflegekammer Nordrhein-Westfalen hat kurz vor Weihnachten einen Film veröffentlicht, in dem eine erfahrene Pflegefachperson und eine Auszubildende über die Zukunft ihres Berufs sprechen. Die Darstellerinnen sind tatsächlich in der Pflege tätig beziehungsweise in Ausbildung. Das macht die Geschichte besonders nah am Arbeitsalltag.\n\nDer Film soll eine Diskussion über Arbeitsbedingungen, gute Ausbildung und den Übergang zwischen den Generationen anstoßen. Ein guter Einstieg für eine Teamsitzung: Welche Erfahrungen aus vielen Berufsjahren sollten im Haus unbedingt weitergegeben werden, bevor langjährige Kolleginnen und Kollegen ausscheiden?",
+          "quellen": [
+            {
+              "name": "Pflegekammer NRW: Ein Wunsch an die Zukunft",
+              "url": "https://www.pflegekammer-nrw.de/wer-pflegt-morgen-neuer-film-der-pflegekammer-nrw-thematisiert-die-luecke-die-die-rentenwelle-reisst/"
+            }
+          ]
+        },
+        {
+          "titel": "Krisenvorbereitung ist auch Sache der Pflege",
+          "unterzeile": "Die Pflegekammer beteiligt sich am Landesrahmenplan",
+          "text": "Die Pflegekammer NRW berichtet über ihre Beteiligung an der Vorbereitung des Gesundheitssystems auf Krisensituationen. Dabei geht es nicht nur um akute Hilfe, sondern auch um die Frage, wie die normale Versorgung während einer Belastung weiterlaufen kann. Zusammen mit Ärztekammern und einem Experten des Universitätsklinikums Münster werden niedrigschwellige Lernvideos vorbereitet. Für Einrichtungen ist das ein Anlass, bestehende Notfallpläne und Zuständigkeiten regelmäßig durchzugehen.",
+          "quellen": [
+            {
+              "name": "Pflegekammer NRW: Versorgungssicherheit",
+              "url": "https://www.pflegekammer-nrw.de/krisen-brauchen-professionelle-pflege-pflegekammer-nrw-gestaltet-versorgungssicherheit-des-landes-mit/"
+            }
+          ]
+        },
+        {
+          "titel": "Mehr Stunden wären denkbar – unter guten Bedingungen",
+          "unterzeile": "Kammerbefragung betrachtet das Arbeitszeitpotenzial in NRW",
+          "text": "Eine Befragung im Auftrag der Pflegekammer NRW legt nahe, dass ein Teil der Teilzeitkräfte an einer Aufstockung interessiert ist. Unter den 30- bis 49-Jährigen stieg der Anteil laut Kammer von 41 Prozent im Jahr 2023 auf 54 Prozent in der neuen Erhebung. Gleichzeitig hatten viele Vollzeitkräfte schon über eine Verringerung nachgedacht. Die Kammer betont, dass Wünsche nach mehr Arbeitszeit nicht automatisch realisierbar sind; passende Dienstpläne und verlässliche Arbeitsbedingungen bleiben entscheidend.",
+          "quellen": [
+            {
+              "name": "Pflegekammer NRW: Arbeitszeit-Befragung",
+              "url": "https://www.pflegekammer-nrw.de/mehr-pflegefachpersonen-denken-darueber-nach-ihre-stunden-aufzustocken/"
+            }
+          ]
+        },
+        {
+          "titel": "Betreuung im Privathaushalt ist kein Rund-um-die-Uhr-Dienst",
+          "unterzeile": "Forschung beleuchtet Arbeitsbedingungen von Live-in-Kräften",
+          "text": "Forschende des Hamburger Instituts für Sozialforschung und der Universität Hamburg haben die Situation osteuropäischer Betreuungskräfte in Privathaushalten untersucht. In einer Mitteilung vom 14. Dezember beschreiben sie, wie schwierig es für Beschäftigte sein kann, ihre arbeitsrechtlichen Ansprüche durchzusetzen. Die Arbeit umfasst häufig Hilfe im Haushalt und im Alltag, doch diese Betreuungskräfte sind nicht automatisch examinierte Pflegefachkräfte. Die Studie wirft damit auch Fragen nach einer verlässlichen Aufgabenverteilung in der häuslichen Versorgung auf.",
+          "quellen": [
+            {
+              "name": "Informationsdienst Wissenschaft: Forschungsmitteilung",
+              "url": "https://nachrichten.idw-online.de/2026/12/14/osteuropaeische-betreuerinnen-in-privathaushalten-oft-rund-um-die-uhr-im-dienst-schutz-durch-arbeitsrecht-mangelhaft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "Brotato stoppt neue Workshop-Uploads vorerst",
+          "unterzeile": "Entwickler reagieren auf Schadsoftware in Mods",
+          "text": "Bei Brotato wurden neue Steam-Workshop-Einträge vorübergehend ausgesetzt. Die Entwickler erläuterten am 23. Dezember, dass sie wiederholt Schadsoftware in hochgeladenen Mods gemeldet hatten und Valve daraufhin die Uploads stoppte. Künftig soll es zunächst eine Freigabeprüfung für neue Inhalte geben.\n\nWer gern mit Mods spielt, sollte sich nicht allein darauf verlassen, dass ein Download im Workshop steht. Vertraue etablierten Quellen, prüfe verdächtige Kopien populärer Mods und behalte Ankündigungen der Entwickler im Auge. Die Pause betrifft die Workshop-Uploads, nicht die grundsätzliche Spielbarkeit des Basisspiels.",
+          "quellen": [
+            {
+              "name": "Brotato: Entwickler-Mitteilung im Steam News Hub",
+              "url": "https://store.steampowered.com/news/app/1942280/view/759583093144160597"
+            },
+            {
+              "name": "Steam Community: Brotato",
+              "url": "https://steamcommunity.com/app/1942280/"
+            }
+          ]
+        },
+        {
+          "titel": "Noch ein paar Tage für deine Steam-Awards-Stimme",
+          "unterzeile": "Valve lässt bis 2. Januar abstimmen",
+          "text": "Der Steam Winter Sale läuft bis 4. Januar. Parallel dazu kannst du deine Favoriten bei den Steam Awards 2026 wählen; die Abstimmung endet laut Valve am 2. Januar. Der persönliche Jahresrückblick zeigt außerdem gespielte Titel, Spielzeiten und Errungenschaften. Eine Gelegenheit, noch einmal zu entdecken, was dieses Jahr tatsächlich deine Aufmerksamkeit verdient hat.",
+          "quellen": [
+            {
+              "name": "Valve: Steam News vom 17. Dezember",
+              "url": "https://store.steampowered.com/news/app/593110/?emclan=103582791457287600&emgid=710037059469839141"
+            },
+            {
+              "name": "Valve: Steam Replay und Awards",
+              "url": "https://store.steampowered.com/news/app/593110?emclan=103582791457287600&emgid=685272339021037992&l=english"
+            }
+          ]
+        },
+        {
+          "titel": "Auch Epic verlängert die Festtagsangebote",
+          "unterzeile": "Angebote bis 7. Januar, Gratisaktionen wechseln",
+          "text": "Der Epic Games Store hat seine Holiday Sale bis zum 7. Januar angekündigt. Auf der Aktionsseite gibt es reduzierte PC-Spiele und zusätzliche kostenlose Aktionen. Welche Titel gerade gratis verfügbar sind, ändert sich während des Angebotszeitraums; vor dem Einlösen lohnt der Blick auf die aktuelle kostenlose Spiele-Seite. Preise und Rabatte können je nach Land unterschiedlich sein.",
+          "quellen": [
+            {
+              "name": "Epic Games Store: Holiday Sale",
+              "url": "https://store.epicgames.com/sales-and-specials/holiday-sale"
+            },
+            {
+              "name": "Epic Games Store: Gratis-Spiele",
+              "url": "https://store.epicgames.com/free-games"
+            }
+          ]
+        },
+        {
+          "titel": "Karten-Survival bekommt einen Feiertagsfix",
+          "unterzeile": "Cultivation Realm aktualisiert die Spiellogik",
+          "text": "Für das Indie-Spiel Cultivation Realm: Card Survival erschien am 26. Dezember ein Update. Die Entwickler nennen unter anderem einen behobenen Fehler bei der Wiederherstellung spiritueller Energie nach besiegten Gegnern. In früheren Änderungen hatte das Team bereits das Nachschlagewerk mit direkten Links zu Informationsquellen innerhalb des Spiels erweitert. Wer den Titel ausprobiert, kann die aktuellen Patchnotes im Steam-Hub lesen.",
+          "quellen": [
+            {
+              "name": "Steam Community: Cultivation Realm, Entwickler-News",
+              "url": "https://steamcommunity.com/app/2921670/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Zwei Nintendo-Termine für das Frühjahr",
+          "unterzeile": "Metroid und Kirby stehen auf der offiziellen Vorschau",
+          "text": "Nintendo führt Metroid Ravenous derzeit für den 28. Januar 2027 auf. In dem neuen Titel der zweidimensionalen Reihe muss sich Samus den Weg durch eine unterirdische Welt bahnen und nach und nach weitere Fähigkeiten erhalten.\n\nDas neue dreidimensionale Kirby-Abenteuer Kirby and the World Beyond hat laut aktueller Vorschau den 4. März als Erscheinungstermin. Damit stehen für den Jahresbeginn zwei sehr unterschiedliche Abenteuer an: erkundungsorientierte Action und ein bunter 3D-Plattformer. Wie immer können sich angekündigte Veröffentlichungstermine noch ändern.",
+          "quellen": [
+            {
+              "name": "Nintendo: Neuerscheinungen",
+              "url": "https://www.nintendo.com/de-de/Spiele/Spiele-durchstobern/Demnachst-erhaltlich/Neuerscheinungen-622129.html"
+            },
+            {
+              "name": "Nintendo: Metroid Ravenous",
+              "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-2-Spiele/Metroid-Ravenous-3188729.html?nsuid=70010000135072"
+            },
+            {
+              "name": "Nintendo: Kirby and the World Beyond",
+              "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-2-Spiele/Kirby-and-the-World-Beyond-3188542.html?nsuid=70010000135066"
+            }
+          ]
+        },
+        {
+          "titel": "Cozy Games für die Zwischenzeit",
+          "unterzeile": "Bücher, Kaffee und Inseln statt Endgegnern",
+          "text": "Nintendo hat für die Feiertage eine Auswahl ruhig angelegter Spiele zusammengestellt. Unter den Titeln befinden sich Tiny Bookshop, bei dem du eine kleine Buchhandlung betreibst, sowie Coffee Talk Tokyo mit einer erzählerischen Café-Atmosphäre. Die Switch-2-Fassung von Animal Crossing: New Horizons nutzt unter anderem die Maussteuerung. Wenn dir gerade nach einer Pause von Action ist, findest du in Nintendos Übersicht weitere Ideen.",
+          "quellen": [
+            {
+              "name": "Nintendo: Cozy Games",
+              "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Cozy-Games-auf-Nintendo-Switch-2-und-Nintendo-Switch-3266861.html"
+            }
+          ]
+        },
+        {
+          "titel": "PlayStation hat die Januar-Angebote vorgezogen",
+          "unterzeile": "Rabatte im Store laufen bereits seit 21. Dezember",
+          "text": "Sony hat die Aktion mit dem Namen Januar-Angebote schon vor Weihnachten gestartet. Neben großen Reihen umfasst sie laut PlayStation Blog auch Spiele für gemeinsame Abende. Einzelne Angebote können früher enden als die gesamte Aktion. Prüfe daher den tatsächlichen Preis im Store und achte darauf, ob du die PS4- oder PS5-Version auswählst.",
+          "quellen": [
+            {
+              "name": "PlayStation Blog Deutschland: Januar-Angebote",
+              "url": "https://blog.de.playstation.com/2026/12/21/playstation-store-die-januar-angebote-starten-am-21-dezember/"
+            }
+          ]
+        },
+        {
+          "titel": "Noch ein Blick in den Dezember-eShop",
+          "unterzeile": "RollerCoaster Tycoon und Inazuma Eleven als Switch-2-Highlights",
+          "text": "Wer die Neuheiten der letzten beiden Wochen noch nicht durchgesehen hat, findet in Nintendos Übersicht vom 17. Dezember unter anderem RollerCoaster Tycoon 3 Complete Edition für Switch 2. Auch INAZUMA ELEVEN: Victory Road in der Switch-2-Fassung ist aufgeführt. Die Auswahl verbindet Parkmanagement und spektakulären Fußball. Rabattpreise aus älteren Listen sollte man vor dem Kauf im aktuellen eShop gegenprüfen.",
+          "quellen": [
+            {
+              "name": "Nintendo: eShop-Highlights vom 17. Dezember",
+              "url": "https://www.nintendo.com/de-de/News/2026/Dezember/Nintendo-eShop-Highlights-17-12-2026-3265846.html"
+            },
+            {
+              "name": "Nintendo UK: eShop-Highlights",
+              "url": "https://www.nintendo.com/en-gb/News/2026/December/Nintendo-eShop-Highlights-17-12-2026-3265846.html"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Switch-2-Vorschau",
+        "punkte": [
+          "28. Januar: Metroid Ravenous.",
+          "25. Februar: Hyrule Warriors: Zeit der Verheerung – Definitive Edition.",
+          "4. März: Kirby and the World Beyond."
+        ],
+        "quellen": [
+          {
+            "name": "Nintendo: Programmvorschau",
+            "url": "https://www.nintendo.com/de-de/Spiele/Spiele-durchstobern/Demnachst-erhaltlich/Neuerscheinungen-622129.html"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "Twitch soll Meldungen und Sperren besser handhaben",
+          "unterzeile": "Bundesnetzagentur beanstandet mehrere Verstöße gegen den Digital Services Act",
+          "text": "Der deutsche Digital Services Coordinator hat am 22. Dezember mitgeteilt, dass er bei der Plattform Twitch mehrere Vorgaben der EU-Regelung für digitale Dienste als nicht ausreichend umgesetzt ansieht. Gegenstand der Prüfung sind unter anderem die Meldeverfahren und die Begründungen von Maßnahmen wie Kontosperren.\n\nDas Verfahren hatte 2024 nach Beschwerden von Nutzerinnen und Nutzern begonnen. Die Behörde fordert nun, dass Twitch die festgestellten Probleme behebt, und will weiterhin überprüfen, wie Meldungen und Beschwerden bearbeitet werden. Für Streamer und Zuschauer ist das relevant, weil transparente Entscheidungen und nachvollziehbare Beschwerdewege Teil eines verlässlichen Plattformbetriebs sein sollen.",
+          "quellen": [
+            {
+              "name": "Bundesnetzagentur: Twitch-Verfahren",
+              "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_DSC_twitch.html?nn=1036786"
+            }
+          ]
+        },
+        {
+          "titel": "eBay verpflichtet sich zu Anpassungen",
+          "unterzeile": "Aufsicht schließt Verfahren nach verbindlichen Zusagen ab",
+          "text": "In einem weiteren Verfahren hat eBay gegenüber dem Digital Services Coordinator zugesagt, festgestellte Verstöße gegen die europäischen Regeln für digitale Dienste zu beseitigen. Die Bundesnetzagentur erklärte die Zusagen am 18. Dezember für bindend. Laut englischsprachiger Behördenmitteilung ist dafür der 25. Mai 2027 als Frist vorgesehen. Das abgeschlossene Verfahren bedeutet daher noch nicht, dass alle Änderungen bereits umgesetzt sind.",
+          "quellen": [
+            {
+              "name": "Bundesnetzagentur: eBay-Verfahren",
+              "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_DSC_ebay.html?nn=660040"
+            },
+            {
+              "name": "Bundesnetzagentur: Frist und Zusage",
+              "url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2026/20261218_DSC_ebay.html"
+            }
+          ]
+        },
+        {
+          "titel": "Solarflügel für Orion im Test",
+          "unterzeile": "ESA prüft Antriebskomponenten für Artemis",
+          "text": "Das europäische Servicemodul des Orion-Raumschiffs benötigt bewegliche Solarpaneele, um während der Mission Strom zu liefern. Die ESA meldete am 22. Dezember Tests der mechanischen und elektronischen Steuerung im niederländischen Technikzentrum ESTEC. Die Qualifizierung simuliert unter anderem härtere Bedingungen als im geplanten Betrieb. Noch steht eine abschließende Inspektion der Testmodelle bevor.",
+          "quellen": [
+            {
+              "name": "ESA: Artemis Solarflügelregler",
+              "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe"
+            }
+          ]
+        },
+        {
+          "titel": "Europäische Raumfahrt plant das nächste Jahr",
+          "unterzeile": "ESA-Rat beschließt Budget und Kooperationen",
+          "text": "Der ESA-Rat hat für 2027 Budgets von insgesamt 7,9 Milliarden Euro verabschiedet. Die Mitgliedsstaaten haben zudem die Verlängerung langjähriger Kooperationsvereinbarungen mit der NASA gebilligt, darunter für das James-Webb-Weltraumteleskop bis März 2037. Auch Vereinbarungen mit weiteren internationalen Partnern wurden vorangebracht. Das zeigt, wie sehr langfristige Forschung von verlässlichen Absprachen zwischen Raumfahrtagenturen abhängt.",
+          "quellen": [
+            {
+              "name": "ESA: Beschlüsse des 353. Rats",
+              "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Kleiner Tipp für Montag",
+    "text": "Falls du zwischen den Jahren etwas aufräumen möchtest, nimm dir nur einen kleinen Bereich vor: eine Schublade, eine Wunschliste oder einen Ordner. Dann mach Feierabend. Nicht jedes Vorhaben muss gleich ein Jahresprojekt werden."
+  }
+}
