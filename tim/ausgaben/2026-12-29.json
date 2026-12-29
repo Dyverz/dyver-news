@@ -1,0 +1,442 @@
+{
+  "gruss": "Guten Morgen, Tim! Heute ist Dienstag, der 29. Dezember. Heute im Kurier: die Rathauspause und die verschobene Müllabfuhr, ein paar Ferienideen fürs Ruhrgebiet und der Unterschied zwischen digitalem Führerschein und digitaler Brieftasche. Für später gibt’s noch den Steam-Rückblick und einen Switch-2-Speichercheck.",
+  "aufmacher": {
+    "rubrik": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+    "titel": "Der Führerschein passt jetzt auch aufs Handy",
+    "unterzeile": "Deutschland: Ein digitaler Nachweis für unterwegs, die Karte bleibt wichtig",
+    "text": "Der digitale Führerschein ist eine der Änderungen, die man beim Jahreswechsel ganz praktisch ausprobieren kann. Seit Mitte Dezember lässt er sich in der i-Kfz-App mitführen. Wenn du im Inland unterwegs bist, ist das eine zusätzliche Möglichkeit für den Nachweis.\n\nDie Plastikkarte würde ich trotzdem nicht ausmustern. Für den Weg über die Grenze gehört sie weiter ins Gepäck. Und die neue Funktion ist nicht mit der geplanten digitalen Identitäts-Wallet gleichzusetzen. Auf der Verbraucherseite findest du den Unterschied.",
+    "quellen": [
+      {
+        "name": "Bundesregierung: Digitaler Führerschein",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/digitaler-fuehrerschein-2392320"
+      },
+      {
+        "name": "Bundesregierung",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Rathaus macht Pause, Notdienste bleiben",
+          "unterzeile": "Was während der Betriebsferien erreichbar ist",
+          "text": "Wer heute zum Bürgeramt, zur Bürgeragentur oder zum Technischen Rathaus wollte, sollte den Weg verschieben: Die Stadtverwaltung ist in den Betriebsferien. Der normale Dienst beginnt am Montag, 4. Januar.\n\nFür dringende Anliegen nennt die Stadt gesonderte Anlaufstellen, unter anderem beim Jobcenter und beim Sozialamt. Der verlinkte Überblick führt die Zeiten und Kontaktdaten auf. Es lohnt sich, vor dem Losgehen nach der zuständigen Stelle zu schauen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/notdienste-eingerichtet-betriebsferien-bei-der-stadtverwaltung"
+            }
+          ]
+        },
+        {
+          "titel": "Neujahrstonne rückt auf Samstag",
+          "unterzeile": "Die MEG verschiebt den Freitags-Termin",
+          "text": "Wer laut Abfallkalender am Freitag, 1. Januar, mit der Leerung dran wäre, ist laut MEG einen Tag später an der Reihe. Für die Abholung von Weihnachtsbäumen nennt der Betrieb den 7. bis 13. Januar. Welcher Tag für deine Straße gilt, siehst du im Abfallkalender.",
+          "quellen": [
+            {
+              "name": "MEG",
+              "url": "https://www.mheg.de/feiertage-muellabfuhr-verschiebt-sich/"
+            }
+          ]
+        },
+        {
+          "titel": "Der Wasserturm hat Weihnachtsferien",
+          "unterzeile": "Aquarius ist aktuell keine Option für einen spontanen Besuch",
+          "text": "Für den Aquarius gelten zwischen den Jahren andere Zeiten als im normalen Wochenplan. Der Museumsbetreiber gibt eine Schließzeit bis einschließlich 4. Januar an. Wer einen Ausflug in den Styrumer Wasserturm verschenkt hat, legt ihn besser in die erste Januarwoche nach der Pause.",
+          "quellen": [
+            {
+              "name": "Aquarius Wassermuseum",
+              "url": "https://rww-aquarius.de/besucher-infos/oeffnungszeiten-preise/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Auf Schlittschuhen durch die Kokerei",
+          "unterzeile": "In Essen läuft die Eisbahn noch bis 6. Januar",
+          "text": "Zwischen den Koksöfen auf Zollverein liegt wieder eine rund 150 Meter lange Eislaufbahn. Die Saison geht bis zum 6. Januar. Wer nicht selbst aufs Eis möchte, kann den Ausflug trotzdem mit einem Blick auf die alte Kokerei verbinden.\n\nDie Stiftung führt auch Eisstockschießen als eigenes Gruppenangebot. Schau vor der Anfahrt in die Ferienzeiten des Veranstalters, statt automatisch von einem normalen Werktag auszugehen.",
+          "quellen": [
+            {
+              "name": "Stiftung Zollverein",
+              "url": "https://www.zollverein.de/kalender/zollverein-eisbahn"
+            }
+          ]
+        },
+        {
+          "titel": "Tabaluga unter der Kuppel",
+          "unterzeile": "Bochum hat heute auch ein Familienprogramm",
+          "text": "Das Planetarium führt heute um 15 Uhr die Musikshow mit Tabaluga im Programm. Sie ist eine Alternative zu den Astronomieshows am selben Tag, nicht bloß ein anderer Titel für dieselbe Vorführung. Ob noch Plätze frei sind, zeigt der Veranstaltungskalender.",
+          "quellen": [
+            {
+              "name": "Planetarium Bochum",
+              "url": "https://planetarium-bochum.de/de_DE/calendar/faszinierendes-weltall.558366?event_date=17984188"
+            }
+          ]
+        },
+        {
+          "titel": "Der Hochofen nach Sonnenuntergang",
+          "unterzeile": "In Duisburg lohnt es sich, das Lichtprogramm separat zu planen",
+          "text": "Im Landschaftspark richtet sich der Start der Beleuchtung nach der Dämmerung. Das volle Programm gehört regulär zu Freitag, Samstag und Sonntag sowie zu Feiertagen und ihren Vorabenden. Wer eigens für die volle Lichtinstallation hinfährt, sollte deshalb nicht jeden Winterabend gleich einplanen.",
+          "quellen": [
+            {
+              "name": "Landschaftspark Duisburg-Nord",
+              "url": "https://www.landschaftspark.de/freizeitangebote/lichtinstallation/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Drei Ziele für die Ferien",
+        "punkte": [
+          "Heute: Familien-Musikshow im Planetarium Bochum, 15 Uhr.",
+          "Bis 6. Januar: Eisbahn an der Kokerei Zollverein.",
+          "Duisburg: Für die volle Lichtinstallation den Kalender des Landschaftsparks prüfen."
+        ],
+        "quellen": [
+          {
+            "name": "Planetarium Bochum",
+            "url": "https://planetarium-bochum.de/de_DE/calendar/faszinierendes-weltall.558366?event_date=17984188"
+          },
+          {
+            "name": "Stiftung Zollverein",
+            "url": "https://www.zollverein.de/kalender/zollverein-eisbahn"
+          },
+          {
+            "name": "Landschaftspark Duisburg-Nord",
+            "url": "https://www.landschaftspark.de/freizeitangebote/lichtinstallation/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "Der Bund geht mit beschlossenem Etat ins neue Jahr",
+          "unterzeile": "Arbeit und Soziales ist der größte Einzelposten",
+          "text": "Der Bundesrat hat den Bundeshaushalt 2027 im Dezember passieren lassen. Der größte Einzelplan gehört mit rund 203 Milliarden Euro zum Arbeits- und Sozialministerium.\n\nDie Zahl beschreibt den gesamten Einzelplan, nicht etwa eine neue Leistung, die automatisch ausgezahlt wird. Wer wissen will, wo der Bund politisch seine Schwerpunkte setzt, findet in der Aufschlüsselung des Bundesrats die einzelnen Zuständigkeiten.",
+          "quellen": [
+            {
+              "name": "Bundesrat",
+              "url": "https://bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/01a.html"
+            }
+          ]
+        },
+        {
+          "titel": "Fahrschule soll digitaler werden",
+          "unterzeile": "Die Bundesregierung hat eine Reform angestoßen",
+          "text": "Das Kabinett will die Führerscheinausbildung modernisieren und Kosten transparenter machen. Dazu soll Digitalisierung in der Ausbildung mehr Platz bekommen. Das ist eine Reform auf dem Gesetzgebungsweg, kein Grund, bei einer laufenden Ausbildung schon mit neuen Regeln zu rechnen.",
+          "quellen": [
+            {
+              "name": "Bundesregierung: Fahrschulreform",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-startet-reform-fahrschulausbildung-2431088"
+            }
+          ]
+        },
+        {
+          "titel": "Mehr Spielraum bei der Stadtentwicklung",
+          "unterzeile": "Bund ordnet Regeln für Bau und Planung neu",
+          "text": "Die Bundesregierung nennt bei der Novelle von Baugesetzbuch und Raumordnung unter anderem Wohnungsbau, den Umgang mit Schrottimmobilien und Klimaanpassung. Die Änderungen richten sich an die kommunale Planung. Ob daraus in einer bestimmten Straße ein Vorhaben entsteht, entscheidet sich erst vor Ort.",
+          "quellen": [
+            {
+              "name": "Bundesregierung",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+            }
+          ]
+        },
+        {
+          "titel": "Beim Wohngeld geht es auch um Nachweise",
+          "unterzeile": "Vereinfachungen sollen Anträge und Verwaltung entlasten",
+          "text": "Beim neuen Wohngeldrecht hebt die Bundesregierung einfachere Nachweise hervor, etwa bei Schwerbehinderung oder Pflegebedürftigkeit. Das ist eine Änderung beim Verfahren und nicht automatisch ein höherer Zahlbetrag. Für deinen konkreten Antrag bleibt entscheidend, was die zuständige Stelle noch benötigt.",
+          "quellen": [
+            {
+              "name": "Bundesregierung",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Führerschein aufs Handy, Karte nicht wegwerfen",
+          "unterzeile": "Eine neue Option für Kontrollen in Deutschland",
+          "text": "Der Führerschein lässt sich seit Mitte Dezember in der kostenlosen i-Kfz-App mitführen. Das ist im Inland praktisch, wenn du ohnehin mit dem Handy unterwegs bist. Er gilt in Verbindung mit Personalausweis oder Pass.\n\nFür Auslandsfahrten solltest du den Kartenführerschein weiter einpacken. Der digitale Nachweis ist eine zusätzliche Möglichkeit und kein guter Grund, die Karte auszusortieren. Die Bundesregierung erklärt, wer die Funktion nutzen kann.",
+          "quellen": [
+            {
+              "name": "Bundesregierung: Digitaler Führerschein",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/digitaler-fuehrerschein-2392320"
+            },
+            {
+              "name": "Bundesregierung",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+            }
+          ]
+        },
+        {
+          "titel": "Digitale Brieftasche ist ein eigenes Projekt",
+          "unterzeile": "Die geplante Wallet ist nicht dasselbe wie die i-Kfz-App",
+          "text": "Bei der d-you-Wallet geht es laut Verbraucherzentrale um digitale Identitätsnachweise, die auch über Deutschland hinaus nutzbar werden sollen. Die Einführung ist für 2027 vorgesehen. Wer den Führerschein heute in eine App lädt, hat dadurch noch nicht automatisch diese europäische Wallet.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale",
+              "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/dyouwallet-was-sie-zur-digitalen-brieftasche-wissen-muessen-95821"
+            }
+          ]
+        },
+        {
+          "titel": "Beim Heizbudget zählt mehr als der CO₂-Preis",
+          "unterzeile": "Die Regierung rechnet 2027 nicht mit einem höheren gesetzlichen CO₂-Preisniveau",
+          "text": "Laut Bundesregierung bleiben die CO₂-Kosten für fossile Brennstoffe 2027 auf dem bisherigen Niveau. Der Endpreis für Gas oder Heizöl hängt trotzdem auch von anderen Faktoren ab. Für die Haushaltsplanung ist es sinnvoller, auf den konkreten Arbeitspreis und den eigenen Verbrauch zu sehen als aus einer einzelnen Preisposition auf die Jahresrechnung zu schließen.",
+          "quellen": [
+            {
+              "name": "Bundesregierung",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+            }
+          ]
+        },
+        {
+          "titel": "Neue Regeln beim Kauf mancher Klimageräte",
+          "unterzeile": "EU nimmt bestimmte Kältemittel aus dem Neugerätemarkt",
+          "text": "Ab Januar gelten laut Bundesregierung für bestimmte kompakte Klimageräte und Split-Wärmepumpen bis zwölf Kilowatt Einschränkungen beim Inverkehrbringen. Betroffen sind Geräte mit bestimmten fluorierten Kältemitteln ab einem festgelegten Treibhauspotenzial. Ein Verbot für das Inverkehrbringen neuer Geräte ist nicht dasselbe wie ein Austauschgebot für Geräte, die bereits installiert sind.",
+          "quellen": [
+            {
+              "name": "Bundesregierung",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Pflegeassistenz bekommt einen gemeinsamen Rahmen",
+          "unterzeile": "Ab Januar können die Länder die neue Ausbildung anbieten",
+          "text": "Statt vieler landesrechtlicher Modelle soll eine bundeseinheitliche, vergütete Ausbildung zur Pflegefachassistenz entstehen. In Vollzeit dauert sie laut Bundesregierung in der Regel 18 Monate; Teilzeit ist möglich.\n\nDas Bundesgesundheitsministerium spricht davon, dass Länder das neue Modell ab Januar anbieten können. Konkrete Starttermine erfährst du daher am besten bei einer Pflegeschule oder einem Träger in deiner Nähe.",
+          "quellen": [
+            {
+              "name": "Bundesgesundheitsministerium",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+            },
+            {
+              "name": "Bundesregierung",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+            }
+          ]
+        },
+        {
+          "titel": "Faire Anwerbung soll auch bei Azubis zählen",
+          "unterzeile": "Das Pflegesiegel wird auf die Ausbildung ausgeweitet",
+          "text": "Das Gütesiegel für faire internationale Anwerbung soll nach Angaben des Gesundheitsministeriums auch Auszubildende in der Pflege umfassen. Bisher stand dabei die Anwerbung von Pflegekräften im Vordergrund. Für Träger ist das Anlass zu prüfen, ob sie auch die Anwerbung von Azubis nachvollziehbar organisieren.",
+          "quellen": [
+            {
+              "name": "Bundesgesundheitsministerium",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+            }
+          ]
+        },
+        {
+          "titel": "Pflege mit Master soll eigene Aufgaben übernehmen",
+          "unterzeile": "Das Gesundheitsministerium stellt ein neues Berufsbild in Aussicht",
+          "text": "Die geplante Advanced Practice Nurse ist eine Pflegefachperson mit Masterqualifikation, die bestimmte ärztliche Aufgaben eigenverantwortlich übernehmen soll. Das ist eine Perspektive für die Aufgabenverteilung, keine pauschale Änderung für jede Pflegekraft zum Jahreswechsel. Das Ministerium verbindet damit unter anderem die Hoffnung auf eine bessere Versorgung im ländlichen Raum.",
+          "quellen": [
+            {
+              "name": "Bundesgesundheitsministerium",
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "Der Nachtweg ins Bad ist ein guter Prüfpunkt",
+          "unterzeile": "Sturzprävention lässt sich am Alltag durchgehen",
+          "text": "Ein Blick auf die tatsächlich genutzten Wege kann mehr bringen als eine abstrakte Checkliste. Das ZQP nennt Stolperfallen, Beleuchtung und geeignete Betthöhe als praktische Punkte, die Einrichtungen im Blick behalten sollten.\n\nGerade beim nächtlichen Toilettengang zählt auch, dass Unterstützung zur richtigen Zeit erreichbar ist. Welche Maßnahmen passen, hängt vom Menschen und der konkreten Situation ab.",
+          "quellen": [
+            {
+              "name": "Stiftung ZQP: Stationäre Pflege",
+              "url": "https://www.zqp.de/wp-content/uploads/ZQP-Ratgeber-StationaerePflege.pdf#page=32"
+            }
+          ]
+        },
+        {
+          "titel": "Hautschutz gehört an den Arbeitsplatz",
+          "unterzeile": "Die BGW bietet einen Plan speziell für Pflegeteams",
+          "text": "Die Berufsgenossenschaft stellt einen Hautschutz- und Händehygieneplan für die Pflege bereit. Solche Vorlagen helfen, Hautschutz nicht vom Gedächtnis einzelner Mitarbeitender abhängig zu machen. Klärt im Team, welche Produkte und Handschuhe nach eurem Hygieneplan für welche Tätigkeit vorgesehen sind.",
+          "quellen": [
+            {
+              "name": "BGW",
+              "url": "https://www.bgw-online.de/bgw-online-de/service/medien-arbeitshilfen/medien-center/hautschutzplan-pflege-20186"
+            },
+            {
+              "name": "Stiftung ZQP: Hautschutz",
+              "url": "https://www.zqp.de/thema/hautschutz/"
+            }
+          ]
+        },
+        {
+          "titel": "Mundpflege mit Ansage statt im Vorbeigehen",
+          "unterzeile": "Der ZQP-Ratgeber nimmt auch unangenehme Situationen ernst",
+          "text": "Mundpflege ist für viele Menschen ein intimer Moment. Der Ratgeber für Angehörige bespricht neben der praktischen Unterstützung auch Schamgefühle. Vor dem Anreichen oder Helfen kurz erklären und dabei prüfen, was die Person selbst übernehmen möchte.",
+          "quellen": [
+            {
+              "name": "Stiftung ZQP",
+              "url": "https://www.zqp.de/angebote/ratgeber/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "Steam blickt heute auf das Spielejahr zurück",
+          "unterzeile": "Der Plattformrückblick ergänzt deine persönliche Statistik",
+          "text": "Valve hat für den 29. Dezember einen plattformweiten Zahlenrückblick auf 2026 angekündigt. Der persönliche Steam Replay beantwortet schon jetzt eine andere Frage: womit du selbst deine Zeit verbracht und welche Erfolge du freigeschaltet hast.\n\nDie beiden Rückblicke muss man nicht gegeneinander lesen. Gerade wenn dein Lieblingsspiel nicht bei den großen Titeln auftaucht, ist der persönliche Bericht der interessantere.",
+          "quellen": [
+            {
+              "name": "Valve: Steam Replay",
+              "url": "https://store.steampowered.com/news/app/593110?emclan=103582791457287600&emgid=685272339021037992&l=english"
+            }
+          ]
+        },
+        {
+          "titel": "Steam hält Erfolgssymbole auch offline vor",
+          "unterzeile": "Valve hat den Client im Dezember aktualisiert",
+          "text": "Der Client speichert Erfolgssymbole nun lokal, damit er sie auch ohne Netz anzeigen kann. Das hilft vor allem, wenn das Notebook oder Handheld gerade keinen Empfang hat. Es bedeutet nicht, dass dadurch jedes Spiel oder jeder Mehrspielermodus offline läuft.",
+          "quellen": [
+            {
+              "name": "Valve",
+              "url": "https://steamcommunity.com/app/593110/announcements/?l=english"
+            }
+          ]
+        },
+        {
+          "titel": "Against the Storm zieht Bilanz",
+          "unterzeile": "Zwei größere Updates haben den Städtebau dieses Jahr verändert",
+          "text": "Die Entwickler nennen in ihrem Rückblick unter anderem überarbeitete Transporte und neue Weltereignisse. Wer das Spiel länger nicht geöffnet hat, kann sich in den offiziellen Patchinfos anschauen, was sich in den eigenen Siedlungen anders anfühlt. Der Rückblick bündelt die großen Änderungen, statt einen neuen Patch zu versprechen.",
+          "quellen": [
+            {
+              "name": "Eremite Games",
+              "url": "https://steamcommunity.com/app/1336490/allnews/"
+            }
+          ]
+        },
+        {
+          "titel": "Nachschauen vor dem nächsten Tauchgang",
+          "unterzeile": "Zu Tar Trek gibt es Hotfix-Meldungen aus erster Hand",
+          "text": "Für Subnautica 2 führen die Entwickler nach dem Tar-Trek-Update eigene Hotfix-Threads im Steam-Hub. Wenn du wegen eines konkreten Problems pausiert hast, such dort nach dem Fehlerbild, bevor du den ganzen Spielstand neu beginnst. Die Existenz eines Hotfixes sagt noch nicht, dass jeder Fehler erledigt ist.",
+          "quellen": [
+            {
+              "name": "Unknown Worlds",
+              "url": "https://steamcommunity.com/app/1962700/eventcomments/?fp=1&l=english"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Die alte Speicherkarte ist kein Switch-2-Spielelager",
+          "unterzeile": "Für die Speichererweiterung braucht es microSD Express",
+          "text": "Beim Umzug von der ersten Switch sieht die alte Karte zwar passend aus, sie erfüllt aber nicht automatisch den Express-Standard. Nintendo verlangt microSD Express, wenn du den Speicherplatz für Spiele der Switch 2 erweitern möchtest.\n\nPrüf das Express-Logo vor dem Kauf. Und wenn du ohnehin auf die neue Konsole umziehst, arbeite den Systemtransfer zuerst anhand von Nintendos Anleitung ab, statt die alte Konsole voreilig zurückzusetzen.",
+          "quellen": [
+            {
+              "name": "Nintendo: Speicher",
+              "url": "https://www.nintendo.com/de-de/Support/Nintendo-Switch-2/Haufig-gestellte-Fragen-zur-microSD-Express-Card-2843737.html"
+            },
+            {
+              "name": "Nintendo: Systemtransfer",
+              "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68432/p/1076"
+            }
+          ]
+        },
+        {
+          "titel": "Eine Game-Key Card braucht zuerst einen Download",
+          "unterzeile": "Die Karte ist danach weiter zum Starten nötig",
+          "text": "Bei einer Game-Key Card wird das Spiel nach dem ersten Einlegen heruntergeladen. Nach der Installation funktioniert die Karte als Schlüssel zum Starten und muss dabei in der Konsole stecken. Wer eine solche Box als Reisetrip-Spiel kauft, sollte den Download noch zu Hause machen.",
+          "quellen": [
+            {
+              "name": "Nintendo: Game-Key Cards",
+              "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68415/p/1095/c/898"
+            }
+          ]
+        },
+        {
+          "titel": "My Nintendo bündelt die Dezember-Angebote",
+          "unterzeile": "Bei Switch Online gibt es auch Symbole zum Freischalten",
+          "text": "Nintendo verweist im Dezemberüberblick auf auswählbare Missionen in der Switch-Online-Mitgliedschaft, mit denen man Platinpunkte sammeln kann. Ein möglicher Einsatz sind Elemente für das Benutzerbild. Die verlinkte Übersicht stammt aus den USA; einzelne Angebote für den deutschen Account daher direkt auf der Konsole gegenprüfen.",
+          "quellen": [
+            {
+              "name": "Nintendo: Dezemberüberblick",
+              "url": "https://www.nintendo.com/us/whatsnew/my-nintendo-december-wrap-up-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "Firefox-Entwickler testen Komfort für viele Tabs",
+          "unterzeile": "Nightly ist die Vorschau, nicht der normale Browserkanal",
+          "text": "Mozilla arbeitet im Nightly-Kanal an einem Knopf, der die Tabgruppen in der Werkzeugleiste auflistet. Wer ständig zwischen mehreren Projekten wechselt, hätte damit einen direkten Treffpunkt für die Gruppen.\n\nDas ist ein Einblick in die Entwicklung, keine Ankündigung, dass die Schaltfläche schon bei allen auftaucht. Für die stabile Fassung führt Mozilla separate Versionshinweise.",
+          "quellen": [
+            {
+              "name": "Mozilla Nightly",
+              "url": "https://blog.nightly.mozilla.org/2026/12/17/improvement-grab-bag-these-weeks-in-firefox-issue-214/"
+            },
+            {
+              "name": "Mozilla MDN",
+              "url": "https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/162"
+            }
+          ]
+        },
+        {
+          "titel": "Kommunen lesen den BSI-Lagebericht als Warnsignal",
+          "unterzeile": "Der Städte- und Gemeindebund betont dauerhafte Vorsorge",
+          "text": "Der Deutsche Städte- und Gemeindebund bewertet die Cybersicherheitslage unter Bezug auf den BSI-Bericht als angespannt bis kritisch. Er betont, dass Abwehr und Reaktion fortlaufend verbessert werden müssen. Die Einschätzung beschreibt ein Lagebild und keinen gemeldeten Ausfall eines Mülheimer Dienstes.",
+          "quellen": [
+            {
+              "name": "Deutscher Städte- und Gemeindebund",
+              "url": "https://www.dstgb.de/themen/digitalisierung/aktuelles/digitalisierung-cybersicherheitslage-angespannt-bis-kritisch-bsi-jahresbericht-2026/"
+            }
+          ]
+        },
+        {
+          "titel": "Firefox 162 dokumentiert Änderungen für Webteams",
+          "unterzeile": "Beim Testen hilft ein Blick auf den tatsächlichen Versionsstand",
+          "text": "Mozilla führt Firefox 162 mit Veröffentlichung am 8. Dezember in den Entwicklerhinweisen. Dort trennt die Dokumentation die Änderungen nach Webtechniken und macht sichtbar, was nur im jeweiligen Kanal getestet wird. Wenn eine Website in einem Browser anders reagiert, notiere zuerst die Browser-Version statt allein den Produktnamen.",
+          "quellen": [
+            {
+              "name": "Mozilla MDN",
+              "url": "https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/162"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Kleiner Tipp für Dienstag",
+    "text": "Leg dir für die Tage zwischen den Jahren eine einzige kleine Liste mit Dingen an, die wirklich noch erledigt werden müssen. Was auf Januar warten kann, darf ruhig auf einer zweiten Liste verschwinden."
+  }
+}
