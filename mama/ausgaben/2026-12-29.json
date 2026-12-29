@@ -1,0 +1,456 @@
+{
+  "gruss": "Guten Morgen, liebe Mama! Heute ist Dienstag, der 29. Dezember. Vielleicht ist ein Kinobesuch etwas für dich. Wenn du lieber zu Hause bleibst, gibt es Skispringen am Nachmittag und am Ende der Zeitung eine kleine Geschichte.",
+  "aufmacher": {
+    "rubrik": "Mülheim erleben",
+    "titel": "Ein Kinoabend zwischen den Jahren",
+    "unterzeile": "Das Rio zeigt heute Abend „Kochschule Schwarz“",
+    "text": "Zwischen den Feiertagen darf ein Dienstag ruhig einmal wie ein Samstag sein. Im Rio im MedienHaus läuft heute um 19.30 Uhr „Kochschule Schwarz“. Wer lieber morgen geht, findet dieselbe Vorstellung noch einmal im Programm.\n\nFür etwas mehr Bewegung wäre die Eisbahn auf Zollverein eine Idee. Und wenn du es heute warm und ruhig magst, geht es in Oberstdorf am späten Nachmittag auf die Sprungschanze.",
+    "quellen": [
+      {
+        "name": "Mülheimer Kulturbüro",
+        "url": "https://kultur.muelheim-ruhr.de/index.php/kulturbuero/rio-filmtheater/134"
+      },
+      {
+        "name": "Stiftung Zollverein",
+        "url": "https://www.zollverein.de/kalender/zollverein-eisbahn"
+      },
+      {
+        "name": "Vierschanzentournee",
+        "url": "https://www.vierschanzentournee.com/oberstdorf/"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Was aus dem alten Stinnes-Hochhaus werden soll",
+          "unterzeile": "Rund um das Rhein-Ruhr-Zentrum wird geplant",
+          "text": "Das ehemalige Stinnes-Hochhaus steht seit Jahren leer. Die Stadt möchte eine neue Nutzung ermöglichen und hat dafür ein Planverfahren begonnen.\n\nEin Bauprojekt ist damit noch nicht beschlossen. Wer wissen möchte, was bisher geplant ist, findet die Unterlagen bei der Stadt. Bis einschließlich 20. Januar läuft die erste Beteiligung.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/oeffentlichkeitsbeteiligungen-in-der-bauleitplanung"
+            }
+          ]
+        },
+        {
+          "titel": "Was bei uns aus dem Wasserhahn kommt",
+          "unterzeile": "Der Versorger stellt seine Messwerte zum Nachlesen bereit",
+          "text": "Wer sich für die Zusammensetzung des Trinkwassers interessiert, kann beim RWW die Analysen der Wasserwerke nachsehen. Die Messwerte sind nach Anlage geordnet. Das ist zum Beispiel hilfreich, wenn du mehr über das Wasser wissen möchtest, das täglich in deinem Teekessel landet.",
+          "quellen": [
+            {
+              "name": "RWW",
+              "url": "https://www.rww.de/wasserwelt/trinkwasserverordnung"
+            }
+          ]
+        },
+        {
+          "titel": "Der Aquarius macht eine Winterpause",
+          "unterzeile": "Für den Wasserturm in Styrum gilt der Ferienplan",
+          "text": "Der Aquarius bleibt laut Betreiber noch bis einschließlich 4. Januar geschlossen. Plane einen Besuch also besser für danach. Auf der Museumsseite stehen neben den Öffnungszeiten auch die Hinweise zum Aufzug und zu den Bereichen, die ohne Treppen erreichbar sind.",
+          "quellen": [
+            {
+              "name": "Aquarius Wassermuseum",
+              "url": "https://rww-aquarius.de/besucher-infos/oeffnungszeiten-preise/"
+            }
+          ]
+        },
+        {
+          "titel": "Das Stadtarchiv öffnet im Januar wieder",
+          "unterzeile": "Wer alte Unterlagen lesen möchte, wartet bis Montag",
+          "text": "Der Lesesaal im Haus der Stadtgeschichte ist ab dem 4. Januar wieder zu den gewohnten Zeiten geöffnet. Am Montag kannst du von 9 bis 13 Uhr hin. Dienstags und donnerstags ist der Lesesaal länger offen. Die genauen Zeiten stehen bei der Stadt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Öffnungszeiten zum Jahreswechsel",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/notdienste-eingerichtet-betriebsferien-bei-der-stadtverwaltung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Heute Abend ist Kinozeit im MedienHaus",
+          "unterzeile": "Das Rio zeigt die Kochschule Schwarz",
+          "text": "Für heute um 19.30 Uhr kündigt das Rio den Film „Kochschule Schwarz“ an. Das kleine Kino sitzt an der Viktoriastraße im MedienHaus.\n\nMorgen steht der Film zur gleichen Zeit noch einmal auf dem Plan. Wenn du heute lieber zu Hause bleibst, musst du ihn also nicht gleich streichen.",
+          "quellen": [
+            {
+              "name": "Mülheimer Kulturbüro",
+              "url": "https://kultur.muelheim-ruhr.de/index.php/kulturbuero/rio-filmtheater/134"
+            }
+          ]
+        },
+        {
+          "titel": "Schlittschuhe vor alten Schornsteinen",
+          "unterzeile": "Die Eisbahn auf Zollverein läuft noch bis nach Neujahr",
+          "text": "An der Kokerei Zollverein kannst du noch bis zum 6. Januar übers Eis gleiten. Die Bahn ist rund 150 Meter lang. Schlittschuhe lassen sich vor Ort ausleihen; Ferienzeiten und Preise stehen beim Veranstalter.",
+          "quellen": [
+            {
+              "name": "Stiftung Zollverein",
+              "url": "https://www.zollverein.de/kalender/zollverein-eisbahn"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Rundgang durchs historische Rathaus",
+          "unterzeile": "Für das neue Jahr vormerken",
+          "text": "Das Mülheimer Stadtmarketing hat Führungen im historischen Rathaus im Angebot. Dabei geht es sowohl um die Geschichte des Hauses als auch um seine heutige Nutzung. Wenn du das Gebäude sonst nur von draußen kennst, schau nach einem Termin fürs neue Jahr.",
+          "quellen": [
+            {
+              "name": "Mülheimer Stadtmarketing",
+              "url": "https://www.mein-muelheim.de/muelheimtourismus/experience/result/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kino im Rio",
+        "punkte": [
+          "Heute 19.30 Uhr: Kochschule Schwarz.",
+          "Morgen 17.00 Uhr: Broken English.",
+          "Samstag, 2. Januar, 14.00 Uhr: Shaun das Schaf."
+        ],
+        "quellen": [
+          {
+            "name": "Mülheimer Kulturbüro",
+            "url": "https://kultur.muelheim-ruhr.de/index.php/kulturbuero/rio-filmtheater/134"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Der Führerschein darf auch aufs Handy",
+          "unterzeile": "Die Karte bleibt trotzdem gültig",
+          "text": "Seit Mitte Dezember kannst du den Führerschein in der kostenlosen App i-Kfz hinterlegen. In Deutschland gilt er zusammen mit Personalausweis oder Reisepass.\n\nDu musst nicht umsteigen. Die Plastikkarte bleibt gültig und gehört bei Auslandsfahrten weiterhin ins Gepäck.",
+          "quellen": [
+            {
+              "name": "Bundesregierung: Führerschein",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/digitaler-fuehrerschein-2392320"
+            }
+          ]
+        },
+        {
+          "titel": "Eine gemeinsame Ausbildung für Pflegehelfer",
+          "unterzeile": "Die Länder können im Januar starten",
+          "text": "Die Ausbildung zur Pflegefachassistenz soll künftig im ganzen Land nach denselben Regeln aufgebaut sein. Sie wird bezahlt und dauert in Vollzeit in der Regel 18 Monate. Wer sich dafür interessiert, kann die Pflegeschule vor Ort nach dem nächsten Start fragen.",
+          "quellen": [
+            {
+              "name": "Bundesregierung: Pflegeassistenz",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/pflegefachassistenzgesetz-2374930"
+            }
+          ]
+        },
+        {
+          "titel": "Beim Wohngeld sollen die Nachweise einfacher werden",
+          "unterzeile": "Was die Bundesregierung für das Verfahren nennt",
+          "text": "Einige Nachweise sollen künftig leichter zu erbringen sein, etwa bei einer Schwerbehinderung oder Pflegebedürftigkeit. Das soll Anträge und Verwaltung entlasten. Welche Unterlagen für deinen Fall nötig sind, erfährst du bei der Wohngeldstelle.",
+          "quellen": [
+            {
+              "name": "Bundesregierung",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Ein kleines Okapi auf langen Beinen",
+          "unterzeile": "Im Londoner Zoo kam ein Jungtier zur Welt",
+          "text": "Das Kalb wurde am 11. Dezember geboren. Seine Mutter heißt Oni. Schon wenige Minuten nach der Geburt stand das kleine Männchen nach Angaben des Zoos auf den Beinen.\n\nFür London ist es das erste Okapi-Kalb seit sechs Jahren. Der Zoo beteiligt sich an einem Programm, das die bedrohte Art erhalten soll.",
+          "quellen": [
+            {
+              "name": "London Zoo",
+              "url": "https://www.londonzoo.org/zoo-stories/news/london-zoo-welcomes-endangered-okapi-calf-just-time-christmas"
+            }
+          ]
+        },
+        {
+          "titel": "Giraffen-Nachwuchs in Florida",
+          "unterzeile": "Zum ersten Mal wurde dort eine Massai-Giraffe geboren",
+          "text": "Der Zoo in Tampa meldet die Geburt seines ersten Massai-Giraffenkalbs. Die Mutter heißt Lilleeanne. Das Tierpflegeteam beobachtet Mutter und Jungtier eng, während sich das Kalb an seine neue Umgebung gewöhnt.",
+          "quellen": [
+            {
+              "name": "ZooTampa",
+              "url": "https://zootampa.org/zootampa-welcomes-its-first-ever-endangered-masai-giraffe-calf/"
+            }
+          ]
+        },
+        {
+          "titel": "Neue Bewohner im Zoo von Pretoria",
+          "unterzeile": "Auch ein Alpaka zählt zum Nachwuchs",
+          "text": "Der südafrikanische Zoo berichtet zum Jahresende über seine Neuzugänge. Dazu zählen ein im Laufe des Jahres geborenes Alpaka und junge Löffelhunde. Der Zoo stellt zugleich die Pflege hinter den Kulissen vor.",
+          "quellen": [
+            {
+              "name": "National Zoological Garden, Pretoria",
+              "url": "https://www.pretoriazoo.org/pretoria-zoo-welcomes-new-arrivals-and-shares-the-care-behind-conservation/"
+            }
+          ]
+        },
+        {
+          "titel": "Das kleine Nashorn zeigt sich draußen",
+          "unterzeile": "In Chester erkundet ein Jungtier sein Gehege",
+          "text": "Das junge Panzernashorn im englischen Chester hat sich in den ersten Wochen an seine Umgebung gewöhnt. Nun erkundet es mit seiner Mutter Asha einen größeren Außenbereich. Der Zoo berichtet, dass die beiden eng beieinander bleiben, während das Kalb mutiger wird.",
+          "quellen": [
+            {
+              "name": "Chester Zoo",
+              "url": "https://www.chesterzoo.org/news/rare-one-month-old-rhino-calf-takes-first-steps-in-front-of-visitors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Am 8. Januar rollt der Ball wieder",
+          "unterzeile": "Die Bundesliga hat nach der Pause einen dichten Start",
+          "text": "Noch ist Winterpause. Am Freitag, 8. Januar, geht die Bundesliga weiter. Für die ersten zehn Tage nach dem Neustart kündigt die Liga 27 Spiele an.\n\nDas ist mehr Fußball, als man an einem normalen Wochenende unterbekommt. Wer ein bestimmtes Spiel sehen möchte, sollte sich den Termin einzeln notieren.",
+          "quellen": [
+            {
+              "name": "Bundesliga",
+              "url": "https://www.bundesliga.com/en/bundesliga?refreshCookie=1"
+            }
+          ]
+        },
+        {
+          "titel": "Schalke muss Ende Januar nach München",
+          "unterzeile": "Das Spiel ist für Samstagabend angesetzt",
+          "text": "Der FC Bayern empfängt Schalke am 30. Januar. Anstoß ist laut Spielplan um 18.30 Uhr. Damit steht der Termin für dieses Spiel schon fest, obwohl die Liga gerade Pause macht.",
+          "quellen": [
+            {
+              "name": "Bundesliga: Spieltermine",
+              "url": "https://www.bundesliga.com/de/bundesliga/news/ansetzungen-spieltage-termine-zeitgenau-fans-24024"
+            }
+          ]
+        },
+        {
+          "titel": "Schalke musste lange aufs erste Heimtor warten",
+          "unterzeile": "Gegen Mönchengladbach endete die Serie",
+          "text": "In den ersten sechs Heimspielen der Saison traf Schalke kein einziges Mal. Laut Bundesliga war das zuvor keinem Verein zum Start einer Saison passiert. Beim Heimsieg gegen Mönchengladbach am 14. Spieltag endete die Serie.",
+          "quellen": [
+            {
+              "name": "Bundesliga: Saisonzahlen",
+              "url": "https://www.bundesliga.com/en/bundesliga/news/2026-27-season-so-far-in-numbers-40533"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Für den Fußballkalender",
+        "punkte": [
+          "8. Januar: Ende der Winterpause.",
+          "30. Januar, 18.30 Uhr: Bayern gegen Schalke."
+        ],
+        "quellen": [
+          {
+            "name": "Bundesliga",
+            "url": "https://www.bundesliga.com/en/bundesliga?refreshCookie=1"
+          },
+          {
+            "name": "Bundesliga: Spieltermine",
+            "url": "https://www.bundesliga.com/de/bundesliga/news/ansetzungen-spieltage-termine-zeitgenau-fans-24024"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten und Region",
+      "artikel": [
+        {
+          "titel": "Heute springen die Männer in Oberstdorf",
+          "unterzeile": "Um 16.30 Uhr beginnt der erste Wettkampfdurchgang",
+          "text": "Die Vierschanzentournee geht heute an der Schattenbergschanze weiter. Um 15 Uhr steht zunächst der Probedurchgang an, um 16.30 Uhr soll der erste gewertete Sprung folgen.\n\nDie Eintrittskarten für den Wettkampftag waren laut Veranstalter schon im November vergriffen. Wer zusehen möchte, plant den Nachmittag deshalb besser zu Hause ein.",
+          "quellen": [
+            {
+              "name": "Vierschanzentournee",
+              "url": "https://www.vierschanzentournee.com/oberstdorf/"
+            },
+            {
+              "name": "Vierschanzentournee: Karten",
+              "url": "https://www.vierschanzentournee.com/news/volles-haus-beim-springen-am-29-dezember/"
+            }
+          ]
+        },
+        {
+          "titel": "Die Haie haben einen Termin am Abend",
+          "unterzeile": "Köln spielt heute um 19.30 Uhr",
+          "text": "Im Spielplan der Kölner Haie steht heute ein Eishockeytermin um 19.30 Uhr. Der Ligakalender führt für Köln auch schon die nächsten Begegnungen rund um Silvester. Wenn du die Feiertage mit Eishockey verbringen willst, findest du dort die jeweiligen Uhrzeiten.",
+          "quellen": [
+            {
+              "name": "PENNY DEL",
+              "url": "https://www.penny-del.org/teams/koelner-haie/uebersicht"
+            }
+          ]
+        },
+        {
+          "titel": "Bonn gibt eine deutliche Führung ab",
+          "unterzeile": "Vechta drehte das Weihnachtsspiel",
+          "text": "Die Bonner Basketballer lagen in Vechta zwischenzeitlich mit 40:20 vorne. Dennoch gewann am Ende die Heimmannschaft. Der Bericht der Liga erzählt, wie Vechta wieder ins Spiel kam. Ein großer Vorsprung zur Mitte des Spiels war an diesem Abend nicht genug.",
+          "quellen": [
+            {
+              "name": "Basketball-Bundesliga",
+              "url": "https://easycredit-bbl.de/de/n/news/2026/dezember/nach-20-punkten-rueckstand-vechta-dreht-weihnachtsspiel-gegen-bonn-und-feiert-heimerfolg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Helene Fischer singt nicht nur allein",
+          "unterzeile": "Die Weihnachtsshow lässt sich noch einmal ansehen",
+          "text": "Die Weihnachtsshow von Helene Fischer lief am ersten Feiertag im ZDF. Zu den Gästen, die der Sender für die Sendung ankündigte, gehören Nina Chuba und Ronan Keating.\n\nWer am Feiertag anderes vorhatte, kann in der ZDF-Mediathek nach der Show schauen. Dort lässt sich der Abend auch in kleineren Stücken nachholen.",
+          "quellen": [
+            {
+              "name": "ZDF: Helene Fischer",
+              "url": "https://presseportal.zdf.de/trailer/trailer/die-helene-fischer-show-3"
+            }
+          ]
+        },
+        {
+          "titel": "Hans Sigl meldet sich als Bergdoktor zurück",
+          "unterzeile": "Der Start im Internet ist für morgen angekündigt",
+          "text": "Die neue Staffel von „Der Bergdoktor“ beginnt laut ZDF am Mittwoch, 30. Dezember, um 10 Uhr in der Mediathek. Acht neue Folgen sind angekündigt. Im Fernsehen ist dafür wieder der Donnerstagabend vorgesehen.",
+          "quellen": [
+            {
+              "name": "ZDF: Der Bergdoktor",
+              "url": "https://presseportal.zdf.de/trailer/trailer/der-bergdoktor-20-staffel"
+            }
+          ]
+        },
+        {
+          "titel": "Igor Levit spielt Beethoven zum Jahresausklang",
+          "unterzeile": "Ein Konzert für den Abend vor Silvester",
+          "text": "Der Pianist Igor Levit spielt Beethovens fünftes Klavierkonzert im Programm zum Jahresende. Das ZDF kündigt eine Mischung aus Klassik, französischen Liedern und Filmmelodien an. In der Mediathek soll das Konzert morgen ab 22.15 Uhr verfügbar sein.",
+          "quellen": [
+            {
+              "name": "ZDF: Konzertprogramm",
+              "url": "https://presseportal.zdf.de/pressemappe/festliche-konzerte-zum-jahresausklang-und-zum-start-ins-jahr-2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "Heute endet die Geschichte um die falsche Tochter",
+          "unterzeile": "Drei Folgen am Stück im ZDF",
+          "text": "Das ZDF zeigt heute um 20.15 Uhr die zweite Hälfte von „Die falsche Tochter“. Die Drehbücher stammen von Juli Zeh und Lukas Becker. Im Mittelpunkt steht die junge Reiterin Ina, die mehr über ihre Herkunft herausfinden will.\n\nWer gestern nicht dabei war, kann die ersten Folgen in der Mediathek nachholen. Das hilft bei der Familiengeschichte mehr, als mitten in der zweiten Hälfte einzuschalten.",
+          "quellen": [
+            {
+              "name": "ZDF: Die falsche Tochter",
+              "url": "https://presseportal.zdf.de/pressemappe/die-falsche-tochter"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Dank für Helfer gegen Einsamkeit",
+          "unterzeile": "Charles und Camilla luden nach Windsor",
+          "text": "Mitte Dezember empfingen König Charles und Königin Camilla Menschen auf Schloss Windsor, die sich in Großbritannien gegen Einsamkeit einsetzen. Das steht im offiziellen Terminkalender des Königshauses. Der Abend rückte damit Menschen ins Licht, deren Arbeit sonst oft im Kleinen stattfindet.",
+          "quellen": [
+            {
+              "name": "Britisches Königshaus",
+              "url": "https://www.royal.uk/media-centre/court-circulars?ch=1"
+            }
+          ]
+        },
+        {
+          "titel": "Weihnachtsfeste am Hof haben sich verändert",
+          "unterzeile": "Warum nicht immer in Sandringham gefeiert wurde",
+          "text": "Das britische Königshaus hat zur Weihnachtszeit einen Rückblick auf seine Festtraditionen veröffentlicht. Als die Kinder von Königin Elizabeth II. noch klein waren, fanden viele Feiern in Windsor statt. In anderen Jahren war Sandringham der Ort für das Familientreffen. Selbst am Hof kann sich eine vertraute Weihnachtstradition ändern.",
+          "quellen": [
+            {
+              "name": "Britisches Königshaus: Weihnachtsgeschichte",
+              "url": "https://www.royal.uk/history-royal-christmases"
+            }
+          ]
+        },
+        {
+          "titel": "Walzer zum Start ins neue Jahr",
+          "unterzeile": "Die Wiener Philharmoniker spielen am Neujahrsvormittag",
+          "text": "Das Neujahrskonzert aus Wien steht am Freitag ab 11.15 Uhr im ZDF-Programm. Wer es lieber später hört, findet es laut Sender anschließend auch in der Mediathek. Das ist ein Termin fürs neue Jahr, nicht für den heutigen Abend.",
+          "quellen": [
+            {
+              "name": "ZDF: Konzertprogramm",
+              "url": "https://presseportal.zdf.de/pressemappe/festliche-konzerte-zum-jahresausklang-und-zum-start-ins-jahr-2027"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Heute im Fernsehen",
+        "punkte": [
+          "20.15 Uhr im ZDF: Die falsche Tochter, Folgen 4 bis 6.",
+          "In der ZDF-Mediathek: Helene Fischers Show vom ersten Feiertag."
+        ],
+        "quellen": [
+          {
+            "name": "ZDF: Die falsche Tochter",
+            "url": "https://presseportal.zdf.de/pressemappe/die-falsche-tochter"
+          },
+          {
+            "name": "ZDF: Helene Fischer",
+            "url": "https://presseportal.zdf.de/trailer/trailer/die-helene-fischer-show-3"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Nach dem Duschen kurz das Fenster auf",
+          "unterzeile": "Feuchte Luft soll nicht in der Wohnung bleiben",
+          "text": "Beim Duschen oder Kochen kommt viel Feuchtigkeit in die Luft. Die Verbraucherzentrale empfiehlt im Winter, regelmäßig für kurze Zeit weit zu öffnen, statt die Fenster lange gekippt zu lassen.\n\nWenn die Scheiben ständig nass werden, hilft es, die Luftfeuchtigkeit im Raum zu prüfen. Das ist ein guter erster Schritt, bevor du lange nach anderen Ursachen suchst.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Heizen und Lüften",
+              "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/heizen-und-lueften-so-gehts-richtig-10426"
+            }
+          ]
+        },
+        {
+          "titel": "Die Lichterkette darf abends Pause machen",
+          "unterzeile": "LED ist sparsamer als alte Glühlämpchen",
+          "text": "Eine LED-Lichterkette braucht laut Verbraucherzentrale deutlich weniger Strom als eine herkömmliche Kette mit Glühlämpchen. Du musst eine funktionierende Kette deshalb nicht sofort ersetzen. Wenn ohnehin eine neue fällig ist, lohnt der Blick auf die Technik. Und wenn niemand mehr im Zimmer sitzt, muss auch die sparsame Kette nicht weiterleuchten.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Lichterketten",
+              "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/energiesparende-lichterketten-leds-sind-die-beste-wahl-10902"
+            }
+          ]
+        },
+        {
+          "titel": "Leere Batterien gleich fürs Wegbringen sammeln",
+          "unterzeile": "Die kleine Rückgabebox im Laden ist dafür da",
+          "text": "Batterien aus der Fernbedienung oder der Weihnachtsdekoration gehören nicht in die Restmülltonne. In vielen Supermärkten und Elektrogeschäften stehen Sammelboxen. Leg die leeren Batterien am besten gleich für den nächsten Einkauf bereit, statt sie in der Schublade zu vergessen.",
+          "quellen": [
+            {
+              "name": "Umweltbundesamt",
+              "url": "https://www.umweltbundesamt.de/themen/abfall-ressourcen/produktverantwortung-in-der-abfallwirtschaft/batterien-altbatterien"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Der rote Faden – eine kleine erfundene Geschichte",
+    "text": "Am letzten Dienstag des Jahres fand Klara im Nähkorb ein Stück rote Wolle. Sie wusste nicht mehr, zu welchem Pullover es gehört hatte. Gerade wollte sie es wegwerfen, da bemerkte sie das leere Glas auf der Fensterbank. Vom abendlichen Spaziergang lag noch ein kleiner Tannenzweig auf dem Küchentisch. Klara stellte den Zweig ins Glas und machte aus der Wolle eine Schleife. Es sah ein bisschen schief aus, aber das gefiel ihr. Als der Nachbarsjunge sein ausgeliehenes Buch zurückbrachte, fragte er, für wen das Geschenk sei. Klara sagte, das müsse sie sich noch überlegen. Dann fiel ihr ein, dass unten im Hausflur seit Wochen nie etwas Schönes auf dem alten Tisch stand. Zusammen trugen sie das Glas hinunter. Am Abend lag daneben ein Zettel mit einem gemalten Stern. Klara ließ das Glas stehen und nahm nur den Stern mit hinauf."
+  }
+}
