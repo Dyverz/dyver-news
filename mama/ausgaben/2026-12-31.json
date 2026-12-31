@@ -1,0 +1,602 @@
+{
+  "gruss": "Guten Morgen und einen schönen Silvestertag! Heute geht das Jahr zu Ende. Wir haben dir wieder viel Gutes und Wissenswertes zusammengestellt. Mach es dir gemütlich.",
+  "aufmacher": {
+    "rubrik": "Silvester",
+    "titel": "Silvester: Was heute Abend wichtig ist",
+    "unterzeile": "Feuerwerk, Fernsehen und ein paar Regeln für die Nacht.",
+    "text": "Heute ist der letzte Tag des Jahres. In Mülheim darf nur am 31. Dezember und am 1. Januar geböllert werden. Wer Raketen zündet, muss mindestens 18 Jahre alt sein. In der Nähe von Krankenhäusern, Altersheimen und Kirchen ist Feuerwerk verboten. Die Stadt bittet um Rücksicht auf Kinder, ältere Menschen und Tiere.\n\nIm Fernsehen gibt es einen bunten Abend. Das Erste zeigt um 18.10 Uhr „Dinner for One“ und um 20.15 Uhr den Schlagerbooom mit Florian Silbereisen. Im ZDF läuft ein Quiz mit Johannes B. Kerner. Ab 23.50 Uhr beginnt dort der Countdown ins neue Jahr.\n\nMorgen beginnt dann das Jahr 2027. Einiges wird neu: Der Mindestlohn steigt, und das Kindergeld auch. Mehr dazu findest du auf Seite 4.",
+    "quellen": [
+      {
+        "name": "Stadt Mülheim: Fragen und Antworten zum Silvesterfeuerwerk",
+        "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/dein-rathaus-reporter/dein-rathaus-reporter-die-wichtigsten-fragen-und-antworten"
+      },
+      {
+        "name": "Ruhr Nachrichten: TV-Programm Silvester 2026",
+        "url": "https://www.ruhrnachrichten.de/service/tv-programm-silvester-2026-neujahr-2027-fernsehen-sender-ard-zdf-rtl-prosieben-sat1-kabel-eins-vox-w1290583-2002347656/"
+      },
+      {
+        "name": "Verbraucherzentrale: Neue Gesetze 2027",
+        "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "Feuerwerk zu Silvester: Das gilt in Mülheim",
+          "unterzeile": "Wer heute Abend böllern möchte, sollte ein paar Regeln kennen.",
+          "text": "Heute ist Silvester. Wer ein Feuerwerk abbrennen will, muss mindestens 18 Jahre alt sein. Böller und Raketen sind nur am 31. Dezember und am 1. Januar erlaubt.\n\nIn der Nähe von Krankenhäusern, Kinder- und Altersheimen und Kirchen ist das Feuerwerk verboten. Auch bei Fachwerkhäusern und Häusern mit Reetdach darf nichts gezündet werden. Die Stadt bittet außerdem um Rücksicht auf Kinder, ältere Menschen und Tiere. Die Feuerwehr hat zusätzliche Einsatzkräfte bereit.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Fragen und Antworten zum Silvesterfeuerwerk",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/dein-rathaus-reporter/dein-rathaus-reporter-die-wichtigsten-fragen-und-antworten"
+            }
+          ]
+        },
+        {
+          "titel": "Das Rathaus ist noch bis Neujahr zu",
+          "unterzeile": "Erst am Montag geht es wieder los.",
+          "text": "Die Stadtverwaltung hat vom 24. Dezember bis zum 1. Januar geschlossen. Am Montag, den 4. Januar, ist sie wieder da. Wegen der Feiertage werden auch die Termine der Müllabfuhr an den Weihnachtstagen und an Neujahr vorgezogen. Wer unsicher ist, schaut am besten auf der Seite der Stadt nach.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Aktuelle Meldungen",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+            },
+            {
+              "name": "Stadt Mülheim",
+              "url": "https://cms.muelheim-ruhr.de/"
+            }
+          ]
+        },
+        {
+          "titel": "Heimat-Preis für drei Mülheimer Projekte",
+          "unterzeile": "Besonders freuen darf sich eine Gruppe, die Älteren hilft.",
+          "text": "Das Land Nordrhein-Westfalen hat drei Mülheimer Gruppen mit dem Heimat-Preis ausgezeichnet. Zusammen gibt es 15.000 Euro.\n\nDen ersten Platz belegt das Projekt „SUSI“. Es zeigt älteren Menschen in Kursen, wie sie Online-Banking und andere digitale Dinge nutzen können. Auf Platz zwei folgt der Verein SVLS, auf Platz drei die Arbeitsgemeinschaft Mülheimer Künstlerinnen und Künstler.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Heimat-Preis 2026",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/politik/repraesentation-der-stadt/veranstaltungen-und-empfaenge/heimat-preis-2026-an-drei"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Kita-Jahr mehr ohne Beitrag?",
+          "unterzeile": "Noch ist es nur ein Plan des Landes.",
+          "text": "Für Familien in Mülheim könnte es bald günstiger werden. Das Land plant, ein weiteres Kita-Jahr beitragsfrei zu machen. Es geht um die letzten drei Jahre vor der Schule.\n\nStart soll der 1. August 2027 sein. Aber Achtung: Es gilt noch nicht. Zuerst muss der Landtag zustimmen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Kostenfreies drittes Kita-Jahr",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/kostenfreies-drittes-kita-jahr-entlastet-muelheimer-familien"
+            }
+          ]
+        },
+        {
+          "titel": "Der Wasserbahnhof wird saniert",
+          "unterzeile": "Bis er wieder öffnet, braucht es Geduld.",
+          "text": "Der Wasserbahnhof auf der Schleuseninsel gehört seit Mai 2026 der Mülheimer Tourismusgesellschaft MST. Das Haus ist alt und wurde vom Hochwasser beschädigt. Bis Ende Februar 2027 wird zunächst alles ausgebaut, was nicht mehr zu gebrauchen ist. Die eigentliche Sanierung folgt 2027 und 2028. Wann das Haus wieder öffnet, steht noch nicht fest.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Sanierung des Wasserbahnhofs",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/sanierung-des-muelheimer-wasserbahnhofs-startet"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Mitreden: Mehrere Bauplanungen der Stadt können noch bis zum 20. Januar 2027 kommentiert werden.",
+          "Wohnen: Die Stadt hat 2026 rund 45 Millionen Euro Landesgeld für bezahlbaren Wohnraum eingesetzt. 130 neue Mietwohnungen sind auf den Weg gebracht.",
+          "Schule: Die Sanierung der Otto-Pankok-Schule ist fast fertig. Nur die Außenanlagen fehlen noch."
+        ],
+        "quellen": [
+          {
+            "name": "Stadt Mülheim: Aktuelle Meldungen",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Junge Musiker in der Stadthalle",
+          "unterzeile": "Das Bundesjugendorchester kommt am 15. Januar.",
+          "text": "Am Freitag, den 15. Januar 2027, spielt das Bundesjugendorchester um 20 Uhr in der Stadthalle. Die jungen Musikerinnen und Musiker sind zwischen 14 und 19 Jahre alt. Es spielt unter der Leitung von Markus Poschner.\n\nAuf dem Programm stehen Werke von Debussy, Wagner und Berlioz. Karten gibt es bei der Touristinfo in der Schollenstraße 1, unter der Telefonnummer 0208 960 960 und online bei Reservix.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Bundesjugendorchester",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/das-bundesjugendorchester-zu-gast-in-der-stadthalle"
+            }
+          ]
+        },
+        {
+          "titel": "Spazieren am neuen Ruhrinselweg",
+          "unterzeile": "Für die Feiertage ist der Weg bis nach Saarn frei.",
+          "text": "Der Ruhrinselweg ist erneuert worden. Er hat einen neuen Belag, neue Bänke und stellenweise etwa einen Meter mehr Platz. Auch der Steg am Wasserkraftwerk Kahlenberg ist wieder offen.\n\nÜber die Feiertage kann man bis nach Saarn gehen oder radeln. Nach dem Jahreswechsel wird das Wehr wieder gesperrt, weil die Arbeiten dort weitergehen. Wer einen Spaziergang plant, sollte ihn also bald machen.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Erneuerter Ruhrinselweg",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/iga-projekt-gruener-stadtring-mehr-platz-und-komfort-auf-dem"
+            }
+          ]
+        },
+        {
+          "titel": "Bilder ansehen im Kunstmuseum",
+          "unterzeile": "Gleich mehrere Ausstellungen laufen noch im Januar.",
+          "text": "Im Kunstmuseum Mülheim laufen im Januar mehrere Ausstellungen. „Chaos“ ist noch bis zum 31. Januar zu sehen. Auch „Neuland in Sicht“ geht bis Ende Januar. Die Schau zu Picasso und eine weitere Ausstellung enden schon am 10. Januar. Wer hingehen möchte, fragt vorher nach den Öffnungszeiten an Neujahr. Die habe ich nicht gefunden.",
+          "quellen": [
+            {
+              "name": "Ruhrkunstmuseen: Kunstmuseum Mülheim",
+              "url": "https://www.ruhrkunstmuseen.com/de/museen/kunstmuseum-muhlheim-der-ruhr/"
+            },
+            {
+              "name": "Ruhrkunstmuseen: Ausstellungen",
+              "url": "https://www.ruhrkunstmuseen.com/de/ausstellungen/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Bis 10. Januar: Picasso „Beautiful Beast“, Kunstmuseum",
+          "Bis 31. Januar: „Chaos“ und „Neuland in Sicht“, Kunstmuseum",
+          "Bis 29. März: „Tomas Kleiner: Im Wind“, Kunstmuseum",
+          "15. Januar, 20 Uhr: Bundesjugendorchester, Stadthalle"
+        ],
+        "quellen": [
+          {
+            "name": "Ruhrkunstmuseen: Ausstellungen",
+            "url": "https://www.ruhrkunstmuseen.com/de/ausstellungen/"
+          },
+          {
+            "name": "Stadt Mülheim: Bundesjugendorchester",
+            "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen/das-bundesjugendorchester-zu-gast-in-der-stadthalle"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Ab morgen gibt es mehr Mindestlohn",
+          "unterzeile": "Pro Stunde sind es dann 14,60 Euro.",
+          "text": "Mit dem neuen Jahr steigt der Mindestlohn von 13,90 Euro auf 14,60 Euro pro Stunde. Auch bei Minijobs ändert sich etwas. Die Grenze liegt dann bei 633 Euro im Monat. Bisher waren es 603 Euro.\n\nDas hat die Verbraucherzentrale zusammengestellt. Dort steht noch viel mehr zu den Neuerungen 2027.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Neue Gesetze 2027",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+            }
+          ]
+        },
+        {
+          "titel": "Mehr Kindergeld und Geld für die Kleinen",
+          "unterzeile": "Die Frühstartrente beginnt am 1. Januar.",
+          "text": "Das Kindergeld steigt um 8 Euro auf 267 Euro im Monat. Außerdem startet die Frühstartrente. Kinder ab dem Geburtsjahrgang 2020 bekommen dafür bis zum 18. Lebensjahr jeden Monat 10 Euro auf ein Konto gelegt. Das Geld ist fürs Alter gedacht.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Neue Gesetze 2027",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+            }
+          ]
+        },
+        {
+          "titel": "Strom wird für viele etwas günstiger",
+          "unterzeile": "Die Stromsteuer sinkt für ein Jahr.",
+          "text": "Die Stromsteuer sinkt ab 1. Januar für ein Jahr stark. Bei einer Familie mit 2.000 Kilowattstunden Verbrauch sind das etwa 46 Euro im Jahr weniger. Andere Umlagen steigen allerdings. Bei 3.000 Kilowattstunden kostet das etwa 24 Euro im Jahr mehr. Was am Ende auf deiner Rechnung steht, hängt auch von deinem Anbieter ab.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Neue Gesetze 2027",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+            }
+          ]
+        },
+        {
+          "titel": "Beim Arzt und in der Apotheke kann es mehr kosten",
+          "unterzeile": "Die Zuzahlungen steigen.",
+          "text": "Nach der Zusammenstellung der Verbraucherzentrale steigt die Zuzahlung für Medikamente von bisher 5 bis 10 Euro auf 7,50 bis 15 Euro. Im Krankenhaus werden 15 Euro pro Tag fällig statt 10 Euro. Homöopathische Mittel zahlt die Kasse ab Januar nicht mehr. Wer viel zuzahlt, kann sich bei der Krankenkasse nach der Belastungsgrenze erkundigen.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Neue Gesetze 2027",
+              "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Deutschlandticket: Es kostet ab Januar 66,80 Euro im Monat statt 63 Euro.",
+          "Rente: Zum 1. Juli 2027 sind es voraussichtlich 4,1 Prozent mehr. Das ist erst eine Schätzung.",
+          "Riester: Neue Verträge gibt es ab 1. Januar nicht mehr."
+        ],
+        "quellen": [
+          {
+            "name": "Verbraucherzentrale: Neue Gesetze 2027",
+            "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Ein Zwergflusspferd zu Weihnachten",
+          "unterzeile": "In Virginia kam am 21. Dezember ein Junges zur Welt.",
+          "text": "Im Metro Richmond Zoo im US-Staat Virginia ist ein kleines Zwergflusspferd geboren worden. Es ist ein Junge und wog bei der Geburt etwa sechs Kilo. Seine Eltern heißen Iris und Corwin.\n\nDas Kleine und seine Mutter sind im Moment noch in einem ruhigen Raum, weit weg von den Besuchern. Wann man es sehen kann, ist noch offen.",
+          "quellen": [
+            {
+              "name": "WTVM: Zoo welcomes baby pygmy hippo",
+              "url": "https://www.wtvm.com/2026/12/25/zoo-welcomes-baby-pygmy-hippo-time-christmas/"
+            }
+          ]
+        },
+        {
+          "titel": "Gorilla-Dame Lulu hat ein Baby",
+          "unterzeile": "Im Zoo Atlanta gibt es Nachwuchs.",
+          "text": "Im Zoo Atlanta in den USA hat die Gorilla-Dame Lulu am 23. Dezember ihr drittes Junges zur Welt gebracht. Ob es ein Mädchen oder ein Junge ist, weiß man noch nicht.",
+          "quellen": [
+            {
+              "name": "Rough Draft Atlanta",
+              "url": "https://roughdraftatlanta.com/2026/12/29/zoo-atlanta-gorilla-birth/"
+            }
+          ]
+        },
+        {
+          "titel": "Amara ist ein ganz seltenes Hirschkalb",
+          "unterzeile": "Im Kölner Zoo kam Anfang Dezember ein Prinz-Alfred-Hirsch zur Welt.",
+          "text": "Im Kölner Zoo ist Anfang Dezember ein weibliches Prinz-Alfred-Hirschkalb geboren worden. Es heißt Amara. Diese Hirsche gelten als die seltenste Hirschart der Welt.",
+          "quellen": [
+            {
+              "name": "Beloud: Kölner Zoo feiert Nachwuchs",
+              "url": "https://www.beloud.com/news/154698349"
+            }
+          ]
+        },
+        {
+          "titel": "Goldkatzen und Rote Pandas in Heidelberg",
+          "unterzeile": "Der Zoo schaut auf ein tierisches Jahr zurück.",
+          "text": "Der Zoo Heidelberg blickt auf sein Jahr zurück. Bei den Asiatischen Goldkatzen gab es zweimal Nachwuchs, insgesamt drei Junge. Auch Rote Pandas, Zwergotter und Faultiere bekamen Babys.",
+          "quellen": [
+            {
+              "name": "Zoo Heidelberg: Jahresrückblick",
+              "url": "https://www.zoo-heidelberg.de/tierischer-jahresrueckblick/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Wetter zum Jahreswechsel",
+        "punkte": [
+          "Berichte erwarten Schauer und Wind. Im Bergland kann es glatt werden.",
+          "Die Zahlen unterscheiden sich je nach Bericht. Am besten schaust du heute noch einmal beim Deutschen Wetterdienst nach."
+        ],
+        "quellen": [
+          {
+            "name": "Drohnen.de: Wetter an Silvester 2026",
+            "url": "https://www.drohnen.de/112965/silvester-wetter-2026/"
+          },
+          {
+            "name": "Ad-hoc-news: Silvesterwetter",
+            "url": "https://www.ad-hoc-news.de/unterhaltung/kultur/silvesterwetter-dwd-erwartet-3-bis-8-grad-und-glaette-im-bergland/70703262"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Leverkusen übernimmt die Spitze",
+          "unterzeile": "Vor der Winterpause gewinnt Bayer 4:1 gegen Frankfurt.",
+          "text": "Am 14. Spieltag hat Bayer Leverkusen die Tabellenführung übernommen. Die Mannschaft gewann am Samstag, den 19. Dezember, mit 4:1 gegen Eintracht Frankfurt.\n\nDortmund verlor am selben Tag auswärts mit 0:2 bei RB Leipzig.",
+          "quellen": [
+            {
+              "name": "Sportschau: Ergebnisse 14. Spieltag",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/european-championships/deutschland-bundesliga/spiele-und-ergebnisse/"
+            },
+            {
+              "name": "kicker: Bundesliga heute",
+              "url": "https://www.kicker.de/ama_3018650/spieltag"
+            }
+          ]
+        },
+        {
+          "titel": "Bayern und Freiburg gewinnen",
+          "unterzeile": "Auch Stuttgart und Bremen gehen leer aus.",
+          "text": "Der FC Bayern gewann schon am Freitag, den 18. Dezember, mit 2:0 gegen Werder Bremen. Der SC Freiburg schlug am Sonntag den VfB Stuttgart mit 2:1 und sprang damit auf Platz zwei.",
+          "quellen": [
+            {
+              "name": "Sportschau: Ergebnisse 14. Spieltag",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/european-championships/deutschland-bundesliga/spiele-und-ergebnisse/"
+            },
+            {
+              "name": "kicker: Bundesliga heute",
+              "url": "https://www.kicker.de/ama_3018650/spieltag"
+            }
+          ]
+        },
+        {
+          "titel": "Schalke gewinnt, Union geht unter",
+          "unterzeile": "Zwei Ergebnisse vom Sonntag.",
+          "text": "Schalke 04 hat am Sonntag mit 2:1 gegen Borussia Mönchengladbach gewonnen. Union Berlin verlor dagegen mit 1:5 gegen Hoffenheim.",
+          "quellen": [
+            {
+              "name": "Sportschau: Ergebnisse 14. Spieltag",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/european-championships/deutschland-bundesliga/spiele-und-ergebnisse/"
+            },
+            {
+              "name": "kicker: Bundesliga heute",
+              "url": "https://www.kicker.de/ama_3018650/spieltag"
+            }
+          ]
+        },
+        {
+          "titel": "So geht es nach der Pause weiter",
+          "unterzeile": "Der 15. Spieltag beginnt am 8. Januar.",
+          "text": "Die Winterpause geht bald zu Ende. Am Freitag, den 8. Januar, um 20.30 Uhr spielt Dortmund gegen Mainz. Das ist laut Spielplan das erste Spiel des 15. Spieltags. Der Beginn der Rückrunde wird mit dem 22. Januar angegeben.",
+          "quellen": [
+            {
+              "name": "Bundesligaspielplan.com: Rückrunde",
+              "url": "https://www.bundesligaspielplan.com/bundesliga/spielplan/rueckrunde"
+            },
+            {
+              "name": "kicker: Bundesliga heute",
+              "url": "https://www.kicker.de/ama_3018650/spieltag"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Ergebnisse 14. Spieltag",
+        "punkte": [
+          "Bayern – Bremen 2:0",
+          "Leverkusen – Frankfurt 4:1",
+          "Leipzig – Dortmund 2:0",
+          "Freiburg – Stuttgart 2:1",
+          "Schalke – Gladbach 2:1",
+          "Union – Hoffenheim 1:5"
+        ],
+        "quellen": [
+          {
+            "name": "Sportschau: Ergebnisse 14. Spieltag",
+            "url": "https://www.sportschau.de/live-und-ergebnisse/european-championships/deutschland-bundesliga/spiele-und-ergebnisse/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten und Region",
+      "artikel": [
+        {
+          "titel": "Skispringen: Lindvik gewinnt in Oberstdorf",
+          "unterzeile": "Karl Geiger wird bester Deutscher, aber nur 16.",
+          "text": "Die Vierschanzentournee hat begonnen. Am 29. Dezember siegte der Norweger Marius Lindvik in Oberstdorf. Zweiter wurde Domen Prevc aus Slowenien, Dritter Stephan Embacher aus Österreich. Bester Deutscher war Karl Geiger auf Platz 16.\n\nBei den Frauen gewann Kvandal. Die Deutsche Selina Freitag wurde Fünfte.",
+          "quellen": [
+            {
+              "name": "Sportschau: Tournee-Auftakt",
+              "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html"
+            },
+            {
+              "name": "ZDFheute: Frauen in Oberstdorf",
+              "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-oberstdorf-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Darts-WM: Die Besten der Welt bleiben dabei",
+          "unterzeile": "Am Freitag sind die Viertelfinals.",
+          "text": "Bei der Darts-WM in London sind die Achtelfinals gespielt. Laut Sportschau gewann Titelverteidiger Luke Littler mit 4:2 gegen Scott Williams. Der Deutsche Martin Schindler schlug Krzysztof Ratajski mit 4:2. Michael van Gerwen schied mit 2:4 gegen Ryan Joyce aus. Die Viertelfinals sind für Freitag, den 1. Januar, angesetzt. Einige Ergebnisse widersprechen sich in den Quellen. Wir nennen nur diese.",
+          "quellen": [
+            {
+              "name": "Sportschau: Spielplan Darts-WM",
+              "url": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html"
+            },
+            {
+              "name": "Sky Sports: World Darts Championship 2027",
+              "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+            }
+          ]
+        },
+        {
+          "titel": "Essen und Duisburg spielen am 16. Januar",
+          "unterzeile": "Die 3. Liga macht Pause bis Mitte Januar.",
+          "text": "Die Fußballer von Rot-Weiss Essen spielen am 16. Januar um 14 Uhr wieder. Der MSV Duisburg ist am selben Tag um 16.30 Uhr bei Fortuna Köln zu Gast. Am 12. Dezember hatten beide im Derby gegeneinander gespielt.",
+          "quellen": [
+            {
+              "name": "Rot-Weiss Essen: Spielplan",
+              "url": "https://www.rot-weiss-essen.de/teams/1-mannschaft/spielplan/"
+            },
+            {
+              "name": "MSV Duisburg: Spielplan",
+              "url": "https://www.msv-duisburg.de/aktuelles/spielplan/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "1. Januar: Darts-WM, Viertelfinals",
+          "8. Januar: Bundesliga, Dortmund – Mainz",
+          "16. Januar: 3. Liga, Essen und Duisburg"
+        ],
+        "quellen": [
+          {
+            "name": "Sportschau: Darts-WM",
+            "url": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html"
+          },
+          {
+            "name": "Bundesligaspielplan.com",
+            "url": "https://www.bundesligaspielplan.com/bundesliga/spielplan/rueckrunde"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "Silbereisen feiert Silvester live",
+          "unterzeile": "Viele Schlagerstars sind heute Abend im Ersten dabei.",
+          "text": "Heute Abend um 20.15 Uhr läuft im Ersten der „Silvester-Schlagerbooom“ mit Florian Silbereisen. Die Show kommt live aus der Basketball-Arena des FC Bayern in München.\n\nGenannt werden unter anderem Roland Kaiser, Maite Kelly, Howard Carpendale, DJ Ötzi, Ben Zucker und Unheilig. Die Gästelisten in den Berichten sind nicht ganz gleich. Es kann also sein, dass noch Namen dazukommen.",
+          "quellen": [
+            {
+              "name": "Filmstarts: Gäste beim Schlagerbooom",
+              "url": "https://www.filmstarts.de/tvstarts/nachrichten/1000182312.html"
+            },
+            {
+              "name": "Mannheim24: Silvester mit Florian Silbereisen",
+              "url": "https://www.mannheim24.de/promi-show/silvester-mit-florian-silbereisen-diese-stars-kommen-zum-schlagerbooom-zr-94642124.html"
+            }
+          ]
+        },
+        {
+          "titel": "Im ZDF gibt es dieses Jahr ein Quiz",
+          "unterzeile": "Die Silvesterparty fällt aus.",
+          "text": "Die gewohnte Silvesterparty im ZDF gibt es 2026 nicht. Stattdessen läuft um 20.15 Uhr eine Sonderausgabe von „Der Quiz-Champion“. Moderator ist Johannes B. Kerner. Andrea Kiewel ist als Expertin dabei.",
+          "quellen": [
+            {
+              "name": "TV Movie: ZDF-Silvesterparty entfällt",
+              "url": "https://www.tvmovie.de/news/zdf-silvesterparty-entfaellt-2026-grund-ersatzprogramm-silvester-163434"
+            },
+            {
+              "name": "Ruhr Nachrichten: TV-Programm Silvester 2026",
+              "url": "https://www.ruhrnachrichten.de/service/tv-programm-silvester-2026-neujahr-2027-fernsehen-sender-ard-zdf-rtl-prosieben-sat1-kabel-eins-vox-w1290583-2002347656/"
+            }
+          ]
+        },
+        {
+          "titel": "Joko und Klaas begleiten den Jahreswechsel",
+          "unterzeile": "Bei ProSieben wird auch gelacht.",
+          "text": "Auf ProSieben laufen heute Abend mehrere Sendungen mit Joko und Klaas. Um 18.55 Uhr beginnt „Joko & Klaas machen Urlaub“. Um 23.45 Uhr folgt „Silvester mit Joko & Klaas – Der Countdown“.",
+          "quellen": [
+            {
+              "name": "Ruhr Nachrichten: TV-Programm Silvester 2026",
+              "url": "https://www.ruhrnachrichten.de/service/tv-programm-silvester-2026-neujahr-2027-fernsehen-sender-ard-zdf-rtl-prosieben-sat1-kabel-eins-vox-w1290583-2002347656/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "William und Kate blicken zurück",
+          "unterzeile": "Ein kurzes Video zeigt ihr Jahr 2026.",
+          "text": "Prinz William und Prinzessin Kate haben am 30. Dezember auf Instagram ein Video veröffentlicht. Es zeigt Bilder aus ihrem Jahr. Dabei sind Termine, der Earthshot-Preis und viele Familienmomente mit den drei Kindern.\n\nUnter den Höhepunkten nennen die Berichte den 100. Geburtstag des Naturforschers Sir David Attenborough und die Pokalübergabe an Jannik Sinner in Wimbledon. Die Berichte beziehen sich auf das Video. Gesehen haben wir es selbst nicht.",
+          "quellen": [
+            {
+              "name": "Yahoo: Rückblick 2026",
+              "url": "https://de.nachrichten.yahoo.com/ruckblick-2026-william-kate-schwarmen-163122159.html"
+            },
+            {
+              "name": "NewsMinimalist",
+              "url": "https://www.newsminimalist.com/articles/prince-william-and-princess-kate-share-family-highlights-in-2026-year-end-video-97db30fa"
+            }
+          ]
+        },
+        {
+          "titel": "Die Königsfamilie feierte in Sandringham",
+          "unterzeile": "Am ersten Weihnachtstag ging es zusammen zur Kirche.",
+          "text": "Laut Berichten gingen William und Kate mit ihren drei Kindern am 25. Dezember gemeinsam mit König Charles zum Weihnachtsgottesdienst in Sandringham. Zuvor hieß es, dass rund 30 Mitglieder der Königsfamilie eingeladen waren.",
+          "quellen": [
+            {
+              "name": "Yahoo: Weihnachtsgottesdienst",
+              "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/king-charles-william-kate-kids-151441362.html"
+            },
+            {
+              "name": "Yahoo: König Charles lädt zum Weihnachtsfest",
+              "url": "https://de.nachrichten.yahoo.com/konig-charles-ladt-weihnachtsfest-diese-150111343.html"
+            }
+          ]
+        },
+        {
+          "titel": "„Dinner for One“ gehört dazu",
+          "unterzeile": "Der Klassiker läuft um 18.10 Uhr im Ersten.",
+          "text": "Für viele gehört er einfach zu Silvester: „Dinner for One oder: Der 90. Geburtstag“. Das Erste zeigt ihn heute um 18.10 Uhr. Danach folgt um 18.30 Uhr das ARD-Silvesterkonzert.",
+          "quellen": [
+            {
+              "name": "Ruhr Nachrichten: TV-Programm Silvester 2026",
+              "url": "https://www.ruhrnachrichten.de/service/tv-programm-silvester-2026-neujahr-2027-fernsehen-sender-ard-zdf-rtl-prosieben-sat1-kabel-eins-vox-w1290583-2002347656/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend",
+        "punkte": [
+          "18.10 Uhr, Das Erste: Dinner for One",
+          "18.30 Uhr, Das Erste: ARD-Silvesterkonzert",
+          "19.15 Uhr, ZDF: Neujahrsansprache des Bundeskanzlers (ARD: 20.10 Uhr)",
+          "20.15 Uhr, Das Erste: Silvester-Schlagerbooom",
+          "20.15 Uhr, ZDF: Der Quiz-Champion",
+          "23.50 Uhr, ZDF: Countdown 2027"
+        ],
+        "quellen": [
+          {
+            "name": "Ruhr Nachrichten: TV-Programm Silvester 2026",
+            "url": "https://www.ruhrnachrichten.de/service/tv-programm-silvester-2026-neujahr-2027-fernsehen-sender-ard-zdf-rtl-prosieben-sat1-kabel-eins-vox-w1290583-2002347656/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Gegen trockene Heizungsluft hilft Lüften",
+          "unterzeile": "Das schont die Nase und den Hals.",
+          "text": "Im Winter trocknet die Heizungsluft die Schleimhäute aus. Dann haben Erkältungen leichteres Spiel. Mehrere Ratgeber empfehlen, mehrmals am Tag kurz stoßzulüften. Manche raten auch zu einem Luftbefeuchter. Nach dem Heimkommen oder vor dem Essen sollte man sich die Hände waschen.",
+          "quellen": [
+            {
+              "name": "DM: Erkältung vorbeugen",
+              "url": "https://www.dm.at/inspiration-und-beratung/gesundheit/entspannung-wohlbefinden/erkaeltung-vorbeugen-463928"
+            },
+            {
+              "name": "Abtei: Erkältung vorbeugen",
+              "url": "https://www.abtei.de/ratgeber/erkaeltung/wie-sie-in-der-kalten-jahreszeit-erkaeltungen-vorbeugen/"
+            }
+          ]
+        },
+        {
+          "titel": "Viel trinken und gut schlafen",
+          "unterzeile": "Antibiotika helfen bei einer Erkältung nicht.",
+          "text": "Bei einer Erkältung tut genug Trinken gut. Kräutertee oder Dampf sind bekannte Hausmittel. Auch Schlaf ist wichtig. Ein Ratgeber nennt sieben bis neun Stunden. Antibiotika helfen nicht, denn eine Erkältung kommt von Viren. Wenn du dich sehr krank fühlst, frag deine Ärztin oder deinen Arzt.",
+          "quellen": [
+            {
+              "name": "Lifeverde: Hausmittel",
+              "url": "https://www.lifeverde.de/nachhaltigkeitsmagazin/news-tipps/nachhaltige-tipps-gegen-erkaeltungen"
+            },
+            {
+              "name": "Abtei: Erkältung vorbeugen",
+              "url": "https://www.abtei.de/ratgeber/erkaeltung/wie-sie-in-der-kalten-jahreszeit-erkaeltungen-vorbeugen/"
+            }
+          ]
+        },
+        {
+          "titel": "Nach dem Feuerwerk: Reste gehören in die Tonne",
+          "unterzeile": "Die Stadt bittet darum, die Straße sauber zu halten.",
+          "text": "Abgebrannte Feuerwerksreste gehören in den Restmüll. Sie sollen nicht auf der Straße liegen bleiben, sagt die Stadt Mülheim. In der Innenstadt kehrt die MEG am 2. Januar. Im restlichen Stadtgebiet wird ab dem 4. Januar wieder wie gewohnt gereinigt.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Fragen und Antworten zum Silvesterfeuerwerk",
+              "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/dein-rathaus-reporter/dein-rathaus-reporter-die-wichtigsten-fragen-und-antworten"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Das Glas mit den Wünschen",
+    "text": "Oma Lotte hatte jedes Jahr zu Silvester ein altes Marmeladenglas auf den Tisch gestellt. Daneben lag ein Stapel kleiner Zettel. Jeder in der Familie schrieb einen Wunsch auf und warf ihn hinein. Dann kam der Deckel drauf.\n\nIn diesem Jahr saß die kleine Mia zum ersten Mal mit am Tisch. Sie konnte schon schreiben, aber noch sehr langsam. Sie malte einen großen Stern auf ihren Zettel. „Das ist mein Wunsch“, sagte sie ernst. „Dass es allen gut geht.“\n\nOpa Karl räusperte sich und schaute plötzlich aus dem Fenster. Lotte lächelte und strich Mia über den Kopf. Dann machte sie das Glas auf, und alle suchten die Zettel vom letzten Jahr heraus. Manche Wünsche waren wahr geworden. Andere nicht, und darüber konnte man auch lachen.\n\nUm Mitternacht gingen sie mit Mützen und Schals vor die Tür. Die Luft roch nach Winter. Irgendwo knallte es, und der Himmel wurde bunt. Mia hielt Omas Hand ganz fest. „Die Sterne sind schöner“, flüsterte sie. Lotte nickte. Dann stellte sie das Glas wieder ins Regal, bis zum nächsten Jahr."
+  }
+}
