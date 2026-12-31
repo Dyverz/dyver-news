@@ -1,0 +1,373 @@
+{
+  "gruss": "Guten Morgen, Tim! Heute ist Donnerstag, der 31. Dezember, Silvester. Wir schauen auf alles, was ab morgen anders ist: beim Strom, im Nahverkehr, bei der Pflege. Dazu gibt's die Böllerregeln im Ruhrgebiet, den Endspurt beim Steam-Sale und die Spiele, die im Januar auf dich warten. Rutsch gut rüber!",
+  "aufmacher": {
+    "rubrik": "Deutschland · Jahreswechsel",
+    "titel": "Ab morgen gilt vieles neu, und einiges wird teurer",
+    "unterzeile": "Strom soll günstiger werden, Deutschlandticket und Zuzahlungen kosten mehr.",
+    "text": "Mit dem 1. Januar 2027 treten viele Änderungen in Kraft. Die Bundesregierung nennt unter anderem eine Entlastung bei der Stromsteuer von rund 5 Milliarden Euro für Haushalte und Betriebe. Nach Angaben der Verbraucherzentrale NRW soll die Steuer auf das EU-Mindestmaß von 0,1 Cent pro Kilowattstunde sinken (bisher 2,05 Cent). Für einen Haushalt mit 2.000 Kilowattstunden sind das etwa 46 Euro im Jahr. Gleichzeitig steigen laut Verbraucherzentrale die Umlagen um 23 Prozent auf zusammen 4,31 Cent pro Kilowattstunde, und die Netzentgelte legen in NRW im Schnitt um 1,4 Prozent zu. Ob am Ende weniger auf deiner Rechnung steht, hängt also vom Anbieter ab.\n\nTeurer wird es im Nahverkehr: Das Deutschlandticket kostet ab morgen 66,80 statt 63 Euro im Monat. Bei Medikamenten steigt die Mindestzuzahlung von 5 auf 7,50 Euro, der Höchstbetrag von 10 auf 15 Euro. Im Krankenhaus werden 15 statt 10 Euro pro Tag fällig. Die Verbraucherzentrale weist darauf hin, dass einzelne Punkte noch auf Gesetzgebung warten. Eine Übersicht mit den wichtigsten Änderungen findest du auf den Seiten 5 bis 7.",
+    "quellen": [
+      { "name": "Bundesregierung: Das ändert sich ab Januar 2027", "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604" },
+      { "name": "Verbraucherzentrale NRW: Das ändert sich im Jahr 2027", "url": "https://www.verbraucherzentrale.nrw/aenderungen2027" }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Mülheim an der Ruhr",
+      "artikel": [
+        {
+          "titel": "Böllern in Mülheim: Das gilt heute Nacht",
+          "unterzeile": "Keine eigenen Verbotszonen, aber die bundesweiten Regeln.",
+          "text": "Die Stadt Mülheim hat ihre wichtigsten Regeln für Silvester zusammengefasst. Feuerwerk der Kategorie F2, also Raketen, Batterien und Böller, dürfen nur Erwachsene am 31. Dezember und 1. Januar zünden. Verboten ist es in der Nähe von Krankenhäusern, Kinder- und Altenheimen und Kirchen sowie bei besonders brandempfindlichen Gebäuden wie Fachwerk- oder Reetdachhäusern. Darüber hinaus gibt es laut Stadt keine Verbotszonen für einzelne Stadtteile.\n\nZünde nur Produkte mit BAM-Nummer, sichere Raketen standfest und wirf Reste später in die Restmülltonne. Himmelslaternen sind in NRW seit 2009 verboten. Die Reinigung der Innenstadt läuft am 2. Januar, im restlichen Stadtgebiet ab dem 4. Januar.",
+          "quellen": [
+            { "name": "Stadt Mülheim: Rathaus-Reporter, Fragen und Antworten zum Feuerwerk", "url": "https://cms.muelheim-ruhr.de/rathaus/aktuelles/dein-rathaus-reporter/dein-rathaus-reporter-die-wichtigsten-fragen-und-antworten" }
+          ]
+        },
+        {
+          "titel": "Tannenbaum raus: Abholung vom 7. bis 13. Januar",
+          "unterzeile": "Und die Freitagstonne kommt diese Woche schon am Samstag.",
+          "text": "Die Tannenbäume werden in Mülheim von Donnerstag, 7. Januar, bis Mittwoch, 13. Januar 2027 abgeholt. Die Müllabfuhr verschiebt sich rund um den Jahreswechsel: Die Abfuhr vom Freitag, 1. Januar, wird laut Stadt auf Samstag, 2. Januar, vorgezogen. Den Abfallkalender und die Termine für deine Straße findest du in der MEG-App oder auf mheg.de.",
+          "quellen": [
+            { "name": "Stadt Mülheim: Müllabfuhr verschiebt sich", "url": "https://cms.muelheim-ruhr.de/leben-in-muelheim/natur-und-umwelt/abfallentsorgung-und-gebuehren/muellabfuhr-verschiebt-sich-an" }
+          ]
+        },
+        {
+          "titel": "Der Januar im Ringlokschuppen",
+          "unterzeile": "Comedy, Kindertheater und eine stille Lesenacht.",
+          "text": "Der Ringlokschuppen Ruhr startet mit Comedy ins neue Jahr: Dr. Pops „Hitverdächtig“ steht für Samstag, 9. Januar, 20 Uhr im Spielplan. Für Kinder gibt es „Briefe von Felix“ am 17. Januar um 15.30 Uhr. Das Theater an der Ruhr lädt am Montag, 4. Januar, 18 Uhr zur „Silent Reading Party“ ein. Die Angaben stammen aus Veranstaltungslisten und können sich ändern, schau vor dem Besuch auf die Seite des Hauses.",
+          "quellen": [
+            { "name": "Ringlokschuppen Ruhr: Spielplan", "url": "https://www.ringlokschuppen.ruhr/en/spielplan" },
+            { "name": "Eventim: Ringlokschuppen", "url": "https://www.eventim.de/city/muelheim-an-der-ruhr-75/venue/ringlokschuppen-muelheim-an-der-ruhr-6803/" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "Rathaus bis einschließlich 1. Januar geschlossen, ab Montag, 4. Januar, wieder normaler Betrieb",
+          "Silvester-Fahrplan der Ruhrbahn: Betriebspause 23 bis 1 Uhr"
+        ],
+        "quellen": [
+          { "name": "Stadt Mülheim", "url": "https://cms.muelheim-ruhr.de/" },
+          { "name": "Ruhrbahn: Weihnachts- und Silvesterfahrplan", "url": "https://www.ruhrbahn.de/essen/aktuelles/meldung/weihnachts-und-silvesterfahrplan-2" }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim & Ruhrgebiet",
+      "artikel": [
+        {
+          "titel": "Böllerverbot im Revier: Bochum streng, Essen und Dortmund nicht",
+          "unterzeile": "Wer in der Nachbarstadt feiert, sollte die Regeln kennen.",
+          "text": "In Bochum gilt in einer Zone in der Innenstadt, unter anderem rund um Brüderstraße und Kortumstraße, von 20 Uhr am Silvesterabend bis 4 Uhr morgens ein Feuerwerksverbot. Wer Feuerwerk dabeihat, darf die Zone nicht betreten. Essen und Dortmund haben nach Angaben der Ruhr Nachrichten keine eigenen Verbotszonen und appellieren an die Vernunft.\n\nIn ganz NRW gilt: Nahe Kirchen, Krankenhäusern und Pflegeheimen ist Feuerwerk ohnehin verboten. In Düsseldorf und Köln gelten zudem Zonen in den Altstädten.",
+          "quellen": [
+            { "name": "Ruhr Nachrichten: Böllerverbote in NRW 2026", "url": "https://www.ruhrnachrichten.de/regionales/boellerverbotszonen-nrw-silvester-2026-raketen-verbot-dortmund-bochum-essen-aachen-muenster-w1123102-2001911695/" }
+          ]
+        },
+        {
+          "titel": "Oberhausen, Essen, Duisburg: Wo gefeiert wird und wo nicht geböllert",
+          "unterzeile": "Feuerwerk am CentrO, Indoor-Show im Delta Musikpark, Schutzzone am Zoo.",
+          "text": "Am CentrO in Oberhausen gibt es laut Veranstalter traditionell eine Silvesterparty mit Feuerwerk über der Promenade. Im Essener Delta Musikpark läuft ein Silvesterprogramm mit Indoor-Feuerwerk zum Jahreswechsel. In Duisburg gilt rund um den Zoo ein Feuerwerksverbot zum Schutz der Tiere. Die Stadt Essen bittet die Bürger außerdem, auf privates Feuerwerk zu verzichten, damit Unfälle vermieden und Krankenhäuser entlastet werden.",
+          "quellen": [
+            { "name": "Lokalklick: Feuerwerksverbote in NRW im Überblick", "url": "https://lokalklick.eu/2026/12/22/silvester-2026-2027-feuerwerksverbote-in-nrw-im-ueberblick/" },
+            { "name": "t-online Essen: Feuerwerk erlaubt, Verbot vor diesen Gebäuden", "url": "https://essen.t-online.de/region/essen/id_101593562/silvester-in-essen-feuerwerk-erlaubt-verbot-vor-diesen-gebaeuden.html" },
+            { "name": "Ruhr-Guide: Silvesterpartys im Ruhrgebiet", "url": "https://www.ruhr-guide.de/ausgehen/ausgehen-im-ruhrgebiet/party-ruhrgebiet/silvesterpartys-2026-2027-im-ruhrgebiet/" }
+          ]
+        },
+        {
+          "titel": "NRW wählt am 25. April einen neuen Landtag",
+          "unterzeile": "2027 ist ein Wahljahr, auch für die Bundespolitik.",
+          "text": "Laut Euronews stehen 2027 mehrere Landtagswahlen an: Schleswig-Holstein und das Saarland am 18. April, Nordrhein-Westfalen am 25. April, Bremen am 30. Mai und Niedersachsen im September. Die Wahlen gelten als Test für die Bundesregierung.",
+          "quellen": [
+            { "name": "Euronews: Nur 36 Prozent glauben an den Fortbestand der Koalition", "url": "https://de.euronews.com/2026/12/29/nur-36-prozent-der-deutschen-glauben-an-den-fortbestand-der-koalition" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine der Woche",
+        "punkte": [
+          "Do 31.12., ab 20 Uhr: Silvesterparty im Schilderhaus, Südstraße 2 (laut Stadt-Eintrag, Eintritt frei; ein Datenfeld markiert sie als abgesagt, prüf das vorher)",
+          "Sa 2.1.: Innenstadtreinigung nach der Silvesternacht in Mülheim",
+          "Mo 4.1., 18 Uhr: Silent Reading Party, Theater an der Ruhr",
+          "Do 7.1. bis Mi 13.1.: Tannenbaum-Abholung in Mülheim",
+          "Sa 9.1., 20 Uhr: Dr. Pop „Hitverdächtig“, Ringlokschuppen"
+        ],
+        "quellen": [
+          { "name": "Stadt Mülheim: Silvesterparty 2026", "url": "https://www1.muelheim-ruhr.de/veranstaltungen/silvesterparty_2026_-_die_nacht_des_jahres/482714" },
+          { "name": "Stadt Mülheim: Müllabfuhr", "url": "https://cms.muelheim-ruhr.de/leben-in-muelheim/natur-und-umwelt/abfallentsorgung-und-gebuehren/muellabfuhr-verschiebt-sich-an" },
+          { "name": "Ringlokschuppen Ruhr: Spielplan", "url": "https://www.ringlokschuppen.ruhr/en/spielplan" }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland: Politik",
+      "artikel": [
+        {
+          "titel": "Nur 36 Prozent glauben an die Koalition nach 2027",
+          "unterzeile": "Eine YouGov-Umfrage zeigt tiefes Misstrauen zum Jahreswechsel.",
+          "text": "Laut einer YouGov-Umfrage, über die Euronews am 29. Dezember berichtet, erwarten 36 Prozent der Deutschen, dass Union und SPD auch nach 2027 gemeinsam regieren. 40 Prozent rechnen damit, dass die Koalition zerbricht, 25 Prozent haben keine Meinung. Bei den SPD-Wählern sind 53 Prozent zuversichtlich, bei den Unionswählern 49 Prozent.\n\nAuch Kanzler Friedrich Merz steht in der Umfrage nicht gut da: 48 Prozent glauben, dass er Ende 2027 nicht mehr Kanzler ist, 32 Prozent glauben das Gegenteil. Euronews verweist darauf, dass die vereinbarten Reformen bei Rente, Einkommensteuer und Arbeitsmarkt 2026 wegen Streit zwischen den Partnern nicht vorankamen und 2027 umgesetzt werden sollen. Außerdem steht im Januar ein Wechsel an der SPD-Spitze an.",
+          "quellen": [
+            { "name": "Euronews: Nur 36 Prozent der Deutschen glauben an den Fortbestand der Koalition", "url": "https://de.euronews.com/2026/12/29/nur-36-prozent-der-deutschen-glauben-an-den-fortbestand-der-koalition" }
+          ]
+        },
+        {
+          "titel": "Regelaltersgrenze: Jahrgang 1962 erreicht 66 Jahre und 8 Monate",
+          "unterzeile": "Ab 1964 liegt die Grenze bei 67.",
+          "text": "Mit dem Jahreswechsel steigt die Regelaltersgrenze weiter. Wer 1962 geboren ist, erreicht sie laut Bundesregierung mit 66 Jahren und 8 Monaten. Für spätere Jahrgänge geht es in Zwei-Monats-Schritten weiter, ab Jahrgang 1964 liegt sie bei 67 Jahren. Auch die Altersgrenze für die Rente für besonders langjährig Versicherte steigt: Wer 1963 geboren ist, kann sie mit 64 Jahren und 10 Monaten beantragen.",
+          "quellen": [
+            { "name": "Bundesregierung: Das ändert sich ab Januar 2027", "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604" }
+          ]
+        },
+        {
+          "titel": "Riester ist ab morgen Geschichte, das Altersvorsorgedepot kommt",
+          "unterzeile": "Neue Riester-Verträge gibt es nicht mehr, bestehende laufen weiter.",
+          "text": "Ab dem 1. Januar 2027 können laut Verbraucherzentrale NRW keine neuen Riester-Verträge mehr abgeschlossen werden. Bestehende Verträge behalten ihren Bestandsschutz. Als Ersatz ist ein staatlich gefördertes Altersvorsorgedepot vorgesehen: Die Förderung soll 50 Prozent auf Beiträge zwischen 120 und 360 Euro im Jahr betragen, dazu 25 Prozent auf weitere Eigenbeiträge bis 1.800 Euro. Die Bundesregierung nennt für den Start des neuen Produkts allerdings keinen Termin.",
+          "quellen": [
+            { "name": "Verbraucherzentrale NRW: Das ändert sich 2027", "url": "https://www.verbraucherzentrale.nrw/aenderungen2027" },
+            { "name": "Bundesregierung: Das ändert sich ab Januar 2027", "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604" }
+          ]
+        },
+        {
+          "titel": "Frühstart-Rente: 10 Euro im Monat für die Jahrgänge 2020 und 2021",
+          "unterzeile": "Der Staat zahlt für schulpflichtige Kinder in ein Depot ein.",
+          "text": "Die Frühstart-Rente startet am 1. Januar 2027. Der Staat zahlt laut Bundesregierung monatlich 10 Euro für Kinder der Geburtsjahrgänge 2020 und 2021. Nach Angaben der Verbraucherzentrale läuft die Förderung bis zum 18. Lebensjahr, Eltern und Großeltern können zusätzlich bis zu 6.840 Euro im Jahr einzahlen.",
+          "quellen": [
+            { "name": "Bundesregierung: Das ändert sich ab Januar 2027", "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604" },
+            { "name": "Verbraucherzentrale NRW: Das ändert sich 2027", "url": "https://www.verbraucherzentrale.nrw/aenderungen2027" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutschland: Wirtschaft, Gesellschaft, Verbraucher",
+      "artikel": [
+        {
+          "titel": "Strom: Steuer sinkt, Umlagen steigen",
+          "unterzeile": "Am Ende entscheidet dein Anbieter, was bei dir ankommt.",
+          "text": "Die Stromsteuer soll ab Januar von 2,05 auf 0,1 Cent pro Kilowattstunde sinken. Das spart laut Verbraucherzentrale NRW bei 2.000 Kilowattstunden etwa 46 Euro, bei 4.000 etwa 93 Euro im Jahr. Dagegen steigen die Umlagen um 23 Prozent auf 4,31 Cent brutto (rund 24 Euro mehr bei 3.000 kWh), und die Netzentgelte legen in NRW im Schnitt um 1,4 Prozent zu. Die Verbraucherzentrale schreibt, der Bundestag müsse der Steuersenkung noch zustimmen. Die Bundesregierung führt die Entlastung dagegen bereits als Änderung zum 1. Januar auf.",
+          "quellen": [
+            { "name": "Verbraucherzentrale NRW: Das ändert sich 2027", "url": "https://www.verbraucherzentrale.nrw/aenderungen2027" },
+            { "name": "Bundesregierung: Das ändert sich ab Januar 2027", "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604" }
+          ]
+        },
+        {
+          "titel": "Deutschlandticket: 66,80 Euro ab morgen",
+          "unterzeile": "Job-Ticket und Semesterticket ziehen mit.",
+          "text": "Das Deutschlandticket steigt zum 1. Januar von 63 auf 66,80 Euro im Monat, das sind 45,60 Euro mehr im Jahr. Das Deutschlandticket Job kostet laut Verbraucherzentrale 63,46 Euro brutto, mit dem Mindestzuschuss des Arbeitgebers von 16,70 Euro zahlen Beschäftigte höchstens 46,76 Euro. Das Deutschlandsemesterticket kostet 40,08 Euro.",
+          "quellen": [
+            { "name": "Verbraucherzentrale NRW: Das ändert sich 2027", "url": "https://www.verbraucherzentrale.nrw/aenderungen2027" }
+          ]
+        },
+        {
+          "titel": "Beim Arzt und in der Apotheke zahlst du mehr zu",
+          "unterzeile": "Medikamente, Klinik, Zahnersatz und Kinderkrankengeld ändern sich.",
+          "text": "Bei Medikamenten steigt die Mindestzuzahlung von 5 auf 7,50 Euro, der Höchstbetrag von 10 auf 15 Euro. Für Krankenhaus und Kur werden 15 statt 10 Euro pro Tag fällig, bei höchstens 28 Tagen im Jahr. Der Festzuschuss für Zahnersatz mit fünf Jahren Bonusheft sinkt von 70 auf 60 Prozent, mit zehn Jahren von 75 auf 65 Prozent. Das Kinderkrankengeld gibt es wieder für 10 statt 15 Arbeitstage pro Kind und Elternteil, Alleinerziehende bekommen 20 Tage. Die Belastungsgrenze von 2 Prozent des Einkommens (1 Prozent bei chronisch Kranken) bleibt.",
+          "quellen": [
+            { "name": "Verbraucherzentrale NRW: Das ändert sich 2027", "url": "https://www.verbraucherzentrale.nrw/aenderungen2027" }
+          ]
+        },
+        {
+          "titel": "Mehr Kindergeld, höherer Grundfreibetrag",
+          "unterzeile": "Kleine Entlastungen bei Steuern und Familienleistungen.",
+          "text": "Das Kindergeld steigt laut Verbraucherzentrale NRW um 8 Euro auf 267 Euro pro Kind und Monat. Der Grundfreibetrag liegt 2027 bei 12.564 Euro, der Arbeitnehmer-Pauschbetrag steigt um 200 auf 1.430 Euro. Der Kinderfreibetrag beträgt 7.128 Euro im Jahr.",
+          "quellen": [
+            { "name": "Verbraucherzentrale NRW: Das ändert sich 2027", "url": "https://www.verbraucherzentrale.nrw/aenderungen2027" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Fristen im Januar",
+        "punkte": [
+          "Führerscheine aus den Jahren 2002 bis 2004: Umtausch bis 19. Januar 2027",
+          "E-Lastenrad-Förderung: Anträge bis 15. Januar, Förderende 16. Januar",
+          "Spritpreisdeckel: Preisfestsetzung ab 5. Januar, Deckel gilt ab 6. Januar (laut Bundesregierung)"
+        ],
+        "quellen": [
+          { "name": "Bundesregierung: Das ändert sich ab Januar 2027", "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604" }
+        ]
+      }
+    },
+    {
+      "titel": "Altenpflege: Politik, Recht, Pflegeversicherung, Gesetze",
+      "artikel": [
+        {
+          "titel": "Pflegereform beschlossen: Was zum Jahreswechsel startet",
+          "unterzeile": "Bundestag am 11. Dezember, Bundesrat am 18. Dezember.",
+          "text": "Das Pflegeneuordnungsgesetz (PNOG) soll zum 1. Januar 2027 in Kraft treten. Laut Suchergebnissen zu den Informationsseiten der Krankenkassen und des Bundesgesundheitsministeriums hat der Bundestag es am 11. Dezember verabschiedet, der Bundesrat schloss das Verfahren am 18. Dezember ab. Es regelt den Entlastungsbetrag, die Kurzzeit- und Verhinderungspflege und die Beiträge neu. Das Bundesgesundheitsministerium hat dazu eine FAQ-Seite veröffentlicht.\n\nBeim Pflegegeld ändert sich 2027 nichts, es soll erst ab Januar 2028 um 9 Euro im Monat steigen.",
+          "quellen": [
+            { "name": "Bundesgesundheitsministerium: FAQ zum PNOG", "url": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog" },
+            { "name": "TK: Pflegereform 2027 im Überblick", "url": "https://www.tk.de/techniker/pflegeversicherung/ueberblick-pflegeleistungen-pflegegrade/pflegereform-2027-ueberblick-2221228" }
+          ]
+        },
+        {
+          "titel": "Kinderlose zahlen mehr, die Beitragsgrenze steigt",
+          "unterzeile": "Der Zuschlag wächst von 0,6 auf 0,9 Punkte.",
+          "text": "Der Beitragssatz zur Pflegeversicherung für Kinderlose steigt laut AOK und IKK classic durch einen höheren Zuschlag (von 0,6 auf 0,9 Punkte) auf 4,5 Prozent. Die Beitragsbemessungsgrenze in der Kranken- und Pflegeversicherung liegt ab 1. Januar bei 6.375 Euro im Monat, bisher 5.812,50 Euro.",
+          "quellen": [
+            { "name": "AOK: Was ändert sich 2027 in der Pflege?", "url": "https://www.aok.de/gp/pflege/was-aendert-sich-2027-in-der-pflege" },
+            { "name": "IKK classic: PNOG, Änderungen 2027", "url": "https://www.ikk-classic.de/gesund-machen/leben/pflegeneuordnungsgesetz-aenderungen-2027" },
+            { "name": "Bundesregierung: Das ändert sich ab Januar 2027", "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604" }
+          ]
+        },
+        {
+          "titel": "Pflegegrad 2 braucht künftig 30 statt 27 Punkte",
+          "unterzeile": "Die Einstufung wird für Neuanträge strenger.",
+          "text": "Laut Verbraucherzentrale NRW erfordert Pflegegrad 2 künftig 30 statt bisher 27 Punkte. Wer ab 2027 neu in Pflegegrad 1 eingestuft wird, bekommt nach Angaben der Krankenkassen keinen Entlastungsbetrag mehr. Ob und wie das auf bestehende Pflegegrade wirkt, solltest du im Zweifel bei deiner Pflegekasse erfragen.",
+          "quellen": [
+            { "name": "Verbraucherzentrale NRW: Das ändert sich 2027", "url": "https://www.verbraucherzentrale.nrw/aenderungen2027" },
+            { "name": "TK: Pflegereform 2027 im Überblick", "url": "https://www.tk.de/techniker/pflegeversicherung/ueberblick-pflegeleistungen-pflegegrade/pflegereform-2027-ueberblick-2221228" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Altenpflege: Praxis, Studien, Fachwissen, Arbeitsbedingungen",
+      "artikel": [
+        {
+          "titel": "Mehr als die Hälfte der Pflegekräfte zweifelt an Arbeit bis zur Rente",
+          "unterzeile": "DGB-Index „Gute Arbeit“ (Juli 2026) zeigt, was hilft.",
+          "text": "Laut DGB-Index erwarten mehr als die Hälfte der Beschäftigten in der Kranken- und Altenpflege, nicht bis zur Rente durchzuhalten. Im Schnitt aller Beschäftigten glauben 53 Prozent, ihren Job ohne Einschränkung bis zur Rente zu schaffen, 40 Prozent nicht. Wer sehr häufig schwer hebt oder trägt, zweifelt zu 72 Prozent, bei starkem Zeitdruck sind es fast 60 Prozent.\n\nBetriebliche Gesundheitsförderung macht einen Unterschied: Fehlt sie ganz, erwarten 46 Prozent, nicht durchzuhalten. Wer die Angebote für ausreichend hält, ist deutlich zuversichtlicher.",
+          "quellen": [
+            { "name": "Bibliomed Pflege: Viele Pflegekräfte zweifeln an Arbeit bis zur Rente", "url": "https://www.bibliomed-pflege.de/news/pflegekraefte-zweifeln-an-arbeit-bis-zur-rente-dgb-index-2026" }
+          ]
+        },
+        {
+          "titel": "Ohne ausländische Pflegekräfte wäre die Altenpflege kleiner",
+          "unterzeile": "IAB-Studie (Stand Oktober 2024): Wachstum kommt nur noch aus dem Ausland.",
+          "text": "Seit 2022 kommt das gesamte Beschäftigungswachstum in der Pflege laut IAB von ausländischen Pflegekräften, die Zahl deutscher Pflegekräfte sinkt. In der Altenpflege stieg der Anteil ausländischer Beschäftigter von 6,9 Prozent (2013) auf 18,9 Prozent (2023), rund 87.000 Beschäftigte mehr. Als Hürden nennt das IAB lange Anerkennungsverfahren und den Einstieg auf Helferniveau. Die Studie ist älter, zeigt aber, wie wichtig faire Einarbeitung ist.",
+          "quellen": [
+            { "name": "carevor9: Ausländische Pflegekräfte sichern Betrieb in Altenheimen", "url": "https://www.carevor9.de/inside/auslaendische-pflegekraefte-sichern-betrieb-in-altenheimen" }
+          ]
+        },
+        {
+          "titel": "Pflegebudget: Kliniken gewinnen Personal, Heime weniger",
+          "unterzeile": "Eine AOK-Auswertung aus dem Februar 2026.",
+          "text": "Laut einer Studie zum Pflegebudget, über die das Fachportal journalmed berichtet, wuchs die Zahl der Vollkräfte in der Altenpflege seit Einführung des Pflegebudgets nur noch um durchschnittlich 0,8 Prozent, während Krankenhäuser mehr Personal aufbauen konnten. Die Studie stammt nicht aus diesem Monat, ist aber für die Frage wichtig, warum Heime beim Personal ins Hintertreffen geraten.",
+          "quellen": [
+            { "name": "journalmed: Pflegebudget, Mehr Klinikpersonal, weniger in Heimen", "url": "https://www.journalmed.de/news/gesundheitspolitik/studie-zum-pflegebudget-krankenhaeuser-profitieren-altenheime-verlieren-pflegekraefte" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Gaming: Steam & PC",
+      "artikel": [
+        {
+          "titel": "Steam Winter Sale: Noch bis Montag, 4. Januar",
+          "unterzeile": "Ende um 19 Uhr deutscher Zeit, die Awards-Abstimmung schließt früher.",
+          "text": "Der Steam Winter Sale läuft vom 17. Dezember bis zum 4. Januar 2027, 10 Uhr pazifischer Zeit, also 19 Uhr MEZ. Die Abstimmung für die Steam Awards 2026 endet schon am 2. Januar um 10 Uhr pazifischer Zeit. Spiele müssen laut Valve-Regeln 30 Tage nach Release oder Preiserhöhung warten, bevor sie an einem saisonalen Sale teilnehmen dürfen.",
+          "quellen": [
+            { "name": "Output Lag: Steam Winter Sale 2026 endet am 4. Januar", "url": "https://outputlag.com/guides/steam-winter-sale/" },
+            { "name": "Shattered: Steam Winter Sale 2026", "url": "https://shattered.io/steam-winter-sale-2026-dec-17-start-steam-replay-live-zero-prices-dec-16/" }
+          ]
+        },
+        {
+          "titel": "Die PC-Highlights im Januar",
+          "unterzeile": "Armatus, Stranger Than Heaven, Witchbrook und Tropico 7.",
+          "text": "Laut Game Beacon (Stand 30. Dezember) erscheinen im Januar unter anderem Armatus am 7. Januar (Roguelite-Shooter im dämonenverseuchten Paris), Stranger Than Heaven von RGG Studio am 15. Januar, Witchbrook am 28. Januar (Magie-Lebenssimulation) und Tropico 7 am 28. Januar. Danganronpa 2×2 steht je nach Quelle am 13. oder 14. Januar im Kalender. PlayRecon zählt für den Monat 3.130 geplante Steam-Releases. Alle Termine stammen aus Vorab-Listen und können sich noch verschieben.",
+          "quellen": [
+            { "name": "Game Beacon: Biggest Games January 2027", "url": "https://gamebeacon.co/biggest-games-january-2027-release-dates/" },
+            { "name": "PlayRecon: Januar 2027", "url": "https://app.playrecon.com/calendar/2027/month/1" },
+            { "name": "Gaming Route: Games Coming Out in January 2027", "url": "https://gamingroute.com/games-coming-out-january-2027/" }
+          ]
+        },
+        {
+          "titel": "Steam Deck: Armatus soll von Anfang an laufen",
+          "unterzeile": "Auch Danganronpa 2×2 ist als Deck-Verified gelistet.",
+          "text": "Der Entwickler von Armatus gibt laut Suchergebnissen an, das Spiel sei zum Start auf dem Steam Deck spielbar. Danganronpa 2×2 wird bei gg.deals für Windows und Steam Deck (Verified) geführt. Prüf die Einstufung nach dem Release im Steam-Shop, denn sie kann sich ändern.",
+          "quellen": [
+            { "name": "gg.deals: 10 new video games in January 2027", "url": "https://gg.deals/blog/10-new-video-games-in-january-2027/" },
+            { "name": "Game Beacon: Biggest Games January 2027", "url": "https://gamebeacon.co/biggest-games-january-2027-release-dates/" }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Nintendo Switch 2 & Konsolen",
+      "artikel": [
+        {
+          "titel": "Metroid Ravenous: Der Januar-Höhepunkt für Switch 2",
+          "unterzeile": "Am 28. Januar erscheint der Nachfolger von Metroid Dread.",
+          "text": "Metroid Ravenous erscheint laut Gamerant am 28. Januar 2027 und ist ein Switch-2-Exklusivtitel, ein 2D-Nachfolger von Metroid Dread. Am selben Tag kommen Witchbrook und Tropico 7 auf die Konsole. Gamerant betont, dass die Liste nicht alle Januar-Releases umfasst.",
+          "quellen": [
+            { "name": "Gamerant: Switch 2, 7 Big Games for January 2027", "url": "https://gamerant.com/nintendo-switch-2-upcoming-games-january-2027/" },
+            { "name": "Yahoo Tech: Nintendo Switch 2 Has 7 Big Games", "url": "https://tech.yahoo.com/gaming/articles/nintendo-switch-2-7-big-154251128.html" }
+          ]
+        },
+        {
+          "titel": "Terranigma und Danganronpa 2×2 am 14. Januar",
+          "unterzeile": "Ein SNES-Klassiker und ein Visual-Novel-Remake.",
+          "text": "Am 14. Januar erscheinen laut Gamerant Terranigma als Switch-2-Edition (erstmals offiziell in Nordamerika) und Danganronpa 2×2, ein Remake von Danganronpa 2 mit neuem Slayhem-Modus. Bei Danganronpa nennen einzelne Quellen auch den 13. Januar, die Termine unterscheiden sich also leicht.",
+          "quellen": [
+            { "name": "Gamerant: Switch 2, 7 Big Games for January 2027", "url": "https://gamerant.com/nintendo-switch-2-upcoming-games-january-2027/" },
+            { "name": "Gaming Route: Games Coming Out in January 2027", "url": "https://gamingroute.com/games-coming-out-january-2027/" }
+          ]
+        },
+        {
+          "titel": "Am 21. Januar: Arizona Sunshine und Demon Tides",
+          "unterzeile": "Zombie-Shooter und 3D-Plattformer, beide als Ports.",
+          "text": "Am 21. Januar kommt Arizona Sunshine, ein ursprünglich aus der VR bekannter Zombie-Shooter, als Remake auf die Switch 2. Am selben Tag erscheint Demon Tides, ein 3D-Plattformer, der zuvor auf dem PC lief. Laut Listen von Gamesradar und anderen sind außerdem Broken Sword – The Smoking Mirror: Reforged und Panzer Dragoon Zwei: Remake für den 21. Januar vorgemerkt.",
+          "quellen": [
+            { "name": "Gamerant: Switch 2, 7 Big Games for January 2027", "url": "https://gamerant.com/nintendo-switch-2-upcoming-games-january-2027/" },
+            { "name": "Gamesradar: Upcoming Switch 2 games", "url": "https://www.gamesradar.com/upcoming-switch-2-games/" }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Neue Spiele im Januar (Switch 2)",
+        "punkte": [
+          "7.1.: Armatus",
+          "14.1.: Terranigma (Switch-2-Edition), Danganronpa 2×2",
+          "21.1.: Arizona Sunshine, Demon Tides",
+          "26.1.: Everything is Crab (Switch-2-Edition)",
+          "28.1.: Metroid Ravenous, Witchbrook, Tropico 7, Earth Defense Force 6"
+        ],
+        "quellen": [
+          { "name": "Gamerant", "url": "https://gamerant.com/nintendo-switch-2-upcoming-games-january-2027/" },
+          { "name": "Yahoo Tech", "url": "https://tech.yahoo.com/gaming/articles/nintendo-switch-2-7-big-154251128.html" }
+        ]
+      }
+    },
+    {
+      "titel": "Tech & Netz",
+      "artikel": [
+        {
+          "titel": "Data Act: Cloud-Wechsel soll am 12. Januar gratis werden",
+          "unterzeile": "Anbieter dürfen keine Wechselentgelte mehr verlangen.",
+          "text": "Laut der heise-Übersicht zu den Rechtsänderungen 2027 dürfen Cloud-Anbieter ab dem 12. Januar keine Wechselentgelte mehr verlangen. Das geht auf den EU Data Act zurück. Heise beschreibt 2027 als Jahr, in dem viele bereits beschlossene Pflichten scharf gestellt werden.",
+          "quellen": [
+            { "name": "heise: IT-Recht, Ende der Schonzeit, jetzt wird umgesetzt", "url": "https://www.heise.de/hintergrund/IT-Recht-Ende-der-Schonzeit-jetzt-wird-umgesetzt-11553463.html" }
+          ]
+        },
+        {
+          "titel": "Cyber Resilience Act: Fünf Jahre Updates, kein „admin“-Passwort mehr",
+          "unterzeile": "Die vollen Pflichten greifen am 11. Dezember 2027.",
+          "text": "Der Cyber Resilience Act verlangt von Herstellern vernetzter Geräte, Sicherheitslücken zu beheben und in der Regel mindestens fünf Jahre Updates zu liefern. Die Update-Dauer müssen sie vor dem Kauf angeben. Voreingestellte Passwörter wie „admin“ sind dann nicht mehr zulässig. Die Meldepflicht für aktiv ausgenutzte Sicherheitslücken gilt laut Verbraucherzentrale NRW schon seit dem 11. September 2026, die übrigen Anforderungen ab dem 11. Dezember 2027.",
+          "quellen": [
+            { "name": "Verbraucherzentrale NRW: Das ändert sich 2027", "url": "https://www.verbraucherzentrale.nrw/aenderungen2027" },
+            { "name": "heise: IT-Recht, Ende der Schonzeit", "url": "https://www.heise.de/hintergrund/IT-Recht-Ende-der-Schonzeit-jetzt-wird-umgesetzt-11553463.html" }
+          ]
+        },
+        {
+          "titel": "„d-you“: Die digitale Brieftasche startet Anfang 2027",
+          "unterzeile": "Freiwillig und kostenlos, der Führerschein soll später folgen.",
+          "text": "Die digitale Brieftasche „d-you“ soll laut Verbraucherzentrale NRW Anfang 2027 als freiwillige App starten. Der Führerschein soll nach und nach folgen, ein genaues Datum nennt die Verbraucherzentrale nicht.",
+          "quellen": [
+            { "name": "Verbraucherzentrale NRW: Das ändert sich 2027", "url": "https://www.verbraucherzentrale.nrw/aenderungen2027" }
+          ]
+        },
+        {
+          "titel": "Smart-Meter-Pflicht für kleine Solaranlagen rückt näher",
+          "unterzeile": "Ab 2 statt 7 Kilowatt peak, Einspeisevergütung nur noch unter 20 kWp.",
+          "text": "Laut Verbraucherzentrale NRW gilt die Smart-Meter-Pflicht für Photovoltaikanlagen künftig ab 2 statt bisher ab 7 Kilowatt peak. Die feste Einspeisevergütung gibt es nur noch für Anlagen unter 20 kWp, die Sätze sinken leicht. Ab dem 18. Februar 2027 gilt zudem ein Batteriepass für neue Batterien über 2 Kilowattstunden, etwa Heimspeicher.",
+          "quellen": [
+            { "name": "Verbraucherzentrale NRW: Das ändert sich 2027", "url": "https://www.verbraucherzentrale.nrw/aenderungen2027" }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Tipp des Tages: Einmal aufräumen zum Jahreswechsel",
+    "text": "Nimm dir heute zehn Minuten für ein digitales Aufräumen: Mach ein Backup deiner Spielstände und wichtigen Dateien, prüf, ob für deine wichtigsten Konten die Zwei-Faktor-Anmeldung an ist, und lösch alte Apps, die du nicht mehr brauchst. Danach geht es mit einem guten Gefühl ins neue Jahr. Einen guten Rutsch!"
+  }
+}
