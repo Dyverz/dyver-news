@@ -1,0 +1,606 @@
+{
+  "gruss": "Guten Morgen, liebe Leserin! Schön, dass du da bist. Heute ist Samstag, der 2. Januar. Mach es dir gemütlich, koch dir einen Tee und lies in Ruhe. Wir haben wieder viel Schönes für dich gesammelt.",
+  "aufmacher": {
+    "rubrik": "Wetter und Alltag",
+    "titel": "Vorsicht, es kann glatt werden",
+    "unterzeile": "Kalte Nächte am Wochenende – und bald holt die Müllabfuhr die Weihnachtsbäume ab",
+    "text": "Der Winter meldet sich zurück. Zum Jahresstart zog das Sturmtief „Lotta“ über Deutschland. Heute gibt es laut Bericht wechselnde Wolken und einzelne Schauer aus Schnee, Graupel oder Regen. Die Höchstwerte liegen zwischen 1 und 7 Grad. In der Nacht kann es bis minus 4 Grad kalt werden. Dann droht Glätte. Gehe heute Abend und morgen früh lieber vorsichtig und mit festen Schuhen.\n\nAuch zu Hause tut sich etwas. In Mülheim wurde die Müllabfuhr vom Neujahrstag auf heute, Samstag, den 2. Januar, verschoben. Die Weihnachtsbäume werden laut Stadt vom 7. bis 13. Januar abgeholt. Sie kommen an den Tagen, an denen auch der Restmüll geholt wird. Der Baum muss ohne Lametta, Sprühschnee und Wurzelballen draußen stehen. Eine andere Meldung nennt andere Tage. Halte dich deshalb an die Angaben der Stadt.",
+    "quellen": [
+      {
+        "name": "ZDFheute: Sturm, Schnee und Wetter zum Jahresstart",
+        "url": "https://www.zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-102.html"
+      },
+      {
+        "name": "Stadt Mülheim: Müllabfuhr an den Feiertagen",
+        "url": "https://cms.muelheim-ruhr.de/leben-in-muelheim/natur-und-umwelt/abfallentsorgung-und-gebuehren/muellabfuhr-verschiebt-sich-an"
+      }
+    ]
+  },
+  "seiten": [
+    {
+      "titel": "Aus Mülheim",
+      "artikel": [
+        {
+          "titel": "63 Einsätze in der Silvesternacht",
+          "unterzeile": "So lief der Jahreswechsel für die Feuerwehr",
+          "text": "Die Mülheimer Feuerwehr hatte in der Silvesternacht viel zu tun. Sie rückte 63-mal aus. Davon waren 36 Einsätze für den Rettungsdienst und 25 wegen Bränden. Im Vorjahr waren es weniger.\n\nDie Feuerwehr wurde von den freiwilligen Kräften aus Broich und Heißen unterstützt. Leider gab es auch Verletzte durch Feuerwerk. Und an der Ruhrstraße wurden Einsatzkräfte mit Feuerwerkskörpern beworfen. So etwas gab es im Vorjahr nicht. Die Feuerwehr bedankt sich für die gute Zusammenarbeit mit der Polizei.",
+          "quellen": [
+            {
+              "name": "Antenne NRW: 63 Einsätze in einer Nacht",
+              "url": "https://antenne.nrw/blaulicht/63-einsaetze-in-einer-nacht-so-lief-silvester-fuer-die-muelheimer-feuerwehr/"
+            },
+            {
+              "name": "Presseportal: Silvesterbilanz der Feuerwehr Mülheim",
+              "url": "https://www.presseportal.de/blaulicht/pm/115880/6418854"
+            }
+          ]
+        },
+        {
+          "titel": "Neue Fahrpläne bei Bus und Bahn ab 7. Januar",
+          "unterzeile": "Die Linie 136 fährt bald bis nach Duisburg",
+          "text": "Am Donnerstag, den 7. Januar, gibt es bei der Ruhrbahn neue Fahrpläne. Die Buslinie 136 fährt dann weiter. Sie endet am St. Johannes-Klinikum in Duisburg. Sie verbindet dann Mülheim, Oberhausen und Duisburg.\n\nAuch an anderen Stellen ändert sich etwas. Bei der Linie 134 am HafenCenter gibt es einen neuen Weg. Die Haltestelle Rheinstraße wird in Richtung HafenCenter nicht mehr angefahren. Bei der Linie 129 in Erbach gibt es neue Steige. Auch bei den Nachtlinien und den TaxiBussen ändern sich Wege. Schau vor deiner nächsten Fahrt kurz in den Fahrplan.",
+          "quellen": [
+            {
+              "name": "Ruhrbahn: Fahrplanwechsel in Mülheim am 7. Januar 2027",
+              "url": "https://www.ruhrbahn.de/essen/aktuelles/meldung/fahrplanwechsel-in-muelheim-an-der-ruhr-am-7-januar-2027"
+            }
+          ]
+        },
+        {
+          "titel": "Dachstuhlbrand an der Eppinghofer Straße",
+          "unterzeile": "Alle Bewohner konnten sich selbst retten",
+          "text": "Kurz nach Mitternacht brannte der Dachstuhl eines Mehrfamilienhauses an der Eppinghofer Straße. Zuerst wurden einige Menschen vermisst. Dann war klar: Alle konnten sich selbst retten. Niemand wurde verletzt.\n\nDie Bevölkerung wurde etwa eine Stunde lang über die Warn-App NINA vor dem Rauch gewarnt. Die Warnung wurde später aufgehoben. Das Haus ist nur eingeschränkt bewohnbar. Die Polizei sucht noch nach der Ursache.",
+          "quellen": [
+            {
+              "name": "Antenne NRW: Brand in Mülheimer Innenstadt, Warnung aufgehoben",
+              "url": "https://antenne.nrw/nrw/brand-in-muelheimer-innenstadt-warnung-wegen-rauchgas-aufgehoben/"
+            },
+            {
+              "name": "Antenne NRW: 63 Einsätze in einer Nacht",
+              "url": "https://antenne.nrw/blaulicht/63-einsaetze-in-einer-nacht-so-lief-silvester-fuer-die-muelheimer-feuerwehr/"
+            }
+          ]
+        },
+        {
+          "titel": "Müllabfuhr heute und der Weihnachtsbaum",
+          "unterzeile": "Was du jetzt wissen musst",
+          "text": "Die Müllabfuhr vom Freitag, den 1. Januar, wurde auf heute verschoben. Stell deine Tonne also bitte noch raus, falls sie nicht geleert wurde. Die Weihnachtsbäume werden laut Stadt vom 7. bis 13. Januar abgeholt. Sie werden an dem Tag geholt, an dem auch deine Restmülltonne dran ist. Die Mülheimer Entsorgungsgesellschaft bittet: Der Baum soll ohne Schmuck, ohne Lametta und ohne Wurzelballen am Straßenrand liegen. Den Abfallkalender findest du auch in der MEG-App.",
+          "quellen": [
+            {
+              "name": "Stadt Mülheim: Müllabfuhr an den Feiertagen",
+              "url": "https://cms.muelheim-ruhr.de/leben-in-muelheim/natur-und-umwelt/abfallentsorgung-und-gebuehren/muellabfuhr-verschiebt-sich-an"
+            },
+            {
+              "name": "Radio Mülheim: MEG holt Tannenbäume ab",
+              "url": "https://www.radiomuelheim.de/artikel/meg-holt-tannenbaeume-ab-dem-13-januar-456083"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Kurz gemeldet",
+        "punkte": [
+          "7. Januar: neue Fahrpläne bei der Ruhrbahn",
+          "7. bis 13. Januar: Weihnachtsbäume werden abgeholt",
+          "Tipp: Den Abfallkalender gibt es in der MEG-App"
+        ],
+        "quellen": [
+          {
+            "name": "Ruhrbahn",
+            "url": "https://www.ruhrbahn.de/essen/aktuelles/meldung/fahrplanwechsel-in-muelheim-an-der-ruhr-am-7-januar-2027"
+          },
+          {
+            "name": "Stadt Mülheim: Müllabfuhr an den Feiertagen",
+            "url": "https://cms.muelheim-ruhr.de/leben-in-muelheim/natur-und-umwelt/abfallentsorgung-und-gebuehren/muellabfuhr-verschiebt-sich-an"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Mülheim erleben",
+      "artikel": [
+        {
+          "titel": "Picasso und seine Tiere: letzte Tage",
+          "unterzeile": "Die Schau in der Sammlung+ endet am 10. Januar",
+          "text": "Magst du Bilder von Tieren? Dann ist jetzt die letzte Gelegenheit. In der Sammlung+ läuft eine Picasso-Schau zu Tieren. Sie ist seit dem 22. November zu sehen. Am 10. Januar ist sie zu Ende.\n\nDie Angaben stammen von einem Veranstaltungsportal. Schau vor dem Besuch noch einmal nach den Öffnungszeiten.",
+          "quellen": [
+            {
+              "name": "Veranstaltungen in Mülheim (mvp.de)",
+              "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/"
+            }
+          ]
+        },
+        {
+          "titel": "„IM WIND“ im Kunstmuseum",
+          "unterzeile": "Eine Ausstellung von Tomas Kleiner bis Ende März",
+          "text": "Das Kunstmuseum Mülheim zeigt die Ausstellung „IM WIND“ von Tomas Kleiner. Sie läuft noch bis zum 29. März 2027. Du hast also viel Zeit. Ein Besuch passt gut zu einem grauen Wintertag.",
+          "quellen": [
+            {
+              "name": "Veranstaltungen in Mülheim (mvp.de)",
+              "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/"
+            }
+          ]
+        },
+        {
+          "titel": "Ein anderer Blick auf das Ruhrgebiet",
+          "unterzeile": "Die Villa Artis zeigt „MATERIA POTT“",
+          "text": "In der Villa Artis läuft die Ausstellung „MATERIA POTT – Der andere Blick auf das Ruhrgebiet“. Du kannst sie bis zum 28. Februar 2027 besuchen. Es geht um unsere Heimat aus einer neuen Sicht. Das ist etwas für alle, die das Ruhrgebiet mögen.",
+          "quellen": [
+            {
+              "name": "Veranstaltungen in Mülheim (mvp.de)",
+              "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Ausflug in den Wasserturm",
+          "unterzeile": "Das Aquarius Wassermuseum in Styrum",
+          "text": "Wenn das Wetter schlecht ist, geht es im Aquarius Wassermuseum trocken zu. Das Museum ist in einem alten Wasserturm in Styrum. Die Ausstellung ist modern und zum Mitmachen. Vom Turm gibt es eine schöne Aussicht.\n\nNach dem Museum kannst du in den Ruhrauen spazieren gehen. Im Winter ist es dort oft matschig. Zieh feste Schuhe an. Die Öffnungszeiten stammen aus älteren Angaben. Schau bitte vorher nach.",
+          "quellen": [
+            {
+              "name": "Ruhr Guide: Aquarius Wassermuseum",
+              "url": "https://www.ruhr-guide.de/freizeit/ausflugsziele-tipps/familie-kinder/aquarius-wassermuseum/"
+            },
+            {
+              "name": "Industriekultur: Ruhraue und Wasser-Schauplätze in Mülheim",
+              "url": "https://www.ruhrgebiet-industriekultur.de/ruhraue-muelheim/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Termine",
+        "punkte": [
+          "Bis 10. Januar: Picasso und die Tiere (Sammlung+)",
+          "9. Januar: EA80 (Punkband) im AZ Mülheim",
+          "10. Januar: Wiener Neujahrskonzert mit der Strauss-Gala, Stadthalle",
+          "15. Januar: Bundesjugendorchester, Stadthalle",
+          "16. Januar: Ballett „Nussknacker“ und „Schwanensee“, Stadthalle",
+          "20. Januar: Chinesischer Nationalcircus „ZENsation“"
+        ],
+        "quellen": [
+          {
+            "name": "Veranstaltungen in Mülheim (mvp.de)",
+            "url": "https://www.mvp.de/muelheim-an-der-ruhr/veranstaltungen/"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Deutschland",
+      "artikel": [
+        {
+          "titel": "Merz will Zuversicht machen",
+          "unterzeile": "Die Neujahrsansprache des Kanzlers",
+          "text": "Bundeskanzler Friedrich Merz hat sich zum Jahreswechsel an die Menschen gewandt. Er bat um Zuversicht und Zusammenhalt. Er sagte: „Lassen wir nicht zu, dass die Spaltung unser Land prägt.“\n\nDie Regierung will ihren Kurs fortsetzen. Das gilt für Entlastungen für die Wirtschaft und für Reformen bei Gesundheit, Pflege und Rente. Die Ziele erreiche man „nicht in einem großen Sprung, sondern in vielen kleinen Schritten“. Auch die Hilfe für die Ukraine soll weitergehen. Manche Zeitungen sehen die Rede kritisch. Das ist Teil der Meinungsvielfalt.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Merz wirbt für Zuversicht",
+              "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"
+            },
+            {
+              "name": "taz: Neujahrsansprache des Bundeskanzlers",
+              "url": "https://taz.de/Neujahrsansprache-des-Bundeskanzlers/!6242310/"
+            }
+          ]
+        },
+        {
+          "titel": "Mehr Lohn für viele",
+          "unterzeile": "Mindestlohn und Minijob steigen",
+          "text": "Seit dem 1. Januar gilt ein neuer Mindestlohn. Er liegt jetzt bei 14,60 Euro pro Stunde. Vorher waren es 13,90 Euro. Auch die Grenze für Minijobs ist gestiegen. Du darfst jetzt 633 Euro im Monat verdienen statt 603 Euro.\n\nDas Kindergeld soll auf 267 Euro im Monat steigen. Das sind 8 Euro mehr. Die Verbraucherzentrale nennt dazu aber noch Pläne, die nicht alle endgültig beschlossen sind.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        },
+        {
+          "titel": "Strom: Mal billiger, mal teurer",
+          "unterzeile": "Was sich auf der Rechnung ändern kann",
+          "text": "Die Stromsteuer soll sinken. Das ist aber noch ein Plan. Bei 2.000 Kilowattstunden spart man damit etwa 46 Euro im Jahr. Gleichzeitig steigen die Umlagen auf dem Strompreis um 23 Prozent. Bei 3.000 Kilowattstunden kostet das rund 24 Euro mehr im Jahr. In NRW steigen auch die Netzentgelte für Strom im Schnitt um 1,4 Prozent und für Gas um drei Prozent.\n\nAm besten schaust du im Frühjahr in deine Abrechnung. Dann siehst du, was bei dir ankommt.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        },
+        {
+          "titel": "Rente und Vorsorge",
+          "unterzeile": "Was 2027 neu ist",
+          "text": "Im Sommer soll die Rente steigen. In einem Entwurf steht eine Schätzung von 4,1 Prozent ab dem 1. Juli. Das ist noch keine feste Zahl.\n\nNeu ist auch: Seit dem 1. Januar gibt es keine neuen Riester-Verträge mehr. Wer schon einen hat, darf ihn behalten. Für Kinder gibt es die „Frühstartrente“. Der Staat zahlt zehn Euro im Monat für schulpflichtige Kinder. Zuerst sind es die Jahrgänge 2020 und 2021.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Aus aller Welt",
+      "artikel": [
+        {
+          "titel": "Millionen feiern am Strand von Rio",
+          "unterzeile": "Die größte Silvesterparty der Welt",
+          "text": "In Rio de Janeiro feiern jedes Jahr sehr viele Menschen am Strand von Copacabana. Nach Angaben der Tourismusagentur waren es 2,6 Millionen Menschen. Das Feuerwerk dauerte zwölf Minuten. Dazu gab es eine Drohnenshow. Die Zahlen kommen von der Stadt und wurden nicht unabhängig gezählt.",
+          "quellen": [
+            {
+              "name": "MercoPress: Rio bereitet sich auf 2027 vor",
+              "url": "https://en.mercopress.com/2026/12/31/rio-de-janeiro-prepares-to-welcome-2027-with-millions-on-copacabana-beach"
+            },
+            {
+              "name": "News Minimalist: Copacabana zieht 2,5 Millionen an",
+              "url": "https://www.newsminimalist.com/articles/copacabana-draws-25-million-to-rio-new-year-2027-show-801e0555"
+            }
+          ]
+        },
+        {
+          "titel": "Das größte Feuerwerk Europas in London",
+          "unterzeile": "Tausende Lichter über der Themse",
+          "text": "Auch London hat das neue Jahr mit einem großen Feuerwerk begrüßt. Nach Angaben der Nachrichtenagentur PA war es das größte Feuerwerk in Europa. Es gab 12.000 Feuerwerkskörper. Dazu kamen mehr als 340 starke Lichter und Laser.",
+          "quellen": [
+            {
+              "name": "Südtirol News: Die Welt begrüßte das Jahr 2027",
+              "url": "https://www.suedtirolnews.it/chronik/die-welt-begruesste-das-jahr-2027"
+            },
+            {
+              "name": "Watson: Silvester 2026/27 im Liveticker",
+              "url": "https://www.watson.ch/schweiz/international/632036052-silvester-2026-27-im-liveticker-so-startete-die-welt-ins-neue-jahr"
+            }
+          ]
+        },
+        {
+          "titel": "Bald wieder Akkus zum Wechseln",
+          "unterzeile": "Eine neue Regel für Handys und Laptops",
+          "text": "Das ist eine gute Nachricht für den Geldbeutel. Ab dem 18. Februar müssen neue Smartphones, Laptops und ähnliche Geräte Akkus haben, die man austauschen kann. Das steht bei der Verbraucherzentrale NRW. Wenn der Akku schwach wird, muss man dann nicht gleich ein neues Gerät kaufen.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        },
+        {
+          "titel": "Mehr Rechte für Familien im Flugzeug",
+          "unterzeile": "Kinder sollen neben den Eltern sitzen",
+          "text": "Wer mit Kindern fliegt, kennt den Ärger. Die Familie wird im Flugzeug auseinandergesetzt. Ab dem 22. Oktober gilt eine neue Regel. Kinder unter 14 Jahren dürfen dann kostenlos neben einer Begleitperson sitzen, wenn gemeinsam gebucht wird. Bei großer Verspätung gibt es weiter Geld: ab drei Stunden 250, 400 oder 600 Euro.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Sport: Fußball-Bundesliga",
+      "artikel": [
+        {
+          "titel": "Das Transferfenster ist offen",
+          "unterzeile": "Bis zum 1. Februar können Vereine Spieler holen",
+          "text": "Seit dem 1. Januar ist der Wechselmarkt im Winter offen. Bis Montag, den 1. Februar, 20 Uhr, können die Vereine noch neue Spieler holen. Der letzte Tag heißt „Deadline Day“. Die Winterpause ist bald zu Ende. Am Freitag, den 8. Januar, geht es mit dem 15. Spieltag weiter.",
+          "quellen": [
+            {
+              "name": "OneFootball: Winter-Transferfenster 2027",
+              "url": "https://onefootball.com/de/news/winter-transferfenster-2027-in-der-bundesliga-wann-oeffnet-es-und-wann-ist-deadline-day-43925624"
+            },
+            {
+              "name": "Bundesliga.com: Der offizielle Transfermarkt",
+              "url": "https://www.bundesliga.com/de/bundesliga/news/offizieller-transfermarkt-alle-wechsel-transfers-ubersicht-11850"
+            }
+          ]
+        },
+        {
+          "titel": "Schalke und Leverkusen: die ersten Wechsel",
+          "unterzeile": "Ein Rückkehrer und zwei Abgänge",
+          "text": "Bei Schalke 04 kommt Luca Podlech zurück. Er war an Aalesunds FK in Norwegen verliehen. Finn Porath wechselt zum VfL Osnabrück. Bei Bayer Leverkusen geht Tim Oermann auf Leihe zum VfL Wolfsburg. Das ist der Stand vom 1. Januar. In den nächsten Wochen kann noch mehr passieren.",
+          "quellen": [
+            {
+              "name": "Bundesliga.com: Der offizielle Transfermarkt",
+              "url": "https://www.bundesliga.com/de/bundesliga/news/offizieller-transfermarkt-alle-wechsel-transfers-ubersicht-11850"
+            }
+          ]
+        },
+        {
+          "titel": "Gladbach gegen Bayern am Samstagabend",
+          "unterzeile": "Ein Spiel mit großem Namen zum Neustart",
+          "text": "Nach der Pause gibt es gleich ein Spiel mit viel Glanz. Am Samstag, den 9. Januar, spielt Borussia Mönchengladbach um 18.30 Uhr gegen den FC Bayern München. Am Nachmittag ist Schalke 04 bei Eintracht Frankfurt zu Gast. Die Uhrzeiten können sich noch ändern.",
+          "quellen": [
+            {
+              "name": "Anstoßzeiten.de: Spieltag 15",
+              "url": "https://anstosszeiten.de/bundesliga/spieltag-15/"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Die Spitze der Tabelle (nach 14 Spielen)",
+        "punkte": [
+          "1. Bayer Leverkusen: 31 Punkte",
+          "2. SC Freiburg: 30 Punkte",
+          "3. Borussia Dortmund: 30 Punkte",
+          "4. FC Bayern München: 29 Punkte"
+        ],
+        "quellen": [
+          {
+            "name": "Zeitblatt: Bundesliga-Überblick zur Winterpause",
+            "url": "https://zeitblatt.com/bundesliga-crown-dec22-zeitblatt"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Sport: weitere Sportarten und Region",
+      "artikel": [
+        {
+          "titel": "Darts-WM: Halbfinale heute, Finale morgen",
+          "unterzeile": "Der Höhepunkt im Alexandra Palace",
+          "text": "Bei der Darts-WM in London wird es spannend. Heute Abend spielen die besten Vier im Halbfinale. Das Finale ist morgen, am Sonntag, um 19 Uhr. Die Zeiten können sich ändern.",
+          "quellen": [
+            {
+              "name": "Sky Sport: Darts-WM Spielplan und Ergebnisse",
+              "url": "https://sport.sky.de/mehr-sportarten/artikel/darts-wm-spielplan-teilnehmer-live-uebertragung-und-ticker/12763936/35558"
+            },
+            {
+              "name": "Sport1: Darts-WM heute live",
+              "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2027/01/darts-wm-heute-live-im-free-tv-stream-ticker-viertelfinale-mit-littler-anderson-und-humphries"
+            }
+          ]
+        },
+        {
+          "titel": "Vierschanzentournee geht in die letzte Runde",
+          "unterzeile": "Das Finale ist am 6. Januar in Bischofshofen",
+          "text": "Die Skispringer sind seit dem 28. Dezember unterwegs. Nach Oberstdorf und Garmisch-Partenkirchen geht es nach Innsbruck. Das große Finale steigt am 6. Januar in Bischofshofen. Die genauen Zeiten der Springen findest du im Programm von ARD und ZDF.",
+          "quellen": [
+            {
+              "name": "Kicker: Sportkalender 2027",
+              "url": "https://www.kicker.de/der-sportkalender-2027-alle-wichtigen-wettkaempfe-und-turniere-972124/artikel"
+            }
+          ]
+        },
+        {
+          "titel": "Handball-WM im eigenen Land",
+          "unterzeile": "Die Männer spielen ab 13. Januar in Deutschland",
+          "text": "Die Handball-WM der Männer findet vom 13. bis 31. Januar in Deutschland statt. Das erste Spiel der deutschen Mannschaft ist am 13. Januar gegen Tunesien. Danach geht es am 15. Januar gegen Uruguay und am 17. Januar gegen Serbien. Das Spiel gegen Tunesien läuft im Free-TV auf ProSieben und kostenlos im Stream bei Joyn.",
+          "quellen": [
+            {
+              "name": "Handball World: Der Spielplan der Heim-WM",
+              "url": "https://www.handball-world.news/artikel/noch-110-tage-der-spielplan-der-heim-wm-2027-1166869"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Sportjahr mit zwei Heim-Weltmeisterschaften",
+          "unterzeile": "Handball und Eishockey in Deutschland",
+          "text": "Im Jahr 2027 gibt es in Deutschland gleich zwei große Turniere. Das berichtet der „Kicker“ in seiner Vorschau. Die Weltmeisterschaften im Handball und im Eishockey finden bei uns statt. Dazu kommen die European Games und die Rugby-WM. Für Sportfans wird das ein spannendes Jahr.",
+          "quellen": [
+            {
+              "name": "Kicker: Die Sport-Highlights 2027",
+              "url": "https://www.kicker.de/zweimal-heim-wm-european-games-und-rugby-wm-das-sind-die-sport-highlights-2027-1285040/slideshow"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "Sport in diesen Tagen",
+        "punkte": [
+          "Sa 2.1., abends: Darts-WM, Halbfinale",
+          "So 3.1., 19 Uhr: Darts-WM, Finale",
+          "Mi 6.1.: Vierschanzentournee, Finale in Bischofshofen",
+          "13. bis 31.1.: Handball-WM der Männer"
+        ],
+        "quellen": [
+          {
+            "name": "Sky Sport: Darts-WM",
+            "url": "https://sport.sky.de/mehr-sportarten/artikel/darts-wm-spielplan-teilnehmer-live-uebertragung-und-ticker/12763936/35558"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Klatsch & Tratsch: Stars aus Deutschland",
+      "artikel": [
+        {
+          "titel": "„Unter uns“ hört auf",
+          "unterzeile": "RTL beendet die Serie im März",
+          "text": "Das ist eine traurige Nachricht für viele Fans. RTL stellt die Serie „Unter uns“ ein. Die letzte Folge soll voraussichtlich im März zu sehen sein. Das steht in einem Ausblick auf das neue Jahr.",
+          "quellen": [
+            {
+              "name": "Yahoo Nachrichten: Star- und Royal-Ereignisse 2027",
+              "url": "https://de.nachrichten.yahoo.com/geburtstage-traumhochzeiten-co-welche-star-144100606.html"
+            },
+            {
+              "name": "ZDFheute: Promi-News im Januar 2027",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-bilder-aktuell-januar-2027-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Viele Babys werden erwartet",
+          "unterzeile": "Laura Wontorra, David Schumacher und andere",
+          "text": "Im neuen Jahr freuen sich einige Promis auf Nachwuchs. Die Moderatorin Laura Wontorra erwartet ein Baby. Laut einem Bericht soll es im Frühjahr kommen. Auch der Rennfahrer David Schumacher und die Sängerin Tanja Szewczenko erwarten ein Kind. Für Tanja Szewczenko wäre es das vierte. Auch bei Chryssanthi Kavazi und Tom Beck soll es das dritte Kind werden. Genaue Termine sind nicht bekannt.",
+          "quellen": [
+            {
+              "name": "Yahoo Nachrichten: Star- und Royal-Ereignisse 2027",
+              "url": "https://de.nachrichten.yahoo.com/geburtstage-traumhochzeiten-co-welche-star-144100606.html"
+            },
+            {
+              "name": "t-online: Laura Wontorra zeigt ihren Babybauch",
+              "url": "https://www.t-online.de/unterhaltung/stars/id_101596478/laura-wontorra-praesentiert-ihren-babybauch-im-kleinen-schwarzen.html"
+            }
+          ]
+        },
+        {
+          "titel": "Bill Kaulitz meldet sich mit einem Selfie",
+          "unterzeile": "Nach einem Eingriff zeigt er sich wieder",
+          "text": "Der Sänger Bill Kaulitz hat sich nach einem Eingriff bei Instagram gemeldet. Er zeigte ein Selfie. Was genau gemacht wurde, verrät er nach diesem Bericht nicht. Vor Weihnachten hatte er schon öffentlich über mehrere Schönheitseingriffe gesprochen. Wir wünschen gute Besserung.",
+          "quellen": [
+            {
+              "name": "Viply: Promi-News",
+              "url": "https://www.viply.de/exklusiv/laura-wontorra-in-neujahrsansprache-ellie-goulding-bill-kaulitz-hier-sind-die-promi-news-von-viply/"
+            },
+            {
+              "name": "ZDFheute: Promi-News im Januar 2027",
+              "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-bilder-aktuell-januar-2027-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Schöne Nachricht von Maria Ehrich",
+          "unterzeile": "Die „Ku’damm“-Schauspielerin teilt Baby-Fotos",
+          "text": "Die Schauspielerin Maria Ehrich ist vielen als „Helga“ aus der Serie „Ku’damm“ bekannt. Sie hat neue Fotos von ihrem Baby bei Instagram gezeigt. In ihrer Story sagte sie, dass sie ihren Fans etwas verschwiegen hatte. Nun freut sich ihre Fangemeinde mit ihr.",
+          "quellen": [
+            {
+              "name": "Viply: Promi-News",
+              "url": "https://www.viply.de/exklusiv/laura-wontorra-in-neujahrsansprache-ellie-goulding-bill-kaulitz-hier-sind-die-promi-news-von-viply/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klatsch & Tratsch: TV, Shows, Royals und Stars der Welt",
+      "artikel": [
+        {
+          "titel": "Weihnachtsbaum aus dem Wald",
+          "unterzeile": "Die Grußkarte von William und Kate",
+          "text": "Prinz William und Prinzessin Kate haben ihre Grußkarte für 2027 gezeigt. Darauf holen sie im Park von Schloss Windsor ihren Weihnachtsbaum. Die drei Kinder und zwei Hunde sind dabei. Auch der junge Hund Otto ist mit im Bild. Er ist erst im Laufe des Jahres 2026 bei der Familie eingezogen.",
+          "quellen": [
+            {
+              "name": "Promiflash: Royale Grußkarten 2027",
+              "url": "https://www.promiflash.de/news/2026/12/31/royale-grusskarten-2027-kate-und-william-zeigen-sich-im-wald.html"
+            },
+            {
+              "name": "Kurierverlag: Royale Grußkarten 2027",
+              "url": "https://www.kurierverlag.de/stars/royale-grusskarten-2027-kate-und-william-zeigen-sich-im-wald-zr-94661038.html"
+            }
+          ]
+        },
+        {
+          "titel": "Was die Königshäuser 2027 feiern",
+          "unterzeile": "Camilla wird 80, Victoria 50",
+          "text": "Im neuen Jahr gibt es viele runde Tage bei den Royals. Königin Camilla wird 80. Kronprinzessin Victoria von Schweden wird 50. Königin Sonja von Norwegen wird im Juli 90. Das niederländische Königspaar Willem-Alexander und Máxima feiert am 30. Januar die Silberhochzeit in Arnhem. Wie alle feiern, ist noch offen.",
+          "quellen": [
+            {
+              "name": "Yahoo Nachrichten: Star- und Royal-Ereignisse 2027",
+              "url": "https://de.nachrichten.yahoo.com/geburtstage-traumhochzeiten-co-welche-star-144100606.html"
+            },
+            {
+              "name": "news.de: Britische Royals 2027",
+              "url": "https://www.news.de/promis/860308879/britische-koenigsfamilie-steht-2027-vor-meilenstein-ereignissen-80-geburtstag-von-koenigin-camilla-prinzessin-diana-30-jahre-tot/1/"
+            }
+          ]
+        },
+        {
+          "titel": "Dschungelcamp startet Ende Januar",
+          "unterzeile": "Die 20. Staffel ist die längste",
+          "text": "Die Fernseh-Fans können sich freuen. „Ich bin ein Star – Holt mich hier raus!“ startet am 28. Januar bei RTL und RTL+. Die 20. Staffel dauert 18 Tage. Das ist die bisher längste. Im Frühjahr kommt außerdem „Promis unter Palmen“ mit der fünften Staffel. Gedreht wurde in Thailand. Schon am 2. Februar startet „Chalet Royal – Promis auf dünnem Eis“ bei Paramount+.",
+          "quellen": [
+            {
+              "name": "Promiflash: Diese Shows erwarten euch 2027",
+              "url": "https://www.promiflash.de/news/2027/01/01/reality-fans-aufgepasst-diese-shows-erwarten-euch-2027.html"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Porträt über Didi Hallervorden",
+          "unterzeile": "Heute Nacht im SWR",
+          "text": "Heute läuft im Fernsehen ein Porträt über den Kabarettisten Dieter Hallervorden. Es heißt „Hallervorden – Didi gegen den Rest der Welt“. Der SWR zeigt es um 23.30 Uhr. Die Sendezeiten können sich kurzfristig ändern.",
+          "quellen": [
+            {
+              "name": "Spielfilm.de: Kultur-Tipps am 2. Januar",
+              "url": "https://www.spielfilm.de/news/103991/tv-kultur-tipps"
+            },
+            {
+              "name": "Kino-Zeit: TV-Tipps für Samstag, 2.1.2027",
+              "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-samstag-den-02-01-2027"
+            }
+          ]
+        }
+      ],
+      "kasten": {
+        "titel": "TV-Tipps für heute Abend",
+        "punkte": [
+          "20.15 Uhr, RTL: „Beetlejuice Beetlejuice“",
+          "20.15 Uhr, Vox: „Jumanji: Willkommen im Dschungel“",
+          "20.15 Uhr, MDR: „Die tollkühnen Männer in ihren fliegenden Kisten“",
+          "21.45 Uhr, NDR: „Schule am Meer“ (Auftakt der neuen Serie)",
+          "23.10 Uhr, ARTE: Doku über Brigitte Bardot",
+          "23.30 Uhr, SWR: Porträt über Dieter Hallervorden",
+          "Hinweis: Nicht alle Zeiten sind doppelt geprüft. Bitte schau in dein Programm."
+        ],
+        "quellen": [
+          {
+            "name": "Kino-Zeit: TV-Tipps 2.1.2027",
+            "url": "https://www.kino-zeit.de/news-features/empfehlungen-tv-tipps/die-tv-tipps-fuer-samstag-den-02-01-2027"
+          },
+          {
+            "name": "Spielfilm.de: Serien-Tipps am 2. Januar",
+            "url": "https://www.spielfilm.de/news/103989/tv-serien-tipps"
+          }
+        ]
+      }
+    },
+    {
+      "titel": "Zum Schluss: Gesundheit und Haushalt",
+      "artikel": [
+        {
+          "titel": "Die Grippewelle ist da",
+          "unterzeile": "So schützt du dich",
+          "text": "Das Robert Koch-Institut meldet: Die Grippewelle hat begonnen. Ende Dezember waren sehr viele Menschen krank. Im Bericht wird von fast jedem Zehnten mit einer Erkältung gesprochen. Das waren Zahlen von Mitte Dezember.\n\nWas hilft? Wasch dir oft die Hände. Lüfte regelmäßig. Bleib bei Husten und Fieber zu Hause. Frag deine Ärztin oder deinen Arzt nach der Grippe-Impfung. Außerhalb der Sprechzeiten hilft der ärztliche Bereitschaftsdienst unter der Nummer 116117. Bei einem Notfall wählst du die 112.",
+          "quellen": [
+            {
+              "name": "ZDFheute: Grippewelle und Erkältung im Überblick",
+              "url": "https://www.zdfheute.de/wissen/erkaeltung-grippe-welle-rki-110.html"
+            },
+            {
+              "name": "Apotheken Umschau: Erkältungssaison 2026/27",
+              "url": "https://www.apotheken-umschau.de/krankheiten-symptome/infektionskrankheiten/erkaeltung/erkaeltungssaison-2026-2027-diese-viren-sind-besonders-verbreitet-1422553.html"
+            }
+          ]
+        },
+        {
+          "titel": "Richtig lüften im Winter",
+          "unterzeile": "Kurz und kräftig statt Fenster auf Kipp",
+          "text": "Frische Luft tut gut. Aber im Winter soll die Wohnung nicht auskühlen. Die Verbraucherzentrale rät: Öffne die Fenster ganz, für drei bis fünf Minuten. Am schnellsten geht es mit Durchzug. Ein Fenster auf Kipp lässt dagegen viel Wärme hinaus. Und die Luft wird kaum besser.\n\nDie Räume sollten nicht unter 16 Grad abkühlen. Sonst kann leicht Schimmel entstehen. Ein Grad weniger spart etwa sechs Prozent Heizenergie. Oft reichen 20 Grad statt 24 Grad.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale: Richtig heizen und lüften",
+              "url": "https://www.verbraucherzentrale.de/energiebildung-fuer-ukrainerinnen/heizen-lueften-schimmel"
+            }
+          ]
+        },
+        {
+          "titel": "Beim Arzt und in der Apotheke wird es teurer",
+          "unterzeile": "Mehr Zuzahlungen seit Jahresbeginn",
+          "text": "Seit dem 1. Januar zahlst du bei Medikamenten mehr dazu. Mindestens sind es jetzt 7,50 statt 5 Euro, höchstens 15 statt 10 Euro. Im Krankenhaus und bei einer Kur sind es 15 Euro pro Tag statt 10 Euro. Der Zuschuss für Zahnersatz sinkt bei einem Bonusheft über fünf Jahre von 70 auf 60 Prozent. Frag bei der Krankenkasse nach, wenn du unsicher bist.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        },
+        {
+          "titel": "Ein Tipp für pflegende Familien",
+          "unterzeile": "Der Entlastungsbetrag verfällt im Quartal",
+          "text": "Wer einen Angehörigen pflegt, bekommt den Entlastungsbetrag. Er beträgt 131 Euro im Monat. Das macht 393 Euro pro Quartal. Wichtig: Das Geld muss im jeweiligen Quartal ausgegeben werden. Das erste Quartal endet am 31. März. Bei Fragen hilft dir die Pflegekasse.",
+          "quellen": [
+            {
+              "name": "Verbraucherzentrale NRW: Das ändert sich 2027",
+              "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zumSchluss": {
+    "titel": "Der Tee am Fensterbrett",
+    "text": "Lena wachte an diesem Samstag früh auf. Draußen war es noch dunkel. Auf der Straße lag ein dünner Reif. Sie kochte sich einen Tee und wickelte sich in ihre warme Decke. Dann setzte sie sich ans Fenster. Ein Vogel hüpfte auf dem Ast vor dem Haus hin und her. Sie legte ein paar Körner auf das Fensterbrett. Bald kam der Vogel und pickte vorsichtig. Lena musste lächeln. Im Flur stand noch der Weihnachtsbaum. Er roch nach Wald. Sie dachte an die Lieder und die vielen Gespräche der letzten Tage. Nichts musste heute schnell gehen. Sie holte die Kekse aus der Dose und rief ihre Schwester an. „Komm doch später auf einen Kaffee vorbei“, sagte sie. „Gern“, sagte die Schwester. Und so wurde aus dem grauen Morgen ein gemütlicher Tag."
+  }
+}
